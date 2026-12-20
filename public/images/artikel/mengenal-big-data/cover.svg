@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Big Data dan karakteristik 5V</title>
+  <desc id="coverDesc">Ilustrasi aliran data dari berbagai sumber masuk ke penyimpanan, lalu dianalisis menjadi grafik dashboard.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+    <linearGradient id="funnel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="db" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="30" rx="760" ry="240" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="70" y="106" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#0f172a">BIG DATA</text>
+  <text x="70" y="148" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">Data yang besar, cepat, dan beragam diolah menjadi keputusan.</text>
+
+  <!-- 5V pills -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">
+    <rect x="70" y="182" width="148" height="42" rx="21" fill="#0f766e"/>
+    <text x="144" y="209" text-anchor="middle" fill="#ffffff">Volume</text>
+    <rect x="234" y="182" width="158" height="42" rx="21" fill="#0d9488"/>
+    <text x="313" y="209" text-anchor="middle" fill="#ffffff">Velocity</text>
+    <rect x="408" y="182" width="148" height="42" rx="21" fill="#14b8a6"/>
+    <text x="482" y="209" text-anchor="middle" fill="#ffffff">Variety</text>
+    <rect x="572" y="182" width="158" height="42" rx="21" fill="#2dd4bf"/>
+    <text x="651" y="209" text-anchor="middle" fill="#0f172a">Veracity</text>
+    <rect x="746" y="182" width="134" height="42" rx="21" fill="#fbbf24"/>
+    <text x="813" y="209" text-anchor="middle" fill="#0f172a">Value</text>
+  </g>
+
+  <!-- Data source cards -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0f172a">
+    <rect x="70" y="276" width="170" height="90" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="110" cy="312" r="14" fill="#bfdbfe"/>
+    <circle cx="106" cy="309" r="4" fill="#2563eb"/>
+    <circle cx="115" cy="309" r="4" fill="#2563eb"/>
+    <path d="M101 318 q9 -8 18 0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="136" y="318">Media sosial</text>
+    <text x="136" y="342" font-size="13" fill="#64748b">postingan, komentar</text>
+
+    <rect x="70" y="384" width="170" height="90" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="110" cy="420" r="14" fill="#fde68a"/>
+    <rect x="104" y="414" width="12" height="12" rx="3" fill="#d97706"/>
+    <path d="M110 406 v-4 M110 438 v-4 M96 420 h-4 M128 420 h-4" stroke="#d97706" stroke-width="2.5"/>
+    <text x="136" y="426">Sensor &amp; IoT</text>
+    <text x="136" y="450" font-size="13" fill="#64748b">GPS, suhu, kamera</text>
+
+    <rect x="70" y="492" width="170" height="90" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="110" cy="528" r="14" fill="#c7d2fe"/>
+    <rect x="103" y="521" width="14" height="10" rx="2" fill="#4f46e5"/>
+    <rect x="105" y="533" width="10" height="3" rx="1.5" fill="#4f46e5"/>
+    <text x="136" y="534">Transaksi</text>
+    <text x="136" y="558" font-size="13" fill="#64748b">belanja, perbankan</text>
+  </g>
+
+  <!-- Data stream dots -->
+  <g fill="#0d9488">
+    <circle cx="258" cy="318" r="4" opacity="0.9"/>
+    <circle cx="286" cy="306" r="3" opacity="0.7"/>
+    <circle cx="312" cy="330" r="4" opacity="0.85"/>
+    <circle cx="262" cy="426" r="4" opacity="0.9"/>
+    <circle cx="292" cy="414" r="3" opacity="0.7"/>
+    <circle cx="318" cy="438" r="4" opacity="0.85"/>
+    <circle cx="260" cy="534" r="4" opacity="0.9"/>
+    <circle cx="290" cy="522" r="3" opacity="0.7"/>
+    <circle cx="316" cy="546" r="4" opacity="0.85"/>
+    <circle cx="344" cy="360" r="3" opacity="0.6"/>
+    <circle cx="348" cy="470" r="3" opacity="0.6"/>
+    <circle cx="372" cy="410" r="3" opacity="0.6"/>
+  </g>
+  <path d="M250 430 H 410" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 8" opacity="0.5"/>
+
+  <!-- Funnel -->
+  <g>
+    <path d="M418 292 H 662 L 566 452 H 514 Z" fill="url(#funnel)" opacity="0.95"/>
+    <rect x="524" y="452" width="32" height="42" rx="6" fill="#115e59"/>
+    <text x="540" y="478" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">ETL</text>
+  </g>
+
+  <!-- Database -->
+  <g>
+    <ellipse cx="540" cy="506" rx="74" ry="17" fill="#0d9488"/>
+    <rect x="466" y="506" width="148" height="62" fill="url(#db)"/>
+    <ellipse cx="540" cy="568" rx="74" ry="17" fill="#115e59"/>
+    <ellipse cx="540" cy="506" rx="74" ry="17" fill="none" stroke="#99f6e4" stroke-width="2" opacity="0.6"/>
+    <text x="540" y="545" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ccfbf1">Penyimpanan</text>
+  </g>
+
+  <path d="M624 548 H 700" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Dashboard -->
+  <g>
+    <rect x="716" y="276" width="414" height="306" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="716" y="276" width="414" height="46" rx="16" fill="#0f172a"/>
+    <rect x="716" y="306" width="414" height="16" fill="#0f172a"/>
+    <circle cx="744" cy="299" r="6" fill="#f87171"/>
+    <circle cx="764" cy="299" r="6" fill="#fbbf24"/>
+    <circle cx="784" cy="299" r="6" fill="#34d399"/>
+    <text x="810" y="305" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#94a3b8">Dashboard analisis</text>
+
+    <!-- Bar chart -->
+    <g>
+      <line x1="752" y1="516" x2="952" y2="516" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="766" y="456" width="26" height="60" rx="5" fill="#2dd4bf"/>
+      <rect x="806" y="424" width="26" height="92" rx="5" fill="#14b8a6"/>
+      <rect x="846" y="386" width="26" height="130" rx="5" fill="#0d9488"/>
+      <rect x="886" y="440" width="26" height="76" rx="5" fill="#2dd4bf"/>
+      <rect x="926" y="470" width="26" height="46" rx="5" fill="#fbbf24"/>
+      <text x="852" y="548" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Tren penjualan</text>
+    </g>
+
+    <!-- Line chart -->
+    <g>
+      <rect x="986" y="352" width="118" height="134" rx="10" fill="#f0fdfa"/>
+      <polyline points="1002,456 1024,430 1046,440 1068,404 1090,418" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <circle cx="1002" cy="456" r="4" fill="#0f766e"/>
+      <circle cx="1024" cy="430" r="4" fill="#0f766e"/>
+      <circle cx="1046" cy="440" r="4" fill="#0f766e"/>
+      <circle cx="1068" cy="404" r="4" fill="#0f766e"/>
+      <circle cx="1090" cy="418" r="4" fill="#0f766e"/>
+      <text x="1045" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">Pola naik</text>
+    </g>
+    <g>
+      <circle cx="1045" cy="380" r="16" fill="#fef3c7"/>
+      <circle cx="1042" cy="377" r="5" fill="none" stroke="#d97706" stroke-width="2.5"/>
+      <line x1="1046" y1="381" x2="1052" y2="387" stroke="#d97706" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>
