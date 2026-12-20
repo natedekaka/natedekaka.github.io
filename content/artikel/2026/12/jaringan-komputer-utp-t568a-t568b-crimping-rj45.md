@@ -24,6 +24,8 @@ draft: false
 
 Kabel yang rapi dan benar urutannya adalah fondasi jaringan yang stabil. Banyak kasus "internet lambat" atau "LAN sering putus" di lab sekolah ternyata berawal dari konektor RJ-45 yang dipasang sembarangan. Artikel ini membahas pengkabelan twisted pair dari dasar sampai praktik crimping.
 
+![Ilustrasi: komputer terhubung ke switch dengan kabel jaringan, diuji memakai LAN tester](/images/artikel/jaringan-komputer-utp-t568a-t568b-crimping-rj45/cover.svg)
+
 ## Tujuan belajar
 
 Setelah mempelajari artikel ini, siswa diharapkan dapat:
@@ -95,6 +97,8 @@ Kedua standar ini sama-sama benar; yang penting **satu kabel memakai urutan yang
 
 Perbedaan A dan B hanya pada **pasangan 2 dan 3 (oranye dan hijau) yang saling ditukar**. Standar TIA merekomendasikan T568A untuk kabel horizontal, sementara T568B sangat umum di praktik lapangan (misalnya di Indonesia) dan wajib konsisten dalam satu instalasi.
 
+![Diagram: perbandingan urutan warna pin 1-8 pada T568A dan T568B, pasangan oranye dan hijau bertukar posisi](/images/artikel/jaringan-komputer-utp-t568a-t568b-crimping-rj45/pinout-t568a-t568b.svg)
+
 ### 5. Straight-through vs crossover
 
 | Jenis kabel | Ujung A | Ujung B | Dipakai untuk |
@@ -104,6 +108,8 @@ Perbedaan A dan B hanya pada **pasangan 2 dan 3 (oranye dan hijau) yang saling d
 | Crossover | T568A | T568B | Perangkat **sejenis**: PC ↔ PC, switch ↔ switch, router ↔ router |
 
 Mengapa berbeda? Perangkat yang berbeda sudah dirancang dengan pin kirim dan terima yang berlawanan, sehingga kabel lurus cukup. Perangkat sejenis memiliki pin kirim di posisi sama, jadi pasangan kirim dan terima harus disilang.
+
+![Diagram: pada straight-through pin terhubung lurus, pada crossover pasangan TX dan RX disilangkan](/images/artikel/jaringan-komputer-utp-t568a-t568b-crimping-rj45/straight-vs-crossover.svg)
 
 > Perangkat modern umumnya memiliki **Auto-MDIX**, fitur yang mendeteksi otomatis dan menyesuaikan jenis kabel. Karena itu crossover jarang dibutuhkan saat ini, tetapi konsepnya tetap penting dipahami untuk ujian dan troubleshooting perangkat lama.
 
@@ -122,6 +128,24 @@ Mengapa berbeda? Perangkat yang berbeda sudah dirancang dengan pin kirim dan ter
 7. **Kunci dengan tang crimping** dengan tekanan penuh sampai terdengar "klik".
 8. **Ulangi** untuk ujung kedua (straight-through: urutan sama; crossover: urutan A di satu ujung, B di ujung lain).
 9. **Tes dengan LAN tester**: nyalakan, pasang kedua ujung, dan perhatikan urutan lampu.
+
+### 7. Video pendukung
+
+Dua video pilihan, siap diputar langsung di halaman ini.
+
+**Animasi (144 detik) - ITTech-Lab:**
+
+[RJ45 Cable Wiring Explained: T568B Color Code, Crimping & Testing (Animated Guide)](https://www.youtube.com/watch?v=fDdbh10cXkk)
+
+Animasi urutan warna T568B, proses crimping, dan pengujian kabel.
+
+**Praktik nyata (6 menit 53 detik) - mr gion channel:**
+
+[Tutorial cara crimping kabel UTP RJ45/ kabel LAN](https://www.youtube.com/watch?v=JDiybTG9dGY)
+
+Peragaan langsung dari pengupasan kabel, penyusunan warna, pemasangan konektor, sampai tes koneksi.
+
+> Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-20. Judul, penyedia, atau ketersediaan video dapat berubah; bila pemutar tidak tersedia, cari dengan kata kunci yang sama di YouTube.
 
 ## Contoh
 
