@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getArtikel } from '../../lib/content';
+
+const posts = await getArtikel();
+---
+<BaseLayout title="Artikel" description="Artikel pembelajaran Informatika SMA kelas X-XII dan materi AI.">
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Artikel</p>
+      <h1>Artikel Pembelajaran</h1>
+      <p>Materi Informatika SMA (Kelas X, XI, XII) dan catatan AI untuk pembelajaran maupun umum.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? (
+        <p class="empty">Belum ada artikel yang dipublish.</p>
+      ) : (
+        <div class="grid">
+          {posts.map((post) => (
+            <PostCard
+              href={`/artikel/${post.id}/`}
+              title={post.data.title}
+              description={post.data.description}
+              date={post.data.date}
+              kind="artikel"
+              kelas={post.data.kelas}
+              isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

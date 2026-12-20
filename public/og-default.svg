@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="100" y="110" width="180" height="44" rx="22" fill="#ccfbf1"/>
+  <text x="130" y="139" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f766e">GURU INFORMATIKA</text>
+  <text x="100" y="250" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#0f172a">Catatan AI dan Informatika Nate</text>
+  <text x="100" y="330" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#475569">Catatan AI, Informatika SMA, dan kegiatan mengajar.</text>
+  <text x="100" y="470" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#0f766e">natedekaka.github.io</text>
+</svg>

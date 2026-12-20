@@ -1,16 +1,84 @@
 ---
----
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getArtikel, getKegiatan } from '../lib/content';
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+const artikel = (await getArtikel()).slice(0, 4);
+const kegiatan = (await getKegiatan()).slice(0, 3);
+---
+<BaseLayout title="Catatan AI dan Informatika Nate">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Guru Informatika SMA</p>
+      <h1>Catatan AI dan Informatika Nate</h1>
+      <p>Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate). Ditulis ringkas, praktis, dan bisa dipakai di kelas.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/artikel/">Baca Artikel</a>
+        <a class="button button-secondary" href="/kegiatan/">Lihat Kegiatan</a>
+      </div>
+      <div class="quick-links" aria-label="Pintasan">
+        <a class="quick-link" href="/kelas/x/"><small>Informatika SMA</small>Kelas X</a>
+        <a class="quick-link" href="/kelas/xi/"><small>Informatika SMA</small>Kelas XI</a>
+        <a class="quick-link" href="/kelas/xii/"><small>Informatika SMA</small>Kelas XII</a>
+        <a class="quick-link" href="/topik/ai/"><small>Topik Unggulan</small>AI</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Artikel Terbaru</h2>
+          <p>Materi Informatika SMA dan catatan AI (SMA + Umum).</p>
+        </div>
+        <a href="/artikel/">Lihat semua →</a>
+      </div>
+      {artikel.length === 0 ? (
+        <p class="empty">Belum ada artikel yang dipublish. Tambahkan file Markdown di <code>content/artikel/</code>.</p>
+      ) : (
+        <div class="grid">
+          {artikel.map((post) => (
+            <PostCard
+              href={`/artikel/${post.id}/`}
+              title={post.data.title}
+              description={post.data.description}
+              date={post.data.date}
+              kind="artikel"
+              kelas={post.data.kelas}
+              isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Kegiatan Terbaru</h2>
+          <p>Dokumentasi kegiatan mengajar, refleksi, dan catatan personal.</p>
+        </div>
+        <a href="/kegiatan/">Lihat semua →</a>
+      </div>
+      {kegiatan.length === 0 ? (
+        <p class="empty">Belum ada kegiatan yang dipublish. Tambahkan file Markdown di <code>content/kegiatan/</code>.</p>
+      ) : (
+        <div class="grid">
+          {kegiatan.map((post) => (
+            <PostCard
+              href={`/kegiatan/${post.id}/`}
+              title={post.data.title}
+              description={post.data.description}
+              date={post.data.date}
+              kind="kegiatan"
+              jenis={post.data.jenis}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

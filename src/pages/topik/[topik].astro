@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getArtikel, topikLabel } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await getArtikel();
+  const topikSet = new Set<string>();
+  for (const post of posts) {
+    for (const t of post.data.topik) topikSet.add(t);
+    for (const t of post.data.tags) topikSet.add(t);
+  }
+  // ensure AI page exists as a key topic
+  topikSet.add('ai');
+  return [...topikSet].map((topik) => ({
+    params: { topik },
+    props: { topik, posts: posts.filter((p) => p.data.topik.includes(topik) || p.data.tags.includes(topik)) },
+  }));
+}
+
+const { topik, posts } = Astro.props;
+const label = topikLabel(topik);
+---
+<BaseLayout title={`Topik: ${label}`} description={`Artikel dengan topik ${label}.`}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Topik</p>
+      <h1>{label}</h1>
+      <p>Artikel dengan topik <strong>{label}</strong>.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? <p class="empty">Belum ada artikel untuk topik ini.</p> : (
+        <div class="grid">
+          {posts.map((post) => <PostCard href={`/artikel/${post.id}/`} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} />)}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

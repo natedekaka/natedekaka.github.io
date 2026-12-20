@@ -1,43 +1,93 @@
-# Astro Starter Kit: Minimal
+# Catatan AI dan Informatika Nate
 
-```sh
-npm create astro@latest -- --template minimal
+Website statis pribadi milik **Daniarsyah (Nate)**, Guru Informatika.
+
+- Situs: https://natedekaka.github.io/
+- Nama situs: **Catatan AI dan Informatika Nate**
+- Fokus: artikel Informatika SMA (Kelas X, XI, XII), materi AI (SMA + Umum), dan catatan kegiatan mengajar/personal.
+
+## Stack
+
+- Astro (static site generation)
+- Tailwind CSS v4
+- Konten Markdown di folder `content/`
+- Deploy: GitHub Actions → GitHub Pages
+
+## Menjalankan lokal
+
+```bash
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Build produksi:
 
-## 🚀 Project Structure
+```bash
+npm run build
+npm run preview
+```
 
-Inside of your Astro project, you'll see the following folders and files:
+## Menambah konten
+
+### Artikel
+Buat file baru:
 
 ```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+content/artikel/YYYY/MM/slug.md
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Gunakan frontmatter:
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+```yaml
+---
+title: "Judul materi"
+date: 2026-12-20
+description: "Ringkasan singkat."
+kelas: "X" # X | XI | XII | Umum
+elemen: "BK"
+topik: ["ai"]
+tags: ["informatika-sma", "ai"]
+sumber:
+  - nama: "Nama sumber"
+    url: "https://..."
+    catatan: "resmi/akses 2026-12-20"
+draft: false
+---
+```
 
-Any static assets, like images, can be placed in the `public/` directory.
+### Kegiatan
+Buat file baru:
 
-## 🧞 Commands
+```text
+content/kegiatan/YYYY/MM/slug.md
+```
 
-All commands are run from the root of the project, from a terminal:
+Frontmatter:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+```yaml
+---
+title: "Judul kegiatan"
+date: 2026-12-20
+description: "Ringkasan singkat."
+jenis: "kegiatan" # kegiatan | mengajar | refleksi | dokumentasi | personal
+tags: ["kegiatan-guru"]
+draft: false
+---
+```
 
-## 👀 Want to learn more?
+## Catatan sumber
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- Materi kurikulum SMA: prioritaskan sumber resmi Kemendikdasmen/Kemendikbudristek.
+- Materi AI/teknologi cepat berubah: cantumkan sumber kredibel/primer dan tanggal akses/versi.
+- Jangan publish klaim yang belum diverifikasi.
+
+## Deploy
+
+Workflow GitHub Actions ada di `.github/workflows/pages.yml`.
+
+- Push ke `main` akan menjalankan build dan deploy ke GitHub Pages (setelah Pages diaktifkan dengan source GitHub Actions).
+- PR hanya menjalankan build/check.
+
+## Lisensi konten
+
+Konten milik pemilik situs kecuali dinyatakan lain. Cek lisensi/atribusi untuk aset pihak ketiga.

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getKegiatan } from '../../lib/content';
+
+const posts = await getKegiatan();
+---
+<BaseLayout title="Kegiatan" description="Kegiatan mengajar, refleksi, dokumentasi, dan catatan personal Nate.">
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Kegiatan</p>
+      <h1>Kegiatan & Catatan</h1>
+      <p>Dokumentasi kegiatan mengajar/sekolah, refleksi, dan catatan personal.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? (
+        <p class="empty">Belum ada kegiatan yang dipublish.</p>
+      ) : (
+        <div class="grid">
+          {posts.map((post) => (
+            <PostCard
+              href={`/kegiatan/${post.id}/`}
+              title={post.data.title}
+              description={post.data.description}
+              date={post.data.date}
+              kind="kegiatan"
+              jenis={post.data.jenis}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

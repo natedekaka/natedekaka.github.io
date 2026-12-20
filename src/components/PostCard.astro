@@ -1,0 +1,28 @@
+---
+import { formatDate, kelasLabel } from '../lib/content';
+
+interface Props {
+  href: string;
+  title: string;
+  description: string;
+  date: Date;
+  kind: 'artikel' | 'kegiatan';
+  kelas?: string;
+  isAI?: boolean;
+  jenis?: string;
+}
+const { href, title, description, date, kind, kelas, isAI, jenis } = Astro.props;
+const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
+---
+<article class="card">
+  <a class="card-link" href={href} style="border:0; box-shadow:none; padding:0; background:transparent;">
+    <div class="badges">
+      {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas)}</span>}
+      {isAI && <span class="badge badge-ai">AI</span>}
+      {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || 'Kegiatan'}</span>}
+    </div>
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <p class="meta" style="margin-top:0.85rem;">{formatDate(date)}</p>
+  </a>
+</article>
