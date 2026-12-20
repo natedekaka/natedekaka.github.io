@@ -1,5 +1,6 @@
 ---
 import { formatDate, kelasLabel } from '../lib/content';
+import { localePath, type Lang } from '../lib/i18n';
 
 interface Props {
   href: string;
@@ -10,19 +11,20 @@ interface Props {
   kelas?: string;
   isAI?: boolean;
   jenis?: string;
+  lang?: Lang;
 }
-const { href, title, description, date, kind, kelas, isAI, jenis } = Astro.props;
+const { href, title, description, date, kind, kelas, isAI, jenis, lang = 'id' } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 ---
 <article class="card">
   <a class="card-link" href={href} style="border:0; box-shadow:none; padding:0; background:transparent;">
     <div class="badges">
-      {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas)}</span>}
+      {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
       {isAI && <span class="badge badge-ai">AI</span>}
-      {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || 'Kegiatan'}</span>}
+      {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
     </div>
     <h3>{title}</h3>
     <p>{description}</p>
-    <p class="meta" style="margin-top:0.85rem;">{formatDate(date)}</p>
+    <p class="meta" style="margin-top:0.85rem;">{formatDate(date, lang)}</p>
   </a>
 </article>

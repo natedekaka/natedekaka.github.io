@@ -1,13 +1,19 @@
+---
+import { t, localePath, type Lang } from '../lib/i18n';
+interface Props { lang?: Lang }
+const lang = Astro.props.lang ?? 'id';
+const i = t(lang);
+---
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <strong>Catatan AI dan Informatika Nate</strong>
-      <p style="margin:0.35rem 0 0; max-width:560px;">Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate).</p>
+      <strong>{i.siteName}</strong>
+      <p style="margin:0.35rem 0 0; max-width:560px;">{i.footer.desc}</p>
     </div>
     <div class="footer-links">
       <a href="/rss.xml">RSS</a>
       <a href="https://github.com/natedekaka">GitHub</a>
-      <a href="/tentang/">Tentang</a>
+      <a href={localePath('/tentang/', lang)}>{i.nav.about}</a>
     </div>
   </div>
 </footer>

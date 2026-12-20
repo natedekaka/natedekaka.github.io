@@ -3,19 +3,36 @@ import type { APIContext } from 'astro';
 import { getArtikel, getKegiatan } from '../lib/content';
 
 export async function GET(context: APIContext) {
-  const [artikel, kegiatan] = await Promise.all([getArtikel(), getKegiatan()]);
+  const [artikel, kegiatan, artikelEn, kegiatanEn] = await Promise.all([
+    getArtikel('id'),
+    getKegiatan('id'),
+    getArtikel('en'),
+    getKegiatan('en'),
+  ]);
   const items = [
     ...artikel.map((post) => ({
-      title: post.data.title,
+      title: `[ID] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
       link: `/artikel/${post.id}/`,
     })),
     ...kegiatan.map((post) => ({
-      title: post.data.title,
+      title: `[ID] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
       link: `/kegiatan/${post.id}/`,
+    })),
+    ...artikelEn.map((post) => ({
+      title: `[EN] ${post.data.title}`,
+      pubDate: post.data.date,
+      description: post.data.description,
+      link: `/en/artikel/${post.id}/`,
+    })),
+    ...kegiatanEn.map((post) => ({
+      title: `[EN] ${post.data.title}`,
+      pubDate: post.data.date,
+      description: post.data.description,
+      link: `/en/kegiatan/${post.id}/`,
     })),
   ].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 

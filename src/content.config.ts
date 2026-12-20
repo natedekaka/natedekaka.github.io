@@ -2,37 +2,53 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'zod';
 
+const baseSchema = {
+  title: z.string(),
+  date: z.coerce.date(),
+  description: z.string(),
+  image: z.string().optional(),
+  draft: z.boolean().default(false),
+};
+
+const kegiatanSchema = z.object({
+  ...baseSchema,
+  jenis: z.enum(['kegiatan', 'mengajar', 'refleksi', 'dokumentasi', 'personal']).default('kegiatan'),
+  tags: z.array(z.string()).default([]),
+  lang: z.enum(['id', 'en']).default('id'),
+});
+
+const artikelSchema = z.object({
+  ...baseSchema,
+  kelas: z.enum(['X', 'XI', 'XII', 'Umum']),
+  elemen: z.string().default(''),
+  topik: z.array(z.string()).default([]),
+  tags: z.array(z.string()).default([]),
+  sumber: z.array(z.object({
+    nama: z.string(),
+    url: z.string().url(),
+    catatan: z.string().optional(),
+  })).default([]),
+  lang: z.enum(['id', 'en']).default('id'),
+});
+
 const kegiatan = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './content/kegiatan' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    description: z.string(),
-    jenis: z.enum(['kegiatan', 'mengajar', 'refleksi', 'dokumentasi', 'personal']).default('kegiatan'),
-    tags: z.array(z.string()).default([]),
-    image: z.string().optional(),
-    draft: z.boolean().default(false),
-  }),
+  schema: kegiatanSchema,
 });
 
 const artikel = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './content/artikel' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    description: z.string(),
-    kelas: z.enum(['X', 'XI', 'XII', 'Umum']),
-    elemen: z.string().default(''),
-    topik: z.array(z.string()).default([]),
-    tags: z.array(z.string()).default([]),
-    sumber: z.array(z.object({
-      nama: z.string(),
-      url: z.string().url(),
-      catatan: z.string().optional(),
-    })).default([]),
-    image: z.string().optional(),
-    draft: z.boolean().default(false),
-  }),
+  schema: artikelSchema,
 });
 
-export const collections = { kegiatan, artikel };
+const kegiatanEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './content/en/kegiatan' }),
+  schema: kegiatanSchema,
+});
+
+const artikelEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './content/en/artikel' }),
+  schema: artikelSchema,
+});
+
+export const collections = { kegiatan, artikel, kegiatanEn, artikelEn };

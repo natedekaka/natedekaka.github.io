@@ -1,13 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { t, localePath, langFromPath } from '../lib/i18n';
+const lang = langFromPath(Astro.url.pathname);
+const i = t(lang);
 ---
-<BaseLayout title="Halaman tidak ditemukan" description="Halaman yang Anda cari tidak ditemukan.">
+<BaseLayout title={i.notFound.title} description={i.notFound.desc} lang={lang}>
   <section class="section">
     <div class="container prose">
-      <p class="eyebrow">404</p>
-      <h1>Halaman tidak ditemukan</h1>
-      <p>Maaf, halaman yang Anda cari tidak ada atau sudah dipindahkan.</p>
-      <p><a class="button button-primary" href="/">Kembali ke beranda</a></p>
+      <p class="eyebrow">{i.notFound.eyebrow}</p>
+      <h1>{i.notFound.title}</h1>
+      <p>{i.notFound.desc}</p>
+      <p><a class="button button-primary" href={localePath('/', lang)}>{i.notFound.back}</a></p>
     </div>
   </section>
 </BaseLayout>

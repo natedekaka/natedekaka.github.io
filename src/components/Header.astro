@@ -1,29 +1,43 @@
 ---
+import { t, localePath, switchLangPath, langFromPath, type Lang } from '../lib/i18n';
+
+interface Props { lang?: Lang }
+const lang = Astro.props.lang ?? langFromPath(Astro.url.pathname);
+const i = t(lang);
 const path = Astro.url.pathname;
 const links = [
-  { href: '/', label: 'Beranda' },
-  { href: '/artikel/', label: 'Artikel' },
-  { href: '/kelas/x/', label: 'Kelas X' },
-  { href: '/kelas/xi/', label: 'Kelas XI' },
-  { href: '/kelas/xii/', label: 'Kelas XII' },
-  { href: '/topik/ai/', label: 'AI' },
-  { href: '/kegiatan/', label: 'Kegiatan' },
-  { href: '/tentang/', label: 'Tentang' },
+  { href: localePath('/', lang), label: i.nav.home },
+  { href: localePath('/artikel/', lang), label: i.nav.articles },
+  { href: localePath('/kelas/x/', lang), label: i.nav.classX },
+  { href: localePath('/kelas/xi/', lang), label: i.nav.classXI },
+  { href: localePath('/kelas/xii/', lang), label: i.nav.classXII },
+  { href: localePath('/topik/ai/', lang), label: i.nav.ai },
+  { href: localePath('/kegiatan/', lang), label: i.nav.activities },
+  { href: localePath('/tentang/', lang), label: i.nav.about },
 ];
 function isCurrent(href: string) {
-  if (href === '/') return path === '/';
+  if (href === '/' || href === '/en/') return path === href;
   return path.startsWith(href);
 }
+const idPath = switchLangPath(path, 'id');
+const enPath = switchLangPath(path, 'en');
 ---
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="/">Catatan <span>AI</span> & Informatika Nate</a>
-    <nav aria-label="Navigasi utama">
-      <ul class="nav-links">
-        {links.map((link) => (
-          <li><a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>{link.label}</a></li>
-        ))}
-      </ul>
-    </nav>
+    <a class="brand" href={localePath('/', lang)}>Catatan <span>AI</span> & Informatika Nate</a>
+    <div class="nav-right">
+      <nav aria-label={lang === 'en' ? 'Main navigation' : 'Navigasi utama'}>
+        <ul class="nav-links">
+          {links.map((link) => (
+            <li><a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>{link.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <div class="lang-switch" aria-label={i.langLabel}>
+        <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
+        <span class="sep">/</span>
+        <a href={enPath} class:list={{ active: lang === 'en' }}>EN</a>
+      </div>
+    </div>
   </div>
 </header>

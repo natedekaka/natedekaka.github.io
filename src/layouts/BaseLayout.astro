@@ -2,24 +2,28 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
+import { t, type Lang } from '../lib/i18n';
 
 interface Props {
   title: string;
   description?: string;
   image?: string;
   type?: string;
+  lang?: Lang;
 }
+const lang = Astro.props.lang ?? 'id';
+const i = t(lang);
 const {
   title,
-  description = 'Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate).',
+  description = i.byline,
   image = '/og-default.svg',
   type = 'website',
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const fullTitle = title === 'Catatan AI dan Informatika Nate' ? title : `${title} | Catatan AI dan Informatika Nate`;
+const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
 ---
 <!doctype html>
-<html lang="id">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -36,10 +40,10 @@ const fullTitle = title === 'Catatan AI dan Informatika Nate' ? title : `${title
     <title>{fullTitle}</title>
   </head>
   <body>
-    <Header />
+    <Header lang={lang} />
     <main>
       <slot />
     </main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

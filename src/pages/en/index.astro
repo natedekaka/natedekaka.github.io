@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getArtikel, getKegiatan } from '../../lib/content';
+import { t, localePath } from '../../lib/i18n';
+
+const lang = 'en';
+const i = t(lang);
+const artikel = (await getArtikel(lang)).slice(0, 4);
+const kegiatan = (await getKegiatan(lang)).slice(0, 3);
+---
+<BaseLayout title={i.siteName} lang={lang} description={i.byline}>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">{i.home.eyebrow}</p>
+      <h1>{i.siteName}</h1>
+      <p>{i.home.intro}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
+        <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
+      </div>
+      <div class="quick-links" aria-label={i.home.shortcuts}>
+        <a class="quick-link" href={localePath('/kelas/x/', lang)}><small>High School Informatics</small>{i.nav.classX}</a>
+        <a class="quick-link" href={localePath('/kelas/xi/', lang)}><small>High School Informatics</small>{i.nav.classXI}</a>
+        <a class="quick-link" href={localePath('/kelas/xii/', lang)}><small>High School Informatics</small>{i.nav.classXII}</a>
+        <a class="quick-link" href={localePath('/topik/ai/', lang)}><small>{i.post.topic}</small>AI</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>{i.home.latestArticles}</h2>
+          <p>{i.home.latestArticlesDesc}</p>
+        </div>
+        <a href={localePath('/artikel/', lang)}>{i.home.all} →</a>
+      </div>
+      {artikel.length === 0 ? (
+        <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
+      ) : (
+        <div class="grid">
+          {artikel.map((post) => (
+            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>{i.home.latestActivities}</h2>
+          <p>{i.home.latestActivitiesDesc}</p>
+        </div>
+        <a href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
+      </div>
+      {kegiatan.length === 0 ? (
+        <p class="empty">{i.home.noActivities} <code>content/en/kegiatan/</code>.</p>
+      ) : (
+        <div class="grid">
+          {kegiatan.map((post) => (
+            <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} lang={lang} />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

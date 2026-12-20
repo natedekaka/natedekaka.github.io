@@ -2,33 +2,36 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getArtikel, formatDate, kelasLabel, topikLabel } from '../../lib/content';
+import { t, localePath } from '../../lib/i18n';
 
 export async function getStaticPaths() {
-  const posts = await getArtikel();
+  const posts = await getArtikel('id');
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 
+const lang = 'id';
+const i = t(lang);
 const { post } = Astro.props;
 const { Content } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
 ---
-<BaseLayout title={post.data.title} description={post.data.description} type="article">
+<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang}>
   <article class="section">
     <div class="container prose">
-      <p class="eyebrow">Artikel</p>
+      <p class="eyebrow">{i.post.article}</p>
       <h1>{post.data.title}</h1>
       <p class="meta-line">
-        {formatDate(post.data.date)} · {kelasLabel(post.data.kelas)}
+        {formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
         {post.data.elemen ? ` · ${post.data.elemen}` : ''}
         {isAI ? ' · AI' : ''}
       </p>
       {post.data.topik.length > 0 && (
-        <p class="meta-line">Topik: {post.data.topik.map((t) => <a href={`/topik/${t}/`} style="margin-right:0.5rem;">{topikLabel(t)}</a>)}</p>
+        <p class="meta-line">{i.post.topic}: {post.data.topik.map((topic) => <a href={localePath(`/topik/${topic}/`, lang)} style="margin-right:0.5rem;">{topikLabel(topic)}</a>)}</p>
       )}
       <Content />
       {post.data.sumber.length > 0 && (
         <section>
-          <h2>Referensi</h2>
+          <h2>{i.post.references}</h2>
           <ul class="source-list">
             {post.data.sumber.map((s) => (
               <li><a href={s.url}>{s.nama}</a>{s.catatan ? <span class="meta"> — {s.catatan}</span> : ''}</li>

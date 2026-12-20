@@ -2,35 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getKegiatan } from '../../lib/content';
-
-const posts = await getKegiatan();
+import { t, localePath } from '../../lib/i18n';
+const lang='id'; const i=t(lang); const posts=await getKegiatan(lang);
 ---
-<BaseLayout title="Kegiatan" description="Kegiatan mengajar, refleksi, dokumentasi, dan catatan personal Nate.">
-  <section class="page-header">
-    <div class="container">
-      <p class="eyebrow">Kegiatan</p>
-      <h1>Kegiatan & Catatan</h1>
-      <p>Dokumentasi kegiatan mengajar/sekolah, refleksi, dan catatan personal.</p>
-    </div>
-  </section>
-  <section class="section" style="padding-top:0;">
-    <div class="container">
-      {posts.length === 0 ? (
-        <p class="empty">Belum ada kegiatan yang dipublish.</p>
-      ) : (
-        <div class="grid">
-          {posts.map((post) => (
-            <PostCard
-              href={`/kegiatan/${post.id}/`}
-              title={post.data.title}
-              description={post.data.description}
-              date={post.data.date}
-              kind="kegiatan"
-              jenis={post.data.jenis}
-            />
-          ))}
-        </div>
-      )}
-    </div>
-  </section>
+<BaseLayout title={i.activities.title} description={i.activities.desc} lang={lang}>
+  <section class="page-header"><div class="container"><p class="eyebrow">{i.activities.eyebrow}</p><h1>{i.activities.title}</h1><p>{i.activities.desc}</p></div></section>
+  <section class="section" style="padding-top:0;"><div class="container">{posts.length===0 ? <p class="empty">{i.activities.empty}</p> : <div class="grid">{posts.map((post)=><PostCard href={localePath(`/kegiatan/${post.id}/`,lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} lang={lang} />)}</div>}</div></section>
 </BaseLayout>

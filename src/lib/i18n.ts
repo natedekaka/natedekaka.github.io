@@ -1,0 +1,158 @@
+export type Lang = 'id' | 'en';
+
+export const defaultLang: Lang = 'id';
+export const languages: Lang[] = ['id', 'en'];
+
+export const ui = {
+  id: {
+    siteName: 'Catatan AI dan Informatika Nate',
+    tagline: 'Catatan AI, Informatika SMA, dan kegiatan mengajar.',
+    byline: 'Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate).',
+    nav: {
+      home: 'Beranda',
+      articles: 'Artikel',
+      classX: 'Kelas X',
+      classXI: 'Kelas XI',
+      classXII: 'Kelas XII',
+      ai: 'AI',
+      activities: 'Kegiatan',
+      about: 'Tentang',
+    },
+    home: {
+      eyebrow: 'Guru Informatika SMA',
+      intro: 'Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate). Ditulis ringkas, praktis, dan bisa dipakai di kelas.',
+      ctaArticles: 'Baca Artikel',
+      ctaActivities: 'Lihat Kegiatan',
+      shortcuts: 'Pintasan',
+      latestArticles: 'Artikel Terbaru',
+      latestArticlesDesc: 'Materi Informatika SMA dan catatan AI (SMA + Umum).',
+      latestActivities: 'Kegiatan Terbaru',
+      latestActivitiesDesc: 'Dokumentasi kegiatan mengajar, refleksi, dan catatan personal.',
+      all: 'Lihat semua',
+      noArticles: 'Belum ada artikel yang dipublish. Tambahkan file Markdown di',
+      noActivities: 'Belum ada kegiatan yang dipublish. Tambahkan file Markdown di',
+    },
+    articles: {
+      eyebrow: 'Artikel',
+      title: 'Artikel Pembelajaran',
+      desc: 'Materi Informatika SMA (Kelas X, XI, XII) dan catatan AI untuk pembelajaran maupun umum.',
+      empty: 'Belum ada artikel yang dipublish.',
+    },
+    activities: {
+      eyebrow: 'Kegiatan',
+      title: 'Kegiatan & Catatan',
+      desc: 'Dokumentasi kegiatan mengajar/sekolah, refleksi, dan catatan personal.',
+      empty: 'Belum ada kegiatan yang dipublish.',
+    },
+    about: {
+      eyebrow: 'Tentang',
+      title: 'Daniarsyah (Nate)',
+      meta: 'Guru Informatika SMA · Penulis Catatan AI dan Informatika Nate',
+      p1: 'Saya <strong>Daniarsyah</strong>, biasa dipanggil <strong>Nate</strong>. Saya guru Informatika yang senang merapikan materi, praktik, dan pengalaman mengajar menjadi catatan yang bisa dipakai kembali.',
+      p2: 'Situs <strong>Catatan AI dan Informatika Nate</strong> berisi:',
+      list: [
+        'Artikel pembelajaran <strong>Informatika SMA kelas X, XI, dan XII</strong>.',
+        'Catatan <strong>AI</strong> untuk pembelajaran SMA maupun catatan umum yang relevan.',
+        'Dokumentasi kegiatan mengajar/sekolah, refleksi, dan catatan personal.',
+      ],
+      sourceTitle: 'Catatan sumber',
+      sourceBody: 'Untuk materi kurikulum SMA, saya mengutamakan sumber resmi Kemendikdasmen/Kemendikbudristek. Untuk topik AI/teknologi yang cepat berubah, saya berusaha mencantumkan sumber primer/kredibel serta tanggal akses atau versi yang relevan.',
+      personalTitle: 'Personal singkat',
+      personalBody: 'Di luar kelas, saya seorang suami dan ayah dari tiga anak. Peran ini juga yang membuat saya peduli pada pembelajaran yang sederhana, masuk akal, dan berguna.',
+      linksTitle: 'Kontak & tautan',
+    },
+    classPage: { eyebrow: 'Kelas', descPrefix: 'Materi dan catatan Informatika SMA untuk', empty: 'Belum ada artikel untuk' },
+    topic: { eyebrow: 'Topik', descPrefix: 'Artikel dengan topik', empty: 'Belum ada artikel untuk topik ini.' },
+    post: { article: 'Artikel', activity: 'Kegiatan', topic: 'Topik', references: 'Referensi' },
+    notFound: { eyebrow: '404', title: 'Halaman tidak ditemukan', desc: 'Maaf, halaman yang Anda cari tidak ada atau sudah dipindahkan.', back: 'Kembali ke beranda' },
+    footer: { desc: 'Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate).' },
+    langLabel: 'Bahasa',
+    switchTo: { id: 'ID', en: 'EN' },
+  },
+  en: {
+    siteName: 'Catatan AI dan Informatika Nate',
+    tagline: 'Notes on AI, high school Informatics, and teaching activities.',
+    byline: 'Notes on AI, high school Informatics, and teaching activities by Daniarsyah (Nate).',
+    nav: {
+      home: 'Home',
+      articles: 'Articles',
+      classX: 'Grade 10',
+      classXI: 'Grade 11',
+      classXII: 'Grade 12',
+      ai: 'AI',
+      activities: 'Activities',
+      about: 'About',
+    },
+    home: {
+      eyebrow: 'Informatics Teacher',
+      intro: 'Notes on AI, high school Informatics, and teaching activities by Daniarsyah (Nate). Written to be clear, practical, and classroom-ready.',
+      ctaArticles: 'Read Articles',
+      ctaActivities: 'See Activities',
+      shortcuts: 'Shortcuts',
+      latestArticles: 'Latest Articles',
+      latestArticlesDesc: 'High school Informatics materials and AI notes (SMA + General).',
+      latestActivities: 'Latest Activities',
+      latestActivitiesDesc: 'Teaching activities, reflections, and personal notes.',
+      all: 'View all',
+      noArticles: 'No published articles yet. Add a Markdown file in',
+      noActivities: 'No published activities yet. Add a Markdown file in',
+    },
+    articles: {
+      eyebrow: 'Articles',
+      title: 'Learning Articles',
+      desc: 'Informatics materials for Grades 10-12 and AI notes for learning or general use.',
+      empty: 'No published articles yet.',
+    },
+    activities: {
+      eyebrow: 'Activities',
+      title: 'Activities & Notes',
+      desc: 'Teaching/school activity logs, reflections, and personal notes.',
+      empty: 'No published activities yet.',
+    },
+    about: {
+      eyebrow: 'About',
+      title: 'Daniarsyah (Nate)',
+      meta: 'Informatics Teacher · Author of Catatan AI dan Informatika Nate',
+      p1: 'I am <strong>Daniarsyah</strong>, usually called <strong>Nate</strong>. I am an Informatics teacher who enjoys turning lessons, practice, and teaching experiences into notes that can be reused.',
+      p2: '<strong>Catatan AI dan Informatika Nate</strong> contains:',
+      list: [
+        'Learning articles for <strong>Indonesian high school Informatics (Grades 10, 11, and 12)</strong>.',
+        '<strong>AI</strong> notes for high school learning and relevant general topics.',
+        'Teaching/school activity logs, reflections, and personal notes.',
+      ],
+      sourceTitle: 'Source note',
+      sourceBody: 'For curriculum-related materials, I prioritize official sources from Indonesia’s Ministry of Education (Kemendikdasmen/Kemendikbudristek). For fast-changing AI/technology topics, I try to include primary/credible sources and the relevant access date or version.',
+      personalTitle: 'A short personal note',
+      personalBody: 'Outside the classroom, I am a husband and a father of three. That role also shapes why I care about learning that is simple, sensible, and useful.',
+      linksTitle: 'Links',
+    },
+    classPage: { eyebrow: 'Grade', descPrefix: 'Informatics materials and notes for', empty: 'No articles yet for' },
+    topic: { eyebrow: 'Topic', descPrefix: 'Articles about', empty: 'No articles for this topic yet.' },
+    post: { article: 'Article', activity: 'Activity', topic: 'Topic', references: 'References' },
+    notFound: { eyebrow: '404', title: 'Page not found', desc: 'Sorry, the page you are looking for does not exist or has been moved.', back: 'Back to home' },
+    footer: { desc: 'Notes on AI, high school Informatics, and teaching activities by Daniarsyah (Nate).' },
+    langLabel: 'Language',
+    switchTo: { id: 'ID', en: 'EN' },
+  },
+} as const;
+
+export function t(lang: Lang) {
+  return ui[lang];
+}
+
+export function localePath(path: string, lang: Lang) {
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  if (lang === 'id') return clean;
+  return clean === '/' ? '/en/' : `/en${clean}`;
+}
+
+export function switchLangPath(pathname: string, target: Lang) {
+  const clean = pathname.replace(/\/+$/, '') || '/';
+  const isEn = clean === '/en' || clean.startsWith('/en/');
+  const idPath = isEn ? clean.replace(/^\/en/, '') || '/' : clean;
+  return localePath(idPath, target);
+}
+
+export function langFromPath(pathname: string): Lang {
+  return pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'id';
+}

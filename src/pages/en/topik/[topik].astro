@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { getArtikel, topikLabel } from '../../../lib/content';
+import { t, localePath } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const posts = await getArtikel('en');
+  const topikSet = new Set<string>();
+  for (const post of posts) {
+    for (const t of post.data.topik) topikSet.add(t);
+    for (const t of post.data.tags) topikSet.add(t);
+  }
+  topikSet.add('ai');
+  return [...topikSet].map((topik) => ({
+    params: { topik },
+    props: { topik, posts: posts.filter((p) => p.data.topik.includes(topik) || p.data.tags.includes(topik)) },
+  }));
+}
+
+const lang = 'en';
+const i = t(lang);
+const { topik, posts } = Astro.props;
+const label = topikLabel(topik);
+---
+<BaseLayout title={`Topic: ${label}`} description={`${i.topic.descPrefix} ${label}.`} lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">{i.topic.eyebrow}</p>
+      <h1>{label}</h1>
+      <p>{i.topic.descPrefix} <strong>{label}</strong>.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? <p class="empty">{i.topic.empty}</p> : (
+        <div class="grid">
+          {posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />)}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
