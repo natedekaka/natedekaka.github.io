@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="loopTitle loopDesc">
+  <title id="loopTitle">Model AI dan agent</title>
+  <desc id="loopDesc">Model AI menjawab; agent bekerja dalam loop: rencana, alat, amati, ulangi.</desc>
+  <defs>
+    <marker id="loopArrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="60" rx="720" ry="260" fill="#ccfbf1" opacity="0.35"/>
+
+  <!-- Model AI: chat bubble -->
+  <g>
+    <rect x="100" y="230" width="300" height="170" rx="22" fill="#ffffff" stroke="#e2e8f0"/>
+    <path d="M180 400 l-14 30 l36 -30 z" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="130" y="264" width="180" height="14" rx="7" fill="#0f766e"/>
+    <rect x="130" y="296" width="240" height="14" rx="7" fill="#cbd5e1"/>
+    <rect x="130" y="328" width="210" height="14" rx="7" fill="#cbd5e1"/>
+    <rect x="130" y="360" width="120" height="14" rx="7" fill="#2dd4bf"/>
+    <text x="250" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#0f172a">Model AI</text>
+    <text x="250" y="476" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">menjawab pertanyaan</text>
+  </g>
+
+  <!-- Arrow: dipakai agent -->
+  <g>
+    <path d="M420 315 L 520 315" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#loopArrow)"/>
+    <text x="470" y="298" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">dipakai</text>
+    <text x="470" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">agent</text>
+  </g>
+
+  <!-- Agent loop -->
+  <g>
+    <!-- circular arcs -->
+    <g fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 7" marker-end="url(#loopArrow)">
+      <path d="M830 168 A 170 170 0 0 1 948 280"/>
+      <path d="M954 348 A 170 170 0 0 1 838 464"/>
+      <path d="M762 464 A 170 170 0 0 1 652 348"/>
+      <path d="M652 282 A 170 170 0 0 1 770 168"/>
+    </g>
+
+    <!-- center chip -->
+    <rect x="770" y="285" width="60" height="60" rx="12" fill="#0f766e"/>
+    <rect x="782" y="297" width="36" height="36" rx="8" fill="#115e59"/>
+    <rect x="790" y="308" width="8" height="12" rx="4" fill="#ffffff"/>
+    <rect x="802" y="308" width="8" height="12" rx="4" fill="#ffffff"/>
+    <rect x="793" y="324" width="14" height="4" rx="2" fill="#ccfbf1"/>
+    <text x="800" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#115e59">Agent</text>
+
+    <!-- node: rencana (lightbulb) -->
+    <g>
+      <circle cx="800" cy="145" r="48" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="800" cy="136" r="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+      <path d="M795 150 h10 v6 h-10 z" fill="#d97706"/>
+      <path d="M796 156 h8 v4 h-8 z" fill="#d97706"/>
+      <text x="800" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Rencana</text>
+    </g>
+
+    <!-- node: alat (wrench) -->
+    <g>
+      <circle cx="970" cy="315" r="48" fill="#ffffff" stroke="#e2e8f0"/>
+      <path d="M982 296 a12 12 0 0 0 -16 16 l-14 14 a6 6 0 0 0 8 8 l14 -14 a12 12 0 0 0 16 -16 l-8 8 l-8 -8 z" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+      <text x="1010" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Alat</text>
+    </g>
+
+    <!-- node: amati (eye) -->
+    <g>
+      <circle cx="800" cy="485" r="48" fill="#ffffff" stroke="#e2e8f0"/>
+      <ellipse cx="800" cy="485" rx="20" ry="12" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+      <circle cx="800" cy="485" r="6" fill="#0f766e"/>
+      <text x="800" y="556" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Amati hasil</text>
+    </g>
+
+    <!-- node: ulangi (circular arrows) -->
+    <g>
+      <circle cx="630" cy="315" r="48" fill="#ffffff" stroke="#e2e8f0"/>
+      <path d="M618 305 a12 12 0 0 1 22 6" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+      <path d="M644 311 l-4 -9 l9 2 z" fill="#0f766e"/>
+      <path d="M642 325 a12 12 0 0 1 -22 -6" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+      <path d="M616 319 l4 9 l-9 -2 z" fill="#0f766e"/>
+      <text x="630" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Ulangi</text>
+    </g>
+  </g>
+</svg>

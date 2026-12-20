@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Agent AI di Omarchy</title>
+  <desc id="coverDesc">Ilustrasi agent AI yang mengatur terminal, browser, dan file.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="60" rx="720" ry="260" fill="#ccfbf1" opacity="0.35"/>
+
+  <!-- Terminal window -->
+  <g>
+    <rect x="90" y="170" width="470" height="300" rx="16" fill="#0f172a"/>
+    <path d="M90 186 a16 16 0 0 1 16 -16 h438 a16 16 0 0 1 16 16 v30 h-470 z" fill="#1e293b"/>
+    <circle cx="122" cy="193" r="7" fill="#f87171"/>
+    <circle cx="146" cy="193" r="7" fill="#fbbf24"/>
+    <circle cx="170" cy="193" r="7" fill="#34d399"/>
+    <rect x="120" y="250" width="200" height="14" rx="7" fill="#2dd4bf"/>
+    <rect x="120" y="282" width="310" height="14" rx="7" fill="#64748b"/>
+    <rect x="120" y="314" width="260" height="14" rx="7" fill="#64748b"/>
+    <rect x="140" y="346" width="220" height="14" rx="7" fill="#94a3b8"/>
+    <rect x="120" y="378" width="160" height="14" rx="7" fill="#2dd4bf"/>
+    <rect x="292" y="374" width="12" height="20" rx="2" fill="#e2e8f0"/>
+    <text x="325" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94a3b8">Terminal</text>
+  </g>
+
+  <!-- Agent chip -->
+  <g>
+    <line x1="870" y1="240" x2="870" y2="212" stroke="#0f766e" stroke-width="4"/>
+    <circle cx="870" cy="204" r="9" fill="#fbbf24"/>
+    <line x1="790" y1="320" x2="762" y2="320" stroke="#0f766e" stroke-width="4"/>
+    <circle cx="754" cy="320" r="6" fill="#0f766e"/>
+    <line x1="950" y1="320" x2="978" y2="320" stroke="#0f766e" stroke-width="4"/>
+    <circle cx="986" cy="320" r="6" fill="#0f766e"/>
+    <line x1="870" y1="400" x2="870" y2="428" stroke="#0f766e" stroke-width="4"/>
+    <circle cx="870" cy="436" r="6" fill="#0f766e"/>
+    <rect x="790" y="240" width="160" height="160" rx="26" fill="#0f766e"/>
+    <rect x="810" y="260" width="120" height="120" rx="18" fill="#115e59"/>
+    <rect x="838" y="298" width="20" height="28" rx="10" fill="#ffffff"/>
+    <rect x="882" y="298" width="20" height="28" rx="10" fill="#ffffff"/>
+    <rect x="850" y="342" width="40" height="8" rx="4" fill="#ccfbf1"/>
+    <text x="870" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#115e59">Agent</text>
+  </g>
+
+  <!-- Tool card: terminal -->
+  <g>
+    <rect x="620" y="96" width="160" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="648" y="118" width="64" height="38" rx="7" fill="#0f172a"/>
+    <text x="664" y="144" font-family="monospace" font-size="18" fill="#2dd4bf">&gt;_</text>
+    <text x="700" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Terminal</text>
+  </g>
+
+  <!-- Tool card: browser -->
+  <g>
+    <rect x="1010" y="170" width="160" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="1040" y="192" width="62" height="42" rx="6" fill="#ffffff" stroke="#475569"/>
+    <rect x="1040" y="192" width="62" height="10" rx="4" fill="#e2e8f0"/>
+    <circle cx="1047" cy="197" r="2.5" fill="#f87171"/>
+    <circle cx="1055" cy="197" r="2.5" fill="#fbbf24"/>
+    <circle cx="1063" cy="197" r="2.5" fill="#34d399"/>
+    <rect x="1046" y="210" width="34" height="5" rx="2.5" fill="#cbd5e1"/>
+    <rect x="1046" y="220" width="46" height="5" rx="2.5" fill="#cbd5e1"/>
+    <text x="1090" y="256" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Browser</text>
+  </g>
+
+  <!-- Tool card: file -->
+  <g>
+    <rect x="940" y="450" width="160" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <path d="M992 474 h26 l7 9 h27 a6 6 0 0 1 6 6 v27 a6 6 0 0 1 -6 6 h-60 a6 6 0 0 1 -6 -6 v-36 a6 6 0 0 1 6 -6 z" fill="#fef3c7" stroke="#d97706"/>
+    <text x="1020" y="536" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">File</text>
+  </g>
+
+  <!-- Arrows -->
+  <g fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#arrow)">
+    <path d="M712 200 C 730 226, 764 246, 800 258"/>
+    <path d="M1008 252 C 994 262, 980 274, 964 288"/>
+    <path d="M1014 448 C 982 430, 936 414, 902 398"/>
+  </g>
+</svg>

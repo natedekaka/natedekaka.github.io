@@ -26,6 +26,8 @@ Kebanyakan orang mengenal AI dari chatbot: kita bertanya, AI menjawab. Tetapi ad
 
 Di Omarchy, sistem operasi Linux yang dipakai di banyak komputer developer, AI dan agent sudah menjadi bagian dari perintah harian. Artikel ini menjelaskan konsepnya dan apa yang sebenarnya disediakan `omarchy agent`, berdasarkan dokumentasi resmi dan verifikasi langsung di Omarchy.
 
+![Ilustrasi: agent AI di Omarchy mengatur terminal, browser, dan file](/images/artikel/ai-dan-agent-di-omarchy/cover.svg)
+
 ## Tujuan belajar
 
 Setelah membaca artikel ini, kamu diharapkan dapat:
@@ -53,6 +55,8 @@ Sebuah **agent** adalah model AI yang diberi tambahan:
 - **Loop tugas**: model merencanakan → memakai alat → melihat hasil → memperbaiki rencana → mengulang sampai selesai.
 
 Analoginya: LLM seperti penulis yang sangat cepat, sedangkan agent adalah penulis itu ditambah tangan, meja kerja, dan daftar pekerjaan yang bisa dikerjakan bertahap.
+
+![Diagram: model AI menjawab, sedangkan agent bekerja dalam loop rencana, alat, amati hasil, lalu ulangi](/images/artikel/ai-dan-agent-di-omarchy/agent-loop.svg)
 
 ### 3. AI dan agent di Omarchy
 
