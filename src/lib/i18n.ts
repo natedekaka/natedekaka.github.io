@@ -3,6 +3,22 @@ export type Lang = 'id' | 'en';
 export const defaultLang: Lang = 'id';
 export const languages: Lang[] = ['id', 'en'];
 
+// GitHub Pages project site base path (e.g. "/informatika.github.io"). Empty in dev.
+export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+export function withBase(path: string): string {
+  if (!base) return path;
+  return path === '/' ? `${base}/` : `${base}${path}`;
+}
+
+export function stripBase(pathname: string): string {
+  if (base && pathname.startsWith(base)) {
+    const rest = pathname.slice(base.length);
+    return rest === '' ? '/' : rest;
+  }
+  return pathname;
+}
+
 export const ui = {
   id: {
     siteName: 'Catatan AI dan Informatika Nate',
@@ -142,17 +158,18 @@ export function t(lang: Lang) {
 
 export function localePath(path: string, lang: Lang) {
   const clean = path.startsWith('/') ? path : `/${path}`;
-  if (lang === 'id') return clean;
-  return clean === '/' ? '/en/' : `/en${clean}`;
+  if (lang === 'id') return withBase(clean);
+  return withBase(clean === '/' ? '/en/' : `/en${clean}`);
 }
 
 export function switchLangPath(pathname: string, target: Lang) {
-  const clean = pathname.replace(/\/+$/, '') || '/';
+  const clean = stripBase(pathname).replace(/\/+$/, '') || '/';
   const isEn = clean === '/en' || clean.startsWith('/en/');
   const idPath = isEn ? clean.replace(/^\/en/, '') || '/' : clean;
   return localePath(idPath, target);
 }
 
 export function langFromPath(pathname: string): Lang {
-  return pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'id';
+  const clean = stripBase(pathname);
+  return clean === '/en' || clean.startsWith('/en/') ? 'en' : 'id';
 }

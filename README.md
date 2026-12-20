@@ -2,7 +2,7 @@
 
 Website statis pribadi milik **Daniarsyah (Nate)**, Guru Informatika.
 
-- Situs: https://natedekaka.github.io/
+- Situs: https://natedekaka.github.io/informatika.github.io/
 - Nama situs: **Catatan AI dan Informatika Nate**
 - Fokus: artikel Informatika SMA (Kelas X, XI, XII), materi AI (SMA + Umum), dan catatan kegiatan mengajar/personal.
 

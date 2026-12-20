@@ -17,8 +17,10 @@ const links = [
   { href: localePath('/tentang/', lang), label: i.nav.about },
 ];
 function isCurrent(href: string) {
-  if (href === '/' || href === '/en/') return path === href;
-  return path.startsWith(href);
+  const clean = path.replace(/\/+$/, '') || '/';
+  const target = href.replace(/\/+$/, '') || '/';
+  if (target === '' || target === '/') return clean === '/' || clean === '/en';
+  return clean === target || clean.startsWith(`${target}/`);
 }
 const idPath = switchLangPath(path, 'id');
 const enPath = switchLangPath(path, 'en');

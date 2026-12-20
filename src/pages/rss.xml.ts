@@ -1,6 +1,7 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
 import { getArtikel, getKegiatan } from '../lib/content';
+import { withBase } from '../lib/i18n';
 
 export async function GET(context: APIContext) {
   const [artikel, kegiatan, artikelEn, kegiatanEn] = await Promise.all([
@@ -14,25 +15,25 @@ export async function GET(context: APIContext) {
       title: `[ID] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
-      link: `/artikel/${post.id}/`,
+      link: withBase(`/artikel/${post.id}/`),
     })),
     ...kegiatan.map((post) => ({
       title: `[ID] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
-      link: `/kegiatan/${post.id}/`,
+      link: withBase(`/kegiatan/${post.id}/`),
     })),
     ...artikelEn.map((post) => ({
       title: `[EN] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
-      link: `/en/artikel/${post.id}/`,
+      link: withBase(`/en/artikel/${post.id}/`),
     })),
     ...kegiatanEn.map((post) => ({
       title: `[EN] ${post.data.title}`,
       pubDate: post.data.date,
       description: post.data.description,
-      link: `/en/kegiatan/${post.id}/`,
+      link: withBase(`/en/kegiatan/${post.id}/`),
     })),
   ].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 

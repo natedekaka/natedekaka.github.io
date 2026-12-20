@@ -1,5 +1,5 @@
 ---
-import { t, localePath, type Lang } from '../lib/i18n';
+import { t, localePath, withBase, type Lang } from '../lib/i18n';
 interface Props { lang?: Lang }
 const lang = Astro.props.lang ?? 'id';
 const i = t(lang);
@@ -11,7 +11,7 @@ const i = t(lang);
       <p style="margin:0.35rem 0 0; max-width:560px;">{i.footer.desc}</p>
     </div>
     <div class="footer-links">
-      <a href="/rss.xml">RSS</a>
+      <a href={withBase('/rss.xml')}>RSS</a>
       <a href="https://github.com/natedekaka">GitHub</a>
       <a href={localePath('/tentang/', lang)}>{i.nav.about}</a>
     </div>
