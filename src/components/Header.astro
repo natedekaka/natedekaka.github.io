@@ -1,5 +1,6 @@
 ---
 import { t, localePath, switchLangPath, langFromPath, type Lang } from '../lib/i18n';
+import ThemePicker from './ThemePicker.astro';
 
 interface Props { lang?: Lang }
 const lang = Astro.props.lang ?? langFromPath(Astro.url.pathname);
@@ -33,10 +34,13 @@ const enPath = switchLangPath(path, 'en');
           ))}
         </ul>
       </nav>
-      <div class="lang-switch" aria-label={i.langLabel}>
-        <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
-        <span class="sep">/</span>
-        <a href={enPath} class:list={{ active: lang === 'en' }}>EN</a>
+      <div class="nav-tools">
+        <div class="lang-switch" aria-label={i.langLabel}>
+          <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
+          <span class="sep">/</span>
+          <a href={enPath} class:list={{ active: lang === 'en' }}>EN</a>
+        </div>
+        <ThemePicker lang={lang} />
       </div>
     </div>
   </div>

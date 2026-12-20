@@ -1,0 +1,51 @@
+---
+import type { Lang } from '../lib/i18n';
+interface Props { lang?: Lang }
+const lang = Astro.props.lang ?? 'id';
+const label = lang === 'en' ? 'Theme' : 'Tema';
+const themes = [
+  { id: 'terang', name: lang === 'en' ? 'Light' : 'Terang' },
+  { id: 'kertas', name: lang === 'en' ? 'Paper' : 'Kertas' },
+  { id: 'laut', name: lang === 'en' ? 'Sea' : 'Laut' },
+  { id: 'hutan', name: lang === 'en' ? 'Forest' : 'Hutan' },
+  { id: 'gelap', name: lang === 'en' ? 'Dark' : 'Gelap' },
+];
+---
+<div class="theme-picker">
+  <label class="theme-label" for="theme-select">{label}</label>
+  <select id="theme-select" class="theme-select" aria-label={label}>
+    {themes.map((th) => <option value={th.id}>{th.name}</option>)}
+  </select>
+  <button id="theme-cycle" class="theme-cycle" type="button" aria-label={lang === 'en' ? 'Cycle theme (T)' : 'Ganti tema (T)'} title="T">T</button>
+</div>
+<script is:inline>
+  (() => {
+    const key = 'site-theme';
+    const themes = ['terang','kertas','laut','hutan','gelap'];
+    const select = document.getElementById('theme-select');
+    const cycle = document.getElementById('theme-cycle');
+    function apply(theme, persist = true) {
+      if (!themes.includes(theme)) theme = 'terang';
+      document.documentElement.dataset.theme = theme;
+      if (select) select.value = theme;
+      if (persist) localStorage.setItem(key, theme);
+    }
+    const saved = localStorage.getItem(key);
+    apply(themes.includes(saved) ? saved : 'terang', false);
+    select?.addEventListener('change', (e) => apply(e.target.value));
+    cycle?.addEventListener('click', () => {
+      const current = document.documentElement.dataset.theme || 'terang';
+      const idx = themes.indexOf(current);
+      apply(themes[(idx + 1) % themes.length]);
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key !== 't' && e.key !== 'T') return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = (document.activeElement?.tagName || '').toLowerCase();
+      if (['input','textarea','select'].includes(tag) || document.activeElement?.isContentEditable) return;
+      const current = document.documentElement.dataset.theme || 'terang';
+      const idx = themes.indexOf(current);
+      apply(themes[(idx + 1) % themes.length]);
+    });
+  })();
+</script>

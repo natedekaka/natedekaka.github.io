@@ -38,6 +38,17 @@ const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
+    <script is:inline>
+      (() => {
+        try {
+          const key = 'site-theme';
+          const themes = ['terang','kertas','laut','hutan','gelap'];
+          const saved = localStorage.getItem(key);
+          const theme = themes.includes(saved) ? saved : 'terang';
+          document.documentElement.dataset.theme = theme;
+        } catch {}
+      })();
+    </script>
   </head>
   <body>
     <Header lang={lang} />
