@@ -19,7 +19,7 @@ sumber:
   - nama: "Verifikasi lokal: output perintah omarchy agent --help"
     url: "https://omarchy.org/"
     catatan: "dijalankan di mesin Omarchy, akses 2026-12-20"
-draft: true
+draft: false
 ---
 
 Kebanyakan orang mengenal AI dari chatbot: kita bertanya, AI menjawab. Tetapi ada bentuk AI lain yang makin sering dipakai di komputer: **agent** — AI yang tidak hanya menjawab, tetapi juga *mengerjakan tugas*: membuka file, menjalankan perintah, membaca halaman web, dan menyusun hasilnya.
