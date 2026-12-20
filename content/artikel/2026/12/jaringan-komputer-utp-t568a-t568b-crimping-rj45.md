@@ -19,7 +19,7 @@ sumber:
   - nama: "Wikipedia - ANSI/TIA-568 (ringkasan pinout dan kategori kabel)"
     url: "https://en.wikipedia.org/wiki/ANSI/TIA-568"
     catatan: "Akses 2026-12-20; sumber pelengkap, bukan acuan utama"
-draft: true
+draft: false
 ---
 
 Kabel yang rapi dan benar urutannya adalah fondasi jaringan yang stabil. Banyak kasus "internet lambat" atau "LAN sering putus" di lab sekolah ternyata berawal dari konektor RJ-45 yang dipasang sembarangan. Artikel ini membahas pengkabelan twisted pair dari dasar sampai praktik crimping.
