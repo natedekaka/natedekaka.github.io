@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="devTitle devDesc">
+  <title id="devTitle">Perangkat jaringan dan fungsinya</title>
+  <desc id="devDesc">Empat kartu menjelaskan modem sebagai jembatan ke ISP, router sebagai pengarah lalu lintas, switch sebagai pembagi data cerdas dalam LAN, dan access point sebagai penyiar Wi-Fi.</desc>
+  <defs>
+    <marker id="arrow3" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="20" rx="760" ry="230" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="65" y="96" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0f172a">Perangkat Jaringan &amp; Fungsinya</text>
+  <text x="65" y="138" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#475569">Empat perangkat utama yang membuat data bisa mengalir dari perangkatmu ke internet.</text>
+
+  <!-- Kartu 1: Modem -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="65" y="215" width="260" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="65" y="215" width="260" height="64" rx="16" fill="#1e3a8a"/>
+    <rect x="65" y="263" width="260" height="16" fill="#1e3a8a"/>
+    <text x="195" y="255" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">MODEM</text>
+    <!-- ilustrasi modem -->
+    <rect x="105" y="310" width="180" height="80" rx="12" fill="#e0f2fe"/>
+    <rect x="120" y="330" width="150" height="40" rx="8" fill="#1e3a8a"/>
+    <circle cx="138" cy="350" r="6" fill="#93c5fd"/>
+    <circle cx="158" cy="350" r="6" fill="#60a5fa"/>
+    <path d="M215 330 q14 -20 34 -20" stroke="#60a5fa" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M228 342 q9 -12 22 -12" stroke="#93c5fd" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="195" y="430" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Jembatan ke ISP</text>
+    <text x="195" y="452" text-anchor="middle" font-size="13" fill="#64748b">Mengubah sinyal digital</text>
+    <text x="195" y="470" text-anchor="middle" font-size="13" fill="#64748b">&#8592;&#8594; sinyal kabel/fiber</text>
+    <rect x="95" y="490" width="200" height="30" rx="15" fill="#dbeafe"/>
+    <text x="195" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#1e3a8a">DSL &#183; Kabel &#183; Fiber &#183; 4G/5G</text>
+  </g>
+
+  <!-- Kartu 2: Router -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="355" y="215" width="260" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="355" y="215" width="260" height="64" rx="16" fill="#0f766e"/>
+    <rect x="355" y="263" width="260" height="16" fill="#0f766e"/>
+    <text x="485" y="255" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">ROUTER</text>
+    <!-- ilustrasi router -->
+    <rect x="395" y="310" width="180" height="80" rx="12" fill="#ccfbf1"/>
+    <rect x="415" y="340" width="140" height="36" rx="10" fill="#0f766e"/>
+    <path d="M440 336 q14 -22 36 -22 q22 0 36 22" stroke="#5eead4" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M455 344 q9 -13 21 -13 q12 0 21 13" stroke="#99f6e4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- jalur bercabang -->
+    <path d="M485 388 L430 402 M485 388 L485 404 M485 388 L540 402" stroke="#0d9488" stroke-width="3" fill="none" marker-end="url(#arrow3)"/>
+    <text x="485" y="430" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Pengarah lalu lintas</text>
+    <text x="485" y="452" text-anchor="middle" font-size="13" fill="#64748b">Memilih jalur terbaik,</text>
+    <text x="485" y="470" text-anchor="middle" font-size="13" fill="#64748b">menghubungkan jaringan</text>
+    <rect x="385" y="490" width="200" height="30" rx="15" fill="#99f6e4"/>
+    <text x="485" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#115e59">NAT &#183; DHCP &#183; Firewall</text>
+  </g>
+
+  <!-- Kartu 3: Switch -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="645" y="215" width="260" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="645" y="215" width="260" height="64" rx="16" fill="#115e59"/>
+    <rect x="645" y="263" width="260" height="16" fill="#115e59"/>
+    <text x="775" y="255" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">SWITCH</text>
+    <!-- ilustrasi switch -->
+    <rect x="685" y="310" width="180" height="80" rx="12" fill="#f0fdfa"/>
+    <rect x="700" y="336" width="150" height="42" rx="8" fill="#115e59"/>
+    <g fill="#0f172a">
+      <rect x="712" y="348" width="18" height="20" rx="3"/>
+      <rect x="734" y="348" width="18" height="20" rx="3"/>
+      <rect x="756" y="348" width="18" height="20" rx="3"/>
+      <rect x="778" y="348" width="18" height="20" rx="3"/>
+      <rect x="800" y="348" width="18" height="20" rx="3"/>
+    </g>
+    <!-- kabel ke 3 komputer -->
+    <path d="M720 388 L700 404 M775 388 L775 406 M830 388 L850 404" stroke="#14b8a6" stroke-width="3" fill="none"/>
+    <rect x="688" y="404" width="26" height="20" rx="3" fill="#0f172a"/>
+    <rect x="762" y="406" width="26" height="20" rx="3" fill="#0f172a"/>
+    <rect x="838" y="404" width="26" height="20" rx="3" fill="#0f172a"/>
+    <text x="775" y="450" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Pembagi data cerdas</text>
+    <text x="775" y="472" text-anchor="middle" font-size="13" fill="#64748b">Kirim data hanya ke</text>
+    <text x="775" y="490" text-anchor="middle" font-size="13" fill="#64748b">perangkat tujuan (MAC)</text>
+    <rect x="675" y="490" width="200" height="30" rx="15" fill="#ccfbf1"/>
+    <text x="775" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#0f766e">Untuk: komputer lab via kabel</text>
+  </g>
+
+  <!-- Kartu 4: Access Point -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="935" y="215" width="260" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="935" y="215" width="260" height="64" rx="16" fill="#b45309"/>
+    <rect x="935" y="263" width="260" height="16" fill="#b45309"/>
+    <text x="1065" y="255" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">ACCESS POINT</text>
+    <!-- ilustrasi AP -->
+    <rect x="975" y="310" width="180" height="80" rx="12" fill="#fef3c7"/>
+    <ellipse cx="1065" cy="352" rx="46" ry="16" fill="#b45309"/>
+    <rect x="1046" y="352" width="38" height="12" rx="6" fill="#92400e"/>
+    <!-- gelombang sinyal -->
+    <path d="M1065 330 q26 -30 58 -30" stroke="#f59e0b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M1065 336 q18 -20 40 -20" stroke="#fbbf24" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M1065 342 q10 -10 22 -10" stroke="#fde68a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- perangkat wireless -->
+    <rect x="1000" y="392" width="24" height="36" rx="5" fill="#0f172a"/>
+    <rect x="1036" y="398" width="30" height="24" rx="4" fill="#0f172a"/>
+    <rect x="1076" y="390" width="26" height="40" rx="6" fill="#0f172a"/>
+    <text x="1065" y="462" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Penyiar Wi-Fi</text>
+    <text x="1065" y="484" text-anchor="middle" font-size="13" fill="#64748b">Ubah kabel &#8594; sinyal</text>
+    <text x="1065" y="502" text-anchor="middle" font-size="13" fill="#64748b">nirkabel untuk HP/laptop</text>
+    <rect x="965" y="490" width="200" height="30" rx="15" fill="#fef3c7"/>
+    <text x="1065" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#92400e">Untuk: HP, laptop, tablet</text>
+  </g>
+
+  <!-- Alur di bawah -->
+  <path d="M195 560 H 1065" stroke="#0f766e" stroke-width="0" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#475569">
+    <text x="600" y="578" text-anchor="middle">Access Point/Switch (dalam ruangan) &#8594; Router &#8594; Modem &#8594; ISP &#8594; Internet</text>
+  </g>
+</svg>

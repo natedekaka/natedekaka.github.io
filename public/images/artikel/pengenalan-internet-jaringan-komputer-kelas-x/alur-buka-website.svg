@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="flowTitle flowDesc">
+  <title id="flowTitle">Alur data saat membuka sebuah website</title>
+  <desc id="flowDesc">Delapan langkah perjalanan paket data: ketik URL, query DNS, ketemu alamat IP, kirim ke router, NAT ke IP publik, lewat ISP dan kabel bawah laut, sampai server Google, balik lagi ke layar siswa.</desc>
+  <defs>
+    <marker id="arrow4" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow4b" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="20" rx="760" ry="230" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="65" y="96" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Perjalanan Data: Membuka google.com</text>
+  <text x="65" y="136" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#475569">Apa yang terjadi dalam 0,5&#8211;4 detik setelah kamu menekan Enter?</text>
+
+  <!-- Baris 1: langkah 1-4 -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- 1 Ketik URL -->
+    <g>
+      <rect x="65" y="185" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="93" cy="215" r="16" fill="#0f766e"/>
+      <text x="93" y="221" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+      <rect x="125" y="200" width="180" height="46" rx="8" fill="#0f172a"/>
+      <rect x="135" y="210" width="120" height="10" rx="5" fill="#334155"/>
+      <rect x="135" y="226" width="90" height="8" rx="4" fill="#475569"/>
+      <rect x="122" y="246" width="30" height="26" rx="6" fill="#334155"/>
+      <text x="192" y="292" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Ketik URL di browser</text>
+      <text x="192" y="314" text-anchor="middle" font-size="12.5" fill="#64748b">https://google.com + Enter</text>
+    </g>
+    <path d="M330 270 H 358" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow4)"/>
+
+    <!-- 2 DNS query -->
+    <g>
+      <rect x="365" y="185" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="393" cy="215" r="16" fill="#0f766e"/>
+      <text x="393" y="221" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+      <rect x="425" y="200" width="180" height="46" rx="8" fill="#e0f2fe"/>
+      <text x="515" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#0369a1">DNS</text>
+      <text x="492" y="270" text-anchor="middle" font-size="14" fill="#0f172a">google.com</text>
+      <path d="M470 278 H 512" stroke="#0284c7" stroke-width="3" marker-end="url(#arrow4)"/>
+      <text x="530" y="282" font-size="14" font-weight="700" fill="#0284c7">142.250.190.46</text>
+      <text x="492" y="314" text-anchor="middle" font-size="12.5" fill="#64748b">DNS ubah nama &#8594; alamat IP</text>
+    </g>
+    <path d="M630 270 H 658" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow4)"/>
+
+    <!-- 3 Paket ke switch/router -->
+    <g>
+      <rect x="665" y="185" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="693" cy="215" r="16" fill="#0f766e"/>
+      <text x="693" y="221" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+      <rect x="725" y="196" width="70" height="34" rx="8" fill="#115e59"/>
+      <g fill="#0f172a">
+        <rect x="735" y="206" width="12" height="14" rx="2"/>
+        <rect x="751" y="206" width="12" height="14" rx="2"/>
+        <rect x="767" y="206" width="12" height="14" rx="2"/>
+      </g>
+      <rect x="815" y="196" width="70" height="34" rx="8" fill="#0f766e"/>
+      <path d="M838 228 q10 -14 26 -14 q16 0 26 14" stroke="#5eead4" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <text x="792" y="266" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">Paket data lewat</text>
+      <text x="792" y="288" text-anchor="middle" font-size="14" fill="#0f766e" font-weight="600">switch &#8594; router</text>
+      <text x="792" y="310" text-anchor="middle" font-size="12.5" fill="#64748b">tujuan di luar LAN sekolah</text>
+    </g>
+    <path d="M930 270 H 958" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow4)"/>
+
+    <!-- 4 NAT di router -->
+    <g>
+      <rect x="965" y="185" width="235" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="993" cy="215" r="16" fill="#0f766e"/>
+      <text x="993" y="221" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+      <rect x="1020" y="200" width="160" height="44" rx="10" fill="#ccfbf1"/>
+      <text x="1082" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#115e59">NAT</text>
+      <text x="1082" y="266" text-anchor="middle" font-size="13" fill="#64748b">IP privat</text>
+      <text x="1082" y="288" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">192.168.10.5</text>
+      <path d="M1042 300 H 1122" stroke="#0f766e" stroke-width="3" marker-end="url(#arrow4)"/>
+      <text x="1082" y="324" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">IP publik 203.155.200.1</text>
+    </g>
+  </g>
+
+  <!-- Panah turun -->
+  <path d="M1082 360 V 402" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow4)"/>
+
+  <!-- Baris 2: langkah 5-8 -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- 5 lewat ISP -->
+    <g>
+      <rect x="965" y="410" width="235" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="993" cy="440" r="16" fill="#0f766e"/>
+      <text x="993" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">5</text>
+      <rect x="1020" y="424" width="160" height="40" rx="10" fill="#e0f2fe"/>
+      <text x="1100" y="449" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Jaringan ISP</text>
+      <path d="M1040 486 q20 -14 40 0 q20 14 40 0 q20 -14 40 0" stroke="#0284c7" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <text x="1082" y="516" text-anchor="middle" font-size="12.5" fill="#64748b">fiber optics &#183; kabel bawah laut</text>
+      <text x="1082" y="536" text-anchor="middle" font-size="12.5" fill="#64748b">10&#8211;50 router perjalanan</text>
+    </g>
+    <path d="M958 495 H 930" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow4)"/>
+
+    <!-- 6 server google -->
+    <g>
+      <rect x="665" y="410" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="693" cy="440" r="16" fill="#0f766e"/>
+      <text x="693" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">6</text>
+      <rect x="725" y="424" width="80" height="56" rx="8" fill="#0f172a"/>
+      <rect x="735" y="434" width="60" height="10" rx="5" fill="#334155"/>
+      <rect x="735" y="450" width="60" height="10" rx="5" fill="#334155"/>
+      <rect x="735" y="466" width="60" height="8" rx="4" fill="#2dd4bf"/>
+      <text x="856" y="446" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Server Google</text>
+      <text x="856" y="466" text-anchor="middle" font-size="12.5" fill="#64748b">proses permintaan,</text>
+      <text x="856" y="484" text-anchor="middle" font-size="12.5" fill="#64748b">siapkan halaman web</text>
+      <text x="792" y="530" text-anchor="middle" font-size="12.5" fill="#64748b">data center milik Google</text>
+    </g>
+    <path d="M658 495 H 630" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow4b)"/>
+
+    <!-- 7 balik ke sekolah -->
+    <g>
+      <rect x="365" y="410" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="393" cy="440" r="16" fill="#94a3b8"/>
+      <text x="393" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">7</text>
+      <path d="M440 470 H 600" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8 8" marker-end="url(#arrow4b)"/>
+      <text x="492" y="452" text-anchor="middle" font-size="13" fill="#64748b">jalur balik:</text>
+      <text x="492" y="492" text-anchor="middle" font-size="14" font-weight="600" fill="#334155">ISP &#8594; modem &#8594; router &#8594; switch</text>
+      <text x="492" y="514" text-anchor="middle" font-size="12.5" fill="#64748b">NAT mengembalikan ke IP privat</text>
+    </g>
+    <path d="M358 495 H 330" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow4b)"/>
+
+    <!-- 8 tampil di layar -->
+    <g>
+      <rect x="65" y="410" width="255" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="93" cy="440" r="16" fill="#94a3b8"/>
+      <text x="93" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">8</text>
+      <rect x="105" y="424" width="150" height="100" rx="8" fill="#0f172a"/>
+      <rect x="115" y="434" width="130" height="80" rx="4" fill="#ffffff"/>
+      <rect x="128" y="448" width="90" height="24" rx="12" fill="#0f766e"/>
+      <rect x="128" y="482" width="104" height="8" rx="4" fill="#94a3b8"/>
+      <rect x="128" y="496" width="80" height="8" rx="4" fill="#cbd5e1"/>
+      <text x="192" y="552" text-anchor="middle" font-size="13.5" font-weight="600" fill="#0f172a">Halaman tampil di layar</text>
+    </g>
+  </g>
+
+  <text x="600" y="612" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748b">Satu halaman web = puluhan paket data yang bolak-balik lewat jalur ini.</text>
+</svg>
