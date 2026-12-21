@@ -8,6 +8,17 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Bilingual content (ID/EN)
+
+Every post added or changed under `content/artikel/` or `content/kegiatan/` must get its English counterpart in `content/en/artikel/` or `content/en/kegiatan/` with the **same path and slug**, as part of the same change:
+
+- Translate title, description, body, tables, captions, and image alt text.
+- Add `lang: en` to the frontmatter. Keep code, commands, technical terms that are commonly used in English, and source names unchanged.
+- Do not add new claims, examples, or sources in the translation.
+- Run `npm run check:i18n` before committing; it lists Indonesian posts without an English version.
+
+Fallback behavior: `/en/` listing pages also show untranslated posts with an "English version coming soon" badge linking to the Indonesian page (canonical stays the ID URL). The badge is not a substitute for translating.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

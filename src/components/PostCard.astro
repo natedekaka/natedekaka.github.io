@@ -1,6 +1,6 @@
 ---
 import { formatDate, kelasLabel } from '../lib/content';
-import { localePath, type Lang } from '../lib/i18n';
+import { localePath, t, type Lang } from '../lib/i18n';
 
 interface Props {
   href: string;
@@ -12,8 +12,10 @@ interface Props {
   isAI?: boolean;
   jenis?: string;
   lang?: Lang;
+  /** Show a "translation coming soon" badge (content is still in Indonesian). */
+  fallback?: boolean;
 }
-const { href, title, description, date, kind, kelas, isAI, jenis, lang = 'id' } = Astro.props;
+const { href, title, description, date, kind, kelas, isAI, jenis, lang = 'id', fallback = false } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 ---
 <article class="card">
@@ -22,6 +24,7 @@ const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kel
       {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
       {isAI && <span class="badge badge-ai">AI</span>}
       {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
+      {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}
     </div>
     <h3>{title}</h3>
     <p>{description}</p>

@@ -84,6 +84,7 @@ export const ui = {
     footer: { desc: 'Catatan AI, Informatika SMA, dan kegiatan mengajar oleh Daniarsyah (Nate).' },
     langLabel: 'Bahasa',
     switchTo: { id: 'ID', en: 'EN' },
+    fallbackBadge: 'Versi Inggris belum tersedia',
   },
   en: {
     siteName: 'Catatan AI dan Informatika Nate',
@@ -149,6 +150,7 @@ export const ui = {
     footer: { desc: 'Notes on AI, high school Informatics, and teaching activities by Daniarsyah (Nate).' },
     langLabel: 'Language',
     switchTo: { id: 'ID', en: 'EN' },
+    fallbackBadge: 'English version coming soon',
   },
 } as const;
 

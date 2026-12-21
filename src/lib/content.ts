@@ -20,6 +20,20 @@ export async function getArtikel(lang: Lang = 'id', publishedOnly = true) {
   return items.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
+// Indonesian posts that do not have an English translation yet (matched by path/id).
+// Used to show them on /en/ pages with a "translation coming soon" badge, linking to the ID page.
+export async function getArtikelFallback() {
+  const [id, en] = await Promise.all([getArtikel('id'), getArtikel('en')]);
+  const enIds = new Set(en.map((p) => p.id));
+  return id.filter((p) => !enIds.has(p.id));
+}
+
+export async function getKegiatanFallback() {
+  const [id, en] = await Promise.all([getKegiatan('id'), getKegiatan('en')]);
+  const enIds = new Set(en.map((p) => p.id));
+  return id.filter((p) => !enIds.has(p.id));
+}
+
 export function formatDate(date: Date, lang: Lang = 'id') {
   const locale = lang === 'en' ? 'en-US' : 'id-ID';
   return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(date);

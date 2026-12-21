@@ -1,13 +1,19 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getArtikel, getKegiatan } from '../../lib/content';
+import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 
 const lang = 'en';
 const i = t(lang);
-const artikel = (await getArtikel(lang)).slice(0, 4);
-const kegiatan = (await getKegiatan(lang)).slice(0, 3);
+const artikel = [
+  ...(await getArtikel(lang)).map((post) => ({ post, fallback: false })),
+  ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
+].slice(0, 4);
+const kegiatan = [
+  ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
+  ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
+].slice(0, 3);
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline}>
   <section class="hero">
@@ -41,8 +47,8 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
         <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
       ) : (
         <div class="grid">
-          {artikel.map((post) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+          {artikel.map(({ post, fallback }) => (
+            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} fallback={fallback} />
           ))}
         </div>
       )}
@@ -62,8 +68,8 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
         <p class="empty">{i.home.noActivities} <code>content/en/kegiatan/</code>.</p>
       ) : (
         <div class="grid">
-          {kegiatan.map((post) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} lang={lang} />
+          {kegiatan.map(({ post, fallback }) => (
+            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} lang={lang} fallback={fallback} />
           ))}
         </div>
       )}

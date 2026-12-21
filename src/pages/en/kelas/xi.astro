@@ -1,14 +1,15 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
-import { getArtikel } from '../../../lib/content';
+import { getArtikel, getArtikelFallback } from '../../../lib/content';
 import { t, localePath } from '../../../lib/i18n';
 const lang = 'en'; const i = t(lang);
 const posts = (await getArtikel(lang)).filter((p) => p.data.kelas === 'XI');
+const fallbackPosts = (await getArtikelFallback()).filter((p) => p.data.kelas === 'XI');
 ---
 <BaseLayout title="Grade 11" description="Informatics materials and notes for Grade 11." lang={lang}>
   <section class="page-header"><div class="container"><p class="eyebrow">{i.classPage.eyebrow}</p><h1>Grade 11</h1><p>{i.classPage.descPrefix} Grade 11.</p></div></section>
   <section class="section" style="padding-top:0;"><div class="container">
-    {posts.length === 0 ? <p class="empty">{i.classPage.empty} Grade 11.</p> : <div class="grid">{posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />)}</div>}
+    {posts.length === 0 && fallbackPosts.length === 0 ? <p class="empty">{i.classPage.empty} Grade 11.</p> : <div class="grid">{posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />)}{fallbackPosts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, 'id')} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} fallback={true} />)}</div>}
   </div></section>
 </BaseLayout>
