@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Cara AI belajar dari data dengan supervised learning</title>
+  <desc id="coverDesc">Contoh dataset berlabel (jam belajar, kehadiran, lulus) masuk ke model, lalu model memprediksi siswa baru. Konsep fitur, label, data latih, dan data uji.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="30" rx="760" ry="240" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="70" y="96" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#0f172a">CARA AI BELAJAR DARI DATA</text>
+  <text x="70" y="136" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">Supervised learning: dari contoh berlabel menjadi prediksi untuk data baru.</text>
+
+  <!-- Pills -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <rect x="70" y="162" width="100" height="36" rx="18" fill="#0f766e"/>
+    <text x="120" y="186" text-anchor="middle" fill="#ffffff">Fitur</text>
+    <rect x="182" y="162" width="100" height="36" rx="18" fill="#0d9488"/>
+    <text x="232" y="186" text-anchor="middle" fill="#ffffff">Label</text>
+    <rect x="294" y="162" width="130" height="36" rx="18" fill="#14b8a6"/>
+    <text x="359" y="186" text-anchor="middle" fill="#ffffff">Data Latih</text>
+    <rect x="436" y="162" width="120" height="36" rx="18" fill="#2dd4bf"/>
+    <text x="496" y="186" text-anchor="middle" fill="#0f172a">Data Uji</text>
+    <rect x="568" y="162" width="120" height="36" rx="18" fill="#99f6e4"/>
+    <text x="628" y="186" text-anchor="middle" fill="#0f172a">Akurasi</text>
+    <rect x="700" y="162" width="160" height="36" rx="18" fill="#fbbf24"/>
+    <text x="780" y="186" text-anchor="middle" fill="#0f172a">Klasifikasi</text>
+  </g>
+
+  <!-- Dataset card -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="245" width="340" height="255" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="90" y="280" font-size="17" font-weight="700" fill="#0f172a">Contoh dataset berlabel</text>
+    <g font-size="14">
+      <rect x="90" y="296" width="300" height="34" rx="6" fill="#f1f5f9"/>
+      <text x="106" y="318" fill="#334155" font-weight="700">Jam belajar</text>
+      <text x="226" y="318" fill="#334155" font-weight="700">Kehadiran</text>
+      <text x="336" y="318" fill="#334155" font-weight="700">Lulus</text>
+
+      <rect x="90" y="336" width="300" height="34" rx="6" fill="#f8fafc"/>
+      <text x="106" y="358" fill="#0f172a">1 jam</text>
+      <text x="226" y="358" fill="#0f172a">50%</text>
+      <text x="336" y="358" fill="#b91c1c" font-weight="700">0</text>
+
+      <rect x="90" y="376" width="300" height="34" rx="6" fill="#f8fafc"/>
+      <text x="106" y="398" fill="#0f172a">3 jam</text>
+      <text x="226" y="398" fill="#0f172a">75%</text>
+      <text x="336" y="398" fill="#15803d" font-weight="700">1</text>
+
+      <rect x="90" y="416" width="300" height="34" rx="6" fill="#f8fafc"/>
+      <text x="106" y="438" fill="#0f172a">5 jam</text>
+      <text x="226" y="438" fill="#0f172a">90%</text>
+      <text x="336" y="438" fill="#15803d" font-weight="700">1</text>
+    </g>
+    <text x="90" y="478" font-size="13" fill="#64748b">Fitur = input (jam belajar, kehadiran) · Label = jawaban (lulus)</text>
+  </g>
+
+  <!-- Arrow in -->
+  <path d="M420 372 H 480" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Model box -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="490" y="290" width="220" height="165" rx="16" fill="#115e59"/>
+    <rect x="510" y="310" width="180" height="12" rx="6" fill="#2dd4bf" opacity="0.85"/>
+    <circle cx="545" cy="365" r="18" fill="none" stroke="#5eead4" stroke-width="5"/>
+    <circle cx="545" cy="365" r="6" fill="#5eead4"/>
+    <circle cx="640" cy="365" r="18" fill="none" stroke="#99f6e4" stroke-width="5"/>
+    <circle cx="640" cy="365" r="6" fill="#99f6e4"/>
+    <path d="M563 365 H 622" stroke="#5eead4" stroke-width="5"/>
+    <path d="M587 345 l 0 40 M 605 345 l 0 40" stroke="#5eead4" stroke-width="4"/>
+    <text x="600" y="425" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">MODEL</text>
+    <text x="600" y="478" text-anchor="middle" font-size="13" fill="#64748b">Menemukan pola dari contoh</text>
+  </g>
+
+  <!-- Arrow out -->
+  <path d="M720 372 H 780" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Prediction card -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="790" y="245" width="340" height="255" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="810" y="280" font-size="17" font-weight="700" fill="#0f172a">Data baru yang belum pernah dilihat</text>
+
+    <rect x="810" y="300" width="300" height="70" rx="10" fill="#e0f2fe"/>
+    <text x="828" y="328" font-size="14" fill="#1e3a8a">Siswa baru: 4 jam belajar, 60% kehadiran</text>
+    <text x="828" y="354" font-size="14" fill="#1e3a8a">Fitur saja, label belum diketahui</text>
+
+    <path d="M960 376 V 400" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="810" y="410" width="300" height="62" rx="10" fill="#fef3c7"/>
+    <text x="828" y="437" font-size="14" fill="#92400e">Prediksi model: 0 (belum lulus)</text>
+    <text x="828" y="458" font-size="13" fill="#92400e">Bandingkan dengan jawaban asli saat evaluasi</text>
+
+    <text x="810" y="492" font-size="13" fill="#64748b">Model hanya sebaik data yang melatihnya.</text>
+  </g>
+
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#475569">Contoh berlabel &#8594; latih model &#8594; prediksi &#8594; ukur akurasi pada data uji</text>
+</svg>
