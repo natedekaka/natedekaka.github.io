@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Bias dalam AI: hasil yang tidak adil bagi kelompok tertentu</title>
+  <desc id="coverDesc">Tiga kelompok pengguna memasukkan data ke satu model AI, tetapi tingkat akurasi yang diterima berbeda-beda. Bagian bawah menunjukkan langkah deteksi: uji per kelompok, bandingkan selisih, perbaiki data.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="30" rx="760" ry="240" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="70" y="92" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#0f172a">BIAS DALAM AI</text>
+  <text x="70" y="132" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">Mengapa hasil AI bisa tidak adil, dan bagaimana mendeteksinya.</text>
+
+  <!-- Pills -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <rect x="70" y="158" width="90" height="36" rx="18" fill="#0f766e"/>
+    <text x="115" y="182" text-anchor="middle" fill="#ffffff">Data</text>
+    <rect x="172" y="158" width="90" height="36" rx="18" fill="#0d9488"/>
+    <text x="217" y="182" text-anchor="middle" fill="#ffffff">Label</text>
+    <rect x="274" y="158" width="100" height="36" rx="18" fill="#14b8a6"/>
+    <text x="324" y="182" text-anchor="middle" fill="#ffffff">Metrik</text>
+    <rect x="386" y="158" width="110" height="36" rx="18" fill="#2dd4bf"/>
+    <text x="441" y="182" text-anchor="middle" fill="#0f172a">Dampak</text>
+    <rect x="508" y="158" width="110" height="36" rx="18" fill="#99f6e4"/>
+    <text x="563" y="182" text-anchor="middle" fill="#0f172a">Deteksi</text>
+    <rect x="630" y="158" width="120" height="36" rx="18" fill="#fbbf24"/>
+    <text x="690" y="182" text-anchor="middle" fill="#0f172a">Fairness</text>
+  </g>
+
+  <!-- Tiga kelompok -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Kelompok A -->
+    <g>
+      <rect x="70" y="238" width="150" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="145" cy="282" r="15" fill="#0f766e"/>
+      <rect x="128" y="300" width="34" height="30" rx="12" fill="#0f766e"/>
+      <text x="145" y="348" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Kelompok A</text>
+    </g>
+    <!-- Kelompok B -->
+    <g>
+      <rect x="70" y="372" width="150" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="145" cy="416" r="15" fill="#0d9488"/>
+      <rect x="128" y="434" width="34" height="30" rx="12" fill="#0d9488"/>
+      <text x="145" y="482" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Kelompok B</text>
+    </g>
+    <!-- Kelompok C -->
+    <g>
+      <rect x="70" y="506" width="150" height="90" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="145" cy="538" r="13" fill="#14b8a6"/>
+      <rect x="130" y="554" width="30" height="26" rx="11" fill="#14b8a6"/>
+      <text x="145" y="584" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Kelompok C</text>
+    </g>
+  </g>
+
+  <!-- Arrows to model -->
+  <path d="M225 298 H 335" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M225 432 H 335" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M225 551 H 335" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Model -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="345" y="280" width="200" height="220" rx="16" fill="#115e59"/>
+    <rect x="365" y="300" width="160" height="12" rx="6" fill="#2dd4bf" opacity="0.85"/>
+    <circle cx="405" cy="355" r="17" fill="none" stroke="#5eead4" stroke-width="5"/>
+    <circle cx="405" cy="355" r="6" fill="#5eead4"/>
+    <circle cx="490" cy="355" r="17" fill="none" stroke="#99f6e4" stroke-width="5"/>
+    <circle cx="490" cy="355" r="6" fill="#99f6e4"/>
+    <path d="M422 355 H 473" stroke="#5eead4" stroke-width="5"/>
+    <path d="M448 335 v 40 M 465 335 v 40" stroke="#5eead4" stroke-width="4"/>
+    <text x="445" y="430" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">MODEL AI</text>
+    <text x="445" y="478" text-anchor="middle" font-size="12.5" fill="#99f6e4">satu model, hasil berbeda?</text>
+  </g>
+
+  <!-- Arrows out to result bars -->
+  <path d="M558 355 H 640" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Hasil per kelompok: bar akurasi ilustrasi -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="660" y="290" font-size="15" font-weight="700" fill="#0f172a">Akurasi yang diterima (ilustrasi)</text>
+
+    <text x="660" y="330" font-size="13" fill="#334155">Kelompok A</text>
+    <rect x="770" y="318" width="250" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="770" y="318" width="237" height="18" rx="9" fill="#15803d"/>
+    <text x="1035" y="332" font-size="13" font-weight="700" fill="#15803d">95%</text>
+
+    <text x="660" y="380" font-size="13" fill="#334155">Kelompok B</text>
+    <rect x="770" y="368" width="250" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="770" y="368" width="205" height="18" rx="9" fill="#b45309"/>
+    <text x="1035" y="382" font-size="13" font-weight="700" fill="#b45309">82%</text>
+
+    <text x="660" y="430" font-size="13" fill="#334155">Kelompok C</text>
+    <rect x="770" y="418" width="250" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="770" y="418" width="152" height="18" rx="9" fill="#b91c1c"/>
+    <text x="1035" y="432" font-size="13" font-weight="700" fill="#b91c1c">61%</text>
+
+    <text x="660" y="474" font-size="13.5" fill="#64748b">Rata-rata terlihat baik,</text>
+    <text x="660" y="494" font-size="13.5" fill="#64748b">padahal satu kelompok tertinggal jauh.</text>
+  </g>
+
+  <!-- Strip deteksi -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="600" width="1060" height="0" fill="none"/>
+    <text x="600" y="612" text-anchor="middle" font-size="16" fill="#475569">Deteksi: uji per kelompok &#8594; bandingkan selisih &#8594; periksa data &#8594; perbaiki</text>
+  </g>
+</svg>

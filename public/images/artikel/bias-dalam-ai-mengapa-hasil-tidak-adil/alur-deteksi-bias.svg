@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="biasTitle biasDesc">
+  <title id="biasTitle">Dari mana bias AI datang dan bagaimana mendeteksinya</title>
+  <desc id="biasDesc">Empat sumber bias (data tidak representatif, label subjektif, desain metrik, konteks pemakaian) mengalir ke model lalu ke keputusan. Bagian bawah: siklus deteksi lima langkah dan catatan bahwa rata-rata menyembunyikan kesenjangan.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="20" rx="760" ry="230" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="65" y="96" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Dari Mana Bias AI Datang?</text>
+  <text x="65" y="136" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#475569">Rantai sumber bias, dampaknya, dan siklus deteksinya.</text>
+
+  <!-- Sumber bias: 4 kartu -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g>
+      <rect x="65" y="175" width="250" height="110" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="90" cy="200" r="12" fill="#0f766e"/>
+      <text x="90" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+      <text x="115" y="206" font-size="15" font-weight="700" fill="#0f172a">Data tidak representatif</text>
+      <text x="85" y="232" font-size="12.5" fill="#64748b">Kelompok tertentu jarang muncul,</text>
+      <text x="85" y="250" font-size="12.5" fill="#64748b">model kurang belajar darinya.</text>
+      <rect x="85" y="262" width="34" height="12" rx="3" fill="#14b8a6"/>
+      <rect x="125" y="262" width="34" height="12" rx="3" fill="#14b8a6"/>
+      <rect x="165" y="262" width="8" height="12" rx="3" fill="#fbbf24"/>
+      <rect x="179" y="262" width="8" height="12" rx="3" fill="#fbbf24"/>
+      <rect x="193" y="262" width="8" height="12" rx="3" fill="#fbbf24"/>
+    </g>
+
+    <g>
+      <rect x="335" y="175" width="250" height="110" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="360" cy="200" r="12" fill="#0f766e"/>
+      <text x="360" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+      <text x="385" y="206" font-size="15" font-weight="700" fill="#0f172a">Label subjektif</text>
+      <text x="355" y="232" font-size="12.5" fill="#64748b">"Jawaban benar" ditentukan</text>
+      <text x="355" y="250" font-size="12.5" fill="#64748b">penilaian manusia yang bisa bias.</text>
+      <rect x="355" y="262" width="90" height="12" rx="3" fill="#fef3c7"/>
+      <text x="455" y="273" font-size="11" fill="#92400e">siapa yang menilai?</text>
+    </g>
+
+    <g>
+      <rect x="605" y="175" width="250" height="110" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="630" cy="200" r="12" fill="#0f766e"/>
+      <text x="630" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+      <text x="655" y="206" font-size="15" font-weight="700" fill="#0f172a">Desain metrik</text>
+      <text x="625" y="232" font-size="12.5" fill="#64748b">Hanya rata-rata diukur,</text>
+      <text x="625" y="250" font-size="12.5" fill="#64748b">bukan per kelompok.</text>
+      <text x="625" y="272" font-size="12.5" font-weight="700" fill="#b91c1c">Akurasi 90% (total)</text>
+      <text x="738" y="272" font-size="12.5" fill="#64748b">= bisa menipu</text>
+    </g>
+
+    <g>
+      <rect x="875" y="175" width="250" height="110" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="900" cy="200" r="12" fill="#0f766e"/>
+      <text x="900" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
+      <text x="925" y="206" font-size="15" font-weight="700" fill="#0f172a">Konteks pemakaian</text>
+      <text x="895" y="232" font-size="12.5" fill="#64748b">Sistem yang sama dipakai</text>
+      <text x="895" y="250" font-size="12.5" fill="#64748b">untuk keputusan berdampak besar.</text>
+      <rect x="895" y="262" width="90" height="12" rx="3" fill="#dbeafe"/>
+      <text x="995" y="273" font-size="11" fill="#1e3a8a">seleksi, kredit, layanan</text>
+    </g>
+  </g>
+
+  <!-- Panah ke model -->
+  <path d="M190 290 V 316" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <path d="M460 290 V 316" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <path d="M730 290 V 316" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <path d="M1000 290 V 316" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Model bar -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="65" y="322" width="1060" height="58" rx="12" fill="#115e59"/>
+    <text x="595" y="358" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">MODEL AI  &#183;  pola dari data dipelajari, lalu dipakai memprediksi</text>
+  </g>
+
+  <path d="M595 382 V 408" stroke="#0f766e" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Dampak -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="65" y="414" width="1060" height="56" rx="12" fill="#fef3c7" stroke="#fde68a"/>
+    <text x="595" y="448" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">DAMPAK: peluang kerja, kredit, akses layanan, atau rasa aman bisa tidak setara antarkelompok</text>
+  </g>
+
+  <!-- Siklus deteksi -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="512" font-size="17" font-weight="700" fill="#0f172a">Siklus deteksi di kelas:</text>
+
+    <rect x="65" y="526" width="170" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="150" y="551" text-anchor="middle" font-size="12.5" fill="#0f172a">1. Tentukan kelompok</text>
+
+    <path d="M235 546 H 253" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowGray)"/>
+    <rect x="258" y="526" width="170" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="343" y="551" text-anchor="middle" font-size="12.5" fill="#0f172a">2. Data uji seimbang</text>
+
+    <path d="M428 546 H 446" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowGray)"/>
+    <rect x="451" y="526" width="170" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="536" y="551" text-anchor="middle" font-size="12.5" fill="#0f172a">3. Ukur per kelompok</text>
+
+    <path d="M621 546 H 639" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowGray)"/>
+    <rect x="644" y="526" width="170" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="729" y="551" text-anchor="middle" font-size="12.5" fill="#0f172a">4. Bandingkan selisih</text>
+
+    <path d="M814 546 H 832" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowGray)"/>
+    <rect x="837" y="526" width="170" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="922" y="551" text-anchor="middle" font-size="12.5" fill="#0f172a">5. Perbaiki dan ulangi</text>
+
+    <path d="M1007 546 H 1042 V 514 H 150 V 526" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 7" fill="none" marker-end="url(#arrowGray)"/>
+    <text x="1049" y="575" font-size="11.5" fill="#64748b">ulangi</text>
+  </g>
+</svg>
