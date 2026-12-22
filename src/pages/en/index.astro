@@ -9,7 +9,7 @@ const i = t(lang);
 const artikel = [
   ...(await getArtikel(lang)).map((post) => ({ post, fallback: false })),
   ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
-].slice(0, 4);
+].slice(0, 6);
 const kegiatan = [
   ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
   ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
