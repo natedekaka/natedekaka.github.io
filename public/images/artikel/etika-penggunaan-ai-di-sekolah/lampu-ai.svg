@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="lampuTitle lampuDesc">
+  <title id="lampuTitle">Lampu lalu lintas AI</title>
+  <desc id="lampuDesc">Tiga aturan tugas: merah berarti AI tidak boleh, kuning berarti boleh untuk proses saja, hijau berarti boleh dengan verifikasi dan pengungkapan.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ATURAN PER TUGAS</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LAMPU LALU LINTAS AI</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Tiga warna, tiga tingkat izin. Guru menentukan warna per tugas.</text>
+
+  <rect x="70" y="184" width="340" height="330" rx="18" fill="#fff1f2" stroke="#fecdd3"/>
+  <circle cx="106" cy="228" r="22" fill="#ef4444"/>
+  <text x="142" y="235" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#9f1239">MERAH</text>
+  <text x="94" y="276" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#9f1239">Tidak boleh memakai AI</text>
+  <text x="94" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Dikerjakan sendiri, tanpa</text>
+  <text x="94" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">bantuan AI.</text>
+  <text x="94" y="368" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#9f1239">CONTOH TUGAS</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">
+    <circle cx="100" cy="392" r="3.5" fill="#ef4444"/>
+    <text x="114" y="397">Ujian tertutup</text>
+    <circle cx="100" cy="420" r="3.5" fill="#ef4444"/>
+    <text x="114" y="425">Jawaban akhir esai</text>
+    <circle cx="100" cy="448" r="3.5" fill="#ef4444"/>
+    <text x="114" y="453">Kode final tanpa penjelasan</text>
+  </g>
+  <text x="94" y="490" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#9f1239">Saat ujian: HP disimpan, bukan di meja.</text>
+
+  <rect x="430" y="184" width="340" height="330" rx="18" fill="#fffbeb" stroke="#fde68a"/>
+  <circle cx="466" cy="228" r="22" fill="#f59e0b"/>
+  <text x="502" y="235" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#92400e">KUNING</text>
+  <text x="454" y="276" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#92400e">Boleh untuk proses</text>
+  <text x="454" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Hasil akhir tetap</text>
+  <text x="454" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">dikerjakan sendiri.</text>
+  <text x="454" y="368" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#92400e">CONTOH TUGAS</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">
+    <circle cx="460" cy="392" r="3.5" fill="#f59e0b"/>
+    <text x="474" y="397">Brainstorming ide</text>
+    <circle cx="460" cy="420" r="3.5" fill="#f59e0b"/>
+    <text x="474" y="425">Outline dan kerangka</text>
+    <circle cx="460" cy="448" r="3.5" fill="#f59e0b"/>
+    <text x="474" y="453">Koreksi ejaan / debug awal</text>
+  </g>
+  <text x="454" y="490" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#92400e">Tulis bagian mana yang dibantu AI.</text>
+
+  <rect x="790" y="184" width="340" height="330" rx="18" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <circle cx="826" cy="228" r="22" fill="#10b981"/>
+  <text x="862" y="235" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#065f46">HIJAU</text>
+  <text x="814" y="276" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#065f46">Boleh dengan verifikasi</text>
+  <text x="814" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Ungkapkan alat dan bagian</text>
+  <text x="814" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">yang dibantu AI.</text>
+  <text x="814" y="368" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#065f46">CONTOH TUGAS</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">
+    <circle cx="820" cy="392" r="3.5" fill="#10b981"/>
+    <text x="834" y="397">Menjelaskan konsep</text>
+    <circle cx="820" cy="420" r="3.5" fill="#10b981"/>
+    <text x="834" y="425">Latihan soal mandiri</text>
+    <circle cx="820" cy="448" r="3.5" fill="#10b981"/>
+    <text x="834" y="453">Merangkum bacaan</text>
+  </g>
+  <text x="814" y="490" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#065f46">Cek fakta &amp; kutipan sebelum kumpul.</text>
+
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Cantumkan warna AI di lembar tugas, beserta cara mengungkapkannya.</text>
+</svg>
