@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="alurTitle alurDesc">
+  <title id="alurTitle">Empat langkah verifikasi</title>
+  <desc id="alurDesc">Diagram empat langkah memeriksa informasi: berhenti, cek sumber, cari liputan lain, dan lacak konteks asli, lalu simpulkan benar, salah, atau belum pasti.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">VERIFIKASI</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">EMPAT LANGKAH SEBELUM PERCAYA</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Dari "kelihatannya aneh" ke bukti yang bisa dicek.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="184" width="250" height="300" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="108" cy="226" r="20" fill="#ccfbf1"/>
+    <text x="108" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">1</text>
+    <text x="94" y="276" font-size="17" font-weight="700" fill="#0f172a">STOP</text>
+    <text x="94" y="306" font-size="13.5" fill="#475569">Berhenti sebentar.</text>
+    <text x="94" y="328" font-size="13.5" fill="#475569">Perhatikan emosimu:</text>
+    <text x="94" y="350" font-size="13.5" fill="#475569">marah, takut, bangga?</text>
+    <rect x="94" y="416" width="120" height="28" rx="14" fill="#f1f5f9"/>
+    <text x="154" y="435" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">jeda 10 detik</text>
+
+    <rect x="340" y="184" width="250" height="300" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="378" cy="226" r="20" fill="#99f6e4"/>
+    <text x="378" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">2</text>
+    <text x="364" y="276" font-size="17" font-weight="700" fill="#0f172a">CEK SUMBER</text>
+    <text x="364" y="306" font-size="13.5" fill="#475569">Siapa yang unggah?</text>
+    <text x="364" y="328" font-size="13.5" fill="#475569">Akun resmi atau</text>
+    <text x="364" y="350" font-size="13.5" fill="#475569">anonim? Kapan?</text>
+    <rect x="364" y="416" width="130" height="28" rx="14" fill="#f0fdfa"/>
+    <text x="429" y="435" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">akun &amp; tanggal</text>
+
+    <rect x="610" y="184" width="250" height="300" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="648" cy="226" r="20" fill="#2dd4bf"/>
+    <text x="648" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">3</text>
+    <text x="634" y="276" font-size="17" font-weight="700" fill="#0f172a">LIPUTAN LAIN</text>
+    <text x="634" y="306" font-size="13.5" fill="#475569">Cari sumber independen.</text>
+    <text x="634" y="328" font-size="13.5" fill="#475569">Bukan yang mengutip</text>
+    <text x="634" y="350" font-size="13.5" fill="#475569">unggahan yang sama.</text>
+    <rect x="634" y="416" width="100" height="28" rx="14" fill="#f0fdfa"/>
+    <text x="684" y="435" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">2–3 sumber</text>
+
+    <rect x="880" y="184" width="250" height="300" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="918" cy="226" r="20" fill="#0f766e"/>
+    <text x="918" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+    <text x="904" y="276" font-size="17" font-weight="700" fill="#0f172a">KONTEKS ASLI</text>
+    <text x="904" y="306" font-size="13.5" fill="#475569">Lacak foto/video utuh.</text>
+    <text x="904" y="328" font-size="13.5" fill="#475569">Banyak klip viral</text>
+    <text x="904" y="350" font-size="13.5" fill="#475569">dipotong dari konteks.</text>
+    <rect x="904" y="416" width="100" height="28" rx="14" fill="#ccfbf1"/>
+    <text x="954" y="435" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">versi utuh</text>
+
+    <text x="330" y="342" text-anchor="middle" font-size="20" fill="#94a3b8">→</text>
+    <text x="600" y="342" text-anchor="middle" font-size="20" fill="#94a3b8">→</text>
+    <text x="870" y="342" text-anchor="middle" font-size="20" fill="#94a3b8">→</text>
+  </g>
+
+  <text x="600" y="530" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Baru setelah empat langkah itu, simpulkan:</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+    <rect x="344" y="548" width="170" height="38" rx="19" fill="#ccfbf1"/>
+    <text x="429" y="572" text-anchor="middle" fill="#0f766e">TERBUKTI BENAR</text>
+    <rect x="530" y="548" width="170" height="38" rx="19" fill="#fef3c7"/>
+    <text x="615" y="572" text-anchor="middle" fill="#b45309">TERBUKTI SALAH</text>
+    <rect x="716" y="548" width="140" height="38" rx="19" fill="#e2e8f0"/>
+    <text x="786" y="572" text-anchor="middle" fill="#475569">BELUM PASTI</text>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">AI untuk Mendeteksi Berita Palsu dan Deepfake</title>
+  <desc id="coverDesc">Ilustrasi konten viral berdurasi pendek tanpa sumber jelas dibandingkan dengan langkah verifikasi: sumber, konteks, dan bukti.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA</text>
+  <text x="70" y="120" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">AI UNTUK DETEKSI</text>
+  <text x="70" y="172" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">BERITA PALSU &amp; DEEPFAKE</text>
+  <text x="70" y="208" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#475569">Latihan critical thinking: cek sumber, konteks, dan bukti.</text>
+
+  <g filter="url(#soft)">
+    <rect x="70" y="246" width="500" height="290" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="630" y="246" width="500" height="290" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <circle cx="98" cy="278" r="5" fill="#f87171"/>
+  <circle cx="116" cy="278" r="5" fill="#fbbf24"/>
+  <circle cx="134" cy="278" r="5" fill="#34d399"/>
+  <text x="94" y="312" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#64748b">KONTEN VIRAL</text>
+  <line x1="94" y1="326" x2="546" y2="326" stroke="#e2e8f0"/>
+
+  <rect x="94" y="342" width="452" height="120" rx="12" fill="#0f172a"/>
+  <circle cx="150" cy="392" r="18" fill="#334155"/>
+  <path d="M122 440 q28 -34 56 0 z" fill="#334155"/>
+  <circle cx="320" cy="402" r="26" fill="#ffffff" opacity="0.92"/>
+  <path d="M312 390 l20 12 l-20 12 z" fill="#0f172a"/>
+  <text x="526" y="448" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">00:12</text>
+  <rect x="110" y="352" width="158" height="24" rx="12" fill="#f59e0b"/>
+  <text x="189" y="369" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ffffff">SUMBER TIDAK JELAS</text>
+  <text x="94" y="492" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">12 detik · tanpa tanggal · akun anonim</text>
+
+  <circle cx="658" cy="278" r="5" fill="#f87171"/>
+  <circle cx="676" cy="278" r="5" fill="#fbbf24"/>
+  <circle cx="694" cy="278" r="5" fill="#34d399"/>
+  <text x="654" y="312" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#64748b">CEK DULU</text>
+  <line x1="654" y1="326" x2="1106" y2="326" stroke="#e2e8f0"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="676" cy="362" r="11" fill="#ccfbf1"/>
+    <path d="M670 362 l4 4 l8 -9" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="698" y="367" font-size="15" fill="#334155">Siapa sumber aslinya?</text>
+
+    <circle cx="676" cy="404" r="11" fill="#ccfbf1"/>
+    <path d="M670 404 l4 4 l8 -9" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="698" y="409" font-size="15" fill="#334155">Kapan &amp; di mana kejadiannya?</text>
+
+    <circle cx="676" cy="446" r="11" fill="#ccfbf1"/>
+    <path d="M670 446 l4 4 l8 -9" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="698" y="451" font-size="15" fill="#334155">Apa kata sumber lain?</text>
+
+    <rect x="654" y="478" width="452" height="36" rx="18" fill="#0f766e"/>
+    <text x="880" y="501" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Bukti lebih penting daripada tampilan</text>
+  </g>
+
+  <rect x="70" y="560" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="586" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">STOP  →  CEK SUMBER  →  CARI KONTEKS ASLI  →  BANDINGKAN</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
