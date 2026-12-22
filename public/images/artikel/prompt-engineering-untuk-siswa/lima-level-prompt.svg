@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="levelTitle levelDesc">
+  <title id="levelTitle">Lima level prompt</title>
+  <desc id="levelDesc">Diagram lima tingkat prompt untuk topik fotosintesis, dari satu kalimat dasar hingga prompt dengan konteks, batasan, dan permintaan verifikasi.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">LEVEL PROMPT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI SAMAR KE SPESIFIK</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Satu permintaan yang sama, lima tingkat kejelasan.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="180" width="1060" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="180" width="6" height="70" rx="3" fill="#99f6e4"/>
+    <circle cx="112" cy="215" r="18" fill="#ccfbf1"/>
+    <text x="112" y="221" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">1</text>
+    <text x="150" y="221" font-size="17" fill="#334155">Jelaskan fotosintesis.</text>
+    <rect x="960" y="201" width="150" height="28" rx="14" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="1035" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#64748b">dasar</text>
+
+    <rect x="70" y="262" width="1060" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="262" width="6" height="70" rx="3" fill="#5eead4"/>
+    <circle cx="112" cy="297" r="18" fill="#99f6e4"/>
+    <text x="112" y="303" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">2</text>
+    <text x="150" y="303" font-size="17" fill="#334155">Jelaskan fotosintesis untuk siswa kelas X.</text>
+    <rect x="960" y="283" width="150" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="1035" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">+ audiens</text>
+
+    <rect x="70" y="344" width="1060" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="344" width="6" height="70" rx="3" fill="#2dd4bf"/>
+    <circle cx="112" cy="379" r="18" fill="#2dd4bf"/>
+    <text x="112" y="385" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">3</text>
+    <text x="150" y="385" font-size="17" fill="#334155">… 5 poin, maksimal 2 kalimat per poin.</text>
+    <rect x="960" y="365" width="150" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="1035" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">+ format</text>
+
+    <rect x="70" y="426" width="1060" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="426" width="6" height="70" rx="3" fill="#14b8a6"/>
+    <circle cx="112" cy="461" r="18" fill="#14b8a6"/>
+    <text x="112" y="467" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+    <text x="150" y="467" font-size="17" fill="#334155">… saya paham klorofil, bingung tahap terang &amp; gelap.</text>
+    <rect x="960" y="447" width="150" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="1035" y="466" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">+ konteks</text>
+
+    <rect x="70" y="508" width="1060" height="70" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="508" width="6" height="70" rx="3" fill="#0f766e"/>
+    <circle cx="112" cy="543" r="18" fill="#0f766e"/>
+    <text x="112" y="549" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">5</text>
+    <text x="150" y="549" font-size="17" fill="#334155">… bedakan fakta vs analogi; akhiri 2 pertanyaan cek paham.</text>
+    <rect x="960" y="529" width="150" height="28" rx="14" fill="#ccfbf1" stroke="#99f6e4"/>
+    <text x="1035" y="548" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">+ batasan</text>
+  </g>
+
+  <line x1="70" y1="612" x2="1086" y2="612" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)" opacity="0.7"/>
+  <text x="70" y="602" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">makin spesifik</text>
+</svg>

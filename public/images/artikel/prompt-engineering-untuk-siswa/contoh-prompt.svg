@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="contohTitle contohDesc">
+  <title id="contohTitle">Contoh prompt kurang efektif dan lebih baik</title>
+  <desc id="contohDesc">Perbandingan dua prompt tentang jaringan komputer: yang singkat tanpa audiens, format, atau batasan, versus yang menyebut audiens, format tabel, dan batasan panjang.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="650" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CONTOH PROMPT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">KURANG EFEKTIF VS LEBIH BAIK</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Perbedaan kecil di prompt, hasil jauh lebih terarah.</text>
+
+  <rect x="70" y="182" width="500" height="388" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="630" y="182" width="500" height="388" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="94" y="220" font-size="14" font-weight="700" letter-spacing="1.5" fill="#b45309">KURANG EFEKTIF</text>
+    <rect x="94" y="238" width="452" height="72" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="112" y="270" font-family="'Courier New', monospace" font-size="14" fill="#78350f">Jelaskan jaringan komputer.</text>
+    <text x="112" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a16207">tanpa audiens · tanpa format · tanpa batasan</text>
+
+    <circle cx="104" cy="345" r="9" fill="#fef3c7"/>
+    <text x="104" y="350" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">×</text>
+    <text x="124" y="350" font-size="15" fill="#475569">Tidak menyebut audiens</text>
+
+    <circle cx="104" cy="381" r="9" fill="#fef3c7"/>
+    <text x="104" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">×</text>
+    <text x="124" y="386" font-size="15" fill="#475569">Tidak ada format keluaran</text>
+
+    <circle cx="104" cy="417" r="9" fill="#fef3c7"/>
+    <text x="104" y="422" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">×</text>
+    <text x="124" y="422" font-size="15" fill="#475569">Tidak ada batasan panjang</text>
+
+    <rect x="94" y="460" width="452" height="76" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="112" y="488" font-size="13" font-weight="700" fill="#64748b">Hasil yang sering muncul</text>
+    <text x="112" y="510" font-size="13" fill="#64748b">Jawaban umum dan panjang, belum tentu</text>
+    <text x="112" y="527" font-size="13" fill="#64748b">menjawab bagian yang kamu bingungkan.</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="654" y="220" font-size="14" font-weight="700" letter-spacing="1.5" fill="#0f766e">LEBIH BAIK</text>
+    <rect x="654" y="238" width="452" height="150" rx="12" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <g font-family="'Courier New', monospace" font-size="14" fill="#134e4a">
+      <text x="672" y="264">Jelaskan perbedaan LAN, MAN, dan WAN</text>
+      <text x="672" y="286">untuk siswa kelas X.</text>
+      <text x="672" y="308">Format: tabel 3 kolom.</text>
+      <text x="672" y="330">Batasan: 1 kalimat per sel,</text>
+      <text x="672" y="352">bahasa Indonesia.</text>
+    </g>
+
+    <circle cx="664" cy="415" r="9" fill="#ccfbf1"/>
+    <path d="M659 415 l4 4 l7 -8" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="684" y="420" font-size="15" fill="#475569">Audiens jelas</text>
+
+    <circle cx="664" cy="451" r="9" fill="#ccfbf1"/>
+    <path d="M659 451 l4 4 l7 -8" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="684" y="456" font-size="15" fill="#475569">Format jelas</text>
+
+    <circle cx="664" cy="487" r="9" fill="#ccfbf1"/>
+    <path d="M659 487 l4 4 l7 -8" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="684" y="492" font-size="15" fill="#475569">Batasan jelas</text>
+
+    <rect x="654" y="520" width="452" height="36" rx="12" fill="#0f766e"/>
+    <text x="880" y="543" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Hasil: ringkas, terstruktur, langsung bisa dipakai</text>
+  </g>
+
+  <rect x="360" y="596" width="480" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="622" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f766e">Tugas + Konteks + Format + Batasan</text>
+</svg>
