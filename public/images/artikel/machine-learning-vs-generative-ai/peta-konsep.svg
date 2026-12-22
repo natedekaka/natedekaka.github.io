@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="petaTitle petaDesc">
+  <title id="petaTitle">Peta konsep AI, machine learning, deep learning, dan generative AI</title>
+  <desc id="petaDesc">Diagram bersarang: AI mencakup machine learning, yang mencakup deep learning. Generative AI digambarkan sebagai kemampuan terpisah di dalam AI yang biasanya dibangun dengan machine learning.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PETA KONSEP</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">SATU KELUARGA, BUKAN SINONIM</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">AI itu payungnya. ML cara belajarnya. GenAI salah satu hasilnya.</text>
+
+  <rect x="70" y="180" width="1060" height="420" rx="22" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="94" y="212" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f766e">AI</text>
+  <text x="128" y="212" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">payung besar</text>
+
+  <rect x="100" y="232" width="520" height="336" rx="18" fill="#ccfbf1" stroke="#5eead4"/>
+  <text x="124" y="266" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f766e">MACHINE LEARNING</text>
+  <text x="124" y="286" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">belajar pola dari data</text>
+
+  <rect x="132" y="304" width="456" height="232" rx="14" fill="#99f6e4" stroke="#2dd4bf"/>
+  <text x="156" y="336" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#115e59">DEEP LEARNING</text>
+  <text x="156" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#115e59">neural network berlapis</text>
+  <text x="156" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#134e4a">contoh:</text>
+  <text x="156" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#134e4a">pengenal gambar, model bahasa</text>
+  <text x="156" y="500" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#115e59">CNN · transformer</text>
+
+  <rect x="680" y="250" width="420" height="270" rx="20" fill="#0f766e"/>
+  <text x="704" y="290" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#ffffff">GENERATIVE AI</text>
+  <text x="704" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ccfbf1">Kemampuan menghasilkan konten</text>
+  <text x="704" y="342" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ccfbf1">baru: teks, gambar, audio,</text>
+  <text x="704" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ccfbf1">video, dan kode.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">
+    <rect x="704" y="384" width="78" height="24" rx="12" fill="#115e59"/>
+    <text x="743" y="400" text-anchor="middle" fill="#ccfbf1">chatbot</text>
+    <rect x="790" y="384" width="78" height="24" rx="12" fill="#115e59"/>
+    <text x="829" y="400" text-anchor="middle" fill="#ccfbf1">gambar</text>
+    <rect x="876" y="384" width="78" height="24" rx="12" fill="#115e59"/>
+    <text x="915" y="400" text-anchor="middle" fill="#ccfbf1">kode</text>
+  </g>
+
+  <line x1="704" y1="428" x2="1076" y2="428" stroke="#115e59"/>
+  <text x="704" y="454" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ffffff">Modelnya hampir selalu dilatih</text>
+  <text x="704" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ffffff">dengan machine learning.</text>
+
+  <line x1="588" y1="408" x2="672" y2="408" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <text x="596" y="398" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">beririsan</text>
+
+  <text x="600" y="646" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">GenAI bukan "adik" ML: ia kemampuan menghasilkan konten, bukan satu algoritma.</text>
+</svg>

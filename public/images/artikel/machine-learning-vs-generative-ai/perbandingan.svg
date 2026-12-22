@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="bandingTitle bandingDesc">
+  <title id="bandingTitle">Perbandingan machine learning dan generative AI</title>
+  <desc id="bandingDesc">Dua kartu: machine learning menghasilkan label, angka, kelompok, atau peringkat; generative AI menghasilkan teks, gambar, audio, video, atau kode. Keduanya belajar dari data.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PERBANDINGAN</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LIHAT KELUARANNYA</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Cara tercepat membedakan: apa yang dihasilkan alat itu?</text>
+
+  <rect x="70" y="180" width="500" height="340" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="94" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">MACHINE LEARNING</text>
+  <text x="94" y="250" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Memilah &amp; memprediksi</text>
+
+  <text x="94" y="286" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">OUTPUT</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">
+    <rect x="94" y="298" width="66" height="26" rx="13" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="127" y="315" text-anchor="middle" fill="#0f766e">label</text>
+    <rect x="168" y="298" width="66" height="26" rx="13" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="201" y="315" text-anchor="middle" fill="#0f766e">angka</text>
+    <rect x="242" y="298" width="76" height="26" rx="13" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="280" y="315" text-anchor="middle" fill="#0f766e">kelompok</text>
+    <rect x="326" y="298" width="76" height="26" rx="13" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="364" y="315" text-anchor="middle" fill="#0f766e">peringkat</text>
+  </g>
+
+  <text x="94" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">CONTOH</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">
+    <circle cx="102" cy="386" r="4" fill="#14b8a6"/>
+    <text x="118" y="391">Filter spam</text>
+    <circle cx="102" cy="420" r="4" fill="#14b8a6"/>
+    <text x="118" y="425">Face unlock</text>
+    <circle cx="102" cy="454" r="4" fill="#14b8a6"/>
+    <text x="118" y="459">Rekomendasi video</text>
+    <circle cx="102" cy="488" r="4" fill="#14b8a6"/>
+    <text x="118" y="493">Prediksi cuaca &amp; harga</text>
+  </g>
+  <text x="94" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Dinilai dari akurasi, presisi, recall.</text>
+
+  <rect x="630" y="180" width="500" height="340" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="654" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#0284c7">GENERATIVE AI</text>
+  <text x="654" y="250" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Membuat konten baru</text>
+
+  <text x="654" y="286" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">OUTPUT</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">
+    <rect x="654" y="298" width="54" height="26" rx="13" fill="#f0f9ff" stroke="#e0f2fe"/>
+    <text x="681" y="315" text-anchor="middle" fill="#0284c7">teks</text>
+    <rect x="716" y="298" width="66" height="26" rx="13" fill="#f0f9ff" stroke="#e0f2fe"/>
+    <text x="749" y="315" text-anchor="middle" fill="#0284c7">gambar</text>
+    <rect x="790" y="298" width="58" height="26" rx="13" fill="#f0f9ff" stroke="#e0f2fe"/>
+    <text x="819" y="315" text-anchor="middle" fill="#0284c7">audio</text>
+    <rect x="856" y="298" width="58" height="26" rx="13" fill="#f0f9ff" stroke="#e0f2fe"/>
+    <text x="885" y="315" text-anchor="middle" fill="#0284c7">video</text>
+    <rect x="922" y="298" width="54" height="26" rx="13" fill="#f0f9ff" stroke="#e0f2fe"/>
+    <text x="949" y="315" text-anchor="middle" fill="#0284c7">kode</text>
+  </g>
+
+  <text x="654" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">CONTOH</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">
+    <circle cx="662" cy="386" r="4" fill="#0284c7"/>
+    <text x="678" y="391">Chatbot &amp; ringkasan</text>
+    <circle cx="662" cy="420" r="4" fill="#0284c7"/>
+    <text x="678" y="425">Text-to-image</text>
+    <circle cx="662" cy="454" r="4" fill="#0284c7"/>
+    <text x="678" y="459">Asisten kode</text>
+    <circle cx="662" cy="488" r="4" fill="#0284c7"/>
+    <text x="678" y="493">Suara &amp; video sintetis</text>
+  </g>
+  <text x="654" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Dinilai dari relevansi, kualitas, konsistensi.</text>
+
+  <rect x="70" y="548" width="1060" height="44" rx="22" fill="#0f766e"/>
+  <text x="600" y="576" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">DUA-DUANYA BELAJAR DARI DATA</text>
+</svg>

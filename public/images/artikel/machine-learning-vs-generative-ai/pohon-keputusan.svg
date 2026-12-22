@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="pohonTitle pohonDesc">
+  <title id="pohonTitle">Pohon keputusan ML atau generative AI</title>
+  <desc id="pohonDesc">Alur keputusan: jika keluaran utamanya konten baru, itu generative AI; jika label, angka, atau peringkat, itu machine learning; jika aturannya manual, itu AI berbasis aturan.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CEK CEPAT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">INI ML ATAU GENERATIVE AI?</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Mulai dari keluaran utamanya, bukan dari nama produk.</text>
+
+  <rect x="70" y="176" width="200" height="44" rx="22" fill="#0f172a"/>
+  <text x="170" y="203" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Alat baru?</text>
+
+  <rect x="70" y="244" width="330" height="72" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="88" y="276" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Output utamanya konten baru?</text>
+  <text x="88" y="298" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">teks · gambar · audio · video · kode</text>
+
+  <rect x="70" y="356" width="330" height="72" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="88" y="388" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Outputnya label, angka,</text>
+  <text x="88" y="410" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">atau peringkat?</text>
+
+  <rect x="70" y="468" width="330" height="72" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="88" y="500" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Aturannya ditulis manual?</text>
+  <text x="88" y="522" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">if / else, tanpa belajar dari data</text>
+
+  <rect x="500" y="244" width="280" height="72" rx="14" fill="#0f766e"/>
+  <text x="640" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">GENERATIVE AI</text>
+  <text x="640" y="296" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">biasanya juga machine learning</text>
+
+  <rect x="500" y="356" width="280" height="72" rx="14" fill="#14b8a6"/>
+  <text x="640" y="387" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">MACHINE LEARNING</text>
+  <text x="640" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ecfeff">klasik atau deep learning</text>
+
+  <rect x="500" y="468" width="280" height="72" rx="14" fill="#475569"/>
+  <text x="640" y="499" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">AI BERBASIS ATURAN</text>
+  <text x="640" y="520" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#e2e8f0">bukan machine learning</text>
+
+  <rect x="70" y="572" width="330" height="44" rx="14" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="235" y="599" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">Tidak juga? Software biasa / belum jelas.</text>
+
+  <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="170" y1="220" x2="170" y2="240"/>
+    <line x1="170" y1="316" x2="170" y2="352"/>
+    <line x1="170" y1="428" x2="170" y2="464"/>
+    <line x1="170" y1="540" x2="170" y2="568"/>
+    <line x1="400" y1="280" x2="496" y2="280"/>
+    <line x1="400" y1="392" x2="496" y2="392"/>
+    <line x1="400" y1="504" x2="496" y2="504"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">
+    <text x="420" y="272">Ya</text>
+    <text x="420" y="384">Ya</text>
+    <text x="420" y="496">Ya</text>
+    <text x="182" y="342">Tidak</text>
+    <text x="182" y="454">Tidak</text>
+    <text x="182" y="562">Tidak</text>
+  </g>
+
+  <rect x="830" y="244" width="300" height="296" rx="16" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="854" y="278" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">INGAT</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">
+    <circle cx="858" cy="311" r="4" fill="#14b8a6"/>
+    <text x="874" y="316">GenAI biasanya juga ML.</text>
+    <circle cx="858" cy="351" r="4" fill="#14b8a6"/>
+    <text x="874" y="356">ML tidak harus generatif.</text>
+    <circle cx="858" cy="391" r="4" fill="#14b8a6"/>
+    <text x="874" y="396">Aturan if/else bukan ML.</text>
+    <circle cx="858" cy="431" r="4" fill="#14b8a6"/>
+    <text x="874" y="436">Nama produk bukan bukti.</text>
+    <circle cx="858" cy="471" r="4" fill="#14b8a6"/>
+    <text x="874" y="476">Ragu? Cek dokumentasinya.</text>
+  </g>
+</svg>
