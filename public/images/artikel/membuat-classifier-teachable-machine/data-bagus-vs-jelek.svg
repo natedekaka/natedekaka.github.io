@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="dataTitle dataDesc">
+  <title id="dataTitle">Data jelek versus data bagus</title>
+  <desc id="dataDesc">Perbandingan: data jelek memakai latar dan sudut yang sama sehingga model menghafal latar; data bagus bervariasi, seimbang, dan punya kelas lainnya.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="650" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">KUALITAS DATA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DATA JELEK VS DATA BAGUS</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Model belajar dari apa yang kamu berikan, bukan dari apa yang kamu maksud.</text>
+
+  <rect x="70" y="180" width="500" height="380" rx="20" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="94" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#b45309">DATA JELEK</text>
+  <text x="94" y="250" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Model menghafal latar</text>
+
+  <g>
+    <rect x="94" y="272" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="144" cy="302" r="16" fill="#f59e0b"/>
+    <rect x="204" y="272" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="254" cy="302" r="16" fill="#f59e0b"/>
+    <rect x="314" y="272" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="364" cy="302" r="16" fill="#f59e0b"/>
+    <rect x="424" y="272" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="474" cy="302" r="16" fill="#f59e0b"/>
+    <rect x="94" y="342" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="144" cy="372" r="16" fill="#f59e0b"/>
+    <rect x="204" y="342" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="254" cy="372" r="16" fill="#f59e0b"/>
+    <rect x="314" y="342" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="364" cy="372" r="16" fill="#f59e0b"/>
+    <rect x="424" y="342" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <circle cx="474" cy="372" r="16" fill="#f59e0b"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">
+    <circle cx="102" cy="436" r="8" fill="#fef3c7"/>
+    <text x="102" y="441" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">×</text>
+    <text x="120" y="441">Semua latar sama</text>
+
+    <circle cx="102" cy="466" r="8" fill="#fef3c7"/>
+    <text x="102" y="471" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">×</text>
+    <text x="120" y="471">Satu sudut dan jarak</text>
+
+    <circle cx="102" cy="496" r="8" fill="#fef3c7"/>
+    <text x="102" y="501" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">×</text>
+    <text x="120" y="501">Kelas tidak seimbang</text>
+
+    <circle cx="102" cy="526" r="8" fill="#fef3c7"/>
+    <text x="102" y="531" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">×</text>
+    <text x="120" y="531">Tidak ada kelas &quot;lainnya&quot;</text>
+  </g>
+
+  <rect x="630" y="180" width="500" height="380" rx="20" fill="#f0fdfa" stroke="#ccfbf1"/>
+  <text x="654" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#0f766e">DATA BAGUS</text>
+  <text x="654" y="250" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Model belajar ciri objek</text>
+
+  <g>
+    <rect x="654" y="272" width="100" height="60" rx="8" fill="#ccfbf1"/>
+    <circle cx="704" cy="302" r="14" fill="#0f766e"/>
+    <rect x="764" y="272" width="100" height="60" rx="8" fill="#e0f2fe"/>
+    <rect x="802" y="288" width="28" height="28" rx="6" fill="#0284c7"/>
+    <rect x="874" y="272" width="100" height="60" rx="8" fill="#fef3c7"/>
+    <path d="M924 286 l16 26 h-32 z" fill="#f59e0b"/>
+    <rect x="984" y="272" width="100" height="60" rx="8" fill="#ede9fe"/>
+    <ellipse cx="1034" cy="302" rx="20" ry="12" fill="#7c3aed"/>
+    <rect x="654" y="342" width="100" height="60" rx="8" fill="#fce7f3"/>
+    <rect x="692" y="358" width="26" height="26" rx="13" fill="#db2777"/>
+    <rect x="764" y="342" width="100" height="60" rx="8" fill="#dcfce7"/>
+    <path d="M814 358 l14 14 l-14 14 l-14 -14 z" fill="#16a34a"/>
+    <rect x="874" y="342" width="100" height="60" rx="8" fill="#ffedd5"/>
+    <rect x="910" y="360" width="30" height="18" rx="9" fill="#ea580c"/>
+    <rect x="984" y="342" width="100" height="60" rx="8" fill="#f1f5f9"/>
+    <circle cx="1034" cy="372" r="14" fill="#475569"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">
+    <circle cx="662" cy="436" r="8" fill="#ccfbf1"/>
+    <path d="M658 436 l3 3 l6 -7" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="680" y="441">Latar bervariasi</text>
+
+    <circle cx="662" cy="466" r="8" fill="#ccfbf1"/>
+    <path d="M658 466 l3 3 l6 -7" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="680" y="471">Sudut &amp; jarak berbeda</text>
+
+    <circle cx="662" cy="496" r="8" fill="#ccfbf1"/>
+    <path d="M658 496 l3 3 l6 -7" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="680" y="501">Kelas seimbang</text>
+
+    <circle cx="662" cy="526" r="8" fill="#ccfbf1"/>
+    <path d="M658 526 l3 3 l6 -7" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="680" y="531">Ada kelas &quot;lainnya&quot;</text>
+  </g>
+
+  <text x="600" y="612" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Uji dengan 10–20 contoh baru: tanpa itu, akurasi tinggi bisa menipu.</text>
+</svg>
