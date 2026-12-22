@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="anatomiTitle anatomiDesc">
+  <title id="anatomiTitle">Anatomi agent</title>
+  <desc id="anatomiDesc">Diagram loop rencana, aksi, dan amati di sekitar model bahasa, ditambah tujuh bagian agent: model, instruksi, tools, memori, izin, dan evaluasi.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#14b8a6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ANATOMI</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">APA YANG MEMBUATNYA BEKERJA?</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Agent bukan hanya model. Ia sistem yang punya loop, alat, dan batas.</text>
+
+  <rect x="70" y="180" width="560" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="94" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">LOOP</text>
+
+  <circle cx="350" cy="410" r="118" fill="none" stroke="#99f6e4" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <circle cx="350" cy="300" r="42" fill="#ccfbf1"/>
+  <text x="350" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f766e">Rencana</text>
+
+  <circle cx="450" cy="480" r="42" fill="#14b8a6"/>
+  <text x="450" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Aksi</text>
+
+  <circle cx="250" cy="480" r="42" fill="#99f6e4"/>
+  <text x="250" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f766e">Amati</text>
+
+  <text x="350" y="404" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">MODEL</text>
+  <text x="350" y="426" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">LLM</text>
+
+  <path d="M382 330 Q 430 372 442 442" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M410 486 Q 350 520 290 486" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M258 442 Q 270 370 320 330" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="350" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Satu putaran: pikir → lakukan → lihat hasil.</text>
+
+  <rect x="650" y="180" width="480" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="674" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">BAGIAN-BAGIANNYA</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="690" cy="250" r="5" fill="#0f766e"/>
+    <text x="706" y="255" font-size="15" font-weight="700" fill="#0f172a">Model</text>
+    <text x="706" y="273" font-size="12" fill="#475569">otak bahasa; memahami dan memutuskan.</text>
+
+    <circle cx="690" cy="302" r="5" fill="#0f766e"/>
+    <text x="706" y="307" font-size="15" font-weight="700" fill="#0f172a">Instruksi</text>
+    <text x="706" y="325" font-size="12" fill="#475569">tujuan, batasan, dan cara kerja.</text>
+
+    <circle cx="690" cy="354" r="5" fill="#0f766e"/>
+    <text x="706" y="359" font-size="15" font-weight="700" fill="#0f172a">Tools</text>
+    <text x="706" y="377" font-size="12" fill="#475569">browser, terminal, file, email, API.</text>
+
+    <circle cx="690" cy="406" r="5" fill="#0f766e"/>
+    <text x="706" y="411" font-size="15" font-weight="700" fill="#0f172a">Memori</text>
+    <text x="706" y="429" font-size="12" fill="#475569">riwayat, dokumen, hasil langkah sebelumnya.</text>
+
+    <circle cx="690" cy="458" r="5" fill="#0f766e"/>
+    <text x="706" y="463" font-size="15" font-weight="700" fill="#0f172a">Izin</text>
+    <text x="706" y="481" font-size="12" fill="#475569">apa yang boleh, apa yang harus ditanya.</text>
+
+    <circle cx="690" cy="510" r="5" fill="#0f766e"/>
+    <text x="706" y="515" font-size="15" font-weight="700" fill="#0f172a">Evaluasi</text>
+    <text x="706" y="533" font-size="12" fill="#475569">log, tes, dan pemeriksaan manusia.</text>
+  </g>
+
+  <text x="674" y="574" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Tanpa izin dan evaluasi, alat yang berbahaya menjadi masalah.</text>
+
+  <text x="600" y="646" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Agent = model + alat + loop + izin. Bukan model yang lebih pintar, tetapi sistem yang bisa bertindak.</text>
+</svg>
