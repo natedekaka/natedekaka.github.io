@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="spektrumTitle spektrumDesc">
+  <title id="spektrumTitle">Lapisan asisten belajar</title>
+  <desc id="spektrumDesc">Tumpukan lima lapisan dari prompt dasar, instruksi, contoh dan format, knowledge, sampai alat dan batas, dengan penjelasan masing-masing.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">LAPISAN</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI PROMPT KE ASISTEN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Setiap lapisan menambah konteks yang dipakai berulang.</text>
+
+  <rect x="70" y="180" width="520" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="94" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">TUMPUKAN</text>
+
+  <rect x="180" y="500" width="300" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="330" y="532" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Prompt dasar</text>
+
+  <rect x="155" y="438" width="350" height="52" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="330" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Instruksi</text>
+
+  <rect x="130" y="376" width="400" height="52" rx="10" fill="#ccfbf1" stroke="#5eead4"/>
+  <text x="330" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Contoh &amp; format</text>
+
+  <rect x="105" y="314" width="450" height="52" rx="10" fill="#99f6e4" stroke="#2dd4bf"/>
+  <text x="330" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#115e59">Knowledge</text>
+
+  <rect x="80" y="252" width="500" height="52" rx="10" fill="#0f766e"/>
+  <text x="330" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Alat &amp; batas</text>
+
+  <rect x="630" y="180" width="500" height="420" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="662" cy="230" r="6" fill="#0f766e"/>
+    <text x="682" y="235" font-size="15" font-weight="700" fill="#0f172a">Alat &amp; batas</text>
+    <text x="682" y="255" font-size="12" fill="#475569">Akses minimal, izin jelas, dan cara berhenti.</text>
+
+    <circle cx="662" cy="302" r="6" fill="#2dd4bf"/>
+    <text x="682" y="307" font-size="15" font-weight="700" fill="#0f172a">Knowledge</text>
+    <text x="682" y="327" font-size="12" fill="#475569">Materi, rubrik, catatan kelas yang relevan.</text>
+
+    <circle cx="662" cy="374" r="6" fill="#5eead4"/>
+    <text x="682" y="379" font-size="15" font-weight="700" fill="#0f172a">Contoh &amp; format</text>
+    <text x="682" y="399" font-size="12" fill="#475569">Tunjukkan bentuk jawaban yang kamu inginkan.</text>
+
+    <circle cx="662" cy="446" r="6" fill="#99f6e4"/>
+    <text x="682" y="451" font-size="15" font-weight="700" fill="#0f172a">Instruksi</text>
+    <text x="682" y="471" font-size="12" fill="#475569">Peran, aturan, format. Disimpan dan dipakai ulang.</text>
+
+    <circle cx="662" cy="518" r="6" fill="#cbd5e1"/>
+    <text x="682" y="523" font-size="15" font-weight="700" fill="#0f172a">Prompt dasar</text>
+    <text x="682" y="543" font-size="12" fill="#475569">Satu permintaan, sekali pakai.</text>
+  </g>
+
+  <text x="600" y="620" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Lapisan menambah konsistensi, bukan menghilangkan verifikasi.</text>
+</svg>
