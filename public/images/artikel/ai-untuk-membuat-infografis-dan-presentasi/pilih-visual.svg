@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="pilihTitle pilihDesc">
+  <title id="pilihTitle">Pemilih visual untuk infografis</title>
+  <desc id="pilihDesc">Enam kartu: perbandingan memakai bar, tren memakai line, proporsi memakai stacked bar, hubungan memakai scatter, distribusi memakai histogram, dan proses memakai flowchart.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PEMILIH VISUAL</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">COCOKKAN CHART DENGAN PERTANYAAN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Bukan yang paling lucu, tetapi yang paling mudah dipahami.</text>
+
+  <rect x="70" y="180" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="204" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="106" y="236" width="10" height="18" rx="2" fill="#99f6e4"/>
+  <rect x="122" y="226" width="10" height="28" rx="2" fill="#5eead4"/>
+  <rect x="138" y="230" width="10" height="24" rx="2" fill="#2dd4bf"/>
+  <rect x="154" y="216" width="10" height="38" rx="2" fill="#0f766e"/>
+  <text x="200" y="230" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">PERBANDINGAN</text>
+  <text x="200" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bar atau column.</text>
+  <text x="200" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Mana yang lebih besar?</text>
+  <text x="94" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: nilai ulangan lima kelas</text>
+
+  <rect x="430" y="180" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="454" y="204" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <polyline points="466,248 482,238 498,242 514,226 530,232" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="514" cy="226" r="3" fill="#0284c7"/>
+  <text x="560" y="230" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">TREN</text>
+  <text x="560" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Line time series.</text>
+  <text x="560" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Naik atau turun?</text>
+  <text x="454" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: kunjungan perpustakaan per bulan</text>
+
+  <rect x="790" y="180" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="814" y="204" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="826" y="228" width="66" height="14" rx="4" fill="#e2e8f0"/>
+  <rect x="826" y="228" width="30" height="14" rx="4" fill="#0f766e"/>
+  <rect x="856" y="228" width="20" height="14" fill="#14b8a6"/>
+  <rect x="876" y="228" width="16" height="14" rx="4" fill="#99f6e4"/>
+  <text x="920" y="230" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">PROPORSI</text>
+  <text x="920" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Stacked bar.</text>
+  <text x="920" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bagian dari total?</text>
+  <text x="814" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: empat pos anggaran</text>
+
+  <rect x="70" y="370" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="394" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <line x1="106" y1="442" x2="172" y2="406" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="114" cy="436" r="4" fill="#14b8a6"/>
+  <circle cx="130" cy="426" r="4" fill="#14b8a6"/>
+  <circle cx="146" cy="432" r="4" fill="#14b8a6"/>
+  <circle cx="158" cy="414" r="4" fill="#0f766e"/>
+  <circle cx="168" cy="410" r="4" fill="#0f766e"/>
+  <text x="200" y="420" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">HUBUNGAN</text>
+  <text x="200" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Scatterplot.</text>
+  <text x="200" y="460" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Apakah dua hal berkaitan?</text>
+  <text x="94" y="510" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: jam belajar vs skor ujian</text>
+
+  <rect x="430" y="370" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="454" y="394" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="466" y="436" width="9" height="10" fill="#99f6e4"/>
+  <rect x="475" y="428" width="9" height="18" fill="#5eead4"/>
+  <rect x="484" y="420" width="9" height="26" fill="#2dd4bf"/>
+  <rect x="493" y="424" width="9" height="22" fill="#14b8a6"/>
+  <rect x="502" y="432" width="9" height="14" fill="#5eead4"/>
+  <rect x="511" y="440" width="9" height="6" fill="#99f6e4"/>
+  <text x="560" y="420" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">DISTRIBUSI</text>
+  <text x="560" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Histogram / boxplot.</text>
+  <text x="560" y="460" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bagaimana sebarannya?</text>
+  <text x="454" y="510" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: sebaran nilai satu kelas</text>
+
+  <rect x="790" y="370" width="340" height="170" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="814" y="394" width="90" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="822" y="418" width="20" height="14" rx="3" fill="#ccfbf1" stroke="#0f766e"/>
+  <rect x="848" y="418" width="20" height="14" rx="3" fill="#ccfbf1" stroke="#0f766e"/>
+  <rect x="874" y="418" width="20" height="14" rx="3" fill="#ccfbf1" stroke="#0f766e"/>
+  <line x1="842" y1="425" x2="848" y2="425" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="868" y1="425" x2="874" y2="425" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="920" y="420" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">PROSES</text>
+  <text x="920" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Flowchart.</text>
+  <text x="920" y="460" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Apa urutan langkahnya?</text>
+  <text x="814" y="510" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">contoh: alur pengolahan sampah</text>
+
+  <text x="600" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Pilih berdasarkan pertanyaan yang ingin dijawab, bukan karena bentuknya menarik.</text>
+</svg>

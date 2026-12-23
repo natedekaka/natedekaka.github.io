@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="alurTitle alurDesc">
+  <title id="alurTitle">Alur kerja membuat infografis dan presentasi dengan AI</title>
+  <desc id="alurDesc">Lima langkah: tentukan pesan, kumpulkan bahan, susun struktur dengan AI, pilih visual, lalu uji dan revisi.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ALUR KERJA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI PESAN KE VISUAL</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Lima langkah, dengan pembagian peran yang jelas.</text>
+
+  <rect x="70" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="70" y="184" width="196" height="6" rx="3" fill="#ccfbf1"/>
+  <rect x="90" y="206" width="58" height="24" rx="12" fill="#f1f5f9"/>
+  <text x="119" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#475569">KAMU</text>
+  <text x="90" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#99f6e4">1</text>
+  <text x="90" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Pesan</text>
+  <text x="90" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Apa satu hal yang</text>
+  <text x="90" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">harus diingat?</text>
+  <text x="90" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Tentukan audiens</text>
+  <text x="90" y="404" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">dan durasi.</text>
+
+  <rect x="286" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="286" y="184" width="196" height="6" rx="3" fill="#99f6e4"/>
+  <rect x="306" y="206" width="58" height="24" rx="12" fill="#f1f5f9"/>
+  <text x="335" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#475569">KAMU</text>
+  <text x="306" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#5eead4">2</text>
+  <text x="306" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Bahan</text>
+  <text x="306" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Kumpulkan sumber,</text>
+  <text x="306" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">angka, satuan,</text>
+  <text x="306" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">dan tanggal akses.</text>
+
+  <rect x="502" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="502" y="184" width="196" height="6" rx="3" fill="#5eead4"/>
+  <rect x="522" y="206" width="72" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="558" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">AI + KAMU</text>
+  <text x="522" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2dd4bf">3</text>
+  <text x="522" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Struktur</text>
+  <text x="522" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">AI buat outline.</text>
+  <text x="522" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Kamu pilih pesan</text>
+  <text x="522" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">dan urutan.</text>
+
+  <rect x="718" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="718" y="184" width="196" height="6" rx="3" fill="#14b8a6"/>
+  <rect x="738" y="206" width="72" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="774" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">AI + KAMU</text>
+  <text x="738" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#14b8a6">4</text>
+  <text x="738" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Visual</text>
+  <text x="738" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Pilih chart dari</text>
+  <text x="738" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">tujuan. AI bisa</text>
+  <text x="738" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">variasikan layout.</text>
+
+  <rect x="934" y="184" width="196" height="300" rx="16" fill="#0f766e"/>
+  <rect x="934" y="184" width="196" height="6" rx="3" fill="#115e59"/>
+  <rect x="954" y="206" width="58" height="24" rx="12" fill="#115e59"/>
+  <text x="983" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#ccfbf1">KAMU</text>
+  <text x="954" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2dd4bf">5</text>
+  <text x="954" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Uji</text>
+  <text x="954" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">Minta orang lain</text>
+  <text x="954" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">menyebut pesannya.</text>
+  <text x="954" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">Lalu revisi.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#94a3b8">
+    <text x="272" y="342">→</text>
+    <text x="488" y="342">→</text>
+    <text x="704" y="342">→</text>
+    <text x="920" y="342">→</text>
+  </g>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">AI paling membantu di langkah 3–4. Keputusan tetap di langkah 1, 2, dan 5.</text>
+</svg>
