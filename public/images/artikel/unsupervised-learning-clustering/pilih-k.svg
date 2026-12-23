@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Memilih jumlah gugus k</title>
+  <desc id="d">Inertia selalu turun saat k bertambah, sedangkan silhouette mencapai puncak pada k=3 untuk dataset 12 siswa fiktif.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">MEMILIH k</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">KENAPA TIDAK SEKADAR MENAMBAH k?</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Contoh perhitungan pada 12 siswa fiktif dengan inisialisasi tetap; angka bisa berubah pada inisialisasi lain.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="510" height="310" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="96" y="228" font-size="16" font-weight="700" fill="#0f172a">Inertia (jumlah jarak kuadrat ke pusat)</text>
+    <text x="96" y="252" font-size="12" fill="#64748b">Selalu turun saat k naik → bukan patokan tunggal</text>
+    <g stroke="#e2e8f0"><line x1="120" y1="455" x2="540" y2="455"/><line x1="120" y1="300" x2="540" y2="300"/></g>
+    <polyline points="160,300 280,425 400,436 520,446" fill="none" stroke="#4f46e5" stroke-width="4"/>
+    <g fill="#4f46e5"><circle cx="160" cy="300" r="7"/><circle cx="280" cy="425" r="7"/><circle cx="400" cy="436" r="7"/><circle cx="520" cy="446" r="7"/></g>
+    <g font-size="12" fill="#475569" text-anchor="middle">
+      <text x="160" y="480">k=2 · 6,26</text><text x="280" y="480">k=3 · 1,58</text>
+      <text x="400" y="480">k=4 · 1,23</text><text x="520" y="480">k=5 · 0,92</text>
+    </g>
+
+    <rect x="620" y="190" width="510" height="310" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="646" y="228" font-size="16" font-weight="700" fill="#0f172a">Silhouette (seberapa rapat &amp; terpisah)</text>
+    <text x="646" y="252" font-size="12" fill="#64748b">Mendekati 1 lebih baik → puncak di k = 3</text>
+    <g stroke="#e2e8f0"><line x1="670" y1="455" x2="1090" y2="455"/><line x1="670" y1="300" x2="1090" y2="300"/></g>
+    <polyline points="710,425 830,300 950,307 1070,350" fill="none" stroke="#0f766e" stroke-width="4"/>
+    <g fill="#0f766e"><circle cx="710" cy="425" r="7"/><circle cx="830" cy="300" r="8" stroke="#0f172a" stroke-width="2"/><circle cx="950" cy="307" r="7"/><circle cx="1070" cy="350" r="7"/></g>
+    <g font-size="12" fill="#475569" text-anchor="middle">
+      <text x="710" y="480">k=2 · 0,20</text><text x="830" y="480">k=3 · 0,55</text>
+      <text x="950" y="480">k=4 · 0,53</text><text x="1070" y="480">k=5 · 0,38</text>
+    </g>
+  </g>
+  <rect x="70" y="522" width="1060" height="50" rx="14" fill="#0f766e"/>
+  <text x="600" y="553" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Gunakan elbow + silhouette + makna di dunia nyata; k=3 memberi 3 gugus yang paling jelas pada data ini</text>
+</svg>

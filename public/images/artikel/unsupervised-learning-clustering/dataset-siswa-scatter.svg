@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Hasil clustering 12 siswa fiktif</title>
+  <desc id="d">Scatter plot jam belajar terhadap kehadiran dengan tiga gugus berwarna dan tiga titik pusat (centroid).</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">DATASET FIKTIF · 12 SISWA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TIGA GUGUS TANPA LABEL</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Sumbu: jam belajar per minggu vs persentase kehadiran. Tidak ada kolom "pintar / malas".</text>
+  <rect x="100" y="180" width="980" height="360" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="130" y1="520" x2="1040" y2="520"/><line x1="130" y1="450" x2="1040" y2="450"/>
+    <line x1="130" y1="380" x2="1040" y2="380"/><line x1="130" y1="310" x2="1040" y2="310"/>
+    <line x1="130" y1="240" x2="1040" y2="240"/><line x1="130" y1="170" x2="1040" y2="170"/>
+    <line x1="200" y1="170" x2="200" y2="520"/><line x1="480" y1="170" x2="480" y2="520"/>
+    <line x1="760" y1="170" x2="760" y2="520"/><line x1="1040" y1="170" x2="1040" y2="520"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">
+    <text x="120" y="524" text-anchor="end">50</text><text x="120" y="454" text-anchor="end">60</text>
+    <text x="120" y="384" text-anchor="end">70</text><text x="120" y="314" text-anchor="end">80</text>
+    <text x="120" y="244" text-anchor="end">90</text><text x="120" y="174" text-anchor="end">100</text>
+    <text x="200" y="542" text-anchor="middle">1</text><text x="480" y="542" text-anchor="middle">5</text>
+    <text x="760" y="542" text-anchor="middle">9</text><text x="1040" y="542" text-anchor="middle">13</text>
+    <text x="585" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Jam belajar per minggu</text>
+    <text x="58" y="345" text-anchor="middle" font-size="14" font-weight="700" fill="#334155" transform="rotate(-90 58 345)">Kehadiran (%)</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">
+    <circle cx="200" cy="485" r="14" fill="#0f766e"/><text x="200" y="489">S1</text>
+    <circle cx="270" cy="450" r="14" fill="#0f766e"/><text x="270" y="454">S2</text>
+    <circle cx="200" cy="415" r="14" fill="#0f766e"/><text x="200" y="419">S3</text>
+    <circle cx="270" cy="380" r="14" fill="#0f766e"/><text x="270" y="384">S4</text>
+    <circle cx="480" cy="310" r="14" fill="#0284c7"/><text x="480" y="314">S5</text>
+    <circle cx="550" cy="275" r="14" fill="#0284c7"/><text x="550" y="279">S6</text>
+    <circle cx="480" cy="240" r="14" fill="#0284c7"/><text x="480" y="244">S7</text>
+    <circle cx="550" cy="205" r="14" fill="#0284c7"/><text x="550" y="209">S8</text>
+    <circle cx="830" cy="226" r="14" fill="#7c3aed"/><text x="830" y="230">S9</text>
+    <circle cx="900" cy="205" r="14" fill="#7c3aed"/><text x="900" y="209">S10</text>
+    <circle cx="830" cy="184" r="14" fill="#7c3aed"/><text x="830" y="188">S11</text>
+    <circle cx="970" cy="170" r="14" fill="#7c3aed"/><text x="970" y="174">S12</text>
+  </g>
+  <g>
+    <circle cx="235" cy="432" r="24" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+    <circle cx="515" cy="258" r="24" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="6 4"/>
+    <circle cx="882" cy="196" r="24" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="6 4"/>
+    <path d="M235 432 l-8 -8 m8 8 l8 -8" stroke="#0f172a" stroke-width="3" fill="none"/>
+    <path d="M515 258 l-8 -8 m8 8 l8 -8" stroke="#0f172a" stroke-width="3" fill="none"/>
+    <path d="M882 196 l-8 -8 m8 8 l8 -8" stroke="#0f172a" stroke-width="3" fill="none"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">
+    <rect x="70" y="590" width="330" height="32" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="86" y="611" fill="#0f766e">Gugus A · 1–2 jam, 55–70% (pusat 1,5 / 62,5%)</text>
+    <rect x="435" y="590" width="330" height="32" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+    <text x="451" y="611" fill="#0369a1">Gugus B · 5–6 jam, 80–95% (pusat 5,5 / 87,5%)</text>
+    <rect x="800" y="590" width="330" height="32" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="816" y="611" fill="#6d28d9">Gugus C · 10–12 jam, 92–100% (pusat 10,75 / 96,25%)</text>
+  </g>
+</svg>

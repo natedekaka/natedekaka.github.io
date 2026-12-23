@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Trial-and-Error Loop: Cara K-Mechanisme RL Bekerja</title>
+  <desc id="d">Visualisasi siklus interaksi agent-environment dengan reward dan return kumulatif.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0f9ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">REINFORCEMENT LEARNING: TRIAL-AND-ERROR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">AGENT &amp; ENVIRONMENT</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Setiap langkah: ambil tindakan → dapat reward → perbarui strategi.</text>
+  <rect x="70" y="190" width="1060" height="380" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="130" y1="320" x2="1070" y2="320"/><line x1="130" y1="250" x2="1070" y2="250"/>
+    <line x1="130" y1="180" x2="1070" y2="180"/><line x1="130" y1="110" x2="1070" y2="110"/>
+    <line x1="130" y1="440" x2="1070" y2="440"/>
+    <line x1="480" y1="110" x2="480" y2="440"/><line x1="760" y1="110" x2="760" y2="440"/><line x1="1070" y1="110" x2="1070" y2="440"/>
+    <line x1="200" y1="320" x2="200" y2="320"/><line x1="480" y1="320" x2="480" y2="320"/><line x1="760" y1="320" x2="760" y2="320"/><line x1="1040" y1="320" x2="1040" y2="320"/>
+    <line x1="200" y1="110" x2="200" y2="110"/><line x1="480" y1="110" x2="480" y2="110"/><line x1="760" y1="110" x2="760" y2="110"/><line x1="1040" y1="110" x2="1040" y2="110"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">
+    <text x="120" y="324" text-anchor="end">State (S)</text><text x="120" y="254" text-anchor="end">State (S)</text><text x="120" y="184" text-anchor="end">State (S)</text><text x="120" y="114" text-anchor="end">State (S)</text>
+    <text x="585" y="552" text-anchor="middle">Aksi (A)</text>
+    <text x="200" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">t = 0</text><text x="480" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">t = 1</text><text x="760" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">t = 2</text><text x="1040" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">t = 3</text>
+    <text x="58" y="345" text-anchor="middle" font-size="14" font-weight="fill="#334155" transform="rotate(-90 58 345)">Hadiah (R)</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">
+    <circle cx="200" cy="320" r="14" fill="#0f766e"/><text x="200" y="324">A0</text>
+    <circle cx="480" cy="320" r="14" fill="#0284c7"/><text x="480" y="324">A1</text>
+    <circle cx="760" cy="320" r="14" fill="#7c3aed"/><text x="760" y="324">A2</text>
+    <circle cx="1040" cy="320" r="14" fill="#d946ef"/><text x="1040" y="324">A3</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">
+    <rect x="70" y="522" width="330" height="32" rx="10" fill="#fef3c7" stroke="#f6ad55"/>
+    <text x="86" y="543" fill="#92400e">Reward: positif = "bagus", negatif = "buruk"</text>
+    <rect x="435" y="522" width="330" height="32" rx="10" fill="#fef3c7" stroke="#f6ad55"/>
+    <text x="451" y="543" fill="#92400e">Return: jumlah reward keseluruhan</text>
+  </g>
+  <rect x="70" y="562" width="1060" height="50" rx="14" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="600" y="593" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">Total: Agent mencari urutan aksi yang memberi reward terbesar—sama seperti pelari latihan menghindari rintangan agar waktu total lebih cepat.</text>
+</svg>
