@@ -25,9 +25,15 @@ function isCurrent(href: string) {
 const idPath = switchLangPath(path, 'id');
 const enPath = switchLangPath(path, 'en');
 ---
-<header class="site-header">
+<header class="site-header" data-site-header>
   <div class="container nav">
-    <a class="brand" href={localePath('/', lang)}>Catatan <span>AI</span> & Informatika Nate</a>
+    <a class="brand" href={localePath('/', lang)}>
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-text">
+        <span class="brand-name">Catatan <span class="brand-ai">AI</span></span>
+        <span class="brand-sub">&amp; Informatika Nate</span>
+      </span>
+    </a>
     <div class="nav-right">
       <nav aria-label={lang === 'en' ? 'Main navigation' : 'Navigasi utama'}>
         <ul class="nav-links">
@@ -44,6 +50,7 @@ const enPath = switchLangPath(path, 'en');
           </svg>
           <span>{i.search.nav}</span>
         </a>
+        <span class="nav-tools-sep" aria-hidden="true"></span>
         <div class="lang-switch" aria-label={i.langLabel}>
           <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
           <span class="sep">/</span>
@@ -54,3 +61,13 @@ const enPath = switchLangPath(path, 'en');
     </div>
   </div>
 </header>
+
+<script is:inline>
+  (() => {
+    const header = document.querySelector('[data-site-header]');
+    if (!header) return;
+    const update = () => header.toggleAttribute('data-scrolled', window.scrollY > 8);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+  })();
+</script>
