@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="codingTitle codingDesc">
+  <title id="codingTitle">Scaffolding untuk coding</title>
+  <desc id="codingDesc">Lima tingkat: contoh kode lengkap, urutkan baris, isi bagian kosong, debug dengan petunjuk, dan mini proyek mandiri.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CONTOH: CODING</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LIMA TINGKAT SCAFFOLD</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Dari membaca contoh sampai menulis program sendiri.</text>
+
+  <rect x="70" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="70" y="184" width="196" height="6" rx="3" fill="#0f766e"/>
+  <text x="90" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#0f766e">LEVEL 1</text>
+  <text x="90" y="244" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Contoh penuh</text>
+  <rect x="90" y="260" width="156" height="104" rx="8" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="10" fill="#e2e8f0">
+    <text x="100" y="280">total = 0</text>
+    <text x="100" y="296">for n in angka:</text>
+    <text x="108" y="312">total += n</text>
+    <text x="100" y="328">print(total)</text>
+  </g>
+  <text x="90" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">Baca, prediksi output,</text>
+  <text x="90" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">lalu jelaskan.</text>
+
+  <rect x="286" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="286" y="184" width="196" height="6" rx="3" fill="#14b8a6"/>
+  <text x="306" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#0f766e">LEVEL 2</text>
+  <text x="306" y="244" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Urutkan</text>
+  <rect x="306" y="260" width="156" height="104" rx="8" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="10" fill="#e2e8f0">
+    <text x="316" y="280">print(total)</text>
+    <text x="316" y="296">total = 0</text>
+    <text x="316" y="312">total += n</text>
+    <text x="316" y="328">for n in angka:</text>
+  </g>
+  <text x="306" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">Susun ulang baris</text>
+  <text x="306" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">agar program berjalan.</text>
+
+  <rect x="502" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="502" y="184" width="196" height="6" rx="3" fill="#5eead4"/>
+  <text x="522" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#0f766e">LEVEL 3</text>
+  <text x="522" y="244" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Isi kosong</text>
+  <rect x="522" y="260" width="156" height="104" rx="8" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="10" fill="#e2e8f0">
+    <text x="532" y="280">total = 0</text>
+    <text x="532" y="296">for n in angka:</text>
+    <text x="540" y="312" fill="#5eead4">    ______</text>
+    <text x="532" y="328">print(total)</text>
+  </g>
+  <text x="522" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">Lengkapi satu baris:</text>
+  <text x="522" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">tambahkan n ke total.</text>
+
+  <rect x="718" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="718" y="184" width="196" height="6" rx="3" fill="#2dd4bf"/>
+  <text x="738" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#0f766e">LEVEL 4</text>
+  <text x="738" y="244" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Debug</text>
+  <rect x="738" y="260" width="156" height="104" rx="8" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="10" fill="#e2e8f0">
+    <text x="748" y="280">angka = [3, 1, 2]</text>
+    <text x="748" y="296">print(angka[3])</text>
+    <text x="748" y="312" fill="#fca5a5"># IndexError</text>
+  </g>
+  <rect x="748" y="328" width="90" height="18" rx="9" fill="#fef3c7"/>
+  <text x="793" y="341" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#b45309">Hint 1 tersedia</text>
+  <text x="738" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">Indeks terakhir yang</text>
+  <text x="738" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">dipakai valid?</text>
+
+  <rect x="934" y="184" width="196" height="300" rx="16" fill="#0f766e"/>
+  <rect x="934" y="184" width="196" height="6" rx="3" fill="#115e59"/>
+  <text x="954" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#99f6e4">LEVEL 5</text>
+  <text x="954" y="244" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Mini proyek</text>
+  <rect x="954" y="260" width="156" height="104" rx="8" fill="#115e59"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#ccfbf1">
+    <text x="964" y="282">Buat program</text>
+    <text x="964" y="298">rata-rata nilai.</text>
+    <text x="964" y="318">Input: list angka.</text>
+    <text x="964" y="334">Uji: 3 kasus.</text>
+    <text x="964" y="350">Kumpulkan kode.</text>
+  </g>
+  <text x="954" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ccfbf1">Spesifikasi + rubrik.</text>
+  <text x="954" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#ccfbf1">Tanpa contoh kode.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#94a3b8">
+    <text x="272" y="332">→</text>
+    <text x="488" y="332">→</text>
+    <text x="704" y="332">→</text>
+    <text x="920" y="332">→</text>
+  </g>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Setiap level mengurangi bantuan, bukan mengurangi berpikir.</text>
+</svg>

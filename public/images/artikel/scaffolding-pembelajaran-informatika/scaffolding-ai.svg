@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="aiTitle aiDesc">
+  <title id="aiTitle">Scaffolding dengan AI</title>
+  <desc id="aiDesc">Lima tingkat prompt: minta jawaban, minta pertanyaan, minta kritik, minta diuji, dan minta latihan mandiri, dengan peringatan agar AI tidak menggantikan percobaan pertama.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CONTOH: AI</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI JAWABAN KE LATIHAN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Arahkan AI dari memberi hasil ke membantu proses.</text>
+
+  <rect x="70" y="180" width="1060" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="196" width="58" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="123" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">LEVEL 1</text>
+  <text x="176" y="214" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">&quot;Jelaskan fotosintesis.&quot;</text>
+  <rect x="900" y="196" width="200" height="24" rx="12" fill="#f1f5f9"/>
+  <text x="1000" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#64748b">AI: penjelas penuh</text>
+
+  <rect x="70" y="248" width="1060" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="264" width="58" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="123" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">LEVEL 2</text>
+  <text x="176" y="282" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">&quot;Beri 3 pertanyaan yang membantuku menjelaskan fotosintesis.&quot;</text>
+  <rect x="900" y="264" width="200" height="24" rx="12" fill="#ecfeff"/>
+  <text x="1000" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0284c7">AI: pemicu</text>
+
+  <rect x="70" y="316" width="1060" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="332" width="58" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="123" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">LEVEL 3</text>
+  <text x="176" y="350" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">&quot;Ini penjelasanku. Kritik bagian yang salah, jangan tulis ulang.&quot;</text>
+  <rect x="900" y="332" width="200" height="24" rx="12" fill="#e0f2fe"/>
+  <text x="1000" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0369a1">AI: kritikus</text>
+
+  <rect x="70" y="384" width="1060" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="94" y="400" width="58" height="24" rx="12" fill="#f0fdfa"/>
+  <text x="123" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">LEVEL 4</text>
+  <text x="176" y="418" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">&quot;Uji saya dengan 3 pertanyaan bertingkat; tunggu jawabanku.&quot;</text>
+  <rect x="900" y="400" width="200" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="1000" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">AI: penguji</text>
+
+  <rect x="70" y="452" width="1060" height="56" rx="12" fill="#0f766e"/>
+  <rect x="94" y="468" width="58" height="24" rx="12" fill="#115e59"/>
+  <text x="123" y="484" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#ccfbf1">LEVEL 5</text>
+  <text x="176" y="486" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff">&quot;Minta saya mengerjakan soal baru, lalu bandingkan.&quot;</text>
+  <rect x="900" y="468" width="200" height="24" rx="12" fill="#115e59"/>
+  <text x="1000" y="484" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#ccfbf1">AI: partner latihan</text>
+
+  <rect x="70" y="536" width="1060" height="52" rx="14" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="600" y="558" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#92400e">AI tidak boleh menggantikan percobaan pertama.</text>
+  <text x="600" y="576" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e">Setiap jawaban AI yang dipakai harus bisa kamu jelaskan.</text>
+
+  <text x="600" y="622" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Semakin mandiri, semakin sedikit prompt yang dibutuhkan.</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="spektrumTitle spektrumDesc">
+  <title id="spektrumTitle">Pelepasan tanggung jawab</title>
+  <desc id="spektrumDesc">Lima tahap dari demonstrasi hingga mandiri, dengan porsi bantuan guru yang menurun dan porsi kerja siswa yang meningkat.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <clipPath id="b1"><rect x="260" y="214" width="760" height="36" rx="18"/></clipPath>
+    <clipPath id="b2"><rect x="260" y="272" width="760" height="36" rx="18"/></clipPath>
+    <clipPath id="b3"><rect x="260" y="330" width="760" height="36" rx="18"/></clipPath>
+    <clipPath id="b4"><rect x="260" y="388" width="760" height="36" rx="18"/></clipPath>
+    <clipPath id="b5"><rect x="260" y="446" width="760" height="36" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PELEPASAN TANGGUNG JAWAB</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI GURU KE SISWA</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Semakin mandiri, semakin sedikit bantuan yang diberikan.</text>
+
+  <rect x="260" y="174" width="14" height="14" rx="3" fill="#0f766e"/>
+  <text x="282" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">bantuan guru</text>
+  <rect x="390" y="174" width="14" height="14" rx="3" fill="#7dd3fc"/>
+  <text x="412" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">porsi siswa</text>
+
+  <text x="70" y="229" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Demonstrasi</text>
+  <text x="70" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">I do</text>
+  <rect x="260" y="214" width="760" height="36" rx="18" fill="#e2e8f0"/>
+  <g clip-path="url(#b1)">
+    <rect x="260" y="214" width="646" height="36" fill="#0f766e"/>
+    <rect x="906" y="214" width="114" height="36" fill="#7dd3fc"/>
+  </g>
+  <text x="1040" y="237" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">85% · 15%</text>
+
+  <text x="70" y="287" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Contoh terbimbing</text>
+  <text x="70" y="303" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">We do</text>
+  <rect x="260" y="272" width="760" height="36" rx="18" fill="#e2e8f0"/>
+  <g clip-path="url(#b2)">
+    <rect x="260" y="272" width="494" height="36" fill="#0f766e"/>
+    <rect x="754" y="272" width="266" height="36" fill="#7dd3fc"/>
+  </g>
+  <text x="1040" y="295" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">65% · 35%</text>
+
+  <text x="70" y="345" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Template</text>
+  <text x="70" y="361" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">You do together</text>
+  <rect x="260" y="330" width="760" height="36" rx="18" fill="#e2e8f0"/>
+  <g clip-path="url(#b3)">
+    <rect x="260" y="330" width="342" height="36" fill="#0f766e"/>
+    <rect x="602" y="330" width="418" height="36" fill="#7dd3fc"/>
+  </g>
+  <text x="1040" y="353" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">45% · 55%</text>
+
+  <text x="70" y="403" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Petunjuk</text>
+  <text x="70" y="419" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">You do together</text>
+  <rect x="260" y="388" width="760" height="36" rx="18" fill="#e2e8f0"/>
+  <g clip-path="url(#b4)">
+    <rect x="260" y="388" width="190" height="36" fill="#0f766e"/>
+    <rect x="450" y="388" width="570" height="36" fill="#7dd3fc"/>
+  </g>
+  <text x="1040" y="411" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">25% · 75%</text>
+
+  <text x="70" y="461" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mandiri</text>
+  <text x="70" y="477" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">You do alone</text>
+  <rect x="260" y="446" width="760" height="36" rx="18" fill="#e2e8f0"/>
+  <g clip-path="url(#b5)">
+    <rect x="260" y="446" width="38" height="36" fill="#0f766e"/>
+    <rect x="298" y="446" width="722" height="36" fill="#7dd3fc"/>
+  </g>
+  <text x="1040" y="469" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">5% · 95%</text>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Yang berkurang adalah bantuan, bukan tantangan.</text>
+</svg>
