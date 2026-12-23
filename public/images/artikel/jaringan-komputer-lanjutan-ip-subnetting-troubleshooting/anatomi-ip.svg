@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="ipTitle ipDesc">
+  <title id="ipTitle">Anatomi alamat IPv4</title>
+  <desc id="ipDesc">Alamat IPv4 32 bit dalam empat oktet, dibagi menjadi bagian network dan host untuk /24 dan /26, plus daftar alamat privat.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">IP ADDRESS</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">ANATOMI IPv4</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">32 bit, empat oktet, dua bagian: network dan host.</text>
+
+  <text x="600" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#64748b">32 bit = 4 × 8 bit</text>
+
+  <rect x="100" y="188" width="250" height="86" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="225" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0f172a">192</text>
+  <text x="225" y="246" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#0f766e">11000000</text>
+  <text x="225" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">oktet 1</text>
+
+  <rect x="350" y="188" width="250" height="86" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="475" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0f172a">168</text>
+  <text x="475" y="246" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#0f766e">10101000</text>
+  <text x="475" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">oktet 2</text>
+
+  <rect x="600" y="188" width="250" height="86" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="725" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0f172a">1</text>
+  <text x="725" y="246" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#0f766e">00000001</text>
+  <text x="725" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">oktet 3</text>
+
+  <rect x="850" y="188" width="250" height="86" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="975" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0f172a">10</text>
+  <text x="975" y="246" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#0f766e">00001010</text>
+  <text x="975" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">oktet 4</text>
+
+  <text x="100" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a">192.168.1.10 / 24</text>
+  <rect x="100" y="334" width="750" height="44" rx="6" fill="#0f766e"/>
+  <text x="475" y="361" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">network · 24 bit</text>
+  <rect x="850" y="334" width="250" height="44" rx="6" fill="#e0f2fe"/>
+  <text x="975" y="361" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0369a1">host · 8 bit</text>
+
+  <text x="100" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a">192.168.10.70 / 26</text>
+  <rect x="100" y="434" width="812" height="44" rx="6" fill="#0f766e"/>
+  <text x="506" y="461" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">network · 26 bit</text>
+  <rect x="912" y="434" width="188" height="44" rx="6" fill="#e0f2fe"/>
+  <text x="1006" y="461" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0369a1">host · 6 bit</text>
+
+  <rect x="100" y="506" width="14" height="14" rx="3" fill="#0f766e"/>
+  <text x="122" y="518" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">network: bagian yang sama dalam satu subnet</text>
+  <rect x="480" y="506" width="14" height="14" rx="3" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="502" y="518" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">host: membedakan perangkat</text>
+
+  <text x="100" y="562" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#64748b">Alamat privat (RFC 1918) + loopback:</text>
+  <g font-family="'Courier New', monospace" font-size="12" font-weight="700">
+    <rect x="100" y="574" width="130" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="165" y="593" text-anchor="middle" fill="#0f766e">10.0.0.0/8</text>
+    <rect x="240" y="574" width="150" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="315" y="593" text-anchor="middle" fill="#0f766e">172.16.0.0/12</text>
+    <rect x="400" y="574" width="160" height="28" rx="14" fill="#f0fdfa" stroke="#ccfbf1"/>
+    <text x="480" y="593" text-anchor="middle" fill="#0f766e">192.168.0.0/16</text>
+    <rect x="570" y="574" width="160" height="28" rx="14" fill="#e0f2fe"/>
+    <text x="650" y="593" text-anchor="middle" fill="#0369a1">127.0.0.1 loopback</text>
+  </g>
+
+  <text x="600" y="648" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Subnet mask menentukan di mana batas network berhenti.</text>
+</svg>
