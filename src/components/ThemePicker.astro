@@ -15,18 +15,25 @@ const themes = [
 ];
 ---
 <div class="theme-picker">
-  <label class="theme-label" for="theme-select">{label}</label>
-  <select id="theme-select" class="theme-select" aria-label={label}>
-    {themes.map((th) => <option value={th.id}>{th.name}</option>)}
-  </select>
-  <button id="theme-cycle" class="theme-cycle" type="button" aria-label={lang === 'en' ? 'Cycle theme (T)' : 'Ganti tema (T)'} title="T">T</button>
+  <label class="theme-label-sr" for="theme-select">{label}</label>
+  <span class="theme-select-wrap">
+    <select id="theme-select" class="theme-select" title={lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)'}>
+      {themes.map((th) => <option value={th.id}>{th.name}</option>)}
+    </select>
+    <svg class="theme-select-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <path d="M12 3a9 9 0 1 0 0 18c1.7 0 2.4-1 2.4-2.1 0-.8-.4-1.3-.4-2 0-1.1.9-1.9 2-1.9H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+      <circle cx="7.6" cy="9.2" r="1.2" fill="var(--color-accent)"></circle>
+      <circle cx="11.2" cy="6.9" r="1.2" fill="var(--color-accent-strong)"></circle>
+      <circle cx="15.1" cy="8.1" r="1.2" fill="var(--color-accent-soft)"></circle>
+      <circle cx="16.4" cy="11.7" r="1.2" fill="var(--color-accent)"></circle>
+    </svg>
+  </span>
 </div>
 <script is:inline>
   (() => {
     const key = 'site-theme';
     const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
     const select = document.getElementById('theme-select');
-    const cycle = document.getElementById('theme-cycle');
     function apply(theme, persist = true) {
       if (!themes.includes(theme)) theme = 'terang';
       document.documentElement.dataset.theme = theme;
@@ -36,11 +43,6 @@ const themes = [
     const saved = localStorage.getItem(key);
     apply(themes.includes(saved) ? saved : 'terang', false);
     select?.addEventListener('change', (e) => apply(e.target.value));
-    cycle?.addEventListener('click', () => {
-      const current = document.documentElement.dataset.theme || 'terang';
-      const idx = themes.indexOf(current);
-      apply(themes[(idx + 1) % themes.length]);
-    });
     window.addEventListener('keydown', (e) => {
       if (e.key !== 't' && e.key !== 'T') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
