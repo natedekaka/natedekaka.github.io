@@ -19,6 +19,10 @@ Every post added or changed under `content/artikel/` or `content/kegiatan/` must
 
 Fallback behavior: `/en/` listing pages also show untranslated posts with an "English version coming soon" badge linking to the Indonesian page (canonical stays the ID URL). The badge is not a substitute for translating.
 
+## Newest-first ordering
+
+Homepage and archive listings sort by `publishedAt` (full ISO UTC timestamp) when present, falling back to `date`. When publishing on a `date` already used by other posts, add a **unique** `publishedAt` (e.g. `publishedAt: "2026-12-24T12:00:00Z"`) to both ID and EN files so the newest post always appears first. `npm run build` runs `npm run check:order`, which fails on ambiguous publish-time ties.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

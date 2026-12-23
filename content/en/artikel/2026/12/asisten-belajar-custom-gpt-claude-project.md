@@ -1,6 +1,7 @@
 ---
 title: "How to Build a Personal Learning Assistant with Custom GPT / Claude Project"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:18:00Z"
 description: "A step-by-step tutorial for building a personal learning assistant with Claude Projects and Custom GPT/ChatGPT plugins, plus instruction templates for Informatics, Math, and Language."
 kelas: "Umum"
 elemen: "AI-Umum"

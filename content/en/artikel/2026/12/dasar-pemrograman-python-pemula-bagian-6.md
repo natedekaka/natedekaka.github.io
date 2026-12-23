@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 6: Error Handling & Files)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:10Z"
 description: "A light Python tutorial part 6: try/except/else/finally, common exception types, reading and writing files with with open, and exercises in Google Colab."
 kelas: "XI"
 elemen: "AP"

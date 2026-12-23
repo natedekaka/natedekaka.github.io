@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 1: Variabel, Tipe Data, Input-Output)"
 date: 2026-12-24
+publishedAt: "2026-12-23T17:26:37Z"
 description: "Tutorial Python ringan untuk kelas XI: variabel, tipe data, input, output, f-string, konversi, error umum, dan latihan interaktif di Google Colab."
 kelas: "XI"
 elemen: "AP"

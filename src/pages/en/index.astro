@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback } from '../../lib/content';
+import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback, compareNewest } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 
 const lang = 'en';
@@ -9,11 +9,11 @@ const i = t(lang);
 const artikel = [
   ...(await getArtikel(lang)).map((post) => ({ post, fallback: false })),
   ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
-].slice(0, 6);
+].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 6);
 const kegiatan = [
   ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
   ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
-].slice(0, 3);
+].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 3);
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline}>
   <section class="hero">

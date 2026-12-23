@@ -1,6 +1,7 @@
 ---
 title: "Keamanan Siber untuk Siswa: Kelas XII — Proyek, Kolaborasi & Siap Kuliah/Kerja"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:31Z"
 description: "Panduan keamanan siber kelas XII: menjaga API key dan rahasia kode, repo serta portofolio publik, perangkat dan jaringan, verifikasi beasiswa/lowongan, hingga pelaporan insiden. Lengkap dengan ceklist unduhan."
 kelas: "XII"
 elemen: "TIK"

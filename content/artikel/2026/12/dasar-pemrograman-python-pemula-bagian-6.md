@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 6: Error Handling & File)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:10Z"
 description: "Tutorial Python ringan bagian 6: try/except/else/finally, jenis error umum, membaca dan menulis file dengan with open, dan latihan di Google Colab."
 kelas: "XI"
 elemen: "AP"

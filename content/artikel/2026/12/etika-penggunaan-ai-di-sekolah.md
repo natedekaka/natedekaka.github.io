@@ -1,6 +1,7 @@
 ---
 title: "Etika Penggunaan AI di Sekolah: Aturan Kelas yang Bisa Disepakati Bersama"
 date: 2026-12-22
+publishedAt: "2026-12-22T11:32:51Z"
 description: "Panduan praktis menyusun kesepakatan AI di kelas: prinsip etika, lampu lalu lintas tugas, skenario abu-abu, dan template AI Agreement yang bisa diadaptasi guru."
 kelas: "Umum"
 elemen: "AI-Umum"

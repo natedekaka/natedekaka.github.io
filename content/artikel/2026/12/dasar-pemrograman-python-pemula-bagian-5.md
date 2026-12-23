@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 5: String Lanjutan & Dictionary)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:08Z"
 description: "Tutorial Python ringan bagian 5: indeks dan slice string, metode teks, dictionary key-value, get, items, dan latihan interaktif di Google Colab."
 kelas: "XI"
 elemen: "AP"

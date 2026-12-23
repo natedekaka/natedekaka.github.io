@@ -1,6 +1,7 @@
 ---
 title: "How AI Learns from Data: Simple Supervised Learning for High School Students"
 date: 2026-12-22
+publishedAt: "2026-12-21T22:49:05Z"
 description: "Understanding how AI learns from labeled examples: supervised learning, training and test data, classification vs regression, plus hands-on practice with Teachable Machine and Google Colab."
 kelas: "Umum"
 elemen: "AD"

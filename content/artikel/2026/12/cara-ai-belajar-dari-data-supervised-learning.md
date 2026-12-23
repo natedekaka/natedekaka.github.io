@@ -1,6 +1,7 @@
 ---
 title: "Cara AI Belajar dari Data: Supervised Learning Sederhana untuk Siswa SMA"
 date: 2026-12-22
+publishedAt: "2026-12-21T22:49:05Z"
 description: "Memahami bagaimana AI belajar dari contoh berlabel: konsep supervised learning, data latih dan uji, klasifikasi vs regresi, plus praktik dengan Teachable Machine dan Google Colab."
 kelas: "Umum"
 elemen: "AD"

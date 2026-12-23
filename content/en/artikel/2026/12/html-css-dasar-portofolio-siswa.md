@@ -1,6 +1,7 @@
 ---
 title: "HTML & CSS Basics for Building a Student Portfolio Website"
 date: 2026-12-23
+publishedAt: "2026-12-23T09:49:14Z"
 description: "A complete tutorial for building a student portfolio website with HTML and CSS: page structure, step by step, a copy-paste template, a downloadable file, and responsive tips."
 kelas: "Umum"
 elemen: "TIK"

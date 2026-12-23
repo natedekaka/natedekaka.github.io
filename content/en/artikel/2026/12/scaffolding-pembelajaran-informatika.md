@@ -1,6 +1,7 @@
 ---
 title: "Scaffolding in Informatics Learning: From Fully Supported to Independent"
 date: 2026-12-24
+publishedAt: "2026-12-23T17:10:23Z"
 description: "A scaffolding guide for Informatics teachers: what it is, the gradual release model, examples for algorithms, coding, and AI, plus a scaffolding plan template."
 kelas: "Umum"
 elemen: "Lainnya"

@@ -1,6 +1,7 @@
 ---
 title: "Jaringan Komputer: Kabel UTP/STP, Standar T568A/T568B, dan Praktik Crimping RJ-45"
 date: 2026-12-20
+publishedAt: "2026-12-20T11:48:06Z"
 description: "Mengenal kabel UTP dan STP, urutan pinout T568A/T568B, perbedaan straight-through dan crossover, serta langkah praktik crimping RJ-45 lengkap dengan cara mendiagnosis kabel bermasalah."
 kelas: "XI"
 elemen: "JKI"

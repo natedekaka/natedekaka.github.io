@@ -1,6 +1,7 @@
 ---
 title: "Bias dalam AI: Mengapa Hasil AI Bisa Tidak Adil & Bagaimana Mendeteksinya"
 date: 2026-12-22
+publishedAt: "2026-12-22T03:23:28Z"
 description: "Mengapa AI bisa tidak adil, dari mana biasnya datang, studi kasus wajah, gender, dan bahasa, plus cara sederhana mendeteksinya dan aktivitas untuk kelas."
 kelas: "Umum"
 elemen: "AI-Umum"

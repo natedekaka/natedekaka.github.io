@@ -1,6 +1,7 @@
 ---
 title: "Building a Simple Classifier with Teachable Machine (Classroom Practice)"
 date: 2026-12-22
+publishedAt: "2026-12-22T13:17:50Z"
 description: "A step-by-step tutorial for building an image, audio, or pose classifier with Teachable Machine, plus project ideas, a worksheet, a rubric, and tips for grades X–XI."
 kelas: "Umum"
 elemen: "AI-Umum"

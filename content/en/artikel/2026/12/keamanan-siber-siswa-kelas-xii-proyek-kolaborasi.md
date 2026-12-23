@@ -1,6 +1,7 @@
 ---
 title: "Cybersecurity for Students: Grade XII — Projects, Collaboration & College/Career Readiness"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:31Z"
 description: "Grade XII cybersecurity: protecting API keys and code secrets, safe repos and portfolios, device and network hygiene, verifying scholarships/job offers, and incident reporting. With a downloadable checklist."
 kelas: "XII"
 elemen: "TIK"

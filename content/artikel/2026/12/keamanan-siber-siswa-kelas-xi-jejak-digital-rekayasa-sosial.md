@@ -1,6 +1,7 @@
 ---
 title: "Keamanan Siber untuk Siswa: Kelas XI — Jejak Digital & Rekayasa Sosial"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:29Z"
 description: "Materi keamanan siber kelas XI: jejak digital, pengelolaan privasi dan izin aplikasi, serta rekayasa sosial lewat SMS, telepon, dan QR code. Lengkap dengan protokol verifikasi dan ceklist unduhan."
 kelas: "XI"
 elemen: "TIK"

@@ -1,6 +1,7 @@
 ---
 title: "Cybersecurity for Students: Grade X — Safe Accounts from the Start"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:27Z"
 description: "Practical account security for Grade X students: unique passwords, 2FA, spotting phishing, and what to do if an account is compromised. With diagrams and a downloadable checklist."
 kelas: "X"
 elemen: "TIK"

@@ -1,6 +1,7 @@
 ---
 title: "Introduction to the Internet and Computer Networks for Grade 10"
 date: 2026-12-21
+publishedAt: "2026-12-21T18:45:31Z"
 description: "An introduction to the basics of the internet and computer networks for Grade 10 students, with concepts, devices, and practical examples."
 kelas: "X"
 elemen: "TIK"

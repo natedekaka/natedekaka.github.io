@@ -8,16 +8,34 @@ export type ArtikelEn = CollectionEntry<'artikelEn'>;
 export type AnyKegiatan = Kegiatan | KegiatanEn;
 export type AnyArtikel = Artikel | ArtikelEn;
 
+type Dated = { id: string; data: { date: Date; publishedAt?: Date } };
+
+/** Effective publish time: precise `publishedAt` when present, otherwise day-level `date`. */
+export function publishTime(post: Dated): number {
+  return (post.data.publishedAt ?? post.data.date).valueOf();
+}
+
+/** Newest-first comparator with deterministic tie-breakers. */
+export function compareNewest(a: Dated, b: Dated): number {
+  return publishTime(b) - publishTime(a)
+    || b.data.date.valueOf() - a.data.date.valueOf()
+    || b.id.localeCompare(a.id);
+}
+
+export function sortByNewest<T extends Dated>(items: T[]): T[] {
+  return items.sort(compareNewest);
+}
+
 export async function getKegiatan(lang: Lang = 'id', publishedOnly = true) {
   const name = lang === 'en' ? 'kegiatanEn' : 'kegiatan';
   const items = await getCollection(name, ({ data }) => (publishedOnly ? !data.draft : true));
-  return items.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return sortByNewest(items);
 }
 
 export async function getArtikel(lang: Lang = 'id', publishedOnly = true) {
   const name = lang === 'en' ? 'artikelEn' : 'artikel';
   const items = await getCollection(name, ({ data }) => (publishedOnly ? !data.draft : true));
-  return items.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return sortByNewest(items);
 }
 
 // Indonesian posts that do not have an English translation yet (matched by path/id).

@@ -1,6 +1,7 @@
 ---
 title: "Cybersecurity for Students: Grade XI — Digital Footprint & Social Engineering"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:29Z"
 description: "Grade XI cybersecurity: digital footprint, privacy and app permissions, and social engineering via SMS, phone calls, and QR codes. With a verification protocol and downloadable checklist."
 kelas: "XI"
 elemen: "TIK"

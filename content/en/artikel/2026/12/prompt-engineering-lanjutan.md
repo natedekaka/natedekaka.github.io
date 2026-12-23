@@ -1,6 +1,7 @@
 ---
 title: "Advanced Prompt Engineering: From Ordinary Prompts to Chain-of-Thought & Role Prompting"
 date: 2026-12-23
+publishedAt: "2026-12-23T12:47:43Z"
 description: "A prompt engineering sequel: role prompting, few-shot, decomposition, chain-of-thought, self-check, ready-to-use templates, good vs bad examples, and school-task exercises."
 kelas: "Umum"
 elemen: "AI-Umum"

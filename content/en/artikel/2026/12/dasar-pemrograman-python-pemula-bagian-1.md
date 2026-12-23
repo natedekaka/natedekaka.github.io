@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 1: Variables, Data Types, Input-Output)"
 date: 2026-12-24
+publishedAt: "2026-12-23T17:26:37Z"
 description: "A light Python tutorial for grade XI: variables, data types, input, output, f-strings, conversion, common errors, and interactive exercises in Google Colab."
 kelas: "XI"
 elemen: "AP"

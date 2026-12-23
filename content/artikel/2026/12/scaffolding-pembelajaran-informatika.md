@@ -1,6 +1,7 @@
 ---
 title: "Scaffolding dalam Pembelajaran Informatika: Dari Dibantu Total ke Mandiri"
 date: 2026-12-24
+publishedAt: "2026-12-23T17:10:23Z"
 description: "Panduan scaffolding untuk guru Informatika: pengertian, model pelepasan tanggung jawab, contoh untuk algoritma, coding, dan AI, plus template rencana scaffolding."
 kelas: "Umum"
 elemen: "Lainnya"

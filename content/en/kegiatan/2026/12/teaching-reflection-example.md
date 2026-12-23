@@ -1,6 +1,7 @@
 ---
 title: "Example: Teaching Reflection"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:21:32Z"
 description: "A sample draft activity note to test the English section."
 jenis: "refleksi"
 tags: ["teaching", "reflection"]

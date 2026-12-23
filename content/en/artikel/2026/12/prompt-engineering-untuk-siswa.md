@@ -1,6 +1,7 @@
 ---
 title: "Prompt Engineering for Students: How to Ask AI Better Questions"
 date: 2026-12-22
+publishedAt: "2026-12-22T10:27:33Z"
 description: "A practical guide to writing AI prompts: a 4-part formula, 5 prompt levels, 8 ready-to-use templates, good vs bad examples, a quiz, and a cheat sheet."
 kelas: "Umum"
 elemen: "AI-Umum"

@@ -1,6 +1,7 @@
 ---
 title: "HTML & CSS Dasar untuk Membuat Website Portofolio Siswa"
 date: 2026-12-23
+publishedAt: "2026-12-23T09:49:14Z"
 description: "Tutorial lengkap membuat website portofolio siswa dengan HTML dan CSS: struktur halaman, langkah demi langkah, template siap copy-paste, file unduhan, dan tips responsif."
 kelas: "Umum"
 elemen: "TIK"

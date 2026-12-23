@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 7: Mini Proyek Aplikasi Nilai)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:12Z"
 description: "Proyek akhir Python: aplikasi nilai kelas dengan menu, list of dict, fungsi, validasi input, dan simpan/baca file, plus rubrik penilaian."
 kelas: "XI"
 elemen: "AP"

@@ -1,6 +1,7 @@
 ---
 title: "AI for Detecting Fake News and Deepfakes: A Critical Thinking Exercise"
 date: 2026-12-22
+publishedAt: "2026-12-22T10:48:27Z"
 description: "A complete guide to spotting fake news and deepfakes: how AI works, warning signs, verification steps, and exercises for telling original content from AI."
 kelas: "Umum"
 elemen: "AI-Umum"

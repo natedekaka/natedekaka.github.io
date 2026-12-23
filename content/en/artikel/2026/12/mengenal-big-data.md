@@ -1,6 +1,7 @@
 ---
 title: "Getting to Know Big Data: Characteristics and Challenges"
 date: 2026-12-20
+publishedAt: "2026-12-20T11:20:25Z"
 description: "Understanding Big Data through the 5V characteristics, its data sources, processing pipeline, and the privacy and ethics challenges of the digital era."
 kelas: "XII"
 elemen: "AD"

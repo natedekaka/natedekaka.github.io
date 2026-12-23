@@ -1,6 +1,7 @@
 ---
 title: "Data Privacy & AI: What You Can and Cannot Upload to ChatGPT"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:33Z"
 description: "A complete guide to data privacy when using ChatGPT for students and teachers: where data goes, upload zones, case studies, a 5-question checklist, a class agreement, and official sources."
 kelas: "Umum"
 elemen: "AI-Umum"

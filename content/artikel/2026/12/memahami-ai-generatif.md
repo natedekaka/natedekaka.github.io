@@ -1,6 +1,7 @@
 ---
 title: "Memahami AI Generatif: Cara Kerja, Manfaat, dan Kapan Tidak Boleh Dipercaya"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:56:16Z"
 description: "Penjelasan lengkap tentang AI generatif: cara kerjanya, kenapa bisa salah dengan percaya diri, risiko privasi dan bias, serta kebiasaan memakainya secara kritis di sekolah."
 kelas: "Umum"
 elemen: "AI-Umum"

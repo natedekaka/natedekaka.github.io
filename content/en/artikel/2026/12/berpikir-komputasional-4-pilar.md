@@ -1,6 +1,7 @@
 ---
 title: "Computational Thinking: The 4 Pillars of Informatics"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:09:58Z"
 description: "A complete guide to the 4 pillars of computational thinking: decomposition, pattern recognition, abstraction, and algorithms, with examples, exercises, and a small project for grade X."
 kelas: "X"
 elemen: "BK"

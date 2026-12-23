@@ -1,6 +1,7 @@
 ---
 title: "Berpikir Komputasional: 4 Pilar Fondasi Informatika"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:09:58Z"
 description: "Materi lengkap 4 pilar berpikir komputasional: dekomposisi, pengenalan pola, abstraksi, dan algoritma, dengan contoh, latihan, dan proyek kecil untuk kelas X."
 kelas: "X"
 elemen: "BK"

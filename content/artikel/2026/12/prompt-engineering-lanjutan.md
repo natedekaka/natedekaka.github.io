@@ -1,6 +1,7 @@
 ---
 title: "Prompt Engineering Lanjutan: Dari Prompt Biasa ke Chain-of-Thought & Role Prompting"
 date: 2026-12-23
+publishedAt: "2026-12-23T12:47:43Z"
 description: "Lanjutan prompt engineering: role prompting, few-shot, dekomposisi, chain-of-thought, self-check, template siap pakai, contoh bagus vs jelek, dan latihan untuk tugas sekolah."
 kelas: "Umum"
 elemen: "AI-Umum"

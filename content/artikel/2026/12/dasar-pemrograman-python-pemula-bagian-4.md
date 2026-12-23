@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 4: Fungsi)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:06Z"
 description: "Tutorial Python ringan bagian 4: def, parameter, return, scope, docstring, dan fungsi untuk list, plus latihan interaktif di Google Colab."
 kelas: "XI"
 elemen: "AP"

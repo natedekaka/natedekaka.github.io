@@ -1,6 +1,7 @@
 ---
 title: "Keamanan Siber untuk Siswa: Password, Phishing, dan 2FA"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:54:56Z"
 description: "Panduan keamanan siber siswa: password kuat, 2FA, phishing, simulasi phishing yang aman, dan tips menjaga akun media sosial. Lengkap dengan checklist unduhan."
 kelas: "Umum"
 elemen: "TIK"

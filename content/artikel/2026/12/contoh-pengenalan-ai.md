@@ -1,6 +1,7 @@
 ---
 title: "Contoh: Pengenalan AI untuk Pembelajaran"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:21:31Z"
 description: "Contoh draft artikel AI untuk menguji struktur situs dan frontmatter."
 kelas: "Umum"
 elemen: "AI-Umum"

@@ -1,6 +1,7 @@
 ---
 title: "Cybersecurity for Students: Passwords, Phishing, and 2FA"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:54:56Z"
 description: "A student cybersecurity guide: strong passwords, 2FA, phishing, a safe phishing simulation, and social media account tips. Includes a downloadable checklist."
 kelas: "Umum"
 elemen: "TIK"

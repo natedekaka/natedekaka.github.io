@@ -7,8 +7,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
     "check:i18n": "node scripts/check-i18n.mjs",
+    "check:order": "node scripts/check-order.mjs",
+    "build": "npm run check:order && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },

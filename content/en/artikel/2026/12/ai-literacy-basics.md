@@ -1,6 +1,7 @@
 ---
 title: "Example: AI Literacy Basics for Learning"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:37:53Z"
 description: "A sample draft article to test the English section and content schema."
 kelas: "Umum"
 elemen: "AI-Umum"

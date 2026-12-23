@@ -1,6 +1,7 @@
 ---
 title: "AI Agents di Kehidupan Sehari-hari: Dari Chatbot ke Asisten yang Benar-benar Bekerja"
 date: 2026-12-22
+publishedAt: "2026-12-22T14:27:12Z"
 description: "Panduan lengkap AI agent: bedanya dengan chatbot, cara kerja loop-nya, contoh nyata (ChatGPT agent, Claude Code, GitHub Copilot, Zapier Agents), risiko, dan latihan untuk siswa."
 kelas: "Umum"
 elemen: "AI-Umum"

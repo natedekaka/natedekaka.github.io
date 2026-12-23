@@ -1,6 +1,7 @@
 ---
 title: "Advanced Computer Networks: IP Addresses, Simple Subnetting, and Troubleshooting"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:32:41Z"
 description: "A networking practice sequel: understand IPv4, subnet masks/CIDR, calculate a /26 subnet, and troubleshoot lab connections with ipconfig, ping, traceroute, and nslookup."
 kelas: "XI"
 elemen: "JKI"

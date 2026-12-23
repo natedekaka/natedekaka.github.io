@@ -1,6 +1,7 @@
 ---
 title: "AI untuk Mendeteksi Berita Palsu dan Deepfake: Latihan Critical Thinking"
 date: 2026-12-22
+publishedAt: "2026-12-22T10:48:27Z"
 description: "Panduan lengkap mengenali berita palsu dan deepfake: cara kerja AI, tanda bahaya, langkah verifikasi, dan latihan membedakan konten asli vs AI."
 kelas: "Umum"
 elemen: "AI-Umum"

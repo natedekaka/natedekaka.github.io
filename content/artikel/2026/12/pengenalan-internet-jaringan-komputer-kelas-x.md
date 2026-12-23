@@ -1,6 +1,7 @@
 ---
 title: "Pengenalan Internet dan Jaringan Komputer untuk Kelas X"
 date: 2026-12-21
+publishedAt: "2026-12-21T18:45:31Z"
 description: "Mengkenalkan konsep dasar internet dan jaringan komputer bagi siswa kelas X SMA lengkap dengan konsep, perangkat, dan contoh praktis"
 kelas: "X"
 elemen: "TIK"

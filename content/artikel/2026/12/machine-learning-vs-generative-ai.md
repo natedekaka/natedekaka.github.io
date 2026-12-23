@@ -1,6 +1,7 @@
 ---
 title: "Machine Learning vs Generative AI: Apa Bedanya?"
 date: 2026-12-22
+publishedAt: "2026-12-22T11:15:17Z"
 description: "Penjelasan lengkap perbedaan machine learning dan generative AI: hubungan keduanya, tabel perbandingan, contoh sehari-hari, kuis, dan kapan memakai masing-masing."
 kelas: "Umum"
 elemen: "AI-Umum"

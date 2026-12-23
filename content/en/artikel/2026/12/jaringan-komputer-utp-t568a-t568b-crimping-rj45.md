@@ -1,6 +1,7 @@
 ---
 title: "Computer Networks: UTP/STP Cable, T568A/T568B Standards, and RJ-45 Crimping Practice"
 date: 2026-12-20
+publishedAt: "2026-12-20T11:48:06Z"
 description: "Understanding UTP and STP cable, T568A/T568B pinouts, the difference between straight-through and crossover, plus a full RJ-45 crimping walkthrough with tips for diagnosing faulty cables."
 kelas: "XI"
 elemen: "JKI"

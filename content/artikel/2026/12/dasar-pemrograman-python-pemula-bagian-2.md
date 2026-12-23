@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 2: Operator, Percabangan, dan Logika Boolean)"
 date: 2026-12-24
+publishedAt: "2026-12-23T20:23:51Z"
 description: "Tutorial Python ringan bagian 2: operator aritmatika dan perbandingan, if/elif/else, logika Boolean, validasi input, dan latihan interaktif di Google Colab."
 kelas: "XI"
 elemen: "AP"

@@ -1,6 +1,7 @@
 ---
 title: "Cara Membuat Asisten Belajar Pribadi dengan Custom GPT / Claude Project"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:18:00Z"
 description: "Tutorial langkah demi langkah membuat asisten belajar pribadi dengan Claude Project dan Custom GPT/plugin ChatGPT, plus template instruksi Informatika, Matematika, dan Bahasa."
 kelas: "Umum"
 elemen: "AI-Umum"

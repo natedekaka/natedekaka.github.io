@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 3: Loops and Lists)"
 date: 2026-12-24
+publishedAt: "2026-12-23T20:34:46Z"
 description: "A light Python tutorial part 3: for, range, while, break, lists, indexing, append, and the accumulator pattern, plus interactive exercises in Google Colab."
 kelas: "XI"
 elemen: "AP"

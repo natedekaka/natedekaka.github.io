@@ -1,6 +1,7 @@
 ---
 title: "Example: Teaching Activity Reflection"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:21:32Z"
 description: "Example draft teaching activity/reflection note to test the site structure."
 jenis: "refleksi"
 tags: ["kegiatan-guru", "refleksi"]

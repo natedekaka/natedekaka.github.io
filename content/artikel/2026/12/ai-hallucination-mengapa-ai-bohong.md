@@ -1,6 +1,7 @@
 ---
 title: "AI Hallucination: Mengapa AI Bisa 'Bohong' dengan Percaya Diri"
 date: 2026-12-23
+publishedAt: "2026-12-23T13:24:45Z"
 description: "Penjelasan sederhana kenapa AI mengarang jawaban, cara mendeteksinya, dan kebiasaan kritis saat memakai ChatGPT/Claude di kelas. Lengkap dengan diagram, checklist, dan latihan."
 kelas: "Umum"
 elemen: "AI-Umum"

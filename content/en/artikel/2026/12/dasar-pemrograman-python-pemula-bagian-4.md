@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 4: Functions)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:06Z"
 description: "A light Python tutorial part 4: def, parameters, return, scope, docstrings, and functions for lists, plus interactive exercises in Google Colab."
 kelas: "XI"
 elemen: "AP"

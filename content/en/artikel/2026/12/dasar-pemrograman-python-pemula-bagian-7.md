@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 7: Mini Project - Grade App)"
 date: 2026-12-24
+publishedAt: "2026-12-23T21:28:12Z"
 description: "The final Python project: a class grade app with a menu, list of dicts, functions, input validation, and file save/load, plus a grading rubric."
 kelas: "XI"
 elemen: "AP"

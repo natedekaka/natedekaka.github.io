@@ -1,6 +1,7 @@
 ---
 title: "Mengenal Big Data: Karakteristik dan Tantangannya"
 date: 2026-12-20
+publishedAt: "2026-12-20T11:20:25Z"
 description: "Memahami konsep Big Data melalui karakteristik 5V, sumber datanya, alur pengolahan, serta tantangan privasi dan etika di era digital."
 kelas: "XII"
 elemen: "AD"

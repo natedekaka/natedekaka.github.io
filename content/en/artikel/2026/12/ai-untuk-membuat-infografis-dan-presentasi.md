@@ -1,6 +1,7 @@
 ---
 title: "AI for Making Infographics & Presentations"
 date: 2026-12-23
+publishedAt: "2026-12-23T09:27:05Z"
 description: "A complete guide to using AI for infographics and presentations: workflow, ready-to-use prompts, choosing charts, design principles, verification, ethics, and exercises."
 kelas: "Umum"
 elemen: "AI-Umum"

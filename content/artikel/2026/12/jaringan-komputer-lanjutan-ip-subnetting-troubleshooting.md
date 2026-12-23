@@ -1,6 +1,7 @@
 ---
 title: "Jaringan Komputer Lanjutan: IP Address, Subnetting Sederhana, dan Troubleshooting"
 date: 2026-12-23
+publishedAt: "2026-12-23T16:32:41Z"
 description: "Lanjutan praktik jaringan: memahami IPv4, subnet mask/CIDR, menghitung subnet /26, dan troubleshooting koneksi di lab dengan ipconfig, ping, traceroute, dan nslookup."
 kelas: "XI"
 elemen: "JKI"

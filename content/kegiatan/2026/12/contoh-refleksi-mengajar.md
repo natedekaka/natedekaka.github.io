@@ -1,6 +1,7 @@
 ---
 title: "Contoh: Refleksi Kegiatan Mengajar"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:21:32Z"
 description: "Contoh draft catatan kegiatan/refleksi mengajar untuk menguji struktur situs."
 jenis: "refleksi"
 tags: ["kegiatan-guru", "refleksi"]

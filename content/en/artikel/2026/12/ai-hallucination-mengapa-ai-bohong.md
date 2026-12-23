@@ -1,6 +1,7 @@
 ---
 title: "AI Hallucination: Why AI Can 'Lie' with Confidence"
 date: 2026-12-23
+publishedAt: "2026-12-23T13:24:45Z"
 description: "A simple explanation of why AI makes things up, how to detect it, and critical habits when using ChatGPT/Claude in class. With diagrams, a checklist, and exercises."
 kelas: "Umum"
 elemen: "AI-Umum"

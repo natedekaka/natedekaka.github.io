@@ -1,6 +1,7 @@
 ---
 title: "Membuat Classifier Sederhana dengan Teachable Machine (Praktik Kelas)"
 date: 2026-12-22
+publishedAt: "2026-12-22T13:17:50Z"
 description: "Tutorial langkah demi langkah membuat classifier gambar, suara, atau pose dengan Teachable Machine, plus ide proyek, lembar kerja, rubrik, dan tips untuk kelas X–XI."
 kelas: "Umum"
 elemen: "AI-Umum"

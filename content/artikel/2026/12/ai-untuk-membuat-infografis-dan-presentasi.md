@@ -1,6 +1,7 @@
 ---
 title: "AI untuk Membuat Infografis & Presentasi"
 date: 2026-12-23
+publishedAt: "2026-12-23T09:27:05Z"
 description: "Panduan lengkap memakai AI untuk membuat infografis dan presentasi: alur kerja, prompt siap pakai, memilih chart, prinsip desain, verifikasi, etika, dan latihan."
 kelas: "Umum"
 elemen: "AI-Umum"

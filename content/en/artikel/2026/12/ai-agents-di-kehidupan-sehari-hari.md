@@ -1,6 +1,7 @@
 ---
 title: "AI Agents in Everyday Life: From Chatbots to Assistants That Actually Work"
 date: 2026-12-22
+publishedAt: "2026-12-22T14:27:12Z"
 description: "A complete guide to AI agents: how they differ from chatbots, how their loop works, real examples (ChatGPT agent, Claude Code, GitHub Copilot, Zapier Agents), risks, and exercises for students."
 kelas: "Umum"
 elemen: "AI-Umum"

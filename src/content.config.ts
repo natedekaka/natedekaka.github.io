@@ -5,6 +5,8 @@ import { z } from 'zod';
 const baseSchema = {
   title: z.string(),
   date: z.coerce.date(),
+  // Full publish timestamp used to order posts deterministically when several share the same `date`.
+  publishedAt: z.coerce.date().optional(),
   description: z.string(),
   image: z.string().optional(),
   draft: z.boolean().default(false),

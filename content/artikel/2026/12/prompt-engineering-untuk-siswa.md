@@ -1,6 +1,7 @@
 ---
 title: "Prompt Engineering untuk Siswa: Cara Bertanya ke AI yang Baik"
 date: 2026-12-22
+publishedAt: "2026-12-22T10:27:33Z"
 description: "Panduan praktis menyusun prompt untuk AI: formula 4 bagian, 5 level prompt, 8 template siap pakai, contoh bagus vs jelek, kuis, dan cheat sheet."
 kelas: "Umum"
 elemen: "AI-Umum"

@@ -1,6 +1,7 @@
 ---
 title: "AI and Agents in Omarchy: From Chatbots to Assistants That Do the Work"
 date: 2026-12-20
+publishedAt: "2026-12-20T08:46:50Z"
 description: "A plain-language look at the difference between AI models and agents, what Omarchy's omarchy agent commands provide, and how to use them safely."
 kelas: "Umum"
 elemen: "AI-Umum"

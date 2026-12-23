@@ -1,6 +1,7 @@
 ---
 title: "AI dan Agent di Omarchy: Dari Chatbot ke Asisten yang Bekerja"
 date: 2026-12-20
+publishedAt: "2026-12-20T08:46:50Z"
 description: "Penjelasan sederhana tentang beda AI model dan agent, bagaimana Omarchy menyediakan perintah omarchy agent untuk menjalankan coding agent, dan cara memakainya dengan aman."
 kelas: "Umum"
 elemen: "AI-Umum"

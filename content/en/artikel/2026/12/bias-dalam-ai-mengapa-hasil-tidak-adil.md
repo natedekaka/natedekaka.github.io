@@ -1,6 +1,7 @@
 ---
 title: "Bias in AI: Why AI Results Can Be Unfair and How to Detect It"
 date: 2026-12-22
+publishedAt: "2026-12-22T03:23:28Z"
 description: "Why AI can be unfair, where bias comes from, case studies on faces, gender, and language, plus simple ways to detect it and classroom activities."
 kelas: "Umum"
 elemen: "AI-Umum"

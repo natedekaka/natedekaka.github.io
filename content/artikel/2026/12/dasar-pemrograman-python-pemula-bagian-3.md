@@ -1,6 +1,7 @@
 ---
 title: "Dasar Pemrograman Python untuk Pemula (Bagian 3: Perulangan dan List)"
 date: 2026-12-24
+publishedAt: "2026-12-23T20:34:46Z"
 description: "Tutorial Python ringan bagian 3: for, range, while, break, list, indeks, append, dan pola akumulator, plus latihan interaktif di Google Colab."
 kelas: "XI"
 elemen: "AP"

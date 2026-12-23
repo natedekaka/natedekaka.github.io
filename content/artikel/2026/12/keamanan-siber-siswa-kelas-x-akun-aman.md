@@ -1,6 +1,7 @@
 ---
 title: "Keamanan Siber untuk Siswa: Kelas X — Akun Aman Sejak Awal"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:27Z"
 description: "Panduan praktis keamanan akun untuk siswa kelas X: password unik, 2FA, mengenali phishing, dan langkah saat akun dibobol. Lengkap dengan diagram dan ceklist unduhan."
 kelas: "X"
 elemen: "TIK"

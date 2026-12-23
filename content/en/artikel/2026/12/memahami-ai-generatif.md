@@ -1,6 +1,7 @@
 ---
 title: "Understanding Generative AI: How It Works, What It's Good For, and When Not to Trust It"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:56:16Z"
 description: "A complete explanation of generative AI: how it works, why it can be confidently wrong, privacy and bias risks, and habits for using it critically at school."
 kelas: "Umum"
 elemen: "AI-Umum"

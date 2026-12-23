@@ -1,6 +1,7 @@
 ---
 title: "Python Programming Basics for Beginners (Part 2: Operators, Conditionals, and Boolean Logic)"
 date: 2026-12-24
+publishedAt: "2026-12-23T20:23:51Z"
 description: "A light Python tutorial part 2: arithmetic and comparison operators, if/elif/else, Boolean logic, input validation, and interactive exercises in Google Colab."
 kelas: "XI"
 elemen: "AP"

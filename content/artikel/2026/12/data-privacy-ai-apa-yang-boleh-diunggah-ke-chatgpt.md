@@ -1,6 +1,7 @@
 ---
 title: "Data Privacy & AI: Apa yang Boleh dan Tidak Boleh Diunggah ke ChatGPT"
 date: 2026-12-24
+publishedAt: "2026-12-23T22:58:33Z"
 description: "Panduan lengkap data privacy saat memakai ChatGPT untuk siswa dan guru: ke mana data pergi, zona boleh/hati-hati/jangan, contoh kasus, checklist 5 detik, aturan kelas, dan sumber resmi."
 kelas: "Umum"
 elemen: "AI-Umum"

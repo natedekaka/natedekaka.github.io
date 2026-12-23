@@ -1,6 +1,7 @@
 ---
 title: "AI Ethics at School: Classroom Rules We Can Agree On Together"
 date: 2026-12-22
+publishedAt: "2026-12-22T11:32:51Z"
 description: "A practical guide to building a class AI agreement: ethical principles, a traffic-light system for assignments, gray-area scenarios, and an adaptable AI Agreement template for teachers."
 kelas: "Umum"
 elemen: "AI-Umum"

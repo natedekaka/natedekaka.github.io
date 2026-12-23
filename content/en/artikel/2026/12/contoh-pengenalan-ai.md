@@ -1,6 +1,7 @@
 ---
 title: "Example: Introduction to AI for Learning"
 date: 2026-12-20
+publishedAt: "2026-12-20T07:21:31Z"
 description: "Example AI article draft to test the site structure and frontmatter."
 kelas: "Umum"
 elemen: "AI-Umum"

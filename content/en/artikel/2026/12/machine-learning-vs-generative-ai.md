@@ -1,6 +1,7 @@
 ---
 title: "Machine Learning vs Generative AI: What's the Difference?"
 date: 2026-12-22
+publishedAt: "2026-12-22T11:15:17Z"
 description: "A complete explanation of machine learning vs generative AI: how they relate, a comparison table, everyday examples, a quiz, and when to use each."
 kelas: "Umum"
 elemen: "AI-Umum"
