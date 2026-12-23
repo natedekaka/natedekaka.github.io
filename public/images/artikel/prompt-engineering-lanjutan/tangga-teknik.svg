@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="tanggaTitle tanggaDesc">
+  <title id="tanggaTitle">Tangga teknik prompt engineering</title>
+  <desc id="tanggaDesc">Enam tingkat: prompt dasar, role prompting, few-shot, dekomposisi, chain-of-thought, dan self-check, dengan kegunaan masing-masing.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">TANGGA TEKNIK</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">DARI PROMPT BIASA KE YANG LEBIH KUAT</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Gunakan tingkat paling sederhana yang cukup.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="176" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="176" width="6" height="54" rx="3" fill="#ccfbf1"/>
+    <circle cx="110" cy="203" r="16" fill="#ccfbf1"/>
+    <text x="110" y="209" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1</text>
+    <text x="144" y="198" font-size="15" font-weight="700" fill="#0f172a">Prompt dasar</text>
+    <text x="144" y="217" font-size="12" fill="#475569">Tugas + konteks + format + batasan.</text>
+    <rect x="1034" y="189" width="72" height="26" rx="13" fill="#f0fdfa"/>
+    <text x="1070" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">mulai</text>
+
+    <rect x="70" y="240" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="240" width="6" height="54" rx="3" fill="#99f6e4"/>
+    <circle cx="110" cy="267" r="16" fill="#99f6e4"/>
+    <text x="110" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">2</text>
+    <text x="144" y="262" font-size="15" font-weight="700" fill="#0f172a">Role prompting</text>
+    <text x="144" y="281" font-size="12" fill="#475569">Beri peran, audiens, dan gaya yang relevan.</text>
+    <rect x="1034" y="253" width="72" height="26" rx="13" fill="#f0fdfa"/>
+    <text x="1070" y="270" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">gaya</text>
+
+    <rect x="70" y="304" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="304" width="6" height="54" rx="3" fill="#5eead4"/>
+    <circle cx="110" cy="331" r="16" fill="#5eead4"/>
+    <text x="110" y="337" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">3</text>
+    <text x="144" y="326" font-size="15" font-weight="700" fill="#0f172a">Few-shot</text>
+    <text x="144" y="345" font-size="12" fill="#475569">Tunjukkan 1–3 contoh dengan format konsisten.</text>
+    <rect x="1034" y="317" width="72" height="26" rx="13" fill="#f0fdfa"/>
+    <text x="1070" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">format</text>
+
+    <rect x="70" y="368" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="368" width="6" height="54" rx="3" fill="#2dd4bf"/>
+    <circle cx="110" cy="395" r="16" fill="#2dd4bf"/>
+    <text x="110" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">4</text>
+    <text x="144" y="390" font-size="15" font-weight="700" fill="#0f172a">Dekomposisi</text>
+    <text x="144" y="409" font-size="12" fill="#475569">Pecah tugas besar menjadi langkah kecil.</text>
+    <rect x="1034" y="381" width="86" height="26" rx="13" fill="#f0fdfa"/>
+    <text x="1077" y="398" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">tugas besar</text>
+
+    <rect x="70" y="432" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="432" width="6" height="54" rx="3" fill="#14b8a6"/>
+    <circle cx="110" cy="459" r="16" fill="#14b8a6"/>
+    <text x="110" y="465" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5</text>
+    <text x="144" y="454" font-size="15" font-weight="700" fill="#0f172a">Chain-of-thought</text>
+    <text x="144" y="473" font-size="12" fill="#475569">Minta langkah kunci sebelum jawaban akhir.</text>
+    <rect x="1034" y="445" width="86" height="26" rx="13" fill="#ccfbf1"/>
+    <text x="1077" y="462" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">penalaran</text>
+
+    <rect x="70" y="496" width="1060" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="496" width="6" height="54" rx="3" fill="#0f766e"/>
+    <circle cx="110" cy="523" r="16" fill="#0f766e"/>
+    <text x="110" y="529" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">6</text>
+    <text x="144" y="518" font-size="15" font-weight="700" fill="#0f172a">Self-check</text>
+    <text x="144" y="537" font-size="12" fill="#475569">Minta AI menilai ulang jawabannya dengan rubrik.</text>
+    <rect x="1034" y="509" width="72" height="26" rx="13" fill="#ccfbf1"/>
+    <text x="1070" y="526" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">mutu</text>
+  </g>
+
+  <text x="600" y="596" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Teknik yang lebih tinggi bukan otomatis lebih baik. Tambah hanya jika perlu.</text>
+</svg>

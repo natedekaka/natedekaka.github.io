@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="anatomiTitle anatomiDesc">
+  <title id="anatomiTitle">Anatomi prompt lanjutan</title>
+  <desc id="anatomiDesc">Tujuh bagian prompt: peran, tugas, konteks, alasan, format, batasan, dan pemeriksaan, masing-masing dengan contoh kalimat.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PROMPT LANJUTAN</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">ANATOMI PROMPT YANG LEBIH KUAT</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Tujuh bagian. Pakai yang perlu, jangan semuanya sekaligus.</text>
+
+  <rect x="70" y="184" width="1060" height="430" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="98" y="218" width="132" height="30" rx="15" fill="#64748b"/>
+    <text x="164" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Peran</text>
+    <text x="250" y="238" font-size="16" fill="#334155">Kamu guru Informatika SMA yang sabar.</text>
+    <line x1="98" y1="258" x2="1102" y2="258" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="274" width="132" height="30" rx="15" fill="#0f766e"/>
+    <text x="164" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Tugas</text>
+    <text x="250" y="294" font-size="16" fill="#334155">Buat 5 soal subnetting untuk kelas X.</text>
+    <line x1="98" y1="314" x2="1102" y2="314" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="330" width="132" height="30" rx="15" fill="#0284c7"/>
+    <text x="164" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Konteks</text>
+    <text x="250" y="350" font-size="16" fill="#334155">Sudah paham IP address, bingung subnet mask.</text>
+    <line x1="98" y1="370" x2="1102" y2="370" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="386" width="132" height="30" rx="15" fill="#4f46e5"/>
+    <text x="164" y="406" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Alasan</text>
+    <text x="250" y="406" font-size="16" fill="#334155">Tulis langkah kunci sebelum jawaban.</text>
+    <line x1="98" y1="426" x2="1102" y2="426" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="442" width="132" height="30" rx="15" fill="#b45309"/>
+    <text x="164" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Format</text>
+    <text x="250" y="462" font-size="16" fill="#334155">Tabel: soal, kunci, pembahasan.</text>
+    <line x1="98" y1="482" x2="1102" y2="482" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="498" width="132" height="30" rx="15" fill="#be123c"/>
+    <text x="164" y="518" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Batasan</text>
+    <text x="250" y="518" font-size="16" fill="#334155">Bahasa Indonesia, tanpa soal jebakan.</text>
+    <line x1="98" y1="538" x2="1102" y2="538" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="554" width="132" height="30" rx="15" fill="#15803d"/>
+    <text x="164" y="574" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Pemeriksaan</text>
+    <text x="250" y="574" font-size="16" fill="#334155">Cek ulang setiap kunci sebelum final.</text>
+  </g>
+
+  <text x="600" y="650" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Tidak semua perlu. Untuk soal hitungan: Alasan + Pemeriksaan.</text>
+</svg>
