@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="algoTitle algoDesc">
+  <title id="algoTitle">Syarat algoritma yang baik</title>
+  <desc id="algoDesc">Empat syarat: runtut, jelas, berhenti, input-output. Di kanan, contoh algoritma mencari buku dengan lima langkah dan tiga kasus uji.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ALGORITMA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">SYARAT LANGKAH YANG BAIK</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Bukan hanya urutan: harus bisa dijalankan dan berhenti.</text>
+
+  <rect x="70" y="190" width="420" height="80" rx="14" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="70" y="190" width="6" height="80" rx="3" fill="#0f766e"/>
+  <text x="94" y="222" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Runtut</text>
+  <text x="94" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Urutan langkah jelas, tidak melompat-lompat.</text>
+
+  <rect x="70" y="286" width="420" height="80" rx="14" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="70" y="286" width="6" height="80" rx="3" fill="#14b8a6"/>
+  <text x="94" y="318" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Jelas</text>
+  <text x="94" y="344" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Tidak ambigu: satu langkah, satu aksi.</text>
+
+  <rect x="70" y="382" width="420" height="80" rx="14" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="70" y="382" width="6" height="80" rx="3" fill="#2dd4bf"/>
+  <text x="94" y="414" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Berhenti</text>
+  <text x="94" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Ada akhir, atau kondisi yang menghentikan.</text>
+
+  <rect x="70" y="478" width="420" height="80" rx="14" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="70" y="478" width="6" height="80" rx="3" fill="#5eead4"/>
+  <text x="94" y="510" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Input / output</text>
+  <text x="94" y="536" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Data masuk jelas, hasil keluar jelas.</text>
+
+  <rect x="550" y="190" width="580" height="368" rx="16" fill="#0f172a"/>
+  <text x="574" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5eead4">CONTOH: CARI BUKU</text>
+  <g font-family="'Courier New', monospace" font-size="14" fill="#e2e8f0">
+    <text x="574" y="262"><tspan fill="#93c5fd">1</tspan>  judul = input(...)</text>
+    <text x="574" y="292"><tspan fill="#93c5fd">2</tspan>  buka katalog</text>
+    <text x="574" y="322"><tspan fill="#93c5fd">3</tspan>  jika ada:</text>
+    <text x="590" y="342">catat rak; ambil buku</text>
+    <text x="574" y="372"><tspan fill="#93c5fd">4</tspan>  jika tidak:</text>
+    <text x="590" y="392">tanya petugas</text>
+    <text x="574" y="422"><tspan fill="#93c5fd">5</tspan>  selesai</text>
+  </g>
+  <line x1="574" y1="446" x2="1106" y2="446" stroke="#334155"/>
+  <text x="574" y="474" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Uji 3 kasus:</text>
+  <rect x="574" y="486" width="150" height="28" rx="14" fill="#115e59"/>
+  <text x="649" y="504" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ccfbf1">buku ada</text>
+  <rect x="736" y="486" width="160" height="28" rx="14" fill="#115e59"/>
+  <text x="816" y="504" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ccfbf1">buku tidak ada</text>
+  <rect x="908" y="486" width="180" height="28" rx="14" fill="#115e59"/>
+  <text x="998" y="504" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ccfbf1">judul mirip</text>
+
+  <text x="600" y="604" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Algoritma yang baik bisa dijalankan orang lain tanpa bertanya.</text>
+</svg>

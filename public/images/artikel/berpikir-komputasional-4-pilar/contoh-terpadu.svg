@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="kasusTitle kasusDesc">
+  <title id="kasusTitle">Empat pilar pada satu masalah</title>
+  <desc id="kasusDesc">Contoh menyusun jadwal belajar: dekomposisi data, pola prioritas, abstraksi detail penting, dan algoritma penyusunan.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">STUDI KASUS</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">SATU MASALAH, EMPAT PILAR</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Contoh: menyusun jadwal belajar mingguan.</text>
+
+  <rect x="70" y="180" width="250" height="310" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="70" y="180" width="250" height="6" rx="3" fill="#ccfbf1"/>
+  <text x="94" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#0f766e">1 · DEKOMPOSISI</text>
+  <text x="94" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Daftar bagian</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">
+    <circle cx="100" cy="282" r="3.5" fill="#14b8a6"/><text x="114" y="287">Daftar mata pelajaran</text>
+    <circle cx="100" cy="312" r="3.5" fill="#14b8a6"/><text x="114" y="317">Tenggat terdekat</text>
+    <circle cx="100" cy="342" r="3.5" fill="#14b8a6"/><text x="114" y="347">Waktu kosong</text>
+    <circle cx="100" cy="372" r="3.5" fill="#14b8a6"/><text x="114" y="377">Durasi tiap sesi</text>
+  </g>
+  <text x="94" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">Pecah sampai tiap bagian</text>
+  <text x="94" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">bisa dikerjakan.</text>
+
+  <rect x="340" y="180" width="250" height="310" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="340" y="180" width="250" height="6" rx="3" fill="#99f6e4"/>
+  <text x="364" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#0f766e">2 · POLA</text>
+  <text x="364" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Cari kesamaan</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">
+    <circle cx="370" cy="282" r="3.5" fill="#14b8a6"/><text x="384" y="287">Mapel latihan soal</text>
+    <text x="384" y="302">butuh waktu lebih lama</text>
+    <circle cx="370" cy="332" r="3.5" fill="#14b8a6"/><text x="384" y="337">Minggu ujian</text>
+    <text x="384" y="352">lebih padat</text>
+    <circle cx="370" cy="382" r="3.5" fill="#14b8a6"/><text x="384" y="387">Pagi lebih fokus</text>
+  </g>
+  <text x="364" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">Pola = dugaan yang</text>
+  <text x="364" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">harus diuji.</text>
+
+  <rect x="610" y="180" width="250" height="310" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="610" y="180" width="250" height="6" rx="3" fill="#5eead4"/>
+  <text x="634" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#0f766e">3 · ABSTRAKSI</text>
+  <text x="634" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Fokus yang penting</text>
+  <rect x="634" y="270" width="202" height="58" rx="8" fill="#f0fdfa"/>
+  <text x="646" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">PENTING</text>
+  <text x="646" y="310" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">blok waktu · tenggat</text>
+  <rect x="634" y="338" width="202" height="58" rx="8" fill="#f8fafc"/>
+  <text x="646" y="360" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#94a3b8">ABAIKAN</text>
+  <text x="646" y="378" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">jam makan · warna tas</text>
+  <text x="634" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">Buang detail yang tidak</text>
+  <text x="634" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">mengubah keputusan.</text>
+
+  <rect x="880" y="180" width="250" height="310" rx="16" fill="#0f766e"/>
+  <text x="904" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#99f6e4">4 · ALGORITMA</text>
+  <text x="904" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Langkah</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">
+    <text x="904" y="284">1. Urutkan tenggat.</text>
+    <text x="904" y="312">2. Isi blok kosong.</text>
+    <text x="904" y="340">3. Sisakan istirahat.</text>
+    <text x="904" y="368">4. Evaluasi tiap malam.</text>
+    <text x="904" y="396">5. Sesuaikan besok.</text>
+  </g>
+  <text x="904" y="440" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#99f6e4">Harus runtut, jelas,</text>
+  <text x="904" y="458" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#99f6e4">dan berhenti.</text>
+
+  <text x="600" y="570" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Pilar bekerja bersama, bukan berurutan kaku.</text>
+</svg>

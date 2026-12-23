@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Berpikir Komputasional: 4 Pilar</title>
+  <desc id="coverDesc">Empat kartu pilar: dekomposisi, pengenalan pola, abstraksi, dan algoritma, masing-masing dengan contoh singkat.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0f172a">BERPIKIR KOMPUTASIONAL</text>
+  <text x="70" y="164" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">Empat pilar fondasi Informatika.</text>
+
+  <g filter="url(#soft)"><rect x="70" y="206" width="1060" height="300" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="94" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">EMPAT PILAR</text>
+
+  <rect x="94" y="262" width="240" height="160" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="114" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">01</text>
+  <text x="114" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Dekomposisi</text>
+  <text x="114" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Pecah masalah besar.</text>
+  <text x="114" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">website → halaman</text>
+  <text x="114" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">→ bagian kecil</text>
+
+  <rect x="350" y="262" width="240" height="160" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="370" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">02</text>
+  <text x="370" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Pola</text>
+  <text x="370" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Cari kesamaan.</text>
+  <text x="370" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">kartu proyek sama</text>
+  <text x="370" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">bentuknya</text>
+
+  <rect x="606" y="262" width="240" height="160" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="626" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">03</text>
+  <text x="626" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Abstraksi</text>
+  <text x="626" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Fokus yang penting.</text>
+  <text x="626" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">peta jalur kereta</text>
+  <text x="626" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">tanpa tiap gedung</text>
+
+  <rect x="862" y="262" width="244" height="160" rx="14" fill="#0f766e"/>
+  <text x="882" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#99f6e4">04</text>
+  <text x="882" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Algoritma</text>
+  <text x="882" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">Susun langkah.</text>
+  <text x="882" y="372" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#99f6e4">resep, pseudocode,</text>
+  <text x="882" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#99f6e4">aturan</text>
+
+  <text x="600" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">Dipakai bersama, bukan terpisah: seperti empat kaki meja.</text>
+
+  <rect x="70" y="540" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="566" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Bukan hanya coding: cara memahami masalah</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
