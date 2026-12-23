@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Tiga lapisan perlindungan data di kelas</title>
+  <desc id="d">Lapisan sebelum kirim, setelan akun, dan kesepakatan kelas/kebijakan sekolah.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PENDEKATAN BERLAPIS</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TIGA LAPISAN PERLINDUNGAN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Setelan akun membantu, tetapi kebiasaan dan aturan kelas tetap yang utama.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="330" height="300" rx="16" fill="#ffffff" stroke="#99f6e4"/>
+    <circle cx="110" cy="232" r="20" fill="#ccfbf1"/><text x="110" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">1</text>
+    <text x="144" y="238" font-size="18" font-weight="700" fill="#0f172a">Sebelum kirim</text>
+    <text x="94" y="282" font-size="13" fill="#475569">Kebiasaan pribadi (paling kuat)</text>
+    <text x="94" y="318" font-size="12" fill="#0f766e">• Kirim hanya yang perlu</text>
+    <text x="94" y="344" font-size="12" fill="#0f766e">• Ganti nama &amp; nomor</text>
+    <text x="94" y="370" font-size="12" fill="#0f766e">• Pakai data sampel</text>
+    <text x="94" y="396" font-size="12" fill="#0f766e">• Tanya pemilik data</text>
+    <text x="94" y="450" font-size="12" fill="#94a3b8">"Apakah ini aman dibaca</text>
+    <text x="94" y="468" font-size="12" fill="#94a3b8">orang asing?"</text>
+
+    <rect x="435" y="190" width="330" height="300" rx="16" fill="#ffffff" stroke="#c7d2fe"/>
+    <circle cx="475" cy="232" r="20" fill="#e0e7ff"/><text x="475" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#4338ca">2</text>
+    <text x="509" y="238" font-size="18" font-weight="700" fill="#0f172a">Setelan akun</text>
+    <text x="459" y="282" font-size="13" fill="#475569">Kontrol di ChatGPT (per 24 Des 2026)</text>
+    <text x="459" y="318" font-size="12" fill="#4338ca">• Settings → Data controls</text>
+    <text x="459" y="344" font-size="12" fill="#4338ca">• Matikan "Improve the model"</text>
+    <text x="459" y="370" font-size="12" fill="#4338ca">• Temporary chat bila perlu</text>
+    <text x="459" y="396" font-size="12" fill="#4338ca">• Hapus riwayat / ekspor data</text>
+    <text x="459" y="450" font-size="12" fill="#94a3b8">Setelan berbeda per paket</text>
+    <text x="459" y="468" font-size="12" fill="#94a3b8">&amp; kebijakan workspace.</text>
+
+    <rect x="800" y="190" width="330" height="300" rx="16" fill="#0f766e"/>
+    <circle cx="840" cy="232" r="20" fill="#115e59"/><text x="840" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+    <text x="874" y="238" font-size="18" font-weight="700" fill="#ffffff">Aturan kelas</text>
+    <text x="824" y="282" font-size="13" fill="#ccfbf1">Kesepakatan bersama &amp; sekolah</text>
+    <text x="824" y="318" font-size="12" fill="#ccfbf1">• Daftar zona boleh/jangan</text>
+    <text x="824" y="344" font-size="12" fill="#ccfbf1">• Akun yang dipakai</text>
+    <text x="824" y="370" font-size="12" fill="#ccfbf1">• Cara verifikasi jawaban</text>
+    <text x="824" y="396" font-size="12" fill="#ccfbf1">• Jalur pelaporan insiden</text>
+    <text x="824" y="450" font-size="12" fill="#99f6e4">Aturan tertulis mengurangi</text>
+    <text x="824" y="468" font-size="12" fill="#99f6e4">salah paham di kelas.</text>
+  </g>
+  <text x="600" y="545" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Urutan yang aman: cegah di hulu → atur akun → perkuat dengan kesepakatan kelas.</text>
+</svg>

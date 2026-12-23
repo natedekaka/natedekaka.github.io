@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Mengelola jejak digital dan izin aplikasi</title>
+  <desc id="d">Tiga langkah: audit postingan lama, batasi audiens dan izin aplikasi, hapus atau perbaiki data yang berisiko.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient></defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="230" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#4338ca">PRIVASI</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TIGA LANGKAH RAPIHKAN JEJAK</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Data yang sudah terunggah sulit ditarik kembali sepenuhnya, tapi bisa dikurangi.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="330" height="280" rx="16" fill="#ffffff" stroke="#c7d2fe"/>
+    <circle cx="110" cy="232" r="20" fill="#e0e7ff"/><text x="110" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#4338ca">1</text>
+    <text x="144" y="238" font-size="18" font-weight="700" fill="#0f172a">Audit</text>
+    <text x="94" y="280" font-size="13" fill="#475569">Cari postingan lama yang</text>
+    <text x="94" y="300" font-size="13" fill="#475569">memperlihatkan:</text>
+    <text x="94" y="330" font-size="12" fill="#4338ca">• alamat / lokasi sekolah</text>
+    <text x="94" y="352" font-size="12" fill="#4338ca">• seragam &amp; nama lengkap</text>
+    <text x="94" y="374" font-size="12" fill="#4338ca">• NISN, nomor HP, KTP</text>
+    <text x="94" y="420" font-size="12" fill="#94a3b8">Termasuk foto dari teman</text>
+    <text x="94" y="438" font-size="12" fill="#94a3b8">yang menaget kamu.</text>
+
+    <rect x="435" y="190" width="330" height="280" rx="16" fill="#ffffff" stroke="#c7d2fe"/>
+    <circle cx="475" cy="232" r="20" fill="#e0e7ff"/><text x="475" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#4338ca">2</text>
+    <text x="509" y="238" font-size="18" font-weight="700" fill="#0f172a">Batasi</text>
+    <text x="459" y="280" font-size="13" fill="#475569">Atur audiens dan izin:</text>
+    <text x="459" y="310" font-size="12" fill="#4338ca">• siapa yang bisa lihat / tag</text>
+    <text x="459" y="332" font-size="12" fill="#4338ca">• matikan tag otomatis</text>
+    <text x="459" y="354" font-size="12" fill="#4338ca">• lokasi tidak real-time</text>
+    <text x="459" y="388" font-size="13" fill="#475569">Izin aplikasi: beri hanya</text>
+    <text x="459" y="408" font-size="13" fill="#475569">yang benar-benar perlu.</text>
+    <text x="459" y="438" font-size="12" fill="#94a3b8">Kamera tidak perlu untuk</text>
+    <text x="459" y="456" font-size="12" fill="#94a3b8">aplikasi catatan.</text>
+
+    <rect x="800" y="190" width="330" height="280" rx="16" fill="#0f766e"/>
+    <circle cx="840" cy="232" r="20" fill="#115e59"/><text x="840" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+    <text x="874" y="238" font-size="18" font-weight="700" fill="#ffffff">Perbaiki</text>
+    <text x="824" y="280" font-size="13" fill="#ccfbf1">Hapus, sunting, atau minta</text>
+    <text x="824" y="300" font-size="13" fill="#ccfbf1">teman menghapus foto.</text>
+    <text x="824" y="338" font-size="13" fill="#ccfbf1">Cabut akses aplikasi lama</text>
+    <text x="824" y="358" font-size="13" fill="#ccfbf1">di pengaturan akun.</text>
+    <text x="824" y="402" font-size="12" fill="#99f6e4">Simpan bukti bila ada</text>
+    <text x="824" y="422" font-size="12" fill="#99f6e4">penyalahgunaan identitas.</text>
+    <text x="824" y="450" font-size="12" fill="#99f6e4">Laporkan akun tiruan.</text>
+  </g>
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Sebelum mengunggah: "Apakah ini aman dilihat orang asing tahun depan?"</text>
+</svg>

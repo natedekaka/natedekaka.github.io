@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Keamanan Siber Kelas XI</title>
+  <desc id="d">Ilustrasi jejak digital, izin aplikasi, dan rekayasa sosial lintas kanal: SMS, telepon, QR, dan media sosial.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/></filter></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#4338ca">CATATAN AI &amp; INFORMATIKA · KELAS XI</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">JEJAK DIGITAL &amp;</text>
+  <text x="70" y="168" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">REKAYASA SOSIAL</text>
+  <text x="70" y="204" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#475569">Privasi, izin aplikasi, dan penipuan lintas kanal.</text>
+  <g filter="url(#soft)"><rect x="70" y="240" width="1060" height="292" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="110" y="274" width="220" height="92" rx="14" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="130" y="306" font-size="13" font-weight="700" fill="#4338ca">JEJAK DIGITAL</text>
+    <text x="130" y="332" font-size="12" fill="#475569">postingan · tag · lokasi</text>
+    <text x="130" y="350" font-size="12" fill="#475569">rekam jejak yang tertinggal</text>
+
+    <rect x="355" y="274" width="220" height="92" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="375" y="306" font-size="13" font-weight="700" fill="#0f766e">IZIN APLIKASI</text>
+    <text x="375" y="332" font-size="12" fill="#475569">kamera · kontak · lokasi</text>
+    <text x="375" y="350" font-size="12" fill="#475569">beri hanya yang diperlukan</text>
+
+    <rect x="600" y="274" width="220" height="92" rx="14" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="620" y="306" font-size="13" font-weight="700" fill="#b45309">REKAYASA SOSIAL</text>
+    <text x="620" y="332" font-size="12" fill="#475569">SMS · telepon · QR</text>
+    <text x="620" y="350" font-size="12" fill="#475569">manipulasi kepercayaan</text>
+
+    <rect x="845" y="274" width="245" height="92" rx="14" fill="#0f766e"/>
+    <text x="865" y="306" font-size="13" font-weight="700" fill="#99f6e4">VERIFIKASI MANDIRI</text>
+    <text x="865" y="332" font-size="12" fill="#ccfbf1">jalur resmi yang kamu</text>
+    <text x="865" y="350" font-size="12" fill="#ccfbf1">buka sendiri, bukan pesan</text>
+  </g>
+  <text x="600" y="424" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a"> data yang kamu bagikan = bahan yang bisa dipakai penipu</text>
+  <rect x="110" y="450" width="980" height="50" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="600" y="481" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Nama lengkap + nama sekolah + jadwal + foto seragam = profil yang mudah dipalsukan</text>
+  <rect x="70" y="556" width="1060" height="40" rx="20" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="600" y="582" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#4338ca">Privasi bukan menyembunyikan segala sesuatu, melainkan memilih secara sadar</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

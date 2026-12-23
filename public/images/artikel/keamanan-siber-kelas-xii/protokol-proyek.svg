@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Protokol keamanan proyek kolaboratif</title>
+  <desc id="d">Lima tahap: sebelum menulis kode, saat menulis, sebelum push, saat kolaborasi, dan sebelum publikasi portofolio.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fce7f3"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient></defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#be185d">ALUR KERJA AMAN</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LIMA TITIK KONTROL PROYEK</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Keamanan disisipkan di alur kerja, bukan ditambahkan saat selesai.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="200" height="250" rx="14" fill="#ffffff" stroke="#fbcfe8"/>
+    <circle cx="110" cy="230" r="20" fill="#fce7f3"/><text x="110" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#be185d">1</text>
+    <text x="94" y="280" font-size="15" font-weight="700" fill="#0f172a">Sebelum kode</text>
+    <text x="94" y="310" font-size="12" fill="#475569">Tentukan data apa</text>
+    <text x="94" y="330" font-size="12" fill="#475569">yang sensitif dan</text>
+    <text x="94" y="350" font-size="12" fill="#475569">siapa yang boleh</text>
+    <text x="94" y="370" font-size="12" fill="#475569">mengaksesnya.</text>
+
+    <rect x="295" y="190" width="200" height="250" rx="14" fill="#ffffff" stroke="#fbcfe8"/>
+    <circle cx="335" cy="230" r="20" fill="#fce7f3"/><text x="335" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#be185d">2</text>
+    <text x="319" y="280" font-size="15" font-weight="700" fill="#0f172a">Saat menulis</text>
+    <text x="319" y="310" font-size="12" fill="#475569">.gitignore, .env,</text>
+    <text x="319" y="330" font-size="12" fill="#475569">validasi input,</text>
+    <text x="319" y="350" font-size="12" fill="#475569">jangan hardcode</text>
+    <text x="319" y="370" font-size="12" fill="#475569">rahasia.</text>
+
+    <rect x="520" y="190" width="200" height="250" rx="14" fill="#ffffff" stroke="#fbcfe8"/>
+    <circle cx="560" cy="230" r="20" fill="#fce7f3"/><text x="560" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#be185d">3</text>
+    <text x="544" y="280" font-size="15" font-weight="700" fill="#0f172a">Sebelum push</text>
+    <text x="544" y="310" font-size="12" fill="#475569">Cek diff &amp; file</text>
+    <text x="544" y="330" font-size="12" fill="#475569">yang akan naik;</text>
+    <text x="544" y="350" font-size="12" fill="#475569">aktifkan secret</text>
+    <text x="544" y="370" font-size="12" fill="#475569">scanning.</text>
+
+    <rect x="745" y="190" width="200" height="250" rx="14" fill="#ffffff" stroke="#fbcfe8"/>
+    <circle cx="785" cy="230" r="20" fill="#fce7f3"/><text x="785" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#be185d">4</text>
+    <text x="769" y="280" font-size="15" font-weight="700" fill="#0f172a">Kolaborasi</text>
+    <text x="769" y="310" font-size="12" fill="#475569">2FA untuk semua</text>
+    <text x="769" y="330" font-size="12" fill="#475569">anggota, review</text>
+    <text x="769" y="350" font-size="12" fill="#475569">pull request,</text>
+    <text x="769" y="370" font-size="12" fill="#475569">batasi izin.</text>
+
+    <rect x="970" y="190" width="200" height="250" rx="14" fill="#0f766e"/>
+    <circle cx="1010" cy="230" r="20" fill="#115e59"/><text x="1010" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+    <text x="994" y="280" font-size="15" font-weight="700" fill="#ffffff">Publikasi</text>
+    <text x="994" y="310" font-size="12" fill="#ccfbf1">Bersihkan data</text>
+    <text x="994" y="330" font-size="12" fill="#ccfbf1">uji, log, dan</text>
+    <text x="994" y="350" font-size="12" fill="#ccfbf1">nama asli bila</text>
+    <text x="994" y="370" font-size="12" fill="#ccfbf1">tidak diperlukan.</text>
+  </g>
+  <text x="600" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Tambahan: update dependensi dan punya cadangan (backup) sebelum demo atau ujian.</text>
+</svg>

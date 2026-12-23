@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Lima pertanyaan sebelum menempel teks ke AI</title>
+  <desc id="d">Lima pertanyaan ya/tidak: apakah data pribadi, milik orang lain, rahasia/ujian, bisa dianonimisasi, dan apakah diizinkan aturan kelas.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CHECKPOINT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">5 PERTANYAAN SEBELUM CTRL+V</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Lima detik yang menyelamatkan data pribadi.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="202" height="230" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="90" y="222" font-size="12" font-weight="700" fill="#0f766e">1</text>
+    <text x="90" y="256" font-size="14" font-weight="700" fill="#0f172a">Ada data pribadi?</text>
+    <text x="90" y="288" font-size="12" fill="#475569">nama, NISN, nomor,</text>
+    <text x="90" y="308" font-size="12" fill="#475569">foto, nilai, alamat</text>
+    <rect x="90" y="350" width="162" height="40" rx="10" fill="#fef2f2"/>
+    <text x="171" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">YA → jangan kirim</text>
+
+    <rect x="294" y="190" width="202" height="230" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="314" y="222" font-size="12" font-weight="700" fill="#0f766e">2</text>
+    <text x="314" y="256" font-size="14" font-weight="700" fill="#0f172a">Milik orang lain?</text>
+    <text x="314" y="288" font-size="12" fill="#475569">teman, siswa lain,</text>
+    <text x="314" y="308" font-size="12" fill="#475569">guru, klien, sekolah</text>
+    <rect x="314" y="350" width="162" height="40" rx="10" fill="#fef2f2"/>
+    <text x="395" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">YA → minta izin</text>
+
+    <rect x="518" y="190" width="202" height="230" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="538" y="222" font-size="12" font-weight="700" fill="#0f766e">3</text>
+    <text x="538" y="256" font-size="14" font-weight="700" fill="#0f172a">Rahasia / ujian?</text>
+    <text x="538" y="288" font-size="12" fill="#475569">password, API key,</text>
+    <text x="538" y="308" font-size="12" fill="#475569">soal belum dirilis</text>
+    <rect x="538" y="350" width="162" height="40" rx="10" fill="#fef2f2"/>
+    <text x="619" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">YA → jangan kirim</text>
+
+    <rect x="742" y="190" width="202" height="230" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="762" y="222" font-size="12" font-weight="700" fill="#0f766e">4</text>
+    <text x="762" y="256" font-size="14" font-weight="700" fill="#0f172a">Bisa disamarkan?</text>
+    <text x="762" y="288" font-size="12" fill="#475569">ganti identitas,</text>
+    <text x="762" y="308" font-size="12" fill="#475569">pakai data fiktif</text>
+    <rect x="762" y="350" width="162" height="40" rx="10" fill="#fffbeb"/>
+    <text x="843" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">YA → anonimisasi</text>
+
+    <rect x="966" y="190" width="202" height="230" rx="14" fill="#0f766e"/>
+    <text x="986" y="222" font-size="12" font-weight="700" fill="#99f6e4">5</text>
+    <text x="986" y="256" font-size="14" font-weight="700" fill="#ffffff">Sesuai aturan?</text>
+    <text x="986" y="288" font-size="12" fill="#ccfbf1">kesepakatan kelas,</text>
+    <text x="986" y="308" font-size="12" fill="#ccfbf1">kebijakan sekolah</text>
+    <rect x="986" y="350" width="162" height="40" rx="10" fill="#115e59"/>
+    <text x="1067" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">TIDAK → jangan</text>
+  </g>
+  <text x="600" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Semua "TIDAK" + aturan mengizinkan → kirim versi paling minim.</text>
+  <text x="600" y="516" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Satu jawaban "YA" pada pertanyaan 1–3 atau 5 berarti berhenti dulu.</text>
+</svg>

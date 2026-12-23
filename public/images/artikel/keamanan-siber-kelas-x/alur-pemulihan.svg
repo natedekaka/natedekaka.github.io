@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Langkah saat akun dibobol</title>
+  <desc id="d">Lima langkah: buka jalur resmi sendiri, ganti password, cabut sesi lain, perbaiki 2FA, cek pemulihan lalu lapor.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="230" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">TANGGAP DARURAT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">JIKA AKUN DICURIGAI DIBOBOL</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Jangan panik. Ikuti urutan ini dari perangkat yang kamu percaya.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="200" width="200" height="220" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+    <circle cx="110" cy="242" r="20" fill="#ccfbf1"/><text x="110" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">1</text>
+    <text x="94" y="292" font-size="16" font-weight="700" fill="#0f172a">Jalur resmi</text>
+    <text x="94" y="320" font-size="12" fill="#475569">Ketik alamat situs</text>
+    <text x="94" y="340" font-size="12" fill="#475569">atau buka aplikasi</text>
+    <text x="94" y="360" font-size="12" fill="#475569">sendiri.</text>
+
+    <rect x="295" y="200" width="200" height="220" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+    <circle cx="335" cy="242" r="20" fill="#ccfbf1"/><text x="335" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">2</text>
+    <text x="319" y="292" font-size="16" font-weight="700" fill="#0f172a">Ganti password</text>
+    <text x="319" y="320" font-size="12" fill="#475569">Panjang, unik,</text>
+    <text x="319" y="340" font-size="12" fill="#475569">belum dipakai</text>
+    <text x="319" y="360" font-size="12" fill="#475569">di akun lain.</text>
+
+    <rect x="520" y="200" width="200" height="220" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+    <circle cx="560" cy="242" r="20" fill="#ccfbf1"/><text x="560" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">3</text>
+    <text x="544" y="292" font-size="16" font-weight="700" fill="#0f172a">Cabut sesi</text>
+    <text x="544" y="320" font-size="12" fill="#475569">Keluar dari semua</text>
+    <text x="544" y="340" font-size="12" fill="#475569">perangkat yang</text>
+    <text x="544" y="360" font-size="12" fill="#475569">tidak dikenal.</text>
+
+    <rect x="745" y="200" width="200" height="220" rx="16" fill="#ffffff" stroke="#ccfbf1"/>
+    <circle cx="785" cy="242" r="20" fill="#ccfbf1"/><text x="785" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">4</text>
+    <text x="769" y="292" font-size="16" font-weight="700" fill="#0f172a">Perbaiki 2FA</text>
+    <text x="769" y="320" font-size="12" fill="#475569">Aktifkan atau</text>
+    <text x="769" y="340" font-size="12" fill="#475569">ganti metode</text>
+    <text x="769" y="360" font-size="12" fill="#475569">jika diubah.</text>
+
+    <rect x="970" y="200" width="200" height="220" rx="16" fill="#0f766e"/>
+    <circle cx="1010" cy="242" r="20" fill="#115e59"/><text x="1010" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+    <text x="994" y="292" font-size="16" font-weight="700" fill="#ffffff">Cek &amp; lapor</text>
+    <text x="994" y="320" font-size="12" fill="#ccfbf1">Email/nomor</text>
+    <text x="994" y="340" font-size="12" fill="#ccfbf1">pemulihan, lalu</text>
+    <text x="994" y="360" font-size="12" fill="#ccfbf1">lapor &amp; ingatkan.</text>
+  </g>
+  <g fill="#0f766e">
+    <path d="M272 302 h20 l-6 -6 m6 6 l-6 6" stroke="#0f766e" stroke-width="2" fill="none"/>
+    <path d="M497 302 h20 l-6 -6 m6 6 l-6 6" stroke="#0f766e" stroke-width="2" fill="none"/>
+    <path d="M722 302 h20 l-6 -6 m6 6 l-6 6" stroke="#0f766e" stroke-width="2" fill="none"/>
+    <path d="M947 302 h20 l-6 -6 m6 6 l-6 6" stroke="#0f766e" stroke-width="2" fill="none"/>
+  </g>
+  <text x="600" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Terakhir: beri tahu teman agar tidak menanggapi pesan palsu dari akunmu.</text>
+</svg>

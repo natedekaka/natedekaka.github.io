@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Menjaga rahasia dalam proyek kode</title>
+  <desc id="d">Kiri: contoh file .env dengan API key yang hanya lokal dan .gitignore. Kanan: langkah jika kunci terlanjur ter-commit: cabut/rotasi, hapus riwayat, periksa log.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fce7f3"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".6"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#be185d">SECRETS MANAGEMENT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">JANGAN PERNAH COMMIT KUNCI</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Kunci di repo publik langsung terbaca siapa pun—termasuk bot otomatis.</text>
+  <rect x="70" y="190" width="520" height="310" rx="16" fill="#0f172a"/>
+  <text x="94" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#f9a8d4">.env (LOKAL SAJA)</text>
+  <g font-family="'Courier New', monospace" font-size="14" fill="#e2e8f0">
+    <text x="94" y="262">API_KEY=sk-...jangan-dipublish</text>
+    <text x="94" y="292">DB_PASSWORD=...</text>
+  </g>
+  <line x1="94" y1="318" x2="566" y2="318" stroke="#334155"/>
+  <text x="94" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#f9a8d4">.gitignore</text>
+  <g font-family="'Courier New', monospace" font-size="14" fill="#5eead4">
+    <text x="94" y="380">.env</text>
+    <text x="94" y="408">*.key</text>
+    <text x="94" y="436">node_modules/</text>
+  </g>
+  <text x="94" y="476" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Kode memakai variabel lingkungan, bukan nilai asli.</text>
+
+  <rect x="630" y="190" width="500" height="310" rx="16" fill="#ffffff" stroke="#fbcfe8"/>
+  <text x="654" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#be185d">KALAU TELANJUR TER-COMMIT</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">
+    <text x="654" y="264"><tspan font-weight="700" fill="#be185d">1.</tspan> Cabut / rotasi kunci di penyedia</text>
+    <text x="670" y="282" font-size="11" fill="#64748b">(paling penting: anggap sudah bocor)</text>
+    <text x="654" y="316"><tspan font-weight="700" fill="#be185d">2.</tspan> Hapus dari repositori &amp; riwayat</text>
+    <text x="654" y="350"><tspan font-weight="700" fill="#be185d">3.</tspan> Periksa log pemakaian / tagihan</text>
+    <text x="654" y="384"><tspan font-weight="700" fill="#be185d">4.</tspan> Ganti .gitignore &amp; periksa file lain</text>
+    <text x="654" y="418"><tspan font-weight="700" fill="#be185d">5.</tspan> Aktifkan secret scanning / review</text>
+  </g>
+  <rect x="654" y="440" width="452" height="40" rx="10" fill="#fdf2f8"/>
+  <text x="880" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#be185d">Menghapus commit saja TIDAK cukup</text>
+  <text x="600" y="562" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Kunci yang pernah bocor harus diganti, bukan sekadar ditutup.</text>
+</svg>

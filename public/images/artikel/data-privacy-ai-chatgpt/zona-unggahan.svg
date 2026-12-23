@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+  <title id="t">Tiga zona unggahan AI</title>
+  <desc id="d">Zona hijau boleh diunggah, zona kuning hanya setelah dianonimisasi, zona merah tidak boleh diunggah, dengan contoh masing-masing.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="230" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PANDUAN CEPAT</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TIGA ZONA SEBELUM UPLOAD</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Kalau ragu, turunkan satu zona atau jangan kirim sama sekali.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="190" width="330" height="390" rx="18" fill="#f0fdf4" stroke="#86efac"/>
+    <rect x="70" y="190" width="330" height="8" rx="4" fill="#16a34a"/>
+    <text x="96" y="236" font-size="13" font-weight="700" letter-spacing="1" fill="#15803d">ZONA HIJAU · BOLEH</text>
+    <text x="96" y="270" font-size="17" font-weight="700" fill="#0f172a">Tidak ada yang bisa diidentifikasi</text>
+    <text x="96" y="312" font-size="13" fill="#334155">• Soal latihan &amp; karangan sendiri</text>
+    <text x="96" y="342" font-size="13" fill="#334155">• Penjelasan konsep / rumus umum</text>
+    <text x="96" y="372" font-size="13" fill="#334155">• Data sampel atau fiktif</text>
+    <text x="96" y="402" font-size="13" fill="#334155">• Kode sendiri tanpa kunci &amp; data</text>
+    <text x="96" y="432" font-size="13" fill="#334155">• Rencana belajar / kerangka esai</text>
+    <text x="96" y="490" font-size="12" font-weight="700" fill="#15803d">Tetap cek hasil AI</text>
+    <text x="96" y="512" font-size="12" fill="#475569">(bisa salah / halusinasi).</text>
+
+    <rect x="435" y="190" width="330" height="390" rx="18" fill="#fffbeb" stroke="#fcd34d"/>
+    <rect x="435" y="190" width="330" height="8" rx="4" fill="#d97706"/>
+    <text x="461" y="236" font-size="13" font-weight="700" letter-spacing="1" fill="#b45309">ZONA KUNING · ANONIMISASI</text>
+    <text x="461" y="270" font-size="17" font-weight="700" fill="#0f172a">Boleh setelah disamarkan</text>
+    <text x="461" y="312" font-size="13" fill="#334155">• Tabel nilai → ganti nama &amp; NISN</text>
+    <text x="461" y="342" font-size="13" fill="#334155">• Screenshot → blur wajah &amp; nomor</text>
+    <text x="461" y="372" font-size="13" fill="#334155">• Dokumen → hapus kop &amp; tanggal</text>
+    <text x="461" y="402" font-size="13" fill="#334155">• Studi kasus → ubah ke fiktif</text>
+    <text x="461" y="432" font-size="13" fill="#334155">• Kode → hapus URL internal &amp; token</text>
+    <text x="461" y="490" font-size="12" font-weight="700" fill="#b45309">Anonimisasi harus penuh</text>
+    <text x="461" y="512" font-size="12" fill="#475569">(nama di komentar pun ikut dicek).</text>
+
+    <rect x="800" y="190" width="330" height="390" rx="18" fill="#fef2f2" stroke="#fca5a5"/>
+    <rect x="800" y="190" width="330" height="8" rx="4" fill="#dc2626"/>
+    <text x="826" y="236" font-size="13" font-weight="700" letter-spacing="1" fill="#b91c1c">ZONA MERAH · JANGAN</text>
+    <text x="826" y="270" font-size="17" font-weight="700" fill="#0f172a">Data sensitif &amp; milik orang lain</text>
+    <text x="826" y="312" font-size="13" fill="#334155">• NISN, NIK/KTP, alamat, nomor HP</text>
+    <text x="826" y="342" font-size="13" fill="#334155">• Nilai/rapor asli per siswa &amp; foto wajah</text>
+    <text x="826" y="372" font-size="13" fill="#334155">• Password, OTP, API key, data kartu</text>
+    <text x="826" y="402" font-size="13" fill="#334155">• Soal ujian belum dirilis &amp; kunci jawaban</text>
+    <text x="826" y="432" font-size="13" fill="#334155">• Chat pribadi, surat resmi, data medis</text>
+    <text x="826" y="490" font-size="12" font-weight="700" fill="#b91c1c">Tidak diselamatkan oleh setelan</text>
+    <text x="826" y="512" font-size="12" fill="#475569">"temporary chat" atau akun berbayar.</text>
+  </g>
+  <rect x="70" y="606" width="1060" height="44" rx="14" fill="#0f766e"/>
+  <text x="600" y="634" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Prinsip: data orang lain bukan milikmu untuk diunggah, meskipun kamu hanya ingin "minta bantu merapikan".</text>
+</svg>

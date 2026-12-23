@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Ke mana data pergi setelah diunggah</title>
+  <desc id="d">Alur dari prompt dan berkas ke server penyedia, riwayat dan retensi, setelan pelatihan model, serta pihak ketiga atau tautan bersama.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="230" fill="url(#sky)" opacity=".6"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PETA ALUR DATA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">KE MANA TEKS &amp; BERKAS PERGI?</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Begitu kamu menekan Enter, data berada di luar perangkatmu.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="196" width="210" height="150" rx="16" fill="#ffffff" stroke="#99f6e4"/>
+    <text x="92" y="230" font-size="12" font-weight="700" fill="#0f766e">1 · INPUT</text>
+    <text x="92" y="262" font-size="16" font-weight="700" fill="#0f172a">Prompt &amp; berkas</text>
+    <text x="92" y="290" font-size="12" fill="#475569">teks, gambar, PDF,</text>
+    <text x="92" y="310" font-size="12" fill="#475569">spreadsheet, kode</text>
+
+    <rect x="340" y="196" width="210" height="150" rx="16" fill="#0f766e"/>
+    <text x="362" y="230" font-size="12" font-weight="700" fill="#99f6e4">2 · PEMROSESAN</text>
+    <text x="362" y="262" font-size="16" font-weight="700" fill="#ffffff">Server penyedia</text>
+    <text x="362" y="290" font-size="12" fill="#ccfbf1">diproses untuk</text>
+    <text x="362" y="310" font-size="12" fill="#ccfbf1">membuat jawaban</text>
+
+    <rect x="610" y="196" width="240" height="150" rx="16" fill="#ffffff" stroke="#fde68a"/>
+    <text x="632" y="230" font-size="12" font-weight="700" fill="#b45309">3 · RIWAYAT &amp; RETENSI</text>
+    <text x="632" y="262" font-size="16" font-weight="700" fill="#0f172a">Tersimpan / tercatat</text>
+    <text x="632" y="290" font-size="12" fill="#475569">riwayat obrolan, log</text>
+    <text x="632" y="310" font-size="12" fill="#475569">keamanan, cadangan</text>
+
+    <rect x="910" y="196" width="220" height="150" rx="16" fill="#ffffff" stroke="#fecaca"/>
+    <text x="932" y="230" font-size="12" font-weight="700" fill="#b91c1c">4 · PELATIHAN MODEL</text>
+    <text x="932" y="262" font-size="16" font-weight="700" fill="#0f172a">Bisa / tidak</text>
+    <text x="932" y="290" font-size="12" fill="#475569">tergantung setelan</text>
+    <text x="932" y="310" font-size="12" fill="#475569">&amp; jenis workspace</text>
+
+    <rect x="70" y="400" width="330" height="150" rx="16" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="92" y="434" font-size="12" font-weight="700" fill="#4338ca">JALUR TAMBAHAN</text>
+    <text x="92" y="464" font-size="15" font-weight="700" fill="#0f172a">Fitur &amp; pihak ketiga</text>
+    <text x="92" y="494" font-size="12" fill="#475569">Actions / GPT pihak ketiga, browsing,</text>
+    <text x="92" y="514" font-size="12" fill="#475569">integrasi: data tunduk kebijakan mereka</text>
+
+    <rect x="435" y="400" width="330" height="150" rx="16" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="457" y="434" font-size="12" font-weight="700" fill="#4338ca">JALUR TAMBAHAN</text>
+    <text x="457" y="464" font-size="15" font-weight="700" fill="#0f172a">Tautan bersama &amp; ekspor</text>
+    <text x="457" y="494" font-size="12" fill="#475569">Share link, screenshot, salin-jawaban</text>
+    <text x="457" y="514" font-size="12" fill="#475569">ke dokumen/chat lain = jejak baru</text>
+
+    <rect x="800" y="400" width="330" height="150" rx="16" fill="#fdf2f8" stroke="#fbcfe8"/>
+    <text x="822" y="434" font-size="12" font-weight="700" fill="#be185d">KESIMPULAN</text>
+    <text x="822" y="464" font-size="15" font-weight="700" fill="#0f172a">Kendalikan di hulu</text>
+    <text x="822" y="494" font-size="12" fill="#475569">Setelah terkirim, kamu tidak bisa</text>
+    <text x="822" y="514" font-size="12" fill="#475569">menarik kembali tiap salinan dengan pasti</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="2" fill="none">
+    <path d="M282 271 h55 m-8 -6 l8 6 l-8 6"/>
+    <path d="M552 271 h55 m-8 -6 l8 6 l-8 6"/>
+    <path d="M852 271 h55 m-8 -6 l8 6 l-8 6"/>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#64748b">Setelan privasi mengurangi risiko, tetapi tidak menggantikan kebiasaan tidak mengunggah data sensitif.</text>
+</svg>
