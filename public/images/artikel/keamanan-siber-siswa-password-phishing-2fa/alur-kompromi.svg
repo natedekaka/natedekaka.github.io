@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="kompromiTitle kompromiDesc">
+  <title id="kompromiTitle">Lima langkah jika akun dibobol</title>
+  <desc id="kompromiDesc">Urutan respons: login dari perangkat bersih, ganti password, cabut sesi aktif, aktifkan 2FA, lalu cek pemulihan dan laporkan.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">JIKA AKUN DIBOBOL</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LIMA LANGKAH MERESPONS</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Tenang dan urut. Jangan lewat tautan dari pesan.</text>
+
+  <rect x="70" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="70" y="184" width="196" height="6" rx="3" fill="#ccfbf1"/>
+  <text x="90" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#99f6e4">1</text>
+  <text x="90" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Login</text>
+  <text x="90" y="316" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">bersih</text>
+  <text x="90" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Dari perangkat</text>
+  <text x="90" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">yang tidak</text>
+  <text x="90" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">terinfeksi.</text>
+
+  <rect x="286" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="286" y="184" width="196" height="6" rx="3" fill="#99f6e4"/>
+  <text x="306" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#5eead4">2</text>
+  <text x="306" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ganti</text>
+  <text x="306" y="316" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">password</text>
+  <text x="306" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Buat yang unik</text>
+  <text x="306" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">dan panjang.</text>
+  <text x="306" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Jangan pakai ulang.</text>
+
+  <rect x="502" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="502" y="184" width="196" height="6" rx="3" fill="#5eead4"/>
+  <text x="522" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2dd4bf">3</text>
+  <text x="522" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Cabut</text>
+  <text x="522" y="316" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">sesi</text>
+  <text x="522" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Logout semua</text>
+  <text x="522" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">perangkat yang</text>
+  <text x="522" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">aktif.</text>
+
+  <rect x="718" y="184" width="196" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="718" y="184" width="196" height="6" rx="3" fill="#14b8a6"/>
+  <text x="738" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#14b8a6">4</text>
+  <text x="738" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Aktifkan</text>
+  <text x="738" y="316" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">2FA</text>
+  <text x="738" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Passkey atau</text>
+  <text x="738" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">authenticator,</text>
+  <text x="738" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">simpan recovery.</text>
+
+  <rect x="934" y="184" width="196" height="300" rx="16" fill="#0f766e"/>
+  <rect x="934" y="184" width="196" height="6" rx="3" fill="#115e59"/>
+  <text x="954" y="266" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2dd4bf">5</text>
+  <text x="954" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Cek &amp;</text>
+  <text x="954" y="316" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">lapor</text>
+  <text x="954" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">Email pemulihan,</text>
+  <text x="954" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">app terhubung,</text>
+  <text x="954" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">lalu platform.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#94a3b8">
+    <text x="272" y="342">→</text>
+    <text x="488" y="342">→</text>
+    <text x="704" y="342">→</text>
+    <text x="920" y="342">→</text>
+  </g>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Jika ada uang atau ancaman: libatkan orang dewasa tepercaya dan pihak berwenang.</text>
+</svg>
