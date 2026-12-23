@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="htmlcssTitle htmlcssDesc">
+  <title id="htmlcssTitle">HTML struktur, CSS tampilan</title>
+  <desc id="htmlcssDesc">Di kiri contoh kode HTML untuk kartu proyek; di kanan contoh CSS yang mengatur padding, border, radius, dan warna; di bawah hasil kartu yang dirender browser.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">DASAR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">HTML STRUKTUR, CSS TAMPILAN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Dua bahasa, dua tugas. Browser menggabungkan keduanya.</text>
+
+  <rect x="70" y="180" width="500" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="94" y="212" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">HTML</text>
+  <text x="150" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">struktur &amp; makna</text>
+  <g font-family="'Courier New', monospace" font-size="13" fill="#334155">
+    <text x="94" y="252">&lt;section class="card"&gt;</text>
+    <text x="112" y="274">&lt;h2&gt;Pemilah Sampah&lt;/h2&gt;</text>
+    <text x="112" y="296">&lt;p&gt;Model klasifikasi gambar.&lt;/p&gt;</text>
+    <text x="112" y="318">&lt;a href="#"&gt;Lihat proyek&lt;/a&gt;</text>
+    <text x="94" y="340">&lt;/section&gt;</text>
+  </g>
+  <text x="94" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Elemen, atribut, dan isi.</text>
+
+  <rect x="630" y="180" width="500" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="654" y="212" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#0284c7">CSS</text>
+  <text x="700" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">warna, jarak, layout</text>
+  <g font-family="'Courier New', monospace" font-size="13" fill="#334155">
+    <text x="654" y="252">.card {</text>
+    <text x="672" y="274">padding: 24px;</text>
+    <text x="672" y="296">border: 1px solid #e2e8f0;</text>
+    <text x="672" y="318">border-radius: 16px;</text>
+    <text x="654" y="340">}</text>
+  </g>
+  <text x="654" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Selector, properti, nilai.</text>
+
+  <text x="600" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">browser menggabungkan keduanya</text>
+  <line x1="600" y1="450" x2="600" y2="468" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="430" y="474" width="340" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="454" y="510" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f766e">Pemilah Sampah</text>
+  <text x="454" y="536" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Model klasifikasi gambar.</text>
+  <text x="454" y="566" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f766e">Lihat proyek →</text>
+  <text x="454" y="588" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#94a3b8">TEACHABLE MACHINE · HTML</text>
+</svg>
