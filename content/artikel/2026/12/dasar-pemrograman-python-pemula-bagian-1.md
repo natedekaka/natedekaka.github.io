@@ -16,9 +16,6 @@ sumber:
   - nama: "Google Colab"
     url: "https://colab.research.google.com/"
     catatan: "platform latihan interaktif; akses 2026-12-24"
-  - nama: "Trinket - status layanan"
-    url: "https://trinket.io/python"
-    catatan: "halaman resmi yang menyatakan layanan berhenti 31 Agustus 2026; akses 2026-12-24"
 image: "/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg"
 draft: false
 ---
@@ -35,13 +32,7 @@ Semuanya lewat latihan kecil yang bisa langsung dicoba. Tidak perlu instalasi: k
 
 ![Ilustrasi: editor kode Python berisi variabel dan f-string, di samping panel output yang menampilkan sapaan dan tipe data](/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg)
 
-## Catatan platform latihan
-
-Kamu menyebut Colab atau Trinket. Per Desember 2026, **Trinket sudah berhenti beroperasi** (31 Agustus 2026), jadi latihan di artikel ini memakai **Google Colab**.
-
-Pengumuman Trinket menyebut beberapa alternatif: Pickcode, Dodona, dan Kita. Colab tetap pilihan yang paling langsung untuk kelas karena tidak perlu instalasi dan mendukung notebook Python.
-
-Yang perlu kamu siapkan:
+## Persiapan
 
 - Akun Google (untuk Colab).
 - Browser modern.
@@ -464,4 +455,3 @@ Aturan praktisnya: **kalau kamu tidak bisa menjelaskan kodenya, itu belum kodeny
 - Python Software Foundation. *The Python Tutorial*. https://docs.python.org/3/tutorial/index.html (akses 2026-12-24).
 - Python Software Foundation. *Built-in Types*. https://docs.python.org/3/library/stdtypes.html (akses 2026-12-24).
 - Google. *Google Colab*. https://colab.research.google.com/ (akses 2026-12-24).
-- Trinket. *Status layanan*. https://trinket.io/python (akses 2026-12-24; layanan berhenti 31 Agustus 2026).

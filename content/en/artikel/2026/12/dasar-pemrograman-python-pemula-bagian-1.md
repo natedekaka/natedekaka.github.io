@@ -16,9 +16,6 @@ sumber:
   - nama: "Google Colab"
     url: "https://colab.research.google.com/"
     catatan: "interactive practice platform; accessed 2026-12-24"
-  - nama: "Trinket - service status"
-    url: "https://trinket.io/python"
-    catatan: "official page stating the service ended on August 31, 2026; accessed 2026-12-24"
 image: "/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg"
 draft: false
 lang: en
@@ -38,13 +35,7 @@ All through small exercises you can try immediately. No installation needed: we 
 
 > Note: the code examples keep Indonesian prompts and comments (for example `input("Nama: ")`). The logic is the same; translate them into English if you prefer.
 
-## Practice platform note
-
-You mentioned Colab or Trinket. As of December 2026, **Trinket has shut down** (August 31, 2026), so this article uses **Google Colab**.
-
-Trinket's announcement suggests several alternatives: Pickcode, Dodona, and Kita. Colab remains the most direct classroom option because it needs no installation and supports Python notebooks.
-
-What you need:
+## Preparation
 
 - A Google account (for Colab).
 - A modern browser.
@@ -467,4 +458,3 @@ The practical rule: **if you cannot explain the code, it is not yours yet**.
 - Python Software Foundation. *The Python Tutorial*. https://docs.python.org/3/tutorial/index.html (accessed 2026-12-24).
 - Python Software Foundation. *Built-in Types*. https://docs.python.org/3/library/stdtypes.html (accessed 2026-12-24).
 - Google. *Google Colab*. https://colab.research.google.com/ (accessed 2026-12-24).
-- Trinket. *Service status*. https://trinket.io/python (accessed 2026-12-24; service ended August 31, 2026).
