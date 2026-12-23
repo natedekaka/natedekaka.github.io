@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="alurTitle alurDesc">
+  <title id="alurTitle">Alur input, konversi, proses, output</title>
+  <desc id="alurDesc">Empat tahap: input menghasilkan teks, dikonversi menjadi angka, diproses, lalu ditampilkan. Contoh menunjukkan beda "5" + "3" dan int("5") + 3.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ALUR DASAR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">INPUT → PROSES → OUTPUT</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">input() memberi teks. Konversi dulu sebelum dihitung.</text>
+
+  <rect x="110" y="220" width="230" height="170" rx="16" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="225" y="276" text-anchor="middle" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#92400e">input()</text>
+  <text x="225" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#b45309">selalu str</text>
+  <text x="225" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#78350f">Bahkan jika user</text>
+  <text x="225" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#78350f">mengetik angka.</text>
+
+  <rect x="360" y="220" width="230" height="170" rx="16" fill="#f0f9ff" stroke="#e0f2fe"/>
+  <text x="475" y="276" text-anchor="middle" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#0369a1">int() float()</text>
+  <text x="475" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0284c7">ubah ke angka</text>
+  <text x="475" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0c4a6e">Jika gagal:</text>
+  <text x="475" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0c4a6e">ValueError.</text>
+
+  <rect x="610" y="220" width="230" height="170" rx="16" fill="#f0fdfa" stroke="#ccfbf1"/>
+  <text x="725" y="276" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f766e">Proses</text>
+  <text x="725" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f766e">hitung / gabung</text>
+  <text x="725" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#134e4a">Operasi mengikuti</text>
+  <text x="725" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#134e4a">tipe datanya.</text>
+
+  <rect x="860" y="220" width="230" height="170" rx="16" fill="#0f766e"/>
+  <text x="975" y="276" text-anchor="middle" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#ffffff">print()</text>
+  <text x="975" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#99f6e4">tampilkan</text>
+  <text x="975" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">Gunakan f-string</text>
+  <text x="975" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ccfbf1">agar rapi.</text>
+
+  <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="340" y1="305" x2="356" y2="305"/>
+    <line x1="590" y1="305" x2="606" y2="305"/>
+    <line x1="840" y1="305" x2="856" y2="305"/>
+  </g>
+
+  <rect x="110" y="430" width="480" height="58" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="126" y="464" font-family="'Courier New', monospace" font-size="14" fill="#334155">"5" + "3"   →   "53"</text>
+  <text x="126" y="480" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">teks disambung</text>
+
+  <rect x="610" y="430" width="480" height="58" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="626" y="464" font-family="'Courier New', monospace" font-size="14" fill="#334155">int("5") + 3   →   8</text>
+  <text x="626" y="480" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8">angka dijumlahkan</text>
+
+  <rect x="110" y="510" width="980" height="54" rx="12" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="600" y="534" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#be123c">Tanpa konversi: input() + angka → TypeError</text>
+  <text x="600" y="552" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9f1239">Perbaiki dengan int() atau float() sebelum menghitung.</text>
+</svg>

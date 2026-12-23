@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="errTitle errDesc">
+  <title id="errTitle">Empat error umum Python</title>
+  <desc id="errDesc">Kartu SyntaxError, NameError, TypeError, dan ValueError, masing-masing dengan penyebab, contoh kode, dan perbaikannya.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ERROR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">EMPAT YANG SERING MUNCUL</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Pesan error adalah petunjuk, bukan hukuman.</text>
+
+  <rect x="70" y="180" width="500" height="170" rx="16" fill="#ffffff" stroke="#fecdd3"/>
+  <rect x="70" y="180" width="6" height="170" rx="3" fill="#e11d48"/>
+  <text x="94" y="212" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#be123c">SyntaxError</text>
+  <text x="94" y="234" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Tanda kutip atau kurung tidak lengkap.</text>
+  <rect x="94" y="246" width="452" height="42" rx="8" fill="#0f172a"/>
+  <text x="108" y="272" font-family="'Courier New', monospace" font-size="12" fill="#fca5a5">print("Halo)</text>
+  <text x="94" y="316" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Perbaiki: print("Halo")</text>
+
+  <rect x="630" y="180" width="500" height="170" rx="16" fill="#ffffff" stroke="#fde68a"/>
+  <rect x="630" y="180" width="6" height="170" rx="3" fill="#d97706"/>
+  <text x="654" y="212" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#b45309">NameError</text>
+  <text x="654" y="234" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Variabel dipakai sebelum dibuat.</text>
+  <rect x="654" y="246" width="452" height="42" rx="8" fill="#0f172a"/>
+  <text x="668" y="272" font-family="'Courier New', monospace" font-size="12" fill="#fca5a5">print(nama)</text>
+  <text x="654" y="316" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Perbaiki: buat nama = "Alya" dulu.</text>
+
+  <rect x="70" y="370" width="500" height="170" rx="16" fill="#ffffff" stroke="#e0f2fe"/>
+  <rect x="70" y="370" width="6" height="170" rx="3" fill="#0284c7"/>
+  <text x="94" y="402" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#0284c7">TypeError</text>
+  <text x="94" y="424" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Tipe tidak cocok untuk operasi itu.</text>
+  <rect x="94" y="436" width="452" height="42" rx="8" fill="#0f172a"/>
+  <text x="108" y="462" font-family="'Courier New', monospace" font-size="12" fill="#fca5a5">"16" + 1</text>
+  <text x="94" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Perbaiki: int("16") + 1</text>
+
+  <rect x="630" y="370" width="500" height="170" rx="16" fill="#ffffff" stroke="#ede9fe"/>
+  <rect x="630" y="370" width="6" height="170" rx="3" fill="#7c3aed"/>
+  <text x="654" y="402" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#6d28d9">ValueError</text>
+  <text x="654" y="424" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Nilai tidak bisa dikonversi.</text>
+  <rect x="654" y="436" width="452" height="42" rx="8" fill="#0f172a"/>
+  <text x="668" y="462" font-family="'Courier New', monospace" font-size="12" fill="#fca5a5">int("enam belas")</text>
+  <text x="654" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Perbaiki: int("16") atau tangani input.</text>
+
+  <text x="600" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Baca dari baris terakhir: nama error, lalu nomor baris di atasnya.</text>
+</svg>

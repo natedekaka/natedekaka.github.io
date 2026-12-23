@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="tipeTitle tipeDesc">
+  <title id="tipeTitle">Empat tipe data dasar Python</title>
+  <desc id="tipeDesc">Empat kartu: str berisi teks, int bilangan bulat, float bilangan desimal, dan bool benar atau salah, masing-masing dengan contoh operasi.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">TIPE DATA</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">EMPAT TIPE DASAR</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Cek dengan type() kalau kamu ragu.</text>
+
+  <rect x="70" y="200" width="250" height="240" rx="18" fill="#ffffff" stroke="#ccfbf1"/>
+  <rect x="94" y="220" width="56" height="26" rx="13" fill="#f0fdfa"/>
+  <text x="122" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">str</text>
+  <text x="94" y="282" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#0f766e">nama</text>
+  <text x="94" y="326" font-family="'Courier New', monospace" font-size="24" fill="#0f172a">"Alya"</text>
+  <text x="94" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Teks, diapit tanda kutip.</text>
+  <rect x="94" y="390" width="202" height="28" rx="8" fill="#f0fdfa"/>
+  <text x="195" y="409" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#0f766e">"A" + "B" → "AB"</text>
+
+  <rect x="340" y="200" width="250" height="240" rx="18" fill="#ffffff" stroke="#e0f2fe"/>
+  <rect x="364" y="220" width="56" height="26" rx="13" fill="#e0f2fe"/>
+  <text x="392" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0284c7">int</text>
+  <text x="364" y="282" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#0284c7">umur</text>
+  <text x="364" y="326" font-family="'Courier New', monospace" font-size="24" fill="#0f172a">16</text>
+  <text x="364" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bilangan bulat.</text>
+  <rect x="364" y="390" width="202" height="28" rx="8" fill="#f0f9ff"/>
+  <text x="465" y="409" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#0284c7">16 + 1 → 17</text>
+
+  <rect x="610" y="200" width="250" height="240" rx="18" fill="#ffffff" stroke="#fef3c7"/>
+  <rect x="634" y="220" width="56" height="26" rx="13" fill="#fef3c7"/>
+  <text x="662" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#b45309">float</text>
+  <text x="634" y="282" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#b45309">tinggi</text>
+  <text x="634" y="326" font-family="'Courier New', monospace" font-size="24" fill="#0f172a">160.5</text>
+  <text x="634" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bilangan desimal.</text>
+  <rect x="634" y="390" width="202" height="28" rx="8" fill="#fffbeb"/>
+  <text x="735" y="409" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#b45309">160.5 / 2 → 80.25</text>
+
+  <rect x="880" y="200" width="250" height="240" rx="18" fill="#ffffff" stroke="#ede9fe"/>
+  <rect x="904" y="220" width="56" height="26" rx="13" fill="#ede9fe"/>
+  <text x="932" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#6d28d9">bool</text>
+  <text x="904" y="282" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#6d28d9">aktif</text>
+  <text x="904" y="326" font-family="'Courier New', monospace" font-size="24" fill="#0f172a">True</text>
+  <text x="904" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Benar atau salah.</text>
+  <rect x="904" y="390" width="202" height="28" rx="8" fill="#f5f3ff"/>
+  <text x="1005" y="409" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#6d28d9">bool(0) → False</text>
+
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Tipe menentukan operasi yang boleh dilakukan: angka dihitung, teks disambung.</text>
+</svg>
