@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="flowTitle flowDesc">
+  <title id="flowTitle">Alur aplikasi nilai</title>
+  <desc id="flowDesc">Alur: muat data, tampilkan menu, lalu pilihan 1 sampai 4 kembali ke menu, sedangkan pilihan 5 keluar. Input tidak valid kembali ke menu.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#0f766e"/></marker>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ALUR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">APLIKASI NILAI</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Menu berulang sampai pengguna memilih keluar.</text>
+
+  <rect x="90" y="180" width="180" height="46" rx="23" fill="#0f172a"/>
+  <text x="180" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Mulai</text>
+  <line x1="180" y1="226" x2="180" y2="250" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="90" y="254" width="180" height="46" rx="12" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="180" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Muat nilai.txt</text>
+  <line x1="180" y1="300" x2="180" y2="324" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="90" y="328" width="180" height="46" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="180" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Tampilkan menu</text>
+  <line x1="180" y1="374" x2="180" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="90" y="402" width="180" height="46" rx="12" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="180" y="430" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Baca pilihan</text>
+  <line x1="270" y1="425" x2="330" y2="425" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="334" y="360" width="200" height="46" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="434" y="388" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">1-4: jalankan aksi</text>
+  <path d="M434 360 v-40 h-254 v22" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <text x="434" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">kembali ke menu</text>
+
+  <rect x="334" y="440" width="200" height="46" rx="12" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="434" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#be123c">5: keluar</text>
+  <line x1="434" y1="486" x2="434" y2="520" stroke="#be123c" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="334" y="524" width="200" height="46" rx="23" fill="#0f172a"/>
+  <text x="434" y="552" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Selesai</text>
+
+  <rect x="640" y="230" width="450" height="230" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="664" y="262" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">YANG DIUJI</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">
+    <circle cx="672" cy="292" r="4" fill="#14b8a6"/><text x="688" y="297">Input salah tidak menghentikan program.</text>
+    <circle cx="672" cy="322" r="4" fill="#14b8a6"/><text x="688" y="327">Data bertahan setelah simpan + muat.</text>
+    <circle cx="672" cy="352" r="4" fill="#14b8a6"/><text x="688" y="357">Semua pilihan menu berfungsi.</text>
+    <circle cx="672" cy="382" r="4" fill="#14b8a6"/><text x="688" y="387">Keluar hanya lewat pilihan 5.</text>
+  </g>
+  <text x="600" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Menu berulang = while, keluar = break.</text>
+</svg>

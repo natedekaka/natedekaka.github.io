@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="anatomiTitle anatomiDesc">
+  <title id="anatomiTitle">Anatomi fungsi Python</title>
+  <desc id="anatomiDesc">Kode fungsi luas persegi dengan keterangan: kata kunci def, nama fungsi, parameter, titik dua, badan yang menjorok, dan return.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">FUNGSI</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">ANATOMI def</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Enam bagian yang perlu dikenali.</text>
+
+  <rect x="70" y="184" width="600" height="420" rx="16" fill="#0f172a"/>
+  <circle cx="96" cy="210" r="5" fill="#f87171"/>
+  <circle cx="114" cy="210" r="5" fill="#fbbf24"/>
+  <circle cx="132" cy="210" r="5" fill="#34d399"/>
+  <text x="152" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">fungsi.py</text>
+
+  <g font-family="'Courier New', monospace" font-size="17" xml:space="preserve">
+    <text x="100" y="270"><tspan fill="#93c5fd">def</tspan><tspan fill="#e2e8f0">&#160;</tspan><tspan fill="#5eead4">luas_persegi</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fdba74">sisi</tspan><tspan fill="#e2e8f0">):</tspan></text>
+    <text x="116" y="306"><tspan fill="#94a3b8">"""Luas persegi."""</tspan></text>
+    <text x="116" y="342"><tspan fill="#5eead4">hasil</tspan><tspan fill="#e2e8f0">&#160;=&#160;sisi * sisi</tspan></text>
+    <text x="116" y="378"><tspan fill="#93c5fd">return</tspan><tspan fill="#e2e8f0">&#160;hasil</tspan></text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="560" cy="264" r="11" fill="#fbbf24"/>
+    <text x="560" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1</text>
+    <circle cx="560" cy="300" r="11" fill="#fbbf24"/>
+    <text x="560" y="304" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">2</text>
+    <circle cx="560" cy="336" r="11" fill="#fbbf24"/>
+    <text x="560" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">3</text>
+    <circle cx="560" cy="372" r="11" fill="#fbbf24"/>
+    <text x="560" y="376" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">4</text>
+    <circle cx="560" cy="408" r="11" fill="#fbbf24"/>
+    <text x="560" y="412" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">5</text>
+    <circle cx="560" cy="444" r="11" fill="#fbbf24"/>
+    <text x="560" y="448" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">6</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="720" cy="264" r="11" fill="#fbbf24"/>
+    <text x="720" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1</text>
+    <text x="744" y="269" font-size="15" font-weight="700" fill="#0f172a">def</text>
+    <text x="744" y="287" font-size="12" fill="#64748b">kata kunci pembuat fungsi.</text>
+
+    <circle cx="720" cy="316" r="11" fill="#fbbf24"/>
+    <text x="720" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">2</text>
+    <text x="744" y="321" font-size="15" font-weight="700" fill="#0f172a">luas_persegi</text>
+    <text x="744" y="339" font-size="12" fill="#64748b">nama fungsi, sebaiknya kata kerja.</text>
+
+    <circle cx="720" cy="368" r="11" fill="#fbbf24"/>
+    <text x="720" y="372" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">3</text>
+    <text x="744" y="373" font-size="15" font-weight="700" fill="#0f172a">sisi</text>
+    <text x="744" y="391" font-size="12" fill="#64748b">parameter: nilai yang diterima.</text>
+
+    <circle cx="720" cy="420" r="11" fill="#fbbf24"/>
+    <text x="720" y="424" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">4</text>
+    <text x="744" y="425" font-size="15" font-weight="700" fill="#0f172a">:</text>
+    <text x="744" y="443" font-size="12" fill="#64748b">titik dua pembuka blok.</text>
+
+    <circle cx="720" cy="472" r="11" fill="#fbbf24"/>
+    <text x="720" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">5</text>
+    <text x="744" y="477" font-size="15" font-weight="700" fill="#0f172a">4 spasi</text>
+    <text x="744" y="495" font-size="12" fill="#64748b">badan fungsi harus menjorok.</text>
+
+    <circle cx="720" cy="524" r="11" fill="#fbbf24"/>
+    <text x="720" y="528" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">6</text>
+    <text x="744" y="529" font-size="15" font-weight="700" fill="#0f172a">return</text>
+    <text x="744" y="547" font-size="12" fill="#64748b">nilai yang dikembalikan.</text>
+  </g>
+
+  <text x="600" y="650" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Tanpa return, fungsi tetap berjalan tetapi menghasilkan None.</text>
+</svg>

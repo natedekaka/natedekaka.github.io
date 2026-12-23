@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="rpTitle rpDesc">
+  <title id="rpTitle">print versus return</title>
+  <desc id="rpDesc">Perbandingan: print menampilkan teks ke layar dan variabelnya berisi None; return memberi nilai yang bisa disimpan dan diolah lagi.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">PENTING</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">PRINT VS RETURN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Dua hal berbeda yang sering tertukar.</text>
+
+  <rect x="70" y="180" width="500" height="360" rx="18" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="94" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#92400e">print(): menampilkan</text>
+  <rect x="94" y="234" width="452" height="100" rx="10" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="13" xml:space="preserve">
+    <text x="112" y="260"><tspan fill="#93c5fd">def</tspan><tspan fill="#e2e8f0">&#160;</tspan><tspan fill="#5eead4">sapa</tspan><tspan fill="#e2e8f0">():</tspan></text>
+    <text x="128" y="282"><tspan fill="#93c5fd">print</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fca5a5">"Halo!"</tspan><tspan fill="#e2e8f0">)</tspan></text>
+    <text x="112" y="310"><tspan fill="#5eead4">hasil</tspan><tspan fill="#e2e8f0">&#160;=&#160;</tspan><tspan fill="#5eead4">sapa</tspan><tspan fill="#e2e8f0">()</tspan></text>
+  </g>
+  <line x1="320" y1="344" x2="320" y2="368" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="94" y="378" width="452" height="52" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="112" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#94a3b8">LAYAR</text>
+  <text x="112" y="418" font-family="'Courier New', monospace" font-size="13" fill="#334155">Halo!</text>
+
+  <rect x="94" y="444" width="452" height="52" rx="10" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="112" y="466" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#be123c">VARIABEL hasil</text>
+  <text x="112" y="484" font-family="'Courier New', monospace" font-size="13" fill="#9f1239">None  ← tidak ada nilai yang kembali</text>
+
+  <rect x="630" y="180" width="500" height="360" rx="18" fill="#f0fdfa" stroke="#ccfbf1"/>
+  <text x="654" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f766e">return: mengembalikan</text>
+  <rect x="654" y="234" width="452" height="100" rx="10" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="13" xml:space="preserve">
+    <text x="672" y="260"><tspan fill="#93c5fd">def</tspan><tspan fill="#e2e8f0">&#160;</tspan><tspan fill="#5eead4">tambah</tspan><tspan fill="#e2e8f0">(a, b):</tspan></text>
+    <text x="688" y="282"><tspan fill="#93c5fd">return</tspan><tspan fill="#e2e8f0">&#160;a + b</tspan></text>
+    <text x="672" y="310"><tspan fill="#5eead4">hasil</tspan><tspan fill="#e2e8f0">&#160;=&#160;</tspan><tspan fill="#5eead4">tambah</tspan><tspan fill="#e2e8f0">(3, 5)</tspan></text>
+  </g>
+  <line x1="880" y1="344" x2="880" y2="368" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="654" y="378" width="452" height="52" rx="10" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="672" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">VARIABEL hasil</text>
+  <text x="672" y="418" font-family="'Courier New', monospace" font-size="13" fill="#0f766e">8  ← nilai bisa dipakai lagi</text>
+
+  <rect x="654" y="444" width="452" height="52" rx="10" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="672" y="466" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">DIOLAH LAGI</text>
+  <text x="672" y="484" font-family="'Courier New', monospace" font-size="13" fill="#0f766e">hasil * 2  →  16</text>
+
+  <text x="600" y="588" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">print untuk melihat; return untuk dipakai.</text>
+</svg>

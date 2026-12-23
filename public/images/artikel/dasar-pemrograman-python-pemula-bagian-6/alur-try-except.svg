@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="tryTitle tryDesc">
+  <title id="tryTitle">Bagian try except else finally</title>
+  <desc id="tryDesc">Empat baris: try menjalankan kode, except menangkap error tertentu, else jika tidak ada error, finally selalu dijalankan; exception yang tidak tertangkap menampilkan traceback.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">ERROR HANDLING</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">EMPAT BLOK try</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Jalankan, tangkap, lanjutkan, dan pastikan selesai.</text>
+
+  <rect x="70" y="180" width="1060" height="330" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="98" y="212" width="130" height="30" rx="15" fill="#0f766e"/>
+    <text x="163" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">try</text>
+    <text x="248" y="232" font-size="15" fill="#334155">Jalankan kode yang mungkin gagal.</text>
+    <text x="248" y="252" font-size="12" fill="#94a3b8">Contoh: int(input(...)), open(...)</text>
+    <line x1="98" y1="268" x2="1102" y2="268" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="284" width="130" height="30" rx="15" fill="#b45309"/>
+    <text x="163" y="304" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">except</text>
+    <text x="248" y="304" font-size="15" fill="#334155">Tangkap jenis error tertentu.</text>
+    <text x="248" y="324" font-size="12" fill="#94a3b8">Contoh: except ValueError:</text>
+    <line x1="98" y1="340" x2="1102" y2="340" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="356" width="130" height="30" rx="15" fill="#0284c7"/>
+    <text x="163" y="376" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">else</text>
+    <text x="248" y="376" font-size="15" fill="#334155">Dijalankan jika tidak ada error.</text>
+    <text x="248" y="396" font-size="12" fill="#94a3b8">Opsional.</text>
+    <line x1="98" y1="412" x2="1102" y2="412" stroke="#e2e8f0" stroke-dasharray="4 6"/>
+
+    <rect x="98" y="428" width="130" height="30" rx="15" fill="#64748b"/>
+    <text x="163" y="448" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">finally</text>
+    <text x="248" y="448" font-size="15" fill="#334155">Selalu dijalankan, error atau tidak.</text>
+    <text x="248" y="468" font-size="12" fill="#94a3b8">Cocok untuk menutup file/koneksi.</text>
+  </g>
+
+  <rect x="70" y="540" width="1060" height="50" rx="25" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="600" y="570" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#be123c">Exception yang tidak tertangkap → program berhenti dan menampilkan traceback.</text>
+</svg>

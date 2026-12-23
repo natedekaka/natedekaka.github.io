@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="scopeTitle scopeDesc">
+  <title id="scopeTitle">Scope lokal dan global</title>
+  <desc id="scopeDesc">Kotak global berisi x sama dengan 10, di dalamnya fungsi dengan x sama dengan 5. Hasil print di dalam 5, di luar 10; variabel y di dalam fungsi menghasilkan NameError di luar.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">SCOPE</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">LOKAL VS GLOBAL</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Variabel di dalam fungsi hanya hidup di dalamnya.</text>
+
+  <rect x="70" y="180" width="1060" height="300" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="94" y="212" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#64748b">GLOBAL</text>
+  <text x="94" y="244" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#0f172a">x = 10</text>
+
+  <rect x="170" y="270" width="560" height="170" rx="14" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="194" y="302" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0f766e">FUNGSI hitung()</text>
+  <text x="194" y="334" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#0f172a">x = 5</text>
+  <text x="194" y="362" font-family="'Courier New', monospace" font-size="14" fill="#334155">print(x)</text>
+  <text x="194" y="398" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">x lokal menutupi x global di sini.</text>
+
+  <text x="770" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Di dalam fungsi,</text>
+  <text x="770" y="340" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">nama yang sama</text>
+  <text x="770" y="360" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">menunjuk ke nilai lokal.</text>
+  <text x="770" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Setelah fungsi selesai,</text>
+  <text x="770" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">nilai lokal hilang.</text>
+
+  <rect x="70" y="510" width="340" height="90" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="94" y="542" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">DI DALAM FUNGSI</text>
+  <text x="94" y="576" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#0f172a">5</text>
+
+  <rect x="430" y="510" width="340" height="90" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="454" y="542" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#64748b">DI LUAR FUNGSI</text>
+  <text x="454" y="576" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#0f172a">10</text>
+
+  <rect x="790" y="510" width="340" height="90" rx="14" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="814" y="542" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#be123c">y DI LUAR FUNGSI</text>
+  <text x="814" y="576" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#9f1239">NameError</text>
+
+  <text x="600" y="624" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Utamakan parameter dan return daripada variabel global.</text>
+</svg>

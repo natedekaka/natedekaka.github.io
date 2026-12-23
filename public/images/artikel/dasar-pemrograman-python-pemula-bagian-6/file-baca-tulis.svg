@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="fileTitle fileDesc">
+  <title id="fileTitle">Membaca dan menulis file</title>
+  <desc id="fileDesc">Dua kartu: membaca file dengan mode r dan menulis dengan mode w atau a, plus daftar mode r, w, a, x dan catatan bahwa with menutup file otomatis.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">FILE</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">BACA &amp; TULIS</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">with open() menutup file otomatis setelah selesai.</text>
+
+  <rect x="70" y="180" width="500" height="290" rx="18" fill="#ffffff" stroke="#ccfbf1"/>
+  <text x="94" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f766e">BACA  (mode "r")</text>
+  <rect x="94" y="234" width="452" height="130" rx="10" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="12" xml:space="preserve">
+    <text x="112" y="260"><tspan fill="#93c5fd">with</tspan><tspan fill="#e2e8f0">&#160;</tspan><tspan fill="#93c5fd">open</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fca5a5">"nilai.txt"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fca5a5">"r"</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#93c5fd">as</tspan><tspan fill="#e2e8f0"> f:</tspan></text>
+    <text x="128" y="284"><tspan fill="#e2e8f0">isi = f.</tspan><tspan fill="#5eead4">read</tspan><tspan fill="#e2e8f0">()</tspan></text>
+    <text x="128" y="308"><tspan fill="#93c5fd">for</tspan><tspan fill="#e2e8f0">&#160;baris&#160;</tspan><tspan fill="#93c5fd">in</tspan><tspan fill="#e2e8f0">&#160;f:</tspan></text>
+    <text x="144" y="332"><tspan fill="#93c5fd">print</tspan><tspan fill="#e2e8f0">(baris.</tspan><tspan fill="#5eead4">strip</tspan><tspan fill="#e2e8f0">())</tspan></text>
+  </g>
+  <text x="94" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">File harus sudah ada, atau tangkap</text>
+  <text x="94" y="418" font-family="'Courier New', monospace" font-size="13" fill="#be123c">FileNotFoundError</text>
+  <text x="94" y="448" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Contoh: baca daftar nilai atau nama.</text>
+
+  <rect x="630" y="180" width="500" height="290" rx="18" fill="#ffffff" stroke="#e0f2fe"/>
+  <text x="654" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0284c7">TULIS  (mode "w" / "a")</text>
+  <rect x="654" y="234" width="452" height="130" rx="10" fill="#0f172a"/>
+  <g font-family="'Courier New', monospace" font-size="12" xml:space="preserve">
+    <text x="672" y="260"><tspan fill="#93c5fd">with</tspan><tspan fill="#e2e8f0">&#160;</tspan><tspan fill="#93c5fd">open</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fca5a5">"nilai.txt"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fca5a5">"w"</tspan><tspan fill="#e2e8f0">) </tspan><tspan fill="#93c5fd">as</tspan><tspan fill="#e2e8f0"> f:</tspan></text>
+    <text x="688" y="284"><tspan fill="#e2e8f0">f.</tspan><tspan fill="#5eead4">write</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fca5a5">"80\n"</tspan><tspan fill="#e2e8f0">)</tspan></text>
+    <text x="688" y="308"><tspan fill="#e2e8f0">f.</tspan><tspan fill="#5eead4">write</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fca5a5">"90\n"</tspan><tspan fill="#e2e8f0">)</tspan></text>
+  </g>
+  <text x="654" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Mode "w" menimpa isi lama; "a" menambah</text>
+  <text x="654" y="418" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">di akhir. Pakai encoding="utf-8".</text>
+  <text x="654" y="448" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">Contoh: simpan rekap atau log.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">
+    <rect x="70" y="506" width="240" height="36" rx="18" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="190" y="529" text-anchor="middle" fill="#0f766e">r = baca</text>
+    <rect x="326" y="506" width="240" height="36" rx="18" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="446" y="529" text-anchor="middle" fill="#0f766e">w = tulis (menimpa)</text>
+    <rect x="582" y="506" width="240" height="36" rx="18" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="702" y="529" text-anchor="middle" fill="#0f766e">a = tambah</text>
+    <rect x="838" y="506" width="240" height="36" rx="18" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="958" y="529" text-anchor="middle" fill="#0f766e">x = buat baru</text>
+  </g>
+
+  <text x="600" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Selalu uji dengan file yang ada dan file yang tidak ada.</text>
+</svg>
