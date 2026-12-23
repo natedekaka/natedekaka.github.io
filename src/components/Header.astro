@@ -37,6 +37,13 @@ const enPath = switchLangPath(path, 'en');
         </ul>
       </nav>
       <div class="nav-tools">
+        <a class="nav-search" href={localePath('/cari/', lang)}>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span>{i.search.nav}</span>
+        </a>
         <div class="lang-switch" aria-label={i.langLabel}>
           <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
           <span class="sep">/</span>

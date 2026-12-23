@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBox from '../../components/SearchBox.astro';
+import { t } from '../../lib/i18n';
+
+const lang = 'en';
+const i = t(lang);
+---
+
+<BaseLayout title={i.search.title} description={i.search.desc} lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">{i.search.eyebrow}</p>
+      <h1>{i.search.title}</h1>
+      <p>{i.search.desc}</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <SearchBox lang={lang} />
+    </div>
+  </section>
+</BaseLayout>

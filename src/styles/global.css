@@ -183,3 +183,45 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Search */
+.nav-search {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.nav-search:hover { color: var(--color-accent-strong); border-color: var(--color-accent-strong); }
+.search-box { max-width: 780px; }
+.search-form { margin: 0 0 0.5rem; }
+.search-label { display: block; margin-bottom: 0.4rem; font-weight: 700; }
+.search-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.05rem;
+}
+.search-input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.search-hint, .search-status { margin: 0.5rem 0; color: var(--color-text-muted); font-size: 0.9rem; }
+.search-results { display: grid; gap: 0.75rem; margin: 1.5rem 0; padding: 0; list-style: none; }
+.search-result { padding: 1rem 1.1rem; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); }
+.search-result h2 { margin: 0 0 0.25rem; font-size: 1.05rem; line-height: 1.35; }
+.search-result h2 a { color: var(--color-text); text-decoration: none; }
+.search-result h2 a:hover { color: var(--color-accent-strong); text-decoration: underline; }
+.search-meta { margin: 0 0 0.35rem; color: var(--color-text-muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.search-result > p:last-child { margin: 0; color: var(--color-text-muted); font-size: 0.92rem; }
+.search-topics { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; color: var(--color-text-muted); font-size: 0.85rem; }
+.search-topics a { padding: 0.25rem 0.7rem; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-surface); color: var(--color-accent-strong); text-decoration: none; }
+.search-topics a:hover { border-color: var(--color-accent-strong); }
