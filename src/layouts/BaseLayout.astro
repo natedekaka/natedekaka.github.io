@@ -42,7 +42,7 @@ const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
       (() => {
         try {
           const key = 'site-theme';
-          const themes = ['terang','kertas','laut','hutan','gelap'];
+          const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
           const saved = localStorage.getItem(key);
           const theme = themes.includes(saved) ? saved : 'terang';
           document.documentElement.dataset.theme = theme;

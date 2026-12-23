@@ -8,6 +8,9 @@ const themes = [
   { id: 'kertas', name: lang === 'en' ? 'Paper' : 'Kertas' },
   { id: 'laut', name: lang === 'en' ? 'Sea' : 'Laut' },
   { id: 'hutan', name: lang === 'en' ? 'Forest' : 'Hutan' },
+  { id: 'ungu', name: lang === 'en' ? 'Purple' : 'Ungu' },
+  { id: 'pink', name: 'Pink' },
+  { id: 'kuning', name: lang === 'en' ? 'Yellow' : 'Kuning' },
   { id: 'gelap', name: lang === 'en' ? 'Dark' : 'Gelap' },
 ];
 ---
@@ -21,7 +24,7 @@ const themes = [
 <script is:inline>
   (() => {
     const key = 'site-theme';
-    const themes = ['terang','kertas','laut','hutan','gelap'];
+    const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
     const select = document.getElementById('theme-select');
     const cycle = document.getElementById('theme-cycle');
     function apply(theme, persist = true) {
