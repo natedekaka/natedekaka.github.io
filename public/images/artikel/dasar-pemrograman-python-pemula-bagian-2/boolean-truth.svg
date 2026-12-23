@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="boolTitle boolDesc">
+  <title id="boolTitle">Tabel kebenaran dan truthy-falsy</title>
+  <desc id="boolDesc">Tabel A, B, A and B, A or B, not A untuk empat kombinasi. Di kanan, contoh bool(0), bool(""), bool(None) yang False, serta bool("0") yang True.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">LOGIKA BOOLEAN</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TABEL KEBENARAN</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">True dan False bukan teks biasa: keduanya nilai logika.</text>
+
+  <text x="70" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#64748b">A DAN B</text>
+  <rect x="70" y="204" width="520" height="40" fill="#0f766e"/>
+  <text x="110" y="229" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#ffffff">A</text>
+  <text x="190" y="229" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#ffffff">B</text>
+  <text x="290" y="229" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ffffff">A and B</text>
+  <text x="410" y="229" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ffffff">A or B</text>
+  <text x="530" y="229" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#ffffff">not A</text>
+
+  <rect x="70" y="244" width="520" height="44" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="110" y="271" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">True</text>
+  <text x="190" y="271" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">True</text>
+  <text x="290" y="271" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+  <text x="410" y="271" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+  <text x="530" y="271" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+
+  <rect x="70" y="288" width="520" height="44" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="110" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">True</text>
+  <text x="190" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">False</text>
+  <text x="290" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+  <text x="410" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+  <text x="530" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+
+  <rect x="70" y="332" width="520" height="44" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="110" y="359" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">False</text>
+  <text x="190" y="359" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">True</text>
+  <text x="290" y="359" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+  <text x="410" y="359" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+  <text x="530" y="359" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+
+  <rect x="70" y="376" width="520" height="44" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="110" y="403" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">False</text>
+  <text x="190" y="403" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#334155">False</text>
+  <text x="290" y="403" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+  <text x="410" y="403" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#94a3b8">False</text>
+  <text x="530" y="403" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#0f766e">True</text>
+
+  <text x="70" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">and: dua-duanya · or: salah satu · not: membalik</text>
+
+  <rect x="630" y="180" width="500" height="300" rx="16" fill="#ffffff" stroke="#ede9fe"/>
+  <text x="654" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#6d28d9">TRUTHY / FALSY</text>
+
+  <rect x="654" y="230" width="452" height="38" rx="8" fill="#f8fafc"/>
+  <text x="668" y="254" font-family="'Courier New', monospace" font-size="13" fill="#334155">bool(0)</text>
+  <rect x="1000" y="237" width="90" height="24" rx="12" fill="#e2e8f0"/>
+  <text x="1045" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#475569">False</text>
+
+  <rect x="654" y="276" width="452" height="38" rx="8" fill="#f8fafc"/>
+  <text x="668" y="300" font-family="'Courier New', monospace" font-size="13" fill="#334155">bool(&quot;&quot;)</text>
+  <rect x="1000" y="283" width="90" height="24" rx="12" fill="#e2e8f0"/>
+  <text x="1045" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#475569">False</text>
+
+  <rect x="654" y="322" width="452" height="38" rx="8" fill="#f8fafc"/>
+  <text x="668" y="346" font-family="'Courier New', monospace" font-size="13" fill="#334155">bool(None)</text>
+  <rect x="1000" y="329" width="90" height="24" rx="12" fill="#e2e8f0"/>
+  <text x="1045" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#475569">False</text>
+
+  <rect x="654" y="368" width="452" height="38" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="668" y="392" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#0f766e">bool(&quot;0&quot;)</text>
+  <rect x="1000" y="375" width="90" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="1045" y="392" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">True</text>
+
+  <rect x="654" y="414" width="452" height="38" rx="8" fill="#f8fafc"/>
+  <text x="668" y="438" font-family="'Courier New', monospace" font-size="13" fill="#334155">bool(&quot;halo&quot;)</text>
+  <rect x="1000" y="421" width="90" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="1045" y="438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">True</text>
+
+  <text x="630" y="506" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#6d28d9">Teks &quot;0&quot; bukan angka 0.</text>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Nilai yang dianggap salah: 0, &quot;&quot;, None, dan koleksi kosong.</text>
+</svg>

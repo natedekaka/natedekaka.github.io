@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="opTitle opDesc">
+  <title id="opTitle">Peta operator Python</title>
+  <desc id="opDesc">Tiga kelompok operator: aritmatika, perbandingan, dan logika, masing-masing dengan contoh hasil.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="260" fill="url(#sky)" opacity="0.55"/>
+
+  <text x="70" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">OPERATOR</text>
+  <text x="70" y="114" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">TIGA KELOMPOK OPERATOR</text>
+  <text x="70" y="150" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Hitung, bandingkan, lalu gabungkan kondisi.</text>
+
+  <rect x="70" y="180" width="340" height="330" rx="18" fill="#ffffff" stroke="#ccfbf1"/>
+  <text x="94" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">Aritmatika</text>
+  <text x="94" y="238" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">menghasilkan angka</text>
+
+  <g font-family="'Courier New', monospace" font-size="13">
+    <rect x="94" y="258" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="274" text-anchor="middle" font-weight="700" fill="#0f766e">+</text>
+    <text x="146" y="274" fill="#334155">7 + 2 → 9</text>
+
+    <rect x="94" y="290" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="306" text-anchor="middle" font-weight="700" fill="#0f766e">-</text>
+    <text x="146" y="306" fill="#334155">7 - 2 → 5</text>
+
+    <rect x="94" y="322" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="338" text-anchor="middle" font-weight="700" fill="#0f766e">*</text>
+    <text x="146" y="338" fill="#334155">7 * 2 → 14</text>
+
+    <rect x="94" y="354" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="370" text-anchor="middle" font-weight="700" fill="#0f766e">/</text>
+    <text x="146" y="370" fill="#334155">7 / 2 → 3.5</text>
+
+    <rect x="94" y="386" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="402" text-anchor="middle" font-weight="700" fill="#0f766e">//</text>
+    <text x="146" y="402" fill="#334155">7 // 2 → 3</text>
+
+    <rect x="94" y="418" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="434" text-anchor="middle" font-weight="700" fill="#0f766e">%</text>
+    <text x="146" y="434" fill="#334155">7 % 2 → 1</text>
+
+    <rect x="94" y="450" width="40" height="24" rx="6" fill="#f0fdfa"/>
+    <text x="114" y="466" text-anchor="middle" font-weight="700" fill="#0f766e">**</text>
+    <text x="146" y="466" fill="#334155">7 ** 2 → 49</text>
+  </g>
+
+  <rect x="430" y="180" width="340" height="330" rx="18" fill="#ffffff" stroke="#e0f2fe"/>
+  <text x="454" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0284c7">Perbandingan</text>
+  <text x="454" y="238" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">menghasilkan True/False</text>
+
+  <g font-family="'Courier New', monospace" font-size="13">
+    <rect x="454" y="258" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="274" text-anchor="middle" font-weight="700" fill="#0284c7">==</text>
+    <text x="506" y="274" fill="#334155">82 == 82 → True</text>
+
+    <rect x="454" y="290" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="306" text-anchor="middle" font-weight="700" fill="#0284c7">!=</text>
+    <text x="506" y="306" fill="#334155">82 != 0 → True</text>
+
+    <rect x="454" y="322" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="338" text-anchor="middle" font-weight="700" fill="#0284c7">&gt;</text>
+    <text x="506" y="338" fill="#334155">82 &gt; 75 → True</text>
+
+    <rect x="454" y="354" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="370" text-anchor="middle" font-weight="700" fill="#0284c7">&lt;</text>
+    <text x="506" y="370" fill="#334155">82 &lt; 75 → False</text>
+
+    <rect x="454" y="386" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="402" text-anchor="middle" font-weight="700" fill="#0284c7">&gt;=</text>
+    <text x="506" y="402" fill="#334155">82 &gt;= 82 → True</text>
+
+    <rect x="454" y="418" width="40" height="24" rx="6" fill="#f0f9ff"/>
+    <text x="474" y="434" text-anchor="middle" font-weight="700" fill="#0284c7">&lt;=</text>
+    <text x="506" y="434" fill="#334155">82 &lt;= 75 → False</text>
+  </g>
+  <text x="454" y="474" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">= memberi nilai · == membandingkan</text>
+
+  <rect x="790" y="180" width="340" height="330" rx="18" fill="#ffffff" stroke="#ede9fe"/>
+  <text x="814" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#6d28d9">Logika</text>
+  <text x="814" y="238" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">menggabungkan kondisi</text>
+
+  <rect x="814" y="258" width="290" height="42" rx="10" fill="#f5f3ff"/>
+  <text x="828" y="276" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#6d28d9">and</text>
+  <text x="828" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">True hanya jika dua-duanya True</text>
+
+  <rect x="814" y="308" width="290" height="42" rx="10" fill="#f5f3ff"/>
+  <text x="828" y="326" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#6d28d9">or</text>
+  <text x="828" y="342" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">True jika salah satu True</text>
+
+  <rect x="814" y="358" width="290" height="42" rx="10" fill="#f5f3ff"/>
+  <text x="828" y="376" font-family="'Courier New', monospace" font-size="13" font-weight="700" fill="#6d28d9">not</text>
+  <text x="828" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">membalik True menjadi False</text>
+
+  <text x="814" y="432" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Prioritas: not → and → or.</text>
+  <text x="814" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Pakai tanda kurung jika ragu.</text>
+  <text x="814" y="480" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">bool(&quot;0&quot;) → True, lho.</text>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Gunakan tanda kurung jika ragu urutannya.</text>
+</svg>
