@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+  <title id="t">Alur belajar enam langkah dengan Google Colab</title>
+  <desc id="d">Enam langkah: buka dan salin notebook, connect dan kenali sel, muat data dummy, latih model, baca hasil dan error, lalu simpan dan bagikan dengan aman.</desc>
+  <defs><marker id="arrS" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3.5 L0,7 Z" fill="#94a3b8"/></marker></defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#f8fafc"/>
+  <ellipse cx="600" cy="0" rx="760" ry="220" fill="#ccfbf1" opacity="0.35"/>
+  <text x="48" y="82" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#0f172a">Alur Belajar Enam Langkah</text>
+  <text x="48" y="120" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Dari notebook kosong sampai model AI sederhana yang bisa dijelaskan.</text>
+
+  <!-- phase pills -->
+  <rect x="48" y="152" width="360" height="28" rx="14" fill="#ccfbf1"/>
+  <text x="228" y="171" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e" text-anchor="middle" letter-spacing="1.1">PERSIAPAN · ± 15 MENIT</text>
+  <rect x="420" y="152" width="546" height="28" rx="14" fill="#dbeafe"/>
+  <text x="693" y="171" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8" text-anchor="middle" letter-spacing="1.1">PRAKTIK INTI · ± 35 MENIT</text>
+  <rect x="978" y="152" width="174" height="28" rx="14" fill="#fef3c7"/>
+  <text x="1065" y="171" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#92400e" text-anchor="middle" letter-spacing="1.1">TUTUP · ± 15'</text>
+
+  <!-- step 1 -->
+  <rect x="52" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="48" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="76" cy="222" r="15" fill="#0f766e"/>
+  <text x="76" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <!-- copy icon -->
+  <rect x="110" y="252" width="38" height="46" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <rect x="120" y="242" width="38" height="46" rx="7" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="129" y1="257" x2="149" y2="257" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="129" y1="266" x2="143" y2="266" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="129" y1="275" x2="146" y2="275" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="135" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Buka &amp; salin</text>
+  <text x="135" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">notebook</text>
+  <text x="135" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Buka Colab, masuk</text>
+  <text x="135" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">dengan akun yang</text>
+  <text x="135" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">disetujui sekolah.</text>
+  <text x="135" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">File → Save a copy</text>
+  <text x="135" y="456" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">in Drive.</text>
+  <rect x="96" y="484" width="78" height="26" rx="13" fill="#ccfbf1"/>
+  <text x="135" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#0f766e" text-anchor="middle">5 menit</text>
+
+  <!-- step 2 -->
+  <rect x="238" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="234" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="262" cy="222" r="15" fill="#0f766e"/>
+  <text x="262" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <circle cx="322" cy="268" r="27" fill="#ccfbf1"/>
+  <path d="M313 255l20 13l-20 13z" fill="#0f766e"/>
+  <text x="321" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Connect &amp;</text>
+  <text x="321" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">kenali sel</text>
+  <text x="321" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Klik Connect, lalu</text>
+  <text x="321" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">jalankan sel cek</text>
+  <text x="321" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">versi. Bedakan sel</text>
+  <text x="321" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">kode dan sel teks.</text>
+  <rect x="282" y="484" width="78" height="26" rx="13" fill="#ccfbf1"/>
+  <text x="321" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#0f766e" text-anchor="middle">10 menit</text>
+
+  <!-- step 3 -->
+  <rect x="424" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="420" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="448" cy="222" r="15" fill="#0f766e"/>
+  <text x="448" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="484" y="246" width="48" height="44" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <line x1="484" y1="260" x2="532" y2="260" stroke="#16a34a" stroke-width="1.7"/>
+  <line x1="500" y1="246" x2="500" y2="290" stroke="#16a34a" stroke-width="1.5"/>
+  <line x1="516" y1="246" x2="516" y2="290" stroke="#16a34a" stroke-width="1.5"/>
+  <line x1="484" y1="275" x2="532" y2="275" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="507" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Muat data</text>
+  <text x="507" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">dummy</text>
+  <text x="507" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Baca CSV dari URL,</text>
+  <text x="507" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">upload, atau Drive.</text>
+  <text x="507" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Periksa ukuran, kolom,</text>
+  <text x="507" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">dan data kosong.</text>
+  <rect x="468" y="484" width="78" height="26" rx="13" fill="#dbeafe"/>
+  <text x="507" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">10 menit</text>
+
+  <!-- step 4 -->
+  <rect x="610" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="606" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="634" cy="222" r="15" fill="#0f766e"/>
+  <text x="634" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="669" y="256" width="48" height="34" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="680" cy="273" r="4" fill="#7c3aed"/>
+  <circle cx="693" cy="265" r="3" fill="#a78bfa"/>
+  <circle cx="693" cy="281" r="3" fill="#a78bfa"/>
+  <circle cx="706" cy="273" r="3" fill="#a78bfa"/>
+  <line x1="684" y1="270" x2="690" y2="267" stroke="#7c3aed" stroke-width="1.6"/>
+  <line x1="684" y1="276" x2="690" y2="279" stroke="#7c3aed" stroke-width="1.6"/>
+  <line x1="696" y1="265" x2="703" y2="270" stroke="#a78bfa" stroke-width="1.6"/>
+  <line x1="696" y1="281" x2="703" y2="276" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="693" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Pisahkan &amp;</text>
+  <text x="693" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">latih model</text>
+  <text x="693" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">train_test_split, lalu</text>
+  <text x="693" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">fit LogisticRegression</text>
+  <text x="693" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">di runtime CPU.</text>
+  <text x="693" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Tidak perlu GPU.</text>
+  <rect x="654" y="484" width="78" height="26" rx="13" fill="#ede9fe"/>
+  <text x="693" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#6d28d9" text-anchor="middle">15 menit</text>
+
+  <!-- step 5 -->
+  <rect x="796" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="792" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="820" cy="222" r="15" fill="#0f766e"/>
+  <text x="820" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <rect x="857" y="270" width="10" height="18" rx="2" fill="#93c5fd"/>
+  <rect x="871" y="252" width="10" height="36" rx="2" fill="#60a5fa"/>
+  <rect x="885" y="260" width="10" height="28" rx="2" fill="#2563eb"/>
+  <rect x="899" y="240" width="10" height="48" rx="2" fill="#0f766e"/>
+  <text x="879" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Baca hasil &amp;</text>
+  <text x="879" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">perbaiki error</text>
+  <text x="879" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Hitung akurasi dan</text>
+  <text x="879" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">confusion matrix.</text>
+  <text x="879" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Bandingkan dengan</text>
+  <text x="879" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">baseline 62,5%.</text>
+  <rect x="840" y="484" width="78" height="26" rx="13" fill="#dbeafe"/>
+  <text x="879" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">10 menit</text>
+
+  <!-- step 6 -->
+  <rect x="982" y="200" width="174" height="332" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="978" y="194" width="174" height="332" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="1006" cy="222" r="15" fill="#0f766e"/>
+  <text x="1006" y="227" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <circle cx="1053" cy="252" r="8" fill="#0f766e"/>
+  <circle cx="1077" cy="270" r="8" fill="#0f766e"/>
+  <circle cx="1077" cy="304" r="8" fill="#0d9488"/>
+  <line x1="1053" y1="260" x2="1071" y2="267" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="1053" y1="256" x2="1071" y2="300" stroke="#0f766e" stroke-width="2.6"/>
+  <text x="1065" y="330" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">Simpan &amp;</text>
+  <text x="1065" y="352" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="middle">bagikan aman</text>
+  <text x="1065" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Aktifkan Omit code</text>
+  <text x="1065" y="402" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">cell output, ekspor</text>
+  <text x="1065" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">.ipynb, atur akses,</text>
+  <text x="1065" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569" text-anchor="middle">tulis refleksi.</text>
+  <rect x="1024" y="484" width="82" height="26" rx="13" fill="#fef3c7"/>
+  <text x="1065" y="501" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="700" fill="#92400e" text-anchor="middle">10–15'</text>
+
+  <!-- arrows between cards -->
+  <path d="M226 354l8 8l-8 8" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M412 354l8 8l-8 8" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M598 354l8 8l-8 8" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M784 354l8 8l-8 8" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M970 354l8 8l-8 8" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- bottom key strip -->
+  <rect x="48" y="552" width="1104" height="82" rx="16" fill="#0f172a"/>
+  <circle cx="86" cy="593" r="17" fill="#fbbf24"/>
+  <path d="M86 584v10" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="86" cy="601" r="2.2" fill="#78350f"/>
+  <text x="116" y="587" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Kunci: satu notebook, satu tujuan belajar. Jangan mengejar GPU untuk model tabel.</text>
+  <text x="116" y="612" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#cbd5e1">Total ± 60 menit untuk inti praktik; sisa waktu untuk diskusi, etika, dan presentasi.</text>
+
+  <text x="48" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Ilustrasi orisinal · alokasi waktu saran untuk praktik inti; sesuaikan dengan kondisi kelas dan ketersediaan perangkat.</text>
+  <text x="1152" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b" text-anchor="end">Kelas XI · Informatika</text>
+</svg>

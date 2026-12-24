@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+  <title id="t">Peta sel template notebook Google Colab untuk kelas XI</title>
+  <desc id="d">Delapan kelompok sel dari 18 sel notebook: petunjuk dan cek lingkungan, muat data dummy, periksa kualitas data, eksplorasi singkat, pisahkan data, latih model, evaluasi model, lalu prediksi, refleksi, dan ekspor hasil.</desc>
+  <rect x="0" y="0" width="1200" height="800" fill="#f8fafc"/>
+  <ellipse cx="600" cy="0" rx="740" ry="210" fill="#ccfbf1" opacity="0.35"/>
+  <text x="48" y="58" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" fill="#0f172a">Peta Sel Template Notebook</text>
+  <text x="48" y="92" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">18 sel: 9 sel teks + 9 sel kode. Jalankan berurutan dari atas ke bawah.</text>
+  <rect x="826" y="32" width="326" height="30" rx="15" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="989" y="52" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#92400e" text-anchor="middle">UNDUH: template-notebook-python-ai-id.ipynb</text>
+
+  <!-- row 1 cards: y=128, h=244, w=264, gap=16; x=48, 328, 608, 888 -->
+  <!-- card 1 -->
+  <rect x="48" y="134" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="48" y="128" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="64" y="146" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="100" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 0–1</text>
+  <rect x="206" y="146" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="251" y="162" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="64" y="202" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Petunjuk &amp; cek</text>
+  <text x="64" y="222" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">lingkungan</text>
+  <text x="64" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Baca tujuan, aturan data dummy,</text>
+  <text x="64" y="265" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">dan urutan sel. Pastikan runtime</text>
+  <text x="64" y="282" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">sudah terhubung.</text>
+  <rect x="62" y="298" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="74" y="316" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">import sys, pandas as pd, sklearn</text>
+  <text x="74" y="332" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">print(sys.version.split()[0])</text>
+  <text x="74" y="348" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">print(pd.__version__)</text>
+
+  <!-- card 2 -->
+  <rect x="328" y="134" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="328" y="128" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="344" y="146" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="380" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 2–3</text>
+  <rect x="486" y="146" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="531" y="162" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="344" y="202" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Muat data dummy</text>
+  <text x="344" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Baca 120 baris data sintetis</text>
+  <text x="344" y="265" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">dari URL. Ukuran dan lima baris</text>
+  <text x="344" y="282" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">pertama langsung tampil.</text>
+  <rect x="342" y="298" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="354" y="316" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">df = pd.read_csv(URL_DATA)</text>
+  <text x="354" y="332" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">print(df.shape)</text>
+  <text x="354" y="348" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">df.head()</text>
+
+  <!-- card 3 -->
+  <rect x="608" y="134" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="608" y="128" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="624" y="146" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="660" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 4–5</text>
+  <rect x="766" y="146" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="811" y="162" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="624" y="202" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Periksa kualitas data</text>
+  <text x="624" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Cek tipe data, nilai kosong, dan</text>
+  <text x="624" y="265" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">distribusi kelas. Data contoh</text>
+  <text x="624" y="282" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">lengkap: 120 baris, tanpa kosong.</text>
+  <rect x="622" y="298" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="634" y="316" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">df.info()</text>
+  <text x="634" y="332" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">df.isna().sum()</text>
+  <text x="634" y="348" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">df["lulus"].value_counts()</text>
+
+  <!-- card 4 -->
+  <rect x="888" y="134" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="888" y="128" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="904" y="146" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="940" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 6–7</text>
+  <rect x="1046" y="146" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="1091" y="162" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="904" y="202" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Eksplorasi singkat</text>
+  <text x="904" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Ringkasan statistik dan rata-rata</text>
+  <text x="904" y="265" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">tiga fitur untuk siswa lulus vs</text>
+  <text x="904" y="282" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">belum lulus.</text>
+  <rect x="902" y="298" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="914" y="316" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">df.describe().round(2)</text>
+  <text x="914" y="332" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">df.groupby("lulus")[fitur]</text>
+  <text x="914" y="348" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">  .mean().round(2)</text>
+
+  <!-- row 2 cards: y=392 -->
+  <!-- card 5 -->
+  <rect x="48" y="398" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="48" y="392" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="64" y="410" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="100" y="426" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 8–9</text>
+  <rect x="206" y="410" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="251" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="64" y="466" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Pisahkan data</text>
+  <text x="64" y="512" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">80% data latih (96 baris) dan</text>
+  <text x="64" y="529" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">20% data uji (24 baris).</text>
+  <text x="64" y="546" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">random_state=42 agar terulang.</text>
+  <rect x="62" y="562" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="74" y="580" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">X_train, X_test, y_train, y_test =</text>
+  <text x="74" y="596" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">train_test_split(X, y, test_size=0.2,</text>
+  <text x="74" y="612" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">                 random_state=42)</text>
+
+  <!-- card 6 -->
+  <rect x="328" y="398" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="328" y="392" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="344" y="410" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="380" y="426" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 10–11</text>
+  <rect x="486" y="410" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="531" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="344" y="466" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Latih model</text>
+  <text x="344" y="512" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">LogisticRegression di runtime</text>
+  <text x="344" y="529" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">CPU. Model mempelajari bobot</text>
+  <text x="344" y="546" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">tiga fitur dari data latih.</text>
+  <rect x="342" y="562" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="354" y="580" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">model = LogisticRegression(</text>
+  <text x="354" y="596" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">    max_iter=1000)</text>
+  <text x="354" y="612" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">model.fit(X_train, y_train)</text>
+
+  <!-- card 7 -->
+  <rect x="608" y="398" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="608" y="392" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="624" y="410" width="72" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="660" y="426" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 12–13</text>
+  <rect x="766" y="410" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="811" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="624" y="466" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Evaluasi model</text>
+  <text x="624" y="512" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Akurasi, baseline, confusion</text>
+  <text x="624" y="529" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">matrix, dan laporan per kelas.</text>
+  <text x="624" y="546" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Tulis makna angka, bukan skor saja.</text>
+  <rect x="622" y="562" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="634" y="580" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">prediksi = model.predict(X_test)</text>
+  <text x="634" y="596" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">accuracy_score(y_test, prediksi)</text>
+  <text x="634" y="612" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">confusion_matrix(y_test, prediksi)</text>
+
+  <!-- card 8 -->
+  <rect x="888" y="398" width="264" height="244" rx="16" fill="#0f172a" opacity="0.05"/>
+  <rect x="888" y="392" width="264" height="244" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="904" y="410" width="78" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="943" y="426" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e" text-anchor="middle">SEL 14–17</text>
+  <rect x="1046" y="410" width="90" height="24" rx="12" fill="#fef3c7"/>
+  <text x="1091" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">TEKS + KODE</text>
+  <text x="904" y="466" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Prediksi, refleksi,</text>
+  <text x="904" y="485" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">ekspor</text>
+  <text x="904" y="512" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">Uji 3 profil baru, jawab refleksi,</text>
+  <text x="904" y="529" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">lalu ekspor hasil_evaluasi.csv</text>
+  <text x="904" y="546" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#475569">bila diperlukan.</text>
+  <rect x="902" y="562" width="236" height="60" rx="10" fill="#0f172a"/>
+  <text x="914" y="580" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">model.predict(profil_baru)</text>
+  <text x="914" y="596" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#e2e8f0">model.predict_proba(profil_baru)</text>
+  <text x="914" y="612" font-family="'DejaVu Sans Mono', monospace" font-size="9.8" fill="#a7f3d0">hasil.to_csv("hasil_evaluasi.csv")</text>
+
+  <!-- bottom strip -->
+  <rect x="48" y="660" width="1104" height="96" rx="16" fill="#0f172a"/>
+  <circle cx="86" cy="694" r="16" fill="#fbbf24"/>
+  <path d="M86 686v9" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="86" cy="701" r="2.2" fill="#78350f"/>
+  <text x="114" y="691" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff">Kunci: satu runtime, satu namespace. Variabel dari sel sebelumnya tersedia di sel berikutnya selama runtime terhubung.</text>
+  <text x="114" y="718" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#cbd5e1">Jika runtime terputus atau di-restart, variabel hilang: klik Connect lalu Run all dari awal. Jangan menebak output lama—jalankan ulang.</text>
+  <text x="72" y="740" font-family="Arial, Helvetica, sans-serif" font-size="11.2" fill="#94a3b8">Notebook: template-notebook-python-ai-id.ipynb · 9 sel teks + 9 sel kode · data dummy 120 baris</text>
+  <text x="48" y="782" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Ilustrasi orisinal. Versi bahasa Inggris: template-notebook-python-ai-en.ipynb.</text>
+</svg>

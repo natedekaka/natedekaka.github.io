@@ -6,7 +6,11 @@
       "date": "2027-01-15",
       "publishedAt": "2027-01-14T17:00:00Z",
       "kelas": "XI",
-      "topik": ["ai", "etika", "sekolah"],
+      "topik": [
+        "ai",
+        "etika",
+        "sekolah"
+      ],
       "status": "draft"
     },
     {
@@ -15,7 +19,11 @@
       "date": "2026-12-22",
       "publishedAt": "2026-12-21T22:49:05Z",
       "kelas": "Umum",
-      "topik": ["ai", "machine-learning", "supervised-learning"],
+      "topik": [
+        "ai",
+        "machine-learning",
+        "supervised-learning"
+      ],
       "status": "published"
     },
     {
@@ -24,7 +32,10 @@
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T10:00:00Z",
       "kelas": "Umum",
-      "topik": ["ai", "teachable-machine"],
+      "topik": [
+        "ai",
+        "teachable-machine"
+      ],
       "status": "published"
     },
     {
@@ -33,7 +44,12 @@
       "date": "2026-12-24",
       "publishedAt": "2026-12-23T22:58:33Z",
       "kelas": "Umum",
-      "topik": ["ai", "data-privacy", "chatgpt", "etika-ai"],
+      "topik": [
+        "ai",
+        "data-privacy",
+        "chatgpt",
+        "etika-ai"
+      ],
       "status": "published"
     },
     {
@@ -42,7 +58,10 @@
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T00:00:00Z",
       "kelas": "X",
-      "topik": ["komputasional", "pilar"],
+      "topik": [
+        "komputasional",
+        "pilar"
+      ],
       "status": "published"
     },
     {
@@ -51,7 +70,12 @@
       "date": "2026-12-24",
       "publishedAt": "2026-12-23T23:20:00Z",
       "kelas": "Umum",
-      "topik": ["ai", "machine-learning", "unsupervised-learning", "clustering"],
+      "topik": [
+        "ai",
+        "machine-learning",
+        "unsupervised-learning",
+        "clustering"
+      ],
       "status": "published"
     },
     {
@@ -60,7 +84,12 @@
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T00:05:00Z",
       "kelas": "Umum",
-      "topik": ["ai", "machine-learning", "reinforcement-learning", "reward"],
+      "topik": [
+        "ai",
+        "machine-learning",
+        "reinforcement-learning",
+        "reward"
+      ],
       "status": "published"
     },
     {
@@ -69,7 +98,11 @@
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T00:10:00Z",
       "kelas": "Umum",
-      "topik": ["ai", "karir", "profesi-baru"],
+      "topik": [
+        "ai",
+        "karir",
+        "profesi-baru"
+      ],
       "status": "published"
     },
     {
@@ -78,7 +111,24 @@
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T02:30:00Z",
       "kelas": "XII",
-      "topik": ["Big Data", "Visualisasi Data"],
+      "topik": [
+        "Big Data",
+        "Visualisasi Data"
+      ],
+      "status": "published"
+    },
+    {
+      "slug": "cara-menggunakan-google-colab-pembelajaran-python-ai-kelas",
+      "title": "Cara Menggunakan Google Colab untuk Pembelajaran Python & AI di Kelas (Kelas XI)",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T03:30:00Z",
+      "kelas": "XI",
+      "topik": [
+        "google-colab",
+        "python",
+        "ai",
+        "machine-learning"
+      ],
       "status": "published"
     },
     {
@@ -87,7 +137,10 @@
       "date": "2026-11-15",
       "publishedAt": "2026-11-14T18:30:00Z",
       "kelas": "X",
-      "topik": ["keamanan-siber", "akun-aman"],
+      "topik": [
+        "keamanan-siber",
+        "akun-aman"
+      ],
       "status": "archived"
     },
     {
@@ -96,7 +149,10 @@
       "date": "2026-11-15",
       "publishedAt": "2026-11-14T19:00:00Z",
       "kelas": "XI",
-      "topik": ["keamanan-siber", "rekayasa-sosial"],
+      "topik": [
+        "keamanan-siber",
+        "rekayasa-sosial"
+      ],
       "status": "archived"
     },
     {
@@ -105,11 +161,13 @@
       "date": "2026-11-15",
       "publishedAt": "2026-11-14T19:30:00Z",
       "kelas": "XII",
-      "topik": ["keamanan-siber", "proyek-kolaborasi"],
+      "topik": [
+        "keamanan-siber",
+        "proyek-kolaborasi"
+      ],
       "status": "archived"
     }
   ],
-
   "kegiatan": [
     {
       "slug": "contoh-refleksi-mengajar-2026-12-20",

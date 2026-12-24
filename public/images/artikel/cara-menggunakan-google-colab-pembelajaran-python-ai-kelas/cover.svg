@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Lab Python dan AI di Browser dengan Google Colab</title>
+  <desc id="d">Ilustrasi notebook Google Colab berisi sel kode Python dan output akurasi model 91,7 persen, terhubung ke kartu sel kode, data dummy, dan evaluasi model AI.</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3.5 L0,7 Z" fill="#0f766e"/></marker>
+    <linearGradient id="gTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" rx="0" fill="#f8fafc"/>
+  <ellipse cx="620" cy="0" rx="760" ry="238" fill="#ccfbf1" opacity="0.40"/>
+  <ellipse cx="1110" cy="620" rx="380" ry="190" fill="#fef3c7" opacity="0.50"/>
+  <text x="64" y="58" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" letter-spacing="1.8">GOOGLE COLAB · PYTHON &amp; AI · KELAS XI</text>
+  <text x="64" y="122" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#0f172a" text-anchor="start">Lab Python &amp; AI di Browser</text>
+  <text x="64" y="162" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#475569" text-anchor="start">Panduan praktis Google Colab untuk pembelajaran di kelas</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700">
+    <rect x="64" y="190" width="126" height="32" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <text x="127" y="211" fill="#0f766e" text-anchor="middle">Setup cepat</text>
+    <rect x="200" y="190" width="148" height="32" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <text x="274" y="211" fill="#0f766e" text-anchor="middle">Tanpa instalasi</text>
+    <rect x="358" y="190" width="168" height="32" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <text x="442" y="211" fill="#0f766e" text-anchor="middle">Template siap pakai</text>
+  </g>
+
+  <!-- Notebook window -->
+  <rect x="48" y="252" width="700" height="332" rx="18" fill="#0f172a" opacity="0.08"/>
+  <rect x="44" y="246" width="700" height="332" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M44 264a18 18 0 0 1 18-18h664a18 18 0 0 1 18 18v28H44z" fill="#f1f5f9"/>
+  <circle cx="68" cy="270" r="6" fill="#f97316"/>
+  <circle cx="88" cy="270" r="6" fill="#fbbf24"/>
+  <circle cx="108" cy="270" r="6" fill="#14b8a6"/>
+  <rect x="132" y="258" width="286" height="24" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="148" y="274" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" fill="#475569">colab.research.google.com</text>
+  <rect x="644" y="257" width="84" height="26" rx="13" fill="#0f766e"/>
+  <text x="686" y="274" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Connect</text>
+
+  <!-- Sidebar -->
+  <rect x="44" y="292" width="64" height="286" fill="#f8fafc"/>
+  <line x1="108" y1="292" x2="108" y2="578" stroke="#e2e8f0" stroke-width="1"/>
+  <g fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round">
+    <rect x="66" y="314" width="20" height="16" rx="3"/>
+    <line x1="66" y1="320" x2="86" y2="320"/>
+    <line x1="66" y1="325" x2="86" y2="325"/>
+    <circle cx="76" cy="356" r="7"/>
+    <line x1="81" y1="361" x2="87" y2="367"/>
+    <path d="M67 389l6 6l-6 6M76 401h9"/>
+    <circle cx="76" cy="436" r="5"/>
+    <path d="M77 441v10h8v-5h-3"/>
+    <path d="M65 475h18l4 5v14H65z"/>
+    <line x1="65" y1="482" x2="87" y2="482"/>
+    <path d="M67 523c0-4 4-6 7-4c2-4 8-3 8 2c4 0 6 5 3 8H70c-4 0-5-4-3-6z"/>
+    <rect x="67" y="550" width="18" height="14" rx="2"/>
+    <path d="M71 555l4 3l-4 3M77 562h4"/>
+  </g>
+  <circle cx="76" cy="436" r="13" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+
+  <!-- Cell 1 -->
+  <rect x="126" y="308" width="594" height="112" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="148" cy="336" r="12" fill="#ccfbf1"/>
+  <path d="M145 330l9 6l-9 6z" fill="#0f766e"/>
+  <text x="170" y="334" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" fill="#0f172a">from sklearn.linear_model import LogisticRegression</text>
+  <text x="170" y="353" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155">model = LogisticRegression(max_iter=1000)</text>
+  <text x="170" y="372" font-family="'DejaVu Sans Mono', monospace" font-size="12.5" fill="#334155">model.fit(X_train, y_train)</text>
+  <rect x="158" y="385" width="530" height="24" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+  <text x="170" y="401" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">Output</text>
+  <text x="218" y="401" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" fill="#0f172a">LogisticRegression(max_iter=1000)</text>
+
+  <!-- Cell 2 -->
+  <rect x="126" y="432" width="594" height="66" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="148" y="457" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#b45309" letter-spacing="1">TEKS</text>
+  <text x="194" y="458" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Evaluasi model</text>
+  <text x="194" y="479" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Bandingkan akurasi dengan baseline, lalu baca confusion matrix.</text>
+
+  <!-- Cell 3 -->
+  <rect x="126" y="510" width="594" height="48" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="148" y="531" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" fill="#334155">akurasi = accuracy_score(y_test, prediksi)</text>
+  <rect x="476" y="518" width="226" height="30" rx="15" fill="#dcfce7"/>
+  <text x="589" y="538" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#166534" text-anchor="middle">Akurasi 91,7% · 22/24 benar</text>
+
+  <!-- Right cards -->
+  <rect x="782" y="248" width="352" height="92" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="800" y="266" width="54" height="54" rx="14" fill="#ccfbf1"/>
+  <text x="827" y="301" font-family="'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">&lt;/&gt;</text>
+  <text x="872" y="286" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Sel kode &amp; teks</text>
+  <text x="872" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Python langsung di browser</text>
+  <line x1="958" y1="344" x2="958" y2="366" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="782" y="372" width="352" height="92" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="800" y="390" width="54" height="54" rx="14" fill="#dcfce7"/>
+  <path d="M812 407h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-16l-8 7v-7a4 4 0 0 1-2-3v-11a4 4 0 0 1 4-4z" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+  <path d="M820 413h18M820 420h12" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/>
+  <text x="872" y="410" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Data &amp; Drive</text>
+  <text x="872" y="432" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">CSV dummy · 120 baris</text>
+  <line x1="958" y1="468" x2="958" y2="490" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="782" y="496" width="352" height="98" rx="16" fill="#0f172a"/>
+  <rect x="800" y="516" width="54" height="54" rx="14" fill="#fef3c7"/>
+  <path d="M827 528l3.2 6.5l7.2 1l-5.2 5l1.2 7.1l-6.4-3.4l-6.4 3.4l1.2-7.1l-5.2-5l7.2-1z" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="872" y="535" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Model AI &amp; evaluasi</text>
+  <text x="872" y="557" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#cbd5e1">Akurasi 91,7% pada data uji</text>
+  <text x="872" y="575" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#94a3b8">Bandingkan dengan baseline 62,5%</text>
+
+  <text x="64" y="608" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Ilustrasi orisinal. Angka hasil model dari data-belajar-dummy.csv (data sintetis, bukan siswa nyata).</text>
+  <text x="1152" y="608" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b" text-anchor="end">Kelas XI · Informatika</text>
+</svg>
