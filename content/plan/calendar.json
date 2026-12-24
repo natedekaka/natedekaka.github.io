@@ -73,6 +73,15 @@
       "status": "published"
     },
     {
+      "slug": "big-data-visualisasi-data-looker-studio-google-sheets",
+      "title": "Big Data & Visualisasi Data dengan Looker Studio / Google Sheets: Praktik Dashboard Sekolah (Kelas XII)",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T02:30:00Z",
+      "kelas": "XII",
+      "topik": ["Big Data", "Visualisasi Data"],
+      "status": "published"
+    },
+    {
       "slug": "keamanan-siber-siswa-kelas-x-akun-aman",
       "title": "Keamanan Siber Siswa: Akun Aman Sejak Awal",
       "date": "2026-11-15",

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" role="img" aria-labelledby="t d">
+  <title id="t">Anatomi dashboard nilai kelas XII</title>
+  <desc id="d">Mock dashboard berisi kontrol filter, empat scorecard (rata-rata 78,6; tuntas 66,9%; 960 data nilai; kehadiran 83,7%), grafik batang rata-rata per mapel, grafik garis tren empat asesmen, dan tabel rata-rata serta persentase tuntas per kelas.</desc>
+  <defs></defs>
+<rect x="0" y="0" width="1200" height="770" rx="0" fill="#f8fafc"/>
+<ellipse cx="600" cy="0" rx="760" ry="200" fill="#ccfbf1" opacity="0.32"/>
+<text x="64" y="78" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a" text-anchor="start">Anatomi Dashboard Nilai Kelas XII</text>
+<text x="64" y="112" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#475569" text-anchor="start">Contoh laporan data dummy: 4 kelas, 3 mapel, 4 asesmen, 80 siswa, 960 nilai.</text>
+<rect x="69" y="141" width="1072" height="474" rx="20" fill="#0f172a" opacity="0.07"/>
+<rect x="64" y="134" width="1072" height="474" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="88" y="168" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#0f172a" text-anchor="start">Dashboard Nilai Kelas XII</text>
+<text x="88" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start">Tahun Ajaran 2026/2027 · SMA Contoh Nusantara · data dummy</text>
+<rect x="652" y="150" width="150" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="664" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Tahun: 2026/2027</text>
+<rect x="810" y="150" width="154" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="822" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Mapel: Semua ▾</text>
+<rect x="972" y="150" width="140" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="984" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Kelas: Semua ▾</text>
+<circle cx="810" cy="150" r="12" fill="#2563eb"/>
+<text x="810" y="154.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<line x1="84" y1="212" x2="1116" y2="212" stroke="#e8eef5" stroke-width="1.2" stroke-linecap="butt"/>
+<rect x="88" y="226" width="244" height="86" rx="12" fill="#f8fafc" stroke="#e8eef5" stroke-width="1"/>
+<text x="104" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#64748b" text-anchor="start">Rata-rata nilai</text>
+<text x="104" y="284" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">78,6</text>
+<text x="104" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">dari 960 nilai</text>
+<circle cx="316" cy="242" r="12" fill="#2563eb"/>
+<text x="316" y="246" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="344" y="226" width="244" height="86" rx="12" fill="#f8fafc" stroke="#e8eef5" stroke-width="1"/>
+<text x="360" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#64748b" text-anchor="start">Tuntas (≥75)</text>
+<text x="360" y="284" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0f766e" text-anchor="start">66,9%</text>
+<text x="360" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">642 dari 960 nilai</text>
+<rect x="600" y="226" width="244" height="86" rx="12" fill="#f8fafc" stroke="#e8eef5" stroke-width="1"/>
+<text x="616" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#64748b" text-anchor="start">Data nilai</text>
+<text x="616" y="284" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">960</text>
+<text x="616" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">80 siswa × 12 nilai</text>
+<rect x="856" y="226" width="244" height="86" rx="12" fill="#f8fafc" stroke="#e8eef5" stroke-width="1"/>
+<text x="872" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#64748b" text-anchor="start">Kehadiran rata-rata</text>
+<text x="872" y="284" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">83,7%</text>
+<text x="872" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">dari data kehadiran dummy</text>
+<rect x="88" y="326" width="340" height="258" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="106" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Rata-rata per mapel</text>
+<circle cx="410" cy="346" r="12" fill="#2563eb"/>
+<text x="410" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="106" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Informatika</text>
+<rect x="196" y="392" width="150" height="22" rx="11" fill="#f1f5f9"/>
+<rect x="196" y="392" width="123.1828125" height="22" rx="11" fill="#0f766e"/>
+<text x="326.1828125" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">82,1</text>
+<text x="106" y="456" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">B. Indonesia</text>
+<rect x="196" y="440" width="150" height="22" rx="11" fill="#f1f5f9"/>
+<rect x="196" y="440" width="118.60312499999999" height="22" rx="11" fill="#0d9488"/>
+<text x="321.603125" y="456" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">79,1</text>
+<text x="106" y="504" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Matematika</text>
+<rect x="196" y="488" width="150" height="22" rx="11" fill="#f1f5f9"/>
+<rect x="196" y="488" width="112.02187500000001" height="22" rx="11" fill="#14b8a6"/>
+<text x="315.021875" y="504" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">74,7</text>
+<text x="106" y="566" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">Skor skala 0–100; Matematika paling rendah.</text>
+<rect x="444" y="326" width="316" height="258" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="462" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Tren rata-rata per asesmen</text>
+<circle cx="742" cy="346" r="12" fill="#2563eb"/>
+<text x="742" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="476" y1="482.4" x2="734" y2="482.4" stroke="#eef2f6" stroke-width="1" stroke-linecap="butt"/>
+<text x="470" y="486.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="end">76</text>
+<line x1="476" y1="458.8" x2="734" y2="458.8" stroke="#eef2f6" stroke-width="1" stroke-linecap="butt"/>
+<text x="470" y="462.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="end">78</text>
+<line x1="476" y1="435.2" x2="734" y2="435.2" stroke="#eef2f6" stroke-width="1" stroke-linecap="butt"/>
+<text x="470" y="439.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="end">80</text>
+<line x1="476" y1="411.6" x2="734" y2="411.6" stroke="#eef2f6" stroke-width="1" stroke-linecap="butt"/>
+<text x="470" y="415.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="end">82</text>
+<polyline points="492.0,506 492.0,482.64583333333326 567.3333333333334,457.325 642.6666666666666,447.14750000000004 718.0,418.6308333333333 718.0,506" stroke="none" fill="#dbeafe" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="492.0,482.64583333333326 567.3333333333334,457.325 642.6666666666666,447.14750000000004 718.0,418.6308333333333" stroke="#2563eb" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="492.0" cy="482.64583333333326" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text x="492.0" y="470.64583333333326" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">76,0</text>
+<text x="492.0" y="528" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">F1</text>
+<circle cx="567.3333333333334" cy="457.325" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text x="567.3333333333334" y="445.325" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">78,1</text>
+<text x="567.3333333333334" y="528" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">F2</text>
+<circle cx="642.6666666666666" cy="447.14750000000004" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text x="642.6666666666666" y="435.14750000000004" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">79,0</text>
+<text x="642.6666666666666" y="528" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">ST</text>
+<circle cx="718.0" cy="418.6308333333333" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text x="718.0" y="406.6308333333333" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">81,4</text>
+<text x="718.0" y="528" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">SA</text>
+<text x="602.0" y="566" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">F1–F2 formatif · ST sumatif tengah · SA sumatif akhir</text>
+<rect x="776" y="326" width="336" height="258" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="794" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Rata-rata &amp; tuntas per kelas</text>
+<circle cx="1094" cy="346" r="12" fill="#2563eb"/>
+<text x="1094" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="794" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start">Kelas</text>
+<text x="962" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="end">Rata-rata</text>
+<text x="1094" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="end">Tuntas</text>
+<line x1="794" y1="402" x2="1094" y2="402" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="794" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">XII-1</text>
+<text x="962" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">80,4</text>
+<text x="1094" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f766e" text-anchor="end">75,8%</text>
+<line x1="794" y1="442" x2="1094" y2="442" stroke="#f1f5f9" stroke-width="1" stroke-linecap="butt"/>
+<text x="794" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">XII-2</text>
+<text x="962" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">79,2</text>
+<text x="1094" y="466" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f766e" text-anchor="end">72,9%</text>
+<line x1="794" y1="478" x2="1094" y2="478" stroke="#f1f5f9" stroke-width="1" stroke-linecap="butt"/>
+<text x="794" y="502" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">XII-3</text>
+<text x="962" y="502" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">75,4</text>
+<text x="1094" y="502" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#b45309" text-anchor="end">51,7%</text>
+<line x1="794" y1="514" x2="1094" y2="514" stroke="#f1f5f9" stroke-width="1" stroke-linecap="butt"/>
+<text x="794" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">XII-4</text>
+<text x="962" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">79,5</text>
+<text x="1094" y="538" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#b45309" text-anchor="end">67,1%</text>
+<text x="794" y="566" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#b45309" text-anchor="start">XII-3 Matematika: 69,3 · tuntas 25,0%</text>
+<rect x="64" y="628" width="200" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="88" cy="652" r="12" fill="#2563eb"/>
+<text x="88" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="108" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Kontrol filter</text>
+<text x="78" y="682" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">Pembaca memilih mapel</text>
+<text x="78" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">atau kelas yang dilihat.</text>
+<rect x="282" y="628" width="200" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="306" cy="652" r="12" fill="#2563eb"/>
+<text x="306" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="326" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Scorecard</text>
+<text x="296" y="682" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">Satu angka kunci:</text>
+<text x="296" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">rata-rata atau persentase.</text>
+<rect x="500" y="628" width="200" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="524" cy="652" r="12" fill="#2563eb"/>
+<text x="524" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="544" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Grafik batang</text>
+<text x="514" y="682" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">Membandingkan kategori;</text>
+<text x="514" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">urutkan dari terbesar.</text>
+<rect x="718" y="628" width="200" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="742" cy="652" r="12" fill="#2563eb"/>
+<text x="742" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="762" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Grafik garis</text>
+<text x="732" y="682" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">Menunjukkan arah tren</text>
+<text x="732" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">antarwaktu/asesmen.</text>
+<rect x="936" y="628" width="200" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="960" cy="652" r="12" fill="#2563eb"/>
+<text x="960" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="980" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Tabel ringkas</text>
+<text x="950" y="682" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">Detail angka presisi;</text>
+<text x="950" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">jangan terlalu banyak baris.</text>
+<text x="64" y="748" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start">Prinsip: setiap grafik harus menjawab pertanyaan. Jangan menumpuk semua angka di satu halaman hanya karena bisa.</text>
+</svg>

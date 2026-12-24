@@ -1,0 +1,961 @@
+tanggal,bulan,kelas,mapel,asesmen,siswa_id,nilai
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S001,86
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S002,88
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S003,81
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S004,82
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S005,70
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S006,80
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S007,87
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S008,72
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S009,97
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S010,91
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S011,72
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S012,85
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S013,92
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S014,69
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S015,78
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S016,80
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S017,52
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S018,76
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S019,68
+2026-08-21,2026-08,XII-1,Informatika,Formatif 1,S020,66
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S001,88
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S002,89
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S003,86
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S004,90
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S005,87
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S006,77
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S007,80
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S008,70
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S009,88
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S010,83
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S011,82
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S012,82
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S013,91
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S014,72
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S015,68
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S016,75
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S017,49
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S018,72
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S019,64
+2026-08-21,2026-08,XII-1,Matematika,Formatif 1,S020,47
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S001,88
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S002,76
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S003,84
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S004,83
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S005,79
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S006,91
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S007,87
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S008,82
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S009,71
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S010,93
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S011,80
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S012,94
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S013,86
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S014,72
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S015,80
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S016,62
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S017,55
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S018,74
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S019,61
+2026-08-21,2026-08,XII-1,Bahasa Indonesia,Formatif 1,S020,76
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S021,78
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S022,91
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S023,74
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S024,81
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S025,73
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S026,79
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S027,86
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S028,76
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S029,55
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S030,81
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S031,79
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S032,99
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S033,84
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S034,84
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S035,73
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S036,77
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S037,85
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S038,75
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S039,92
+2026-08-21,2026-08,XII-2,Informatika,Formatif 1,S040,61
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S021,72
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S022,68
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S023,82
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S024,92
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S025,55
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S026,75
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S027,79
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S028,76
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S029,46
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S030,67
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S031,84
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S032,85
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S033,66
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S034,73
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S035,75
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S036,67
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S037,84
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S038,81
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S039,82
+2026-08-21,2026-08,XII-2,Matematika,Formatif 1,S040,59
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S021,74
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S022,80
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S023,72
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S024,90
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S025,62
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S026,80
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S027,79
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S028,81
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S029,52
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S030,76
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S031,80
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S032,90
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S033,71
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S034,89
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S035,87
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S036,80
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S037,91
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S038,73
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S039,81
+2026-08-21,2026-08,XII-2,Bahasa Indonesia,Formatif 1,S040,60
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S041,74
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S042,64
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S043,71
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S044,71
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S045,73
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S046,89
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S047,70
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S048,80
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S049,77
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S050,63
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S051,83
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S052,74
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S053,90
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S054,69
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S055,80
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S056,78
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S057,77
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S058,88
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S059,77
+2026-08-21,2026-08,XII-3,Informatika,Formatif 1,S060,91
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S041,65
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S042,57
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S043,74
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S044,57
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S045,57
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S046,74
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S047,69
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S048,61
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S049,72
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S050,70
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S051,71
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S052,62
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S053,79
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S054,69
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S055,72
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S056,79
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S057,69
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S058,59
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S059,67
+2026-08-21,2026-08,XII-3,Matematika,Formatif 1,S060,72
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S041,69
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S042,61
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S043,80
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S044,63
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S045,69
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S046,76
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S047,75
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S048,79
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S049,97
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S050,67
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S051,72
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S052,70
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S053,82
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S054,81
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S055,74
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S056,80
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S057,82
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S058,70
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S059,68
+2026-08-21,2026-08,XII-3,Bahasa Indonesia,Formatif 1,S060,79
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S061,84
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S062,67
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S063,100
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S064,100
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S065,80
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S066,95
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S067,74
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S068,67
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S069,86
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S070,80
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S071,72
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S072,88
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S073,87
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S074,78
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S075,61
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S076,70
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S077,82
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S078,59
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S079,92
+2026-08-21,2026-08,XII-4,Informatika,Formatif 1,S080,77
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S061,79
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S062,61
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S063,76
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S064,91
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S065,68
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S066,83
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S067,74
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S068,61
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S069,80
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S070,72
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S071,70
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S072,65
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S073,86
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S074,79
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S075,57
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S076,59
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S077,74
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S078,53
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S079,83
+2026-08-21,2026-08,XII-4,Matematika,Formatif 1,S080,75
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S061,77
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S062,71
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S063,87
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S064,99
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S065,66
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S066,76
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S067,77
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S068,59
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S069,83
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S070,70
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S071,79
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S072,85
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S073,79
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S074,82
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S075,63
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S076,73
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S077,77
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S078,56
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S079,85
+2026-08-21,2026-08,XII-4,Bahasa Indonesia,Formatif 1,S080,73
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S001,95
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S002,87
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S003,83
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S004,86
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S005,83
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S006,80
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S007,88
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S008,77
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S009,100
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S010,89
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S011,80
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S012,89
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S013,99
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S014,78
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S015,79
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S016,73
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S017,63
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S018,79
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S019,75
+2026-09-18,2026-09,XII-1,Informatika,Formatif 2,S020,64
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S001,84
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S002,82
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S003,91
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S004,80
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S005,90
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S006,79
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S007,88
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S008,62
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S009,81
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S010,70
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S011,79
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S012,91
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S013,88
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S014,77
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S015,89
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S016,71
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S017,50
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S018,84
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S019,70
+2026-09-18,2026-09,XII-1,Matematika,Formatif 2,S020,63
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S001,90
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S002,81
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S003,96
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S004,79
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S005,73
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S006,78
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S007,98
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S008,81
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S009,85
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S010,84
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S011,81
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S012,82
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S013,88
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S014,73
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S015,86
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S016,66
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S017,63
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S018,72
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S019,65
+2026-09-18,2026-09,XII-1,Bahasa Indonesia,Formatif 2,S020,70
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S021,87
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S022,86
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S023,74
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S024,92
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S025,82
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S026,87
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S027,84
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S028,83
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S029,56
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S030,71
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S031,76
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S032,92
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S033,83
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S034,91
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S035,77
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S036,86
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S037,94
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S038,77
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S039,80
+2026-09-18,2026-09,XII-2,Informatika,Formatif 2,S040,71
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S021,81
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S022,78
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S023,81
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S024,92
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S025,53
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S026,73
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S027,82
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S028,76
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S029,51
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S030,71
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S031,77
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S032,79
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S033,80
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S034,73
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S035,79
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S036,67
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S037,89
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S038,74
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S039,83
+2026-09-18,2026-09,XII-2,Matematika,Formatif 2,S040,56
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S021,76
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S022,79
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S023,77
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S024,78
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S025,68
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S026,81
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S027,90
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S028,78
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S029,58
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S030,90
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S031,86
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S032,89
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S033,79
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S034,82
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S035,83
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S036,80
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S037,90
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S038,79
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S039,87
+2026-09-18,2026-09,XII-2,Bahasa Indonesia,Formatif 2,S040,61
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S041,80
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S042,64
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S043,77
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S044,83
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S045,88
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S046,85
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S047,81
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S048,76
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S049,78
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S050,67
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S051,88
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S052,73
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S053,83
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S054,86
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S055,84
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S056,84
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S057,80
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S058,89
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S059,84
+2026-09-18,2026-09,XII-3,Informatika,Formatif 2,S060,72
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S041,64
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S042,59
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S043,68
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S044,53
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S045,58
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S046,73
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S047,83
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S048,79
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S049,66
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S050,71
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S051,74
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S052,75
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S053,87
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S054,62
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S055,77
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S056,77
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S057,71
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S058,63
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S059,55
+2026-09-18,2026-09,XII-3,Matematika,Formatif 2,S060,70
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S041,66
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S042,57
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S043,78
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S044,62
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S045,69
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S046,81
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S047,79
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S048,78
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S049,85
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S050,72
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S051,85
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S052,75
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S053,92
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S054,73
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S055,83
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S056,82
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S057,84
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S058,62
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S059,71
+2026-09-18,2026-09,XII-3,Bahasa Indonesia,Formatif 2,S060,71
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S061,81
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S062,64
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S063,100
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S064,100
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S065,81
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S066,96
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S067,71
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S068,67
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S069,85
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S070,79
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S071,84
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S072,95
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S073,96
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S074,100
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S075,54
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S076,75
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S077,94
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S078,69
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S079,100
+2026-09-18,2026-09,XII-4,Informatika,Formatif 2,S080,74
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S061,75
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S062,67
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S063,89
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S064,99
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S065,67
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S066,82
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S067,64
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S068,64
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S069,77
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S070,73
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S071,70
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S072,82
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S073,79
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S074,82
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S075,59
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S076,69
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S077,83
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S078,63
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S079,100
+2026-09-18,2026-09,XII-4,Matematika,Formatif 2,S080,70
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S061,84
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S062,73
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S063,92
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S064,95
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S065,74
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S066,87
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S067,78
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S068,74
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S069,84
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S070,67
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S071,70
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S072,90
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S073,82
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S074,92
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S075,52
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S076,66
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S077,86
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S078,51
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S079,88
+2026-09-18,2026-09,XII-4,Bahasa Indonesia,Formatif 2,S080,72
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S001,87
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S002,94
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S003,81
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S004,79
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S005,84
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S006,87
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S007,96
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S008,76
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S009,92
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S010,84
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S011,82
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S012,88
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S013,92
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S014,76
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S015,77
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S016,77
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S017,64
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S018,83
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S019,73
+2026-10-16,2026-10,XII-1,Informatika,Sumatif Tengah,S020,78
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S001,79
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S002,93
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S003,90
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S004,83
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S005,79
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S006,65
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S007,82
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S008,64
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S009,81
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S010,89
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S011,88
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S012,88
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S013,86
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S014,72
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S015,72
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S016,72
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S017,59
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S018,83
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S019,71
+2026-10-16,2026-10,XII-1,Matematika,Sumatif Tengah,S020,56
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S001,86
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S002,83
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S003,100
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S004,85
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S005,73
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S006,92
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S007,97
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S008,80
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S009,78
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S010,84
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S011,82
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S012,83
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S013,80
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S014,67
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S015,79
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S016,51
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S017,59
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S018,78
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S019,70
+2026-10-16,2026-10,XII-1,Bahasa Indonesia,Sumatif Tengah,S020,90
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S021,78
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S022,89
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S023,89
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S024,85
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S025,70
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S026,79
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S027,90
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S028,71
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S029,59
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S030,85
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S031,84
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S032,96
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S033,78
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S034,93
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S035,77
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S036,78
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S037,89
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S038,82
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S039,93
+2026-10-16,2026-10,XII-2,Informatika,Sumatif Tengah,S040,73
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S021,74
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S022,86
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S023,74
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S024,86
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S025,60
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S026,85
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S027,83
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S028,76
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S029,47
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S030,68
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S031,82
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S032,82
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S033,71
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S034,77
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S035,81
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S036,70
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S037,85
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S038,78
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S039,82
+2026-10-16,2026-10,XII-2,Matematika,Sumatif Tengah,S040,70
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S021,69
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S022,86
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S023,74
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S024,89
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S025,76
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S026,84
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S027,91
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S028,82
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S029,59
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S030,86
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S031,88
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S032,100
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S033,82
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S034,85
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S035,84
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S036,78
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S037,85
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S038,82
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S039,85
+2026-10-16,2026-10,XII-2,Bahasa Indonesia,Sumatif Tengah,S040,64
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S041,82
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S042,77
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S043,74
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S044,86
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S045,86
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S046,87
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S047,89
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S048,73
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S049,93
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S050,69
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S051,90
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S052,80
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S053,93
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S054,71
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S055,85
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S056,80
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S057,93
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S058,87
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S059,82
+2026-10-16,2026-10,XII-3,Informatika,Sumatif Tengah,S060,90
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S041,67
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S042,54
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S043,72
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S044,69
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S045,57
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S046,70
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S047,68
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S048,62
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S049,70
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S050,62
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S051,79
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S052,70
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S053,77
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S054,70
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S055,74
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S056,82
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S057,64
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S058,64
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S059,62
+2026-10-16,2026-10,XII-3,Matematika,Sumatif Tengah,S060,78
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S041,72
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S042,73
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S043,84
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S044,64
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S045,65
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S046,80
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S047,82
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S048,71
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S049,82
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S050,60
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S051,79
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S052,74
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S053,76
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S054,83
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S055,80
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S056,95
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S057,86
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S058,70
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S059,79
+2026-10-16,2026-10,XII-3,Bahasa Indonesia,Sumatif Tengah,S060,74
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S061,92
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S062,71
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S063,93
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S064,100
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S065,84
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S066,91
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S067,85
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S068,76
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S069,84
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S070,76
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S071,87
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S072,94
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S073,86
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S074,89
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S075,67
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S076,75
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S077,96
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S078,65
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S079,99
+2026-10-16,2026-10,XII-4,Informatika,Sumatif Tengah,S080,85
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S061,82
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S062,60
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S063,91
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S064,83
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S065,82
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S066,80
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S067,71
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S068,63
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S069,85
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S070,64
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S071,75
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S072,76
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S073,87
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S074,91
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S075,51
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S076,58
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S077,86
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S078,59
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S079,100
+2026-10-16,2026-10,XII-4,Matematika,Sumatif Tengah,S080,59
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S061,78
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S062,73
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S063,94
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S064,100
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S065,81
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S066,87
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S067,80
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S068,80
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S069,79
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S070,74
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S071,74
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S072,85
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S073,83
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S074,87
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S075,56
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S076,73
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S077,87
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S078,66
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S079,93
+2026-10-16,2026-10,XII-4,Bahasa Indonesia,Sumatif Tengah,S080,79
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S001,93
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S002,88
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S003,79
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S004,81
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S005,87
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S006,91
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S007,100
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S008,82
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S009,92
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S010,100
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S011,91
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S012,92
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S013,94
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S014,89
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S015,75
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S016,86
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S017,72
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S018,81
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S019,83
+2026-11-20,2026-11,XII-1,Informatika,Sumatif Akhir,S020,76
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S001,77
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S002,84
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S003,96
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S004,83
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S005,75
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S006,84
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S007,76
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S008,78
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S009,84
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S010,94
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S011,90
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S012,83
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S013,89
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S014,82
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S015,84
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S016,75
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S017,61
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S018,77
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S019,75
+2026-11-20,2026-11,XII-1,Matematika,Sumatif Akhir,S020,56
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S001,86
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S002,77
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S003,94
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S004,91
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S005,83
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S006,91
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S007,100
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S008,84
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S009,83
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S010,97
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S011,83
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S012,86
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S013,94
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S014,78
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S015,89
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S016,63
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S017,71
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S018,85
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S019,67
+2026-11-20,2026-11,XII-1,Bahasa Indonesia,Sumatif Akhir,S020,72
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S021,93
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S022,97
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S023,80
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S024,90
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S025,82
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S026,85
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S027,89
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S028,82
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S029,63
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S030,79
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S031,85
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S032,94
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S033,81
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S034,99
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S035,85
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S036,82
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S037,87
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S038,83
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S039,94
+2026-11-20,2026-11,XII-2,Informatika,Sumatif Akhir,S040,68
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S021,72
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S022,76
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S023,77
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S024,87
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S025,67
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S026,80
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S027,88
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S028,89
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S029,54
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S030,72
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S031,77
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S032,90
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S033,72
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S034,72
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S035,78
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S036,63
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S037,95
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S038,81
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S039,87
+2026-11-20,2026-11,XII-2,Matematika,Sumatif Akhir,S040,62
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S021,77
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S022,92
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S023,82
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S024,86
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S025,74
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S026,95
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S027,92
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S028,83
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S029,66
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S030,79
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S031,92
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S032,90
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S033,76
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S034,85
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S035,86
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S036,80
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S037,98
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S038,86
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S039,82
+2026-11-20,2026-11,XII-2,Bahasa Indonesia,Sumatif Akhir,S040,68
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S041,81
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S042,73
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S043,89
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S044,81
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S045,79
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S046,90
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S047,86
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S048,87
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S049,80
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S050,72
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S051,90
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S052,88
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S053,87
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S054,78
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S055,86
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S056,86
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S057,85
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S058,81
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S059,78
+2026-11-20,2026-11,XII-3,Informatika,Sumatif Akhir,S060,84
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S041,67
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S042,49
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S043,67
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S044,69
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S045,77
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S046,79
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S047,73
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S048,68
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S049,65
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S050,78
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S051,71
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S052,67
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S053,87
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S054,62
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S055,78
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S056,84
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S057,82
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S058,64
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S059,68
+2026-11-20,2026-11,XII-3,Matematika,Sumatif Akhir,S060,76
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S041,75
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S042,67
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S043,74
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S044,73
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S045,70
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S046,87
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S047,71
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S048,85
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S049,98
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S050,63
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S051,75
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S052,74
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S053,86
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S054,80
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S055,90
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S056,89
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S057,86
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S058,68
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S059,73
+2026-11-20,2026-11,XII-3,Bahasa Indonesia,Sumatif Akhir,S060,80
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S061,90
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S062,74
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S063,100
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S064,100
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S065,79
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S066,92
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S067,75
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S068,76
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S069,86
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S070,83
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S071,75
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S072,100
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S073,93
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S074,89
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S075,60
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S076,85
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S077,95
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S078,70
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S079,100
+2026-11-20,2026-11,XII-4,Informatika,Sumatif Akhir,S080,80
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S061,86
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S062,67
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S063,84
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S064,92
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S065,83
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S066,97
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S067,79
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S068,71
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S069,80
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S070,77
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S071,79
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S072,76
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S073,94
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S074,96
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S075,65
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S076,65
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S077,91
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S078,62
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S079,91
+2026-11-20,2026-11,XII-4,Matematika,Sumatif Akhir,S080,75
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S061,87
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S062,79
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S063,92
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S064,95
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S065,82
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S066,96
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S067,82
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S068,78
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S069,78
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S070,84
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S071,82
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S072,81
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S073,88
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S074,98
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S075,59
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S076,71
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S077,85
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S078,65
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S079,95
+2026-11-20,2026-11,XII-4,Bahasa Indonesia,Sumatif Akhir,S080,77
