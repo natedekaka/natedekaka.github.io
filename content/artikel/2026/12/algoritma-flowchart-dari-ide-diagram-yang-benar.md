@@ -31,7 +31,10 @@ Algoritma adalah **langkah-langkah terstruktur** untuk menyelesaikan masalah, se
 
 Bagi siswa kelas XI, pemahaman algoritma dan flowchart tidak hanya diperlukan untuk pelajaran Informatika, tetapi juga berlaku untuk pemecahan masalah di berbagai mata pelajaran lain. Artikel ini akan membimbing Anda dari konsep hingga praktik membuat flowchart yang benar.
 
-![Cover: Konsep algoritma dan flowchart](/images/artikel/algoritma-flowchart/cover.svg)
+<picture>
+  <source srcset="/images/algoritma-flowchart/cover.webp" type="image/webp">
+  <img src="/images/algoritma-flowchart/cover.svg" alt="Cover: Konsep algoritma dan flowchart">
+</picture>
 
 ## Tujuan belajar
 

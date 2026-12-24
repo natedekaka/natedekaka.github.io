@@ -32,7 +32,10 @@ An **algorithm** is a set of **structured, definite steps** to solve a problem o
 
 For class XI Informatics students, understanding algorithms and flowcharts is not only required for the Informatics subject but also applicable to problem-solving across various other subjects. This article will guide you from concept to practical flowchart creation.
 
-![Cover: Algorithm and flowchart concepts](/images/artikel/algoritma-flowchart/cover.svg)
+<picture>
+  <source srcset="/images/algoritma-flowchart/cover.webp" type="image/webp">
+  <img src="/images/algoritma-flowchart/cover.svg" alt="Cover: Algorithm and flowchart concepts">
+</picture>
 
 ## Learning Goals
 
