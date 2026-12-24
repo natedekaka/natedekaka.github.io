@@ -61,7 +61,7 @@ Pada artikel ini, kita masuk ke **reinforcement learning (RL)**. Mekanisunya:
 
 Setiap siklus interaksi RL mengandalkan empat komponen yang saling berkaitan. Visualisasinya bisa dilihat pada diagram di bawah.
 
-![Trial-and-error loop: agent-interaction-reward](/images/artikel/reinforcement-learning/rl-loop.svg)
+![Trial-and-error loop: agent-interaction-reward](/images/artikel/reinforcement-learning/rl-loop-v2.svg)
 
 ### A. Agent
 

@@ -62,7 +62,7 @@ In this article, we enter **reinforcement learning (RL)**. Its mechanism:
 
 Every RL interaction cycle relies on four interrelated components. Visualization is available in the diagram below.
 
-![Trial-and-error loop: agent-interaction-reward](/images/artikel/reinforcement-learning/rl-loop.svg)
+![Trial-and-error loop: agent-interaction-reward](/images/artikel/reinforcement-learning/rl-loop-v2.svg)
 
 ### A. Agent
 
