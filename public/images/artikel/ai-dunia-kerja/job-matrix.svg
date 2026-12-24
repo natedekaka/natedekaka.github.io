@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Peta Pekerjaan Baru di Era AI</title>
+  <desc id="d">Matriks mengilustrasikan kombinasi skill teknis dan soft skill untuk profesi terkait AI di dunia kerja masa depan.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0f9ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-60" rx="820" ry="220" fill="url(#sky)" opacity=".55"/>
+  <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">AI DUNIA KERJA · PROFESI BARU</text>
+  <text x="70" y="100" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#0f172a">MANDAULI &amp; ANALISIS DATA</text>
+  <text x="70" y="140" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Kombinasi skill teknis &amp; yang menjadi permintaan pasar 2026</text>
+  <g filter="url(#soft)"><rect x="70" y="180" width="510" height="340" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">
+    <text x="90" y="210" font-weight="700">KATEGORI 1</text>
+    <text x="90" y="230">Prompt Engineer</text>
+    <text x="90" y="250">Membuat pertanyaan yang akurat untuk AI</text>
+    <text x="90" y="270">Skill: Bahasa natural, kreativitas, pemahaman AI</text>
+    <text x="90" y="290">Tools: ChatGPT, Claude, prompt design</text>
+    <text x="90" y="310">Potential: Tinggi, emerging field</text>
+
+    <text x="630" y="210" font-weight="700">KATEGORI 2</text>
+    <text x="630" y="230">AI Ethicist</text>
+    <text x="630" y="250">Memastikan AI berdampingan dengan nilai manusia</text>
+    <text x="630" y="270">Skill: Etika, hukum, pemikir kritis, komunikasi</text>
+    <text x="630" y="290">Tools: Framework AI, undang-undang data</text>
+    <text x="630" y="310">Potential: Regulatory &amp; compliance field</text>
+
+    <text x="1160" y="210" font-weight="700">KATEGORI 3</text>
+    <text x="1160" y="230">AI Trainer</text>
+    <text x="1160" y="250">Melatih AI dengan data dan feedback</text>
+    <text x="1160" y="270">Skill: Data annotation, pemahaman model, evaluasi</text>
+    <text x="1160" y="290">Tools: Labeling tools, annotation platforms</text>
+    <text x="1160" y="310">Potential: Sifat terus berkembang</text>
+  </g>
+  <rect x="70" y="530" width="1060" height="40" rx="14" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="600" y="555" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f766e">Semua profesi ini membutuhkan fondasi Informatika SMA + keajaiban terusbelajar</text>
+</svg>
