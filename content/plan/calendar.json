@@ -1,0 +1,122 @@
+{
+  "articles": [
+    {
+      "slug": "masalah-etika-ai-di-sekolah",
+      "title": "Masalah Etika AI di Sekolah: Kasus dan Solusi",
+      "date": "2027-01-15",
+      "publishedAt": "2027-01-14T17:00:00Z",
+      "kelas": "XI",
+      "topik": ["ai", "etika", "sekolah"],
+      "status": "draft"
+    },
+    {
+      "slug": "cara-ai-belajar-dari-data-supervised-learning",
+      "title": "Cara AI Belajar dari Data: Supervised Learning Sederhana untuk Siswa SMA",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T22:49:05Z",
+      "kelas": "Umum",
+      "topik": ["ai", "machine-learning", "supervised-learning"],
+      "status": "published"
+    },
+    {
+      "slug": "membuat-classifier-teachable-machine",
+      "title": "Membuat Classifier di Teachable Machine",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T10:00:00Z",
+      "kelas": "Umum",
+      "topik": ["ai", "teachable-machine"],
+      "status": "published"
+    },
+    {
+      "slug": "data-privacy-ai-apa-yang-boleh-diunggah-ke-chatgpt",
+      "title": "Data Privacy & AI: Apa Yang Boleh dan Tidak Boleh Diunggah ke ChatGPT",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T22:58:33Z",
+      "kelas": "Umum",
+      "topik": ["ai", "data-privacy", "chatgpt", "etika-ai"],
+      "status": "published"
+    },
+    {
+      "slug": "berpikir-komputasional-4-pilar",
+      "title": "Berpikir Komputasional 4 Pilar",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "kelas": "X",
+      "topik": ["komputasional", "pilar"],
+      "status": "published"
+    },
+    {
+      "slug": "unsupervised-learning-sederhana-clustering-contoh-sehari-hari",
+      "title": "Unsupervised Learning Sederhana: Clustering dengan Contoh Sehari-hari",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T23:20:00Z",
+      "kelas": "Umum",
+      "topik": ["ai", "machine-learning", "unsupervised-learning", "clustering"],
+      "status": "published"
+    },
+    {
+      "slug": "reinforcement-learning-ai-belajar-dari-reward",
+      "title": "Reinforcement Learning: Cara AI Belajar dari Reward (dengan Analogi Game)",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:05:00Z",
+      "kelas": "Umum",
+      "topik": ["ai", "machine-learning", "reinforcement-learning", "reward"],
+      "status": "published"
+    },
+    {
+      "slug": "ai-dunia-kerja-profesi-baru-karir-siswa-sma",
+      "title": "AI di Dunia Kerja: Profesi Baru yang Muncul karena AI",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:10:00Z",
+      "kelas": "Umum",
+      "topik": ["ai", "karir", "profesi-baru"],
+      "status": "published"
+    },
+    {
+      "slug": "keamanan-siber-siswa-kelas-x-akun-aman",
+      "title": "Keamanan Siber Siswa: Akun Aman Sejak Awal",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-14T18:30:00Z",
+      "kelas": "X",
+      "topik": ["keamanan-siber", "akun-aman"],
+      "status": "archived"
+    },
+    {
+      "slug": "keamanan-siber-siswa-kelas-xi-jejak-digital-rekayasa-sosial",
+      "title": "Keamanan Siber Siswa: Jejak Digital & Rekayasa Sosial",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-14T19:00:00Z",
+      "kelas": "XI",
+      "topik": ["keamanan-siber", "rekayasa-sosial"],
+      "status": "archived"
+    },
+    {
+      "slug": "keamanan-siber-siswa-kelas-xii-proyek-kolaborasi",
+      "title": "Keamanan Siber Siswa: Proyek, Kolaborasi & Siap Kuliah/Kerja",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-14T19:30:00Z",
+      "kelas": "XII",
+      "topik": ["keamanan-siber", "proyek-kolaborasi"],
+      "status": "archived"
+    }
+  ],
+
+  "kegiatan": [
+    {
+      "slug": "contoh-refleksi-mengajar-2026-12-20",
+      "title": "Aktifitas Komputer: Klasifikasi Berdasarkan Fitur",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "jenis": "mengajar",
+      "status": "published"
+    },
+    {
+      "slug": "refleksi-puisi-2026-11-10",
+      "title": "Refleksi Puisi: Kemarin dan Kini",
+      "date": "2026-11-10",
+      "publishedAt": "2026-11-09T21:00:00Z",
+      "jenis": "refleksi",
+      "status": "published"
+    }
+  ]
+}
