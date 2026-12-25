@@ -126,11 +126,4 @@ Agent diminta mencari halaman dokumentasi resmi, membuka browser, membaca tabel,
 - **Halusinasi**: jawaban AI yang tampak meyakinkan tetapi salah/tidak berdasar.
 - **Provider**: penyedia model AI (mis. Fireworks, OpenRouter, DeepSeek).
 
-## Referensi
-
-- Omarchy. https://omarchy.org/ (akses 2026-12-20).
-- Omarchy repository. https://github.com/omacom/omarchy (akses 2026-12-20).
-- OpenCode. https://opencode.ai/ (akses 2026-12-20).
-- Output `omarchy agent --help` di mesin Omarchy (akses 2026-12-20) untuk fakta perintah.
-
 > Catatan: fitur dan nama perintah Omarchy serta agent dapat berubah. Periksa `omarchy agent --help` dan dokumentasi resmi sebelum dipakai di kelas.

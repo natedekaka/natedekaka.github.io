@@ -232,13 +232,3 @@ Tautan video tambahan: [Getting Started With Orange 05: Hierarchical Clustering 
 ## Ringkasan
 
 Unsupervised learning bekerja **tanpa kunci jawaban**: clustering mengelompokkan data berdasarkan kemiripan fitur, lalu manusia memberi makna pada gugusnya. K-Means melakukannya dengan mengulang dua gerakan—tetapkan titik ke centroid terdekat, lalu geser centroid ke rata-rata anggotanya—sampai stabil. Pilih `k` dengan menggabungkan *inertia*, *silhouette*, dan akal sehat; gunakan Orange untuk mempraktikkannya secara visual, dan ingat bahwa Teachable Machine justru termasuk supervised karena butuh label. Yang terakhir dan paling penting: **gugus adalah deskripsi, bukan vonis**.
-
-## Referensi
-
-- Google for Developers. *What is clustering? (Clustering overview)*. https://developers.google.com/machine-learning/clustering/overview (akses 2026-12-24).
-- Google for Developers. *Clustering algorithms*. https://developers.google.com/machine-learning/clustering/clustering-algorithms (akses 2026-12-24).
-- Orange Data Mining. *k-Means widget*. https://orangedatamining.com/widget-catalog/unsupervised/kmeans/ (akses 2026-12-24).
-- Orange Data Mining. *Interactive k-Means widget*. https://orangedatamining.com/widget-catalog/educational/interactive-kmeans/ (akses 2026-12-24).
-- Orange Data Mining. *Image Embedding widget*. https://orangedatamining.com/widget-catalog/image-analytics/imageembedding/ (akses 2026-12-24).
-- scikit-learn. *Clustering*. https://scikit-learn.org/stable/modules/clustering.html (akses 2026-12-24).
-- Google. *Teachable Machine*. https://teachablemachine.withgoogle.com/ (akses 2026-12-24).

@@ -39,7 +39,3 @@ A teacher uses AI to draft practice questions, then reviews the result for accur
 
 - AI can support learning, but it needs human judgment.
 - Sources and facts should always be verified.
-
-## References
-
-- Add relevant official/primary references before publishing.

@@ -159,9 +159,3 @@ Tanda bahaya:
 ## Ringkasan
 
 Keamanan di kelas XII adalah soal **menjaga batas antara karya yang boleh dibagikan dan rahasia yang harus tetap privat**. Pisahkan kunci dari kode, sisipkan pemeriksaan di alur git, rawat perangkat tetap mutakhir, dan verifikasi setiap tawaran lewat jalur resmi. Kebiasaan ini langsung berguna saat kamu masuk kuliah atau dunia kerja.
-
-## Referensi
-
-- GitHub Docs. *Removing sensitive data from a repository*. https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository (akses 2026-12-24).
-- OWASP. *Secrets Management Cheat Sheet*. https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html (akses 2026-12-24).
-- CISA. *Cybersecurity Awareness Month: 4 Core Steps*. https://www.cisa.gov/cybersecurity-awareness-month (akses 2026-12-24).

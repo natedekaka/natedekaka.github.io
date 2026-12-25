@@ -450,9 +450,3 @@ Aturan praktisnya: **kalau kamu tidak bisa menjelaskan kodenya, itu belum kodeny
 - Operasi bergantung pada tipe: `"5" + "3"` berbeda dari `5 + 3`.
 - Error umum: `SyntaxError`, `NameError`, `TypeError`, `ValueError`.
 - Latihan di Colab, satu langkah kecil setiap kali.
-
-## Referensi
-
-- Python Software Foundation. *The Python Tutorial*. https://docs.python.org/3/tutorial/index.html (akses 2026-12-24).
-- Python Software Foundation. *Built-in Types*. https://docs.python.org/3/library/stdtypes.html (akses 2026-12-24).
-- Google. *Google Colab*. https://colab.research.google.com/ (akses 2026-12-24).

@@ -39,7 +39,3 @@ An example of using AI in learning: helping draft practice questions, then the t
 
 - AI can help learning, but it must be used critically.
 - Sources and facts still have to be verified.
-
-## References
-
-- Add relevant official/primary references before publishing.

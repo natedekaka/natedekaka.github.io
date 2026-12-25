@@ -38,7 +38,3 @@ Contoh penggunaan AI dalam pembelajaran: membantu membuat draf pertanyaan latiha
 
 - AI dapat membantu pembelajaran, tetapi perlu digunakan secara kritis.
 - Sumber dan fakta tetap harus diverifikasi.
-
-## Referensi
-
-- Tambahkan referensi resmi/primer yang relevan sebelum publish.

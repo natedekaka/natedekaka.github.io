@@ -407,9 +407,3 @@ Setelah dapat jawaban:
 [ ] Bagian mana yang perlu dicek?
 [ ] Apa yang harus kuminta next?
 ```
-
-## Referensi
-
-- OpenAI. *Prompt engineering*. https://platform.openai.com/docs/guides/prompt-engineering (akses 2026-12-22; halaman dapat berubah).
-- Google. *Gemini API: Prompt design strategies*. https://ai.google.dev/gemini-api/docs/prompting-strategies (akses 2026-12-22; versi model dapat berubah).
-- Anthropic. *Prompt engineering overview*. https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview (akses 2026-12-22).

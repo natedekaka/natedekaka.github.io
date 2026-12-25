@@ -281,11 +281,3 @@ It's important for students to know the limitations so they don't fall for myths
 ## Summary
 
 The AI revolution is creating dozens of new professions that connect **technical abilities** with **human skills that are hard to replace**. From **Prompt Engineer** to **AI Ethicist**, each profession requires a combination of **hard skills** (learnable, e.g.: Python, prompt design) and **soft skills** (from family, school, self: creative, empathetic, critical). For SMA students, now is the right time to start **experimenting**, **building a portfolio**, and understanding that AI is a **career catalyst**, not the end of human work. The future is working **with** AI, not **against** AI.
-
-## References
-
-- World Economic Forum. *Future of Jobs Report 2025*. https://www.weforum.org/reports/future-of-jobs-report-2025 (accessed 2026-12-24).
-- McKinsey Global Institute. *The future of work in America*. https://www.mckinsey.com/industries/public-and-social-sector/our-insights/the-future-of-work-in-america (accessed 2026-12-24).
-- Bureau of Labor Statistics. *Occupational Outlook Handbook: Computer and Information Technology*. https://www.bls.gov/ooh/computer-and-information-technology/home.html (accessed 2026-12-24).
-- OpenAI. *Preparedness Framework*. https://openai.com/research/preparedness (accessed 2026-12-24).
-- Harvard Business Review. *The rise of the AI-powered worker*. https://hbr.org/2024/01/the-rise-of-the-ai-powered-worker (accessed 2026-12-24).

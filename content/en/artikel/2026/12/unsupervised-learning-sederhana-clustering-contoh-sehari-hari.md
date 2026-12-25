@@ -233,13 +233,3 @@ Additional video links: [Getting Started With Orange 05: Hierarchical Clustering
 ## Summary
 
 Unsupervised learning works **without an answer key**: clustering groups data by feature similarity, then humans give meaning to the groups. K-Means does this by repeating two moves—assign each point to the nearest centroid, then move centroids to their members' mean—until stable. Choose `k` by combining *inertia*, *silhouette*, and common sense; use Orange to practice visually, and remember that Teachable Machine is actually supervised because it requires labels. Above all: **a cluster is a description, not a verdict**.
-
-## References
-
-- Google for Developers. *What is clustering? (Clustering overview)*. https://developers.google.com/machine-learning/clustering/overview (accessed 2026-12-24).
-- Google for Developers. *Clustering algorithms*. https://developers.google.com/machine-learning/clustering/clustering-algorithms (accessed 2026-12-24).
-- Orange Data Mining. *k-Means widget*. https://orangedatamining.com/widget-catalog/unsupervised/kmeans/ (accessed 2026-12-24).
-- Orange Data Mining. *Interactive k-Means widget*. https://orangedatamining.com/widget-catalog/educational/interactive-kmeans/ (accessed 2026-12-24).
-- Orange Data Mining. *Image Embedding widget*. https://orangedatamining.com/widget-catalog/image-analytics/imageembedding/ (accessed 2026-12-24).
-- scikit-learn. *Clustering*. https://scikit-learn.org/stable/modules/clustering.html (accessed 2026-12-24).
-- Google. *Teachable Machine*. https://teachablemachine.withgoogle.com/ (accessed 2026-12-24).

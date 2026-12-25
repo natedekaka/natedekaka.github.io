@@ -165,9 +165,3 @@ Poin penting: menolak bukan berarti tidak percaya pada teman. **Menolak perminta
 ## Ringkasan
 
 Di kelas XI, kunci keamanan bukan lagi hanya kredensial, melainkan **data pribadi dan verifikasi mandiri**. Jejak digital yang rapi mengurangi bahan yang bisa dipakai penipu; satu protokol verifikasi yang konsisten menutup celah emosi (takut, cepat, percaya).
-
-## Referensi
-
-- Federal Trade Commission. *How To Recognize and Avoid Phishing Scams*. https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams (akses 2026-12-24).
-- CISA. *Cybersecurity Awareness Month: 4 Core Steps*. https://www.cisa.gov/cybersecurity-awareness-month (akses 2026-12-24).
-- Google Safety Center. *Privacy & Security Checkup*. https://safety.google/ (akses 2026-12-24).

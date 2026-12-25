@@ -14,6 +14,12 @@ sumber:
   - nama: "Materi Pembelajaran Jaringan Komputer - BK-BK"
     url: "https://bsm.kemdikbud.go.id/jaringan-dasar"
     catatan: "akses 2026-12-21; materi pendukung"
+  - nama: "RFC 791 - Specification of Internet Protocol (IP)"
+    url: "https://www.rfc-editor.org/rfc/rfc791"
+    catatan: "sumber resmi protokol IP"
+  - nama: "RFC 793 - Transmission Control Protocol (TCP)"
+    url: "https://www.rfc-editor.org/rfc/rfc793"
+    catatan: "sumber resmi protokol TCP"
 image: "/images/artikel/pengenalan-internet-jaringan-komputer-kelas-x/cover.svg"
 draft: false
 ---
@@ -314,18 +320,3 @@ Bayangkan siswa di kelas X ingin membuka website **`https://google.com`** di kom
 - **Data** perjalanan dari komputer → switch → router → modem → ISP → internet → server tujuan → balik.
 
 ---
-
-## Referensi
-
-1. **Kurikulum Informatika SMA - Kelas X (Kemendikdasmen)**. Diakses 2026-12-21.  
-   URL: https://kurikulum.kemdikdasmen.go.id/informatika-x
-
-2. **Materi Pembelajaran Jaringan Komputer, BK-BK**. Diakses 2026-12-21.  
-   URL: https://bsm.kemdikbud.go.id/jaringan-dasar
-
-3. **Tutorial Jaringan Komputer untuk Pemula** - Sumber kredibel (2024).  
-   Catatan: Untuk pembahasan lebih dalam tentang konfigurasi router/protokol lanjutan, konsultasikan dengan guru atau sumber belajar teknis lanjutan.
-
-4. **RFC 791** - Specification of Internet Protocol (IP). (Sumber resmi protokol IP).
-
-5. **RFC 793** - Transmission Control Protocol (TCP). (Sumber resmi protokol TCP).

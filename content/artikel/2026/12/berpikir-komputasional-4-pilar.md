@@ -279,9 +279,3 @@ Rubrik sederhana:
 - Abstraksi = fokus pada hal penting, bukan seni abstrak.
 - Algoritma = langkah runtut, jelas, dan berhenti.
 - Bukan hanya untuk coding: berguna di semua pelajaran dan kehidupan.
-
-## Referensi
-
-- BBC Bitesize. *Introduction to computational thinking*. https://www.bbc.co.uk/bitesize/guides/zp92mp3/revision/1 (akses 2026-12-24).
-- Barefoot Computing. https://www.barefootcomputing.org/ (akses 2026-12-24).
-- Computer Science Teachers Association. *PK–12 Computer Science Standards*. https://csteachers.org/standards/ (akses 2026-12-24).

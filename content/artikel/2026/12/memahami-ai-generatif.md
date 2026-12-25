@@ -136,8 +136,6 @@ AI pembuat gambar menghasilkan ilustrasi poster kelas. Sebelum dipakai, perlu di
 - **Halusinasi**: keluaran AI yang tampak meyakinkan tetapi salah atau tidak berdasar.
 - **Prompt**: instruksi/teks masukan yang diberikan ke AI.
 
-## Referensi
-
 Lihat daftar sumber di bagian referensi artikel ini (UNESCO, Elements of AI, Google Machine Learning Crash Course, Stanford AI Index, NIST AI RMF, dan portal resmi Kementerian Pendidikan). Untuk materi kurikulum SMA, selalu cek dokumen resmi Kemendikdasmen/Kemendikbudristek versi terbaru.
 
 > Catatan: topik AI berkembang cepat. Sebelum memakai artikel ini di kelas atau mempublikasikannya ulang, cek kembali sumber dan versi terbaru.

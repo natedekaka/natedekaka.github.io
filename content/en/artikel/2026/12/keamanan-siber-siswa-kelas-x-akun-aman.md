@@ -161,9 +161,3 @@ Don't panic and don't delete evidence. Follow this order:
 ## Summary
 
 A long unique password + 2FA + checking domains closes most basic attack doors. Remember: attackers usually don't break the system—they break our habits, using panic, haste, or trust in a display name.
-
-## References
-
-- CISA. *Secure Our World*. https://www.cisa.gov/secure-our-world (accessed 2026-12-24).
-- Federal Trade Commission. *How To Recognize and Avoid Phishing Scams*. https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams (accessed 2026-12-24).
-- NIST. *SP 800-63B: Digital Identity Guidelines*. https://pages.nist.gov/800-63-4/sp800-63b.html (accessed 2026-12-24).

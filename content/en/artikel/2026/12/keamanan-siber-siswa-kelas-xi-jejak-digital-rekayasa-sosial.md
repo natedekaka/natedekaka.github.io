@@ -166,9 +166,3 @@ Key point: refusing is not distrust of your friend. **Refusing an OTP request pr
 ## Summary
 
 In Grade XI, security is about **personal data and independent verification**, not just credentials. A tidy footprint reduces the material available to scammers; one consistent verification protocol closes the emotional gaps (fear, haste, trust).
-
-## References
-
-- Federal Trade Commission. *How To Recognize and Avoid Phishing Scams*. https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams (accessed 2026-12-24).
-- CISA. *Cybersecurity Awareness Month: 4 Core Steps*. https://www.cisa.gov/cybersecurity-awareness-month (accessed 2026-12-24).
-- Google Safety Center. *Privacy & Security Checkup*. https://safety.google/ (accessed 2026-12-24).

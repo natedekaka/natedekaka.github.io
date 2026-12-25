@@ -453,9 +453,3 @@ The practical rule: **if you cannot explain the code, it is not yours yet**.
 - Operations depend on type: `"5" + "3"` differs from `5 + 3`.
 - Common errors: `SyntaxError`, `NameError`, `TypeError`, `ValueError`.
 - Practice in Colab, one small step at a time.
-
-## References
-
-- Python Software Foundation. *The Python Tutorial*. https://docs.python.org/3/tutorial/index.html (accessed 2026-12-24).
-- Python Software Foundation. *Built-in Types*. https://docs.python.org/3/library/stdtypes.html (accessed 2026-12-24).
-- Google. *Google Colab*. https://colab.research.google.com/ (accessed 2026-12-24).

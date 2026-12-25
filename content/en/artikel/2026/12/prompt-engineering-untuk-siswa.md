@@ -406,9 +406,3 @@ After getting an answer:
 [ ] Which parts need checking?
 [ ] What should I ask next?
 ```
-
-## References
-
-- OpenAI. *Prompt engineering*. https://platform.openai.com/docs/guides/prompt-engineering (accessed 2026-12-22; the page may change).
-- Google. *Gemini API: Prompt design strategies*. https://ai.google.dev/gemini-api/docs/prompting-strategies (accessed 2026-12-22; model versions may change).
-- Anthropic. *Prompt engineering overview*. https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview (accessed 2026-12-22).

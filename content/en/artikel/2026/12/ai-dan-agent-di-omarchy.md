@@ -127,11 +127,4 @@ The agent is asked to find the official documentation page, open the browser, re
 - **Hallucination**: AI output that sounds convincing but is wrong or unsupported.
 - **Provider**: a company serving AI models (e.g., Fireworks, OpenRouter, DeepSeek).
 
-## References
-
-- Omarchy. https://omarchy.org/ (accessed 2026-12-20).
-- Omarchy repository. https://github.com/omacom/omarchy (accessed 2026-12-20).
-- OpenCode. https://opencode.ai/ (accessed 2026-12-20).
-- `omarchy agent --help` output on an Omarchy machine (accessed 2026-12-20) for command facts.
-
 > Note: Omarchy and agent commands can change. Check `omarchy agent --help` and the official documentation before using this in class.

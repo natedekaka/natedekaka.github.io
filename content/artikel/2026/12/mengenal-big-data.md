@@ -121,9 +121,3 @@ Data besar adalah **bahan bakar** kecerdasan artifisial. Model AI belajar dari b
 - Alur pengolahannya: kumpulkan → simpan → bersihkan → proses → analisis → visualisasi → keputusan.
 - Big Data menjadi bahan bakar AI, tetapi membawa tantangan privasi, keamanan, bias, dan kualitas data.
 - Data yang hebat tetap harus ditafsirkan dengan hati-hati oleh manusia.
-
-## Referensi
-
-- Kemendikdasmen. Buku Teks Informatika Kelas XII. https://buku.kemdikbud.go.id/ (catatan: resmi; verifikasi bab terkait Analisis Data).
-- Oracle. *What is Big Data?*. https://www.oracle.com/big-data/what-is-big-data/ (akses 2026-12-20).
-- Google Cloud. *What is Big Data?*. https://cloud.google.com/learn/what-is-big-data (akses 2026-12-20).

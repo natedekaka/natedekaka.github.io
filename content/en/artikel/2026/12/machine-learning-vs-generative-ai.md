@@ -267,10 +267,3 @@ Open your phone and find 3 tools you used today. For each, write:
 - Do not judge by product name; look at the main output and how it works.
 
 One sentence to remember: **ML is the way of learning from data; GenAI is the outcome that can create new content, usually built with that way of learning.**
-
-## References
-
-- Google. *Machine Learning Crash Course*. https://developers.google.com/machine-learning/crash-course (accessed 2026-12-22).
-- AWS. *What is Machine Learning?* https://aws.amazon.com/what-is/machine-learning/ (accessed 2026-12-22).
-- AWS. *What is Generative AI?* https://aws.amazon.com/what-is/generative-ai/ (accessed 2026-12-22).
-- IBM Think. *What is machine learning?* https://www.ibm.com/think/topics/machine-learning (updated 2026; accessed 2026-12-22).

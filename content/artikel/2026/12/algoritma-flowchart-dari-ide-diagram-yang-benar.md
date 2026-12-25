@@ -311,13 +311,6 @@ Pilih salah satu masalah di bawah ini:
 
 Algoritma dan flowchart adalah ** dua sisi sama mata** dalam pemikiran komputasional: algoritma adalah **langkah tertulis**, sedangkan flowchart adalah **representasi visual**. Kemampuan membuat flowchart yang benar adalah skill fundamental yang harus dikuasai sebelum mempelajari pemrograman. Melalui simbol standar, aturan struktur, dan praktik masalah sehari-hari, siswa kelas XI bisa mengembangkan kemampuan logika yang akan membantu tidak hanya di pelajaran Informatika, tetapi juga dalam pemecahan masalah umum.
 
-## Referensi
-
-- Kurikulum Informatika SMA Kelas XI. https://kurikulum.kemdikbud.go.id (akses 2026-12-24).
-- Google CS First. https://csfirst.withgoogle.com/ (akses 2026-12-24).
-- Flowgorithm. https://flowgorithm.org/ (akses 2026-12-24).
-- W3Schools. https://www.w3schools.com/howto/howto_flowchart.asp (akses 2026-12-24).
-
 ---
 
 *Disusun untuk Catatan AI dan Informatika Nate · natedekaka.github.io · 2026-12-24*

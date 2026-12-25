@@ -315,13 +315,6 @@ Pick one of these problems:
 
 Algorithms and flowcharts are **two sides of the same coin** in computational thinking: algorithms are **written steps**, while flowcharts are **visual representations**. The ability to create correct flowcharts is a fundamental skill that must be mastered before learning programming. Through standard symbols, structural rules, and everyday problem practice, class XI students can develop logical thinking skills that will help not only in Informatics lessons but also in general problem-solving.
 
-## References
-
-- SMA Class XI Informatics Curriculum. https://kurikulum.kemdikbud.go.id (accessed 2026-12-24).
-- Google CS First. https://csfirst.withgoogle.com/ (accessed 2026-12-24).
-- Flowgorithm. https://flowgorithm.org/ (accessed 2026-12-24).
-- W3Schools. https://www.w3schools.com/howto/howto_flowchart.asp (accessed 2026-12-24).
-
 ---
 
-*Dis prepared for Catatan AI dan Informatika Nate · natedekaka.github.io · 2026-12-24*
+*Prepared for Catatan AI dan Informatika Nate · natedekaka.github.io · 2026-12-24*

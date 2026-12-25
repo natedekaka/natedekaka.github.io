@@ -122,9 +122,3 @@ Big data is the **fuel** of artificial intelligence. AI models learn from many e
 - The pipeline: collect → store → clean → process → analyze → visualize → decide.
 - Big Data fuels AI, but brings challenges of privacy, security, bias, and data quality.
 - Great data still needs careful human interpretation.
-
-## References
-
-- Kemendikdasmen. Buku Teks Informatika Kelas XII. https://buku.kemdikbud.go.id/ (note: official; verify the Data Analysis chapter).
-- Oracle. *What is Big Data?*. https://www.oracle.com/big-data/what-is-big-data/ (accessed 2026-12-20).
-- Google Cloud. *What is Big Data?*. https://cloud.google.com/learn/what-is-big-data (accessed 2026-12-20).

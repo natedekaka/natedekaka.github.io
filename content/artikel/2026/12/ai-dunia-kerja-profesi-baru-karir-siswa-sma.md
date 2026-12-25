@@ -280,11 +280,3 @@ Penting bagi siswa tahu batasan, agar tidak terpaku mitos:
 ## Ringkasan
 
 Revolusi AI menciptakan puluhan profesi baru yang menghubungkan **kemampuan teknis** dengan **kemampuan manusia yang sulit di-replace**. Dari **Prompt Engineer** hingga **AI Ethicist**, setiap profesi butuh kombinasi **hard skills** (dapat dipelajari, misal: Python, prompt design) dan **soft skills** (dari bapak bunda, sekolah, diri sendiri: kreatik, empati, kritis). Bagi siswa SMA, sekarang adalah waktu yang tepat untuk mulai **bereksperimen**, **membangun portfolio**, dan memahami bahwa AI adalah **katalis peluang karir**, bukan akhir dari pekerjaan manusia. Masa depan bekerja bersama AI, bukan melawan AI.
-
-## Referensi
-
-- World Economic Forum. *Future of Jobs Report 2025*. https://www.weforum.org/reports/future-of-jobs-report-2025 (akses 2026-12-24).
-- McKinsey Global Institute. *The future of work in America*. https://www.mckinsey.com/industries/public-and-social-sector/our-insights/the-future-of-work-in-america (akses 2026-12-24).
-- Bureau of Labor Statistics. *Occupational Outlook Handbook: Computer and Information Technology*. https://www.bls.gov/ooh/computer-and-information-technology/home.html (akses 2026-12-24).
-- OpenAI. *Preparedness Framework*. https://openai.com/research/preparedness (akses 2026-12-24).
-- Harvard Business Review. *The rise of the AI-powered worker*. https://hbr.org/2024/01/the-rise-of-the-ai-powered-worker (akses 2026-12-24).

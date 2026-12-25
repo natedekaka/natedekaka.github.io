@@ -266,11 +266,3 @@ Ini bagian yang paling penting untuk dibawa ke kelas:
 ## Ringkasan
 
 Reinforcement learning adalah **lanjutan** dari supervised dan unsupervised learning, tetapi dengan mekanisme yang jauh lebih terbuka: AI **belajar dari hasil** setiap tindakannya melalui sinyal **reward**, bukan dari label yang sudah ada atau kelompok yang harus ditemukan. Empat komponen utama—**agent, environment, state, action**—berinteraksi dalam siklus trial-and-error hingga **policy** yang optimal (mengambil tindakan yang memberikan **return** tertinggi) ditemukan. Kasus **AlphaGo** membuktikan bahwa RL bisa menciptakan kreativitas yang tidak terduga manusia, tetapi juga memerlukan **desain reward yang hati-hati** untuk menghindari perilaku tidak diinginkan. Mirip pelari latihan yang mencari rute tercepat: setiap hari latihan, pelari (atau AI) mencoba, dapat poin, dan perbaiki strateginya—hingga mencapai tujuan.
-
-## Referensi
-
-- DeepMind. *AlphaGo*. https://deepmind.google/research/alphago/ (akses 2026-12-24).
-- OpenAI Spinning Up. *Reinforcement Learning Intro*. https://spinningup.openai.com/en/latest/spinningup/rl_intro.html (akses 2026-12-24).
-- Google for Developers. *Machine Learning Crash Course*. https://developers.google.com/machine-learning/crash-course (akses 2026-12-24).
-- Chen, M., et al. *Top-K Off-Policy Correction for a REINFORCE Recommender System*. arXiv:1812.02353, 2018. https://arxiv.org/abs/1812.02353 (akses 2026-12-24).
-- Orange Data Mining. *Widget Catalog*. https://orangedatamining.com/widget-catalog/ (akses 2026-12-24).

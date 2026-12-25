@@ -137,8 +137,6 @@ An AI image generator produces a class poster illustration. Before using it, che
 - **Hallucination**: confident-sounding AI output that is wrong or unsupported.
 - **Prompt**: the instruction or input text given to AI.
 
-## References
-
 See the source list in the references section of this article (UNESCO, Elements of AI, Google Machine Learning Crash Course, Stanford AI Index, NIST AI RMF, and the official Ministry of Education portal). For high school curriculum materials, always check the latest official Kemendikdasmen/Kemendikbudristek documents.
 
 > Note: AI is a fast-moving topic. Before using this article in class or republishing it, re-check sources and the latest versions.

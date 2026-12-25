@@ -160,9 +160,3 @@ Warning signs:
 ## Summary
 
 Security in Grade XII is about **maintaining the boundary between work that may be shared and secrets that must stay private**. Keep keys out of code, build checks into your git workflow, keep devices updated, and verify every offer through official channels. These habits carry straight into college and the workplace.
-
-## References
-
-- GitHub Docs. *Removing sensitive data from a repository*. https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository (accessed 2026-12-24).
-- OWASP. *Secrets Management Cheat Sheet*. https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html (accessed 2026-12-24).
-- CISA. *Cybersecurity Awareness Month: 4 Core Steps*. https://www.cisa.gov/cybersecurity-awareness-month (accessed 2026-12-24).

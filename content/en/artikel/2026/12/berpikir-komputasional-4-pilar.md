@@ -280,9 +280,3 @@ Simple rubric:
 - Abstraction = focusing on what matters, not abstract art.
 - Algorithm = ordered, clear, finite steps.
 - It is not only for coding: it helps in every subject and in daily life.
-
-## References
-
-- BBC Bitesize. *Introduction to computational thinking*. https://www.bbc.co.uk/bitesize/guides/zp92mp3/revision/1 (accessed 2026-12-24).
-- Barefoot Computing. https://www.barefootcomputing.org/ (accessed 2026-12-24).
-- Computer Science Teachers Association. *PK–12 Computer Science Standards*. https://csteachers.org/standards/ (accessed 2026-12-24).

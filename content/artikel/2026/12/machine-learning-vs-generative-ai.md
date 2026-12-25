@@ -266,10 +266,3 @@ Buka HP-mu dan temukan 3 alat yang kamu pakai hari ini. Untuk masing-masing, tul
 - Jangan menilai dari nama produk; lihat keluaran utamanya dan cara kerjanya.
 
 Satu kalimat untuk diingat: **ML itu cara belajar dari data; GenAI itu hasil yang bisa membuat konten baru, biasanya dibangun dengan cara belajar itu.**
-
-## Referensi
-
-- Google. *Machine Learning Crash Course*. https://developers.google.com/machine-learning/crash-course (akses 2026-12-22).
-- AWS. *What is Machine Learning?* https://aws.amazon.com/what-is/machine-learning/ (akses 2026-12-22).
-- AWS. *What is Generative AI?* https://aws.amazon.com/what-is/generative-ai/ (akses 2026-12-22).
-- IBM Think. *What is machine learning?* https://www.ibm.com/think/topics/machine-learning (diperbarui 2026; akses 2026-12-22).

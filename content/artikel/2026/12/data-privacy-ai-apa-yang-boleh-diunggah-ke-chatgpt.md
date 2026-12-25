@@ -17,6 +17,9 @@ sumber:
   - nama: "OpenAI Help Center - Temporary chat in ChatGPT"
     url: "https://help.openai.com/en/articles/8914046-temporary-chat"
     catatan: "retensi hingga 30 hari untuk keamanan dan aturan penyimpanan; akses 2026-12-24"
+  - nama: "OpenAI - Consumer Privacy"
+    url: "https://openai.com/consumer-privacy/"
+    catatan: "kebijakan privasi konsumen OpenAI; akses 2026-12-24"
   - nama: "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi"
     url: "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022"
     catatan: "dasar hukum pelindungan data pribadi di Indonesia; akses 2026-12-24"
@@ -194,11 +197,3 @@ Aturan yang dibuat bersama lebih mudah diikuti daripada larangan sepihak. Beriku
 ## Ringkasan
 
 Setelah data dikirim ke AI, kamu tidak bisa memastikan semua salinannya hilang. Karena itu **cegah di hulu**: kirim hanya yang perlu, anonimisasi sebelum mengunggah, dan jangan pernah memasukkan data pribadi siswa, kredensial, atau soal ujian belum dirilis. Setelan akun seperti *Data controls* dan *Temporary chat* membantu mengurangi risiko, tetapi bukan pengganti kebiasaan aman—dan aturan kelas yang disepakati bersama membuat kebiasaan itu konsisten.
-
-## Referensi
-
-- OpenAI Help Center. *Data controls in ChatGPT*. https://help.openai.com/en/articles/7730893-data-controls-faq (diperbarui & akses 2026-12-24).
-- OpenAI Help Center. *How your data is used to improve model performance*. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (diperbarui & akses 2026-12-24).
-- OpenAI Help Center. *Temporary chat in ChatGPT*. https://help.openai.com/en/articles/8914046-temporary-chat (diperbarui & akses 2026-12-24).
-- OpenAI. *Consumer Privacy*. https://openai.com/consumer-privacy/ (akses 2026-12-24).
-- BPK JDIH. *UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi*. https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022 (akses 2026-12-24).

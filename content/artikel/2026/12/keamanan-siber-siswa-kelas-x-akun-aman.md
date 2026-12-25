@@ -160,9 +160,3 @@ Jangan panik dan jangan menghapus bukti. Lakukan urutan ini:
 ## Ringkasan
 
 Password panjang dan unik + 2FA + kebiasaan cek domain adalah tiga langkah yang menutup sebagian besar pintu serangan dasar. Ingat: penipu biasanya tidak membobol sistem, ia membobol kebiasaan kita—lewat rasa panik, rasa ingin cepat, atau kepercayaan pada nama tampilan.
-
-## Referensi
-
-- CISA. *Secure Our World*. https://www.cisa.gov/secure-our-world (akses 2026-12-24).
-- Federal Trade Commission. *How To Recognize and Avoid Phishing Scams*. https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams (akses 2026-12-24).
-- NIST. *SP 800-63B: Digital Identity Guidelines*. https://pages.nist.gov/800-63-4/sp800-63b.html (akses 2026-12-24).

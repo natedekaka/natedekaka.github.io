@@ -267,11 +267,3 @@ This is the most important part to bring into the classroom:
 ## Summary
 
 Reinforcement learning is a **continuation** of supervised and unsupervised learning, but with a much more open mechanism: AI **learns from the results** of each action via a **reward signal**, not from labels that already exist or groups to find. The four main components—**agent, environment, state, action**—interact in a trial-and-error cycle until an **optimal policy** (taking actions that give the **highest return**) is found. The **AlphaGo** case proves that RL can produce **unexpected human creativity**, but also requires **careful reward design** to avoid unwanted behavior. Like a training runner who finds the fastest route: every training day, the runner (or AI) tries, gets points, and improves strategy—until reaching the goal.
-
-## References
-
-- DeepMind. *AlphaGo*. https://deepmind.google/research/alphago/ (accessed 2026-12-24).
-- OpenAI Spinning Up. *Reinforcement Learning Intro*. https://spinningup.openai.com/en/latest/spinningup/rl_intro.html (accessed 2026-12-24).
-- Google for Developers. *Machine Learning Crash Course*. https://developers.google.com/machine-learning/crash-course (accessed 2026-12-24).
-- Chen, M., et al. *Top-K Off-Policy Correction for a REINFORCE Recommender System*. arXiv:1812.02353, 2018. https://arxiv.org/abs/1812.02353 (accessed 2026-12-24).
-- Orange Data Mining. *Widget Catalog*. https://orangedatamining.com/widget-catalog/ (accessed 2026-12-24).
