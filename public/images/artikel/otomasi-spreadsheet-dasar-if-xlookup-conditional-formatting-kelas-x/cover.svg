@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Otomasi Spreadsheet Dasar: Rumus IF, XLOOKUP, dan Conditional Formatting</title>
+  <desc id="d">Tiga kartu fitur: rumus IF untuk keputusan Lulus atau Remedial, XLOOKUP untuk mengambil Nama dari NIS, dan conditional formatting untuk menyorot nilai di bawah 75.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X · TIK</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">OTOMASI SPREADSHEET DASAR</text>
+  <text x="70" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#475569">Rumus IF, XLOOKUP, dan conditional formatting untuk data yang rapi otomatis.</text>
+
+  <g filter="url(#soft)">
+    <rect x="70" y="205" width="1060" height="330" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- Card 1: IF -->
+  <rect x="100" y="232" width="300" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="130" cy="264" r="15" fill="#0f766e"/>
+  <text x="130" y="269" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="156" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Rumus IF</text>
+  <text x="124" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Keputusan sederhana</text>
+
+  <rect x="120" y="314" width="260" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="132" y="326" width="236" height="26" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="142" y="343" font-family="'Courier New', Courier, monospace" font-size="10" font-weight="700" fill="#0f172a">=IF(C2&gt;=75,"Lulus","Remedial")</text>
+  <text x="134" y="377" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#334155">Nilai 88</text>
+  <path d="M192 373 h16" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="218" y="363" width="74" height="20" rx="10" fill="#dcfce7" stroke="#86efac"/>
+  <text x="255" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">Lulus</text>
+  <text x="134" y="403" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#334155">Nilai 72</text>
+  <path d="M192 399 h16" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="218" y="389" width="86" height="20" rx="10" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="261" y="403" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#991b1b">Remedial</text>
+
+  <text x="124" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Jika nilai ≥ 75 → Lulus,</text>
+  <text x="124" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">selain itu Remedial.</text>
+
+  <!-- Card 2: XLOOKUP -->
+  <rect x="450" y="232" width="300" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="480" cy="264" r="15" fill="#0f766e"/>
+  <text x="480" y="269" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="504" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#0f172a">XLOOKUP</text>
+  <text x="474" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Ambil data dari tabel lain</text>
+
+  <rect x="470" y="314" width="260" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="336" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">Kunci: NIS</text>
+  <rect x="482" y="344" width="70" height="24" rx="12" fill="#ccfbf1" stroke="#99f6e4"/>
+  <text x="517" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">X003</text>
+  <path d="M560 356 h32" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="602" y="344" width="116" height="24" rx="12" fill="#dcfce7" stroke="#86efac"/>
+  <text x="660" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">Siswa C · X-B</text>
+  <text x="482" y="392" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Cocok persis (exact match)</text>
+  <text x="482" y="410" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#0f766e">Tidak ketemu → "Tidak ditemukan"</text>
+
+  <text x="474" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Mencari nama dari NIS tanpa</text>
+  <text x="474" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">menghitung nomor kolom.</text>
+
+  <!-- Card 3: Conditional Formatting -->
+  <rect x="800" y="232" width="300" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="830" cy="264" r="15" fill="#0f766e"/>
+  <text x="830" y="269" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text x="854" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a">Conditional Formatting</text>
+  <text x="824" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Warna otomatis sesuai syarat</text>
+
+  <rect x="820" y="314" width="260" height="110" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="832" y="326" width="70" height="20" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="867" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">88</text>
+  <rect x="912" y="326" width="70" height="20" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="947" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">Lulus</text>
+  <rect x="832" y="352" width="70" height="20" rx="4" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="867" y="366" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#991b1b">72</text>
+  <rect x="912" y="352" width="70" height="20" rx="4" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="947" y="366" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#991b1b">Remedial</text>
+  <rect x="832" y="378" width="70" height="20" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="867" y="392" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">95</text>
+  <rect x="912" y="378" width="70" height="20" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="947" y="392" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#166534">Lulus</text>
+  <text x="832" y="414" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748b">warna mengikuti nilai sel</text>
+
+  <text x="824" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Nilai &lt; 75 otomatis merah;</text>
+  <text x="824" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">nilai ≥ 75 hijau.</text>
+
+  <!-- Bottom band -->
+  <rect x="70" y="552" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="578" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">IF memutuskan → XLOOKUP mengambil data → conditional formatting menyorot.</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

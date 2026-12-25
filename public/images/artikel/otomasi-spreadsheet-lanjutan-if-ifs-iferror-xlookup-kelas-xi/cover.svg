@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Otomasi Spreadsheet Lanjutan: IF Bertingkat, IFS, IFERROR, dan XLOOKUP Fleksibel</title>
+  <desc id="d">Empat kartu fitur lanjutan: IF bertingkat untuk logika bercabang, IFS yang lebih datar, IFERROR untuk menangani error, dan XLOOKUP dengan missing value, match mode, serta search mode.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XI · TIK</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">OTOMASI SPREADSHEET LANJUTAN</text>
+  <text x="70" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#475569">IF bertingkat, IFS, IFERROR, dan XLOOKUP fleksibel untuk data yang lebih rumit.</text>
+
+  <g filter="url(#soft)">
+    <rect x="70" y="205" width="1060" height="330" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- Card 1: IF Bertingkat -->
+  <rect x="90" y="230" width="240" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="114" cy="262" r="14" fill="#0f766e"/>
+  <text x="114" y="267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="136" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">IF Bertingkat</text>
+  <text x="114" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#0f766e">Logika bercabang</text>
+
+  <rect x="110" y="306" width="200" height="120" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#0f172a">
+    <text x="120" y="336">=IF(C2&gt;=90,"A",</text>
+    <text x="120" y="356"> IF(C2&gt;=80,"B",</text>
+    <text x="120" y="376"> IF(C2&gt;=70,"C","D")))</text>
+  </g>
+  <text x="114" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Urut dari ambang tertinggi.</text>
+  <text x="114" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Makin dalam, makin sulit</text>
+  <text x="114" y="488" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">dibaca dan diperbaiki.</text>
+
+  <!-- Card 2: IFS -->
+  <rect x="350" y="230" width="240" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="374" cy="262" r="14" fill="#0f766e"/>
+  <text x="374" y="267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="396" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">IFS</text>
+  <text x="374" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#0f766e">Banyak kondisi, satu fungsi</text>
+
+  <rect x="370" y="306" width="200" height="120" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#0f172a">
+    <text x="380" y="330">=IFS(C2&gt;=90,"A",</text>
+    <text x="380" y="348"> C2&gt;=80,"B",</text>
+    <text x="380" y="366"> C2&gt;=70,"C",</text>
+    <text x="380" y="384"> TRUE,"D")</text>
+  </g>
+  <text x="374" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Lebih datar dan mudah dibaca.</text>
+  <text x="374" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Kondisi TRUE jadi nilai</text>
+  <text x="374" y="488" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">default bila tak ada yang cocok.</text>
+
+  <!-- Card 3: IFERROR -->
+  <rect x="610" y="230" width="240" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="634" cy="262" r="14" fill="#0f766e"/>
+  <text x="634" y="267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="656" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">IFERROR</text>
+  <text x="634" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#0f766e">Tangani error dengan rapi</text>
+
+  <rect x="630" y="306" width="200" height="120" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#0f172a">
+    <text x="640" y="328">=IFERROR(</text>
+    <text x="640" y="345"> XLOOKUP(A2,</text>
+    <text x="640" y="362">  Referensi!A:A,</text>
+    <text x="640" y="379">  Referensi!B:B),</text>
+    <text x="640" y="396"> "NIS tidak ada")</text>
+  </g>
+  <text x="634" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Error ditangani dengan pesan</text>
+  <text x="634" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">yang jelas, bukan #N/A</text>
+  <text x="634" y="488" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">yang membingungkan.</text>
+
+  <!-- Card 4: XLOOKUP Fleksibel -->
+  <rect x="870" y="230" width="240" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="894" cy="262" r="14" fill="#0f766e"/>
+  <text x="894" y="267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">4</text>
+  <text x="916" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">XLOOKUP Fleksibel</text>
+  <text x="894" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#0f766e">Pencarian sesuai kondisi</text>
+
+  <rect x="890" y="312" width="200" height="30" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="900" y="332" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">if_not_found → pesan cadangan</text>
+  <rect x="890" y="350" width="200" height="30" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="900" y="370" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">match_mode 0 · ±1 · 2</text>
+  <rect x="890" y="388" width="200" height="30" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="900" y="408" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">search_mode 1 · -1 · ±2</text>
+  <text x="894" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Wildcard, rentang nilai, atau</text>
+  <text x="894" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">entri terbaru: pilih mode</text>
+  <text x="894" y="488" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">yang sesuai.</text>
+
+  <!-- Bottom band -->
+  <rect x="70" y="552" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="578" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">IF memilih → IFS merapikan → IFERROR menjaga → XLOOKUP mencari dengan tepat.</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

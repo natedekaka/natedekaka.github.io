@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Alur proyek dashboard sekolah: lima lapisan dari data mentah sampai dashboard</title>
+  <desc id="d">Lima tahap proyek: Data Mentah, Validasi dan Referensi, Lapisan Olah dengan IF IFS XLOOKUP IFERROR, Ringkasan dengan COUNTIF COUNTIFS, dan Dashboard dengan conditional formatting serta chart.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="0" rx="780" ry="230" fill="url(#sky)" opacity="0.4"/>
+
+  <text x="40" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">ALUR PROYEK · DASHBOARD SEKOLAH · KELAS XII</text>
+  <text x="40" y="106" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Alur Proyek Dashboard Sekolah</text>
+  <text x="40" y="144" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Lima lapisan: dari data mentah sampai dashboard yang siap dibaca.</text>
+
+  <!-- Card 1 -->
+  <g filter="url(#soft)">
+    <rect x="40" y="185" width="208" height="345" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="268" y="185" width="208" height="345" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="496" y="185" width="208" height="345" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="724" y="185" width="208" height="345" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="952" y="185" width="208" height="345" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- Card 1 content -->
+  <circle cx="68" cy="218" r="14" fill="#0f766e"/>
+  <text x="68" y="223" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="88" y="223" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#0f766e">TAHAP 1</text>
+  <text x="56" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Data Mentah</text>
+  <path d="M56 272 H232" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="56" y="294">Sheet Data_Siswa:</text>
+    <text x="56" y="312">NIS, Nama, Kelas.</text>
+    <text x="56" y="330">Sheet Data_Nilai:</text>
+    <text x="56" y="348">NIS, kehadiran, nilai.</text>
+    <text x="56" y="384" font-weight="700" fill="#0f766e">Aturan:</text>
+    <text x="56" y="402">satu baris satu siswa;</text>
+    <text x="56" y="420">header satu baris;</text>
+    <text x="56" y="438">tanpa sel gabungan.</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M250 357 H264" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 2 content -->
+  <circle cx="296" cy="218" r="14" fill="#0f766e"/>
+  <text x="296" y="223" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="316" y="223" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#0f766e">TAHAP 2</text>
+  <text x="284" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Validasi &amp; Referensi</text>
+  <path d="M284 272 H460" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="284" y="294">Sheet Referensi:</text>
+    <text x="284" y="312">ambang predikat</text>
+    <text x="284" y="330">(0 E, 60 D, 70 C,</text>
+    <text x="284" y="348">80 B, 90 A).</text>
+    <text x="284" y="384" font-weight="700" fill="#0f766e">Periksa:</text>
+    <text x="284" y="402">duplikat, sel kosong,</text>
+    <text x="284" y="420">format NIS, dan</text>
+    <text x="284" y="438">data dummy.</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M478 357 H492" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 3 content -->
+  <circle cx="524" cy="218" r="14" fill="#0f766e"/>
+  <text x="524" y="223" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="544" y="223" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#0f766e">TAHAP 3</text>
+  <text x="512" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Lapisan Olah</text>
+  <path d="M512 272 H688" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="512" y="294">IF → Status</text>
+    <text x="512" y="312">IFS → Kehadiran</text>
+    <text x="512" y="330">XLOOKUP → Nama,</text>
+    <text x="512" y="348">Kelas, Predikat</text>
+    <text x="512" y="366">IFERROR → Nilai</text>
+    <text x="512" y="384">Akhir &amp; pesan error</text>
+    <text x="512" y="420" font-weight="700" fill="#0f766e">Hasil:</text>
+    <text x="512" y="438">kolom bantu otomatis.</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M706 357 H720" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 4 content -->
+  <circle cx="752" cy="218" r="14" fill="#0f766e"/>
+  <text x="752" y="223" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">4</text>
+  <text x="772" y="223" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#0f766e">TAHAP 4</text>
+  <text x="740" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ringkasan</text>
+  <path d="M740 272 H916" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="740" y="294">Sheet Ringkasan:</text>
+    <text x="740" y="312">COUNTIF → Tuntas /</text>
+    <text x="740" y="330">Belum Tuntas</text>
+    <text x="740" y="348">COUNTIFS → per kelas</text>
+    <text x="740" y="366">IFERROR → persentase</text>
+    <text x="740" y="402" font-weight="700" fill="#0f766e">Contoh hasil:</text>
+    <text x="740" y="420">7 tuntas, 3 belum,</text>
+    <text x="740" y="438">persentase 70%.</text>
+  </g>
+
+  <!-- Arrow 4 -->
+  <path d="M934 357 H948" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 5 content -->
+  <circle cx="980" cy="218" r="14" fill="#0f766e"/>
+  <text x="980" y="223" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">5</text>
+  <text x="1000" y="223" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#0f766e">TAHAP 5</text>
+  <text x="968" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Dashboard</text>
+  <path d="M968 272 H1144" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="968" y="294">Kartu ringkasan +</text>
+    <text x="968" y="312">chart per kelas.</text>
+    <text x="968" y="330">Conditional formatting:</text>
+    <text x="968" y="348">sorot "Belum Tuntas",</text>
+    <text x="968" y="366">color scale nilai.</text>
+    <text x="968" y="402" font-weight="700" fill="#0f766e">Tujuan:</text>
+    <text x="968" y="420">satu halaman, mudah</text>
+    <text x="968" y="438">dibaca guru/wali.</text>
+  </g>
+
+  <!-- Bottom note -->
+  <rect x="40" y="552" width="1120" height="38" rx="19" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="600" y="577" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#92400e">Pisahkan data mentah, rumus, ringkasan, dan tampilan. Gunakan data dummy; lindungi data pribadi (UU PDP 27/2022).</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

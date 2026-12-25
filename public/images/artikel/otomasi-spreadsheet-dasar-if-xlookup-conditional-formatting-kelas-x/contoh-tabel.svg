@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Contoh tabel nilai dengan rumus IF, XLOOKUP, dan conditional formatting</title>
+  <desc id="d">Tabel dummy Data_Nilai berisi NIS, Nama dari XLOOKUP, Nilai yang disorot merah jika di bawah 75, dan Status Lulus atau Remedial dari rumus IF. Panel kanan menampilkan rumus yang dipakai.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="0" rx="780" ry="230" fill="url(#sky)" opacity="0.4"/>
+
+  <text x="60" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PRAKTIK · DATA DUMMY · KELAS X</text>
+  <text x="60" y="106" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Contoh Tabel: Nilai, Status, dan Warna Otomatis</text>
+  <text x="60" y="144" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#475569">Sheet Data_Nilai menarik Nama dari sheet Referensi, lalu IF menentukan Status.</text>
+
+  <!-- Spreadsheet window -->
+  <g filter="url(#soft)">
+    <rect x="50" y="180" width="760" height="380" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="50" y="180" width="760" height="40" rx="14" fill="#f1f5f9"/>
+  <rect x="50" y="204" width="760" height="16" fill="#f1f5f9"/>
+  <circle cx="76" cy="200" r="5" fill="#f87171"/>
+  <circle cx="94" cy="200" r="5" fill="#fbbf24"/>
+  <circle cx="112" cy="200" r="5" fill="#34d399"/>
+  <text x="134" y="205" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#475569">Data_Nilai — Google Sheets / Microsoft Excel</text>
+
+  <!-- Table header -->
+  <rect x="80" y="244" width="100" height="34" fill="#0f766e"/>
+  <rect x="180" y="244" width="170" height="34" fill="#0f766e"/>
+  <rect x="350" y="244" width="110" height="34" fill="#0f766e"/>
+  <rect x="460" y="244" width="170" height="34" fill="#0f766e"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff">
+    <text x="130" y="266" text-anchor="middle">NIS</text>
+    <text x="265" y="266" text-anchor="middle">Nama</text>
+    <text x="405" y="266" text-anchor="middle">Nilai</text>
+    <text x="545" y="266" text-anchor="middle">Status</text>
+  </g>
+
+  <!-- Rows background -->
+  <rect x="80" y="278" width="550" height="38" fill="#ffffff"/>
+  <rect x="80" y="316" width="550" height="38" fill="#f8fafc"/>
+  <rect x="80" y="354" width="550" height="38" fill="#ffffff"/>
+  <rect x="80" y="392" width="550" height="38" fill="#f8fafc"/>
+  <rect x="80" y="430" width="550" height="38" fill="#ffffff"/>
+  <rect x="80" y="468" width="550" height="38" fill="#f8fafc"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M80 278 H630 M80 316 H630 M80 354 H630 M80 392 H630 M80 430 H630 M80 468 H630 M80 506 H630"/>
+    <path d="M180 244 V506 M350 244 V506 M460 244 V506 M630 244 V506"/>
+  </g>
+
+  <!-- Row 1: X001, Siswa A, 88, Lulus -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="302" text-anchor="middle">X001</text>
+    <text x="196" y="302">Siswa A</text>
+  </g>
+  <rect x="362" y="286" width="86" height="22" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="405" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#166534">88</text>
+  <rect x="486" y="286" width="86" height="22" rx="11" fill="#dcfce7" stroke="#86efac"/>
+  <text x="529" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#166534">Lulus</text>
+
+  <!-- Row 2: X002, Siswa B, 72, Remedial -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="340" text-anchor="middle">X002</text>
+    <text x="196" y="340">Siswa B</text>
+  </g>
+  <rect x="362" y="324" width="86" height="22" rx="4" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="405" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">72</text>
+  <rect x="486" y="324" width="86" height="22" rx="11" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="529" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Remedial</text>
+
+  <!-- Row 3: X003, Siswa C, 95, Lulus -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="378" text-anchor="middle">X003</text>
+    <text x="196" y="378">Siswa C</text>
+  </g>
+  <rect x="362" y="362" width="86" height="22" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="405" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#166534">95</text>
+  <rect x="486" y="362" width="86" height="22" rx="11" fill="#dcfce7" stroke="#86efac"/>
+  <text x="529" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#166534">Lulus</text>
+
+  <!-- Row 4: X004, Siswa D, 64, Remedial -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="416" text-anchor="middle">X004</text>
+    <text x="196" y="416">Siswa D</text>
+  </g>
+  <rect x="362" y="400" width="86" height="22" rx="4" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="405" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">64</text>
+  <rect x="486" y="400" width="86" height="22" rx="11" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="529" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Remedial</text>
+
+  <!-- Row 5: X005, Siswa E, 79, Lulus -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="454" text-anchor="middle">X005</text>
+    <text x="196" y="454">Siswa E</text>
+  </g>
+  <rect x="362" y="438" width="86" height="22" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="405" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#166534">79</text>
+  <rect x="486" y="438" width="86" height="22" rx="11" fill="#dcfce7" stroke="#86efac"/>
+  <text x="529" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#166534">Lulus</text>
+
+  <!-- Row 6: X006, Siswa F, 81, Lulus -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#334155">
+    <text x="130" y="492" text-anchor="middle">X006</text>
+    <text x="196" y="492">Siswa F</text>
+  </g>
+  <rect x="362" y="476" width="86" height="22" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="405" y="492" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#166534">81</text>
+  <rect x="486" y="476" width="86" height="22" rx="11" fill="#dcfce7" stroke="#86efac"/>
+  <text x="529" y="492" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#166534">Lulus</text>
+
+  <!-- Annotations inside window -->
+  <text x="648" y="266" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">← XLOOKUP</text>
+  <text x="648" y="302" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">Nama diambil</text>
+  <text x="648" y="316" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">dari Referensi</text>
+  <text x="648" y="378" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">← IF</text>
+  <text x="648" y="392" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">Status dihitung</text>
+  <text x="648" y="406" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">otomatis</text>
+  <text x="648" y="454" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">← CF</text>
+  <text x="648" y="468" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">Nilai &lt; 75</text>
+  <text x="648" y="482" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">merah otomatis</text>
+
+  <!-- Right panel -->
+  <g filter="url(#soft)">
+    <rect x="830" y="180" width="320" height="380" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="852" y="216" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Rumus yang dipakai</text>
+
+  <text x="852" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">B2 — Nama (XLOOKUP)</text>
+  <rect x="852" y="256" width="276" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#0f172a">
+    <text x="862" y="273">=XLOOKUP(A2,</text>
+    <text x="862" y="287">  Referensi!$A$2:$A$7,</text>
+    <text x="862" y="301">  Referensi!$B$2:$B$7,"Tidak ditemukan")</text>
+  </g>
+
+  <text x="852" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">D2 — Status (IF)</text>
+  <rect x="852" y="346" width="276" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="862" y="368" font-family="'Courier New', Courier, monospace" font-size="10" fill="#0f172a">=IF(C2&gt;=75,"Lulus","Remedial")</text>
+
+  <text x="852" y="412" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">Conditional formatting</text>
+  <rect x="852" y="420" width="276" height="70" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">
+    <text x="862" y="439">C2:C7 → Less than 75 → merah</text>
+    <text x="862" y="456">D2:D7 → custom formula:</text>
+    <text x="862" y="473">=$D2="Remedial"</text>
+  </g>
+  <text x="852" y="516" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">Referensi! = sheet lain; tanda $</text>
+  <text x="852" y="532" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">mengunci rentang saat disalin.</text>
+
+  <text x="60" y="600" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Ubah nilai di kolom C → Status dan warna ikut berubah otomatis.</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
