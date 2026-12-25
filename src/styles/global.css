@@ -240,7 +240,30 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
   line-height: 1;
 }
 .nav-toggle:hover { border-color: var(--color-accent); }
-.nav-toggle svg { width: 24px; height: 24px; display: block; }
+.nav-toggle { position: relative; width: 44px; height: 44px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+.nav-toggle-bar {
+  position: absolute;
+  left: 4px;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 200ms ease, opacity 200ms ease, background-color 200ms ease;
+}
+.nav-toggle-bar:nth-child(1) { top: 12px; }
+.nav-toggle-bar:nth-child(2) { top: 21px; }
+.nav-toggle-bar:nth-child(3) { top: 30px; }
+
+/* Hamburger → X when drawer open */
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
 
 /* Phone: hide default horizontal nav-links, show toggle */
 @media (max-width: 640px) {
