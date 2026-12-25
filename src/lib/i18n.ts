@@ -27,6 +27,8 @@ export const ui = {
     nav: {
       home: 'Beranda',
       articles: 'Artikel',
+      contents: 'Daftar Isi',
+      classes: 'Kelas',
       classX: 'Kelas X',
       classXI: 'Kelas XI',
       classXII: 'Kelas XII',
@@ -53,6 +55,13 @@ export const ui = {
       title: 'Artikel Pembelajaran',
       desc: 'Materi Informatika SMA (Kelas X, XI, XII) dan catatan AI untuk pembelajaran maupun umum.',
       empty: 'Belum ada artikel yang dipublish.',
+    },
+    contents: {
+      eyebrow: 'Daftar Isi',
+      title: 'Daftar Isi Artikel',
+      desc: 'Daftar lengkap artikel, dikelompokkan per kelas dan elemen. Halaman ini diperbarui otomatis setiap ada posting baru.',
+      empty: 'Belum ada artikel yang dipublish.',
+      count: 'artikel',
     },
     activities: {
       eyebrow: 'Kegiatan',
@@ -116,6 +125,8 @@ export const ui = {
     nav: {
       home: 'Home',
       articles: 'Articles',
+      contents: 'Contents',
+      classes: 'Grades',
       classX: 'Grade 10',
       classXI: 'Grade 11',
       classXII: 'Grade 12',
@@ -140,8 +151,15 @@ export const ui = {
     articles: {
       eyebrow: 'Articles',
       title: 'Learning Articles',
-      desc: 'Informatics materials for Grades 10-12 and AI notes for learning or general use.',
+      desc: 'High school Informatics materials (Grade 10, 11, 12) and AI notes for learning and general interest.',
       empty: 'No published articles yet.',
+    },
+    contents: {
+      eyebrow: 'Contents',
+      title: 'Article Contents',
+      desc: 'A complete list of articles, grouped by grade and element. This page updates automatically when new posts are published.',
+      empty: 'No published articles yet.',
+      count: 'articles',
     },
     activities: {
       eyebrow: 'Activities',

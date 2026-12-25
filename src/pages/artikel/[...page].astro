@@ -1,0 +1,55 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getArtikel } from '../../lib/content';
+import { t, localePath } from '../../lib/i18n';
+
+const lang = 'id';
+const i = t(lang);
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getArtikel('id');
+  return paginate(posts, { pageSize: 24 });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const posts = page.data;
+---
+<BaseLayout title={i.articles.title} description={i.articles.desc} lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">{i.articles.eyebrow}</p>
+      <h1>{i.articles.title}</h1>
+      <p>{i.articles.desc}</p>
+      <p class="meta-line">{page.total} {i.contents.count} · {lang === 'id' ? `Halaman ${page.currentPage} dari ${page.lastPage}` : `Page ${page.currentPage} of ${page.lastPage}`}</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? (
+        <p class="empty">{i.articles.empty}</p>
+      ) : (
+        <>
+          <div class="grid">
+            {posts.map((post) => (
+              <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+            ))}
+          </div>
+          {(page.url.prev || page.url.next) && (
+            <nav class="pager" aria-label="Paginasi artikel">
+              {page.url.prev ? <a class="button" href={page.url.prev}>← Sebelumnya</a> : <span />}
+              <span class="meta">Halaman {page.currentPage} / {page.lastPage}</span>
+              {page.url.next ? <a class="button" href={page.url.next}>Berikutnya →</a> : <span />}
+            </nav>
+          )}
+        </>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .pager { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-top:1.5rem; flex-wrap:wrap; }
+  .pager .meta { color: var(--color-text-muted); }
+</style>

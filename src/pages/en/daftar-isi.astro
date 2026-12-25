@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getArtikel, formatDate, kelasLabel } from '../../lib/content';
+import { t, localePath } from '../../lib/i18n';
+
+const lang = 'en';
+const i = t(lang);
+const posts = await getArtikel(lang);
+
+const kelasOrder = ['X', 'XI', 'XII', 'Umum'] as const;
+const groups = kelasOrder.map((kelas) => {
+  const items = posts.filter((p) => p.data.kelas === kelas);
+  const elemenMap = new Map<string, typeof items>();
+  for (const p of items) {
+    const key = p.data.elemen || 'Other';
+    if (!elemenMap.has(key)) elemenMap.set(key, []);
+    elemenMap.get(key)!.push(p);
+  }
+  const elemenGroups = [...elemenMap.entries()].sort((a, b) => a[0].localeCompare(b[0], 'en'));
+  return { kelas, label: kelasLabel(kelas, lang), items, elemenGroups };
+}).filter((g) => g.items.length > 0);
+---
+<BaseLayout title={i.contents.title} description={i.contents.desc} lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">{i.contents.eyebrow}</p>
+      <h1>{i.contents.title}</h1>
+      <p>{i.contents.desc}</p>
+      <p class="meta-line">{posts.length} {i.contents.count}</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {posts.length === 0 ? (
+        <p class="empty">{i.contents.empty}</p>
+      ) : (
+        <div class="toc-groups">
+          {groups.map((g) => (
+            <section class="toc-group" aria-labelledby={`kelas-${g.kelas}`}>
+              <h2 id={`kelas-${g.kelas}`}>{g.label} <span class="meta">({g.items.length})</span></h2>
+              {g.elemenGroups.map(([elemen, items]) => (
+                <div class="toc-elemen">
+                  <h3>{elemen}</h3>
+                  <ol class="toc-list">
+                    {items.map((post) => (
+                      <li>
+                        <a href={localePath(`/artikel/${post.id}/`, lang)}>{post.data.title}</a>
+                        <span class="meta"> — {formatDate(post.data.date, lang)}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </section>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .toc-groups { display: grid; gap: 2rem; }
+  .toc-group h2 { margin: 0 0 1rem; font-size: 1.4rem; }
+  .toc-elemen { margin: 0 0 1rem; }
+  .toc-elemen h3 { margin: 0 0 0.5rem; font-size: 1rem; color: var(--color-primary); }
+  .toc-list { margin: 0; padding-left: 1.25rem; }
+  .toc-list li { margin: 0 0 0.45rem; }
+  .toc-list a { text-decoration: none; }
+  .toc-list a:hover { text-decoration: underline; }
+</style>
