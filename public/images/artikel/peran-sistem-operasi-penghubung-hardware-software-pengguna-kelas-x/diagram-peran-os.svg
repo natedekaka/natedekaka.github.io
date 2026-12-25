@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Diagram peran sistem operasi</title>
+  <desc id="d">Alur interaksi pengguna, aplikasi, sistem operasi, dan hardware beserta contoh fungsi OS.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+  <text x="60" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">DIAGRAM · PERAN SISTEM OPERASI · KELAS X</text>
+  <text x="60" y="102" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Pengguna ↔ Aplikasi ↔ OS ↔ Hardware</text>
+
+  <g filter="url(#soft)">
+    <rect x="60" y="150" width="520" height="390" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="90" y="190" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Lapisan sistem</text>
+
+  <rect x="120" y="215" width="400" height="58" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="320" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Pengguna</text>
+
+  <rect x="120" y="293" width="400" height="58" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="320" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Aplikasi</text>
+
+  <rect x="100" y="371" width="440" height="68" rx="12" fill="#0f766e"/>
+  <text x="320" y="412" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Sistem Operasi</text>
+
+  <rect x="120" y="459" width="400" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="320" y="494" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#334155">Hardware</text>
+
+  <line x1="320" y1="273" x2="320" y2="291" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="340" y1="293" x2="340" y2="275" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="320" y1="351" x2="320" y2="369" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="340" y1="371" x2="340" y2="353" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="320" y1="439" x2="320" y2="457" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="340" y1="459" x2="340" y2="441" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g filter="url(#soft)">
+    <rect x="620" y="150" width="520" height="390" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="650" y="190" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Fungsi utama OS</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">
+    <rect x="650" y="215" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="242" font-weight="700" fill="#0f766e">Proses</text><text x="760" y="242">mengatur giliran CPU untuk aplikasi</text>
+
+    <rect x="650" y="269" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="296" font-weight="700" fill="#0f766e">Memori</text><text x="760" y="296">mengatur pemakaian RAM</text>
+
+    <rect x="650" y="323" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="350" font-weight="700" fill="#0f766e">File</text><text x="760" y="350">simpan/baca/atur folder &amp; data</text>
+
+    <rect x="650" y="377" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="404" font-weight="700" fill="#0f766e">Device</text><text x="760" y="404">kelola keyboard, printer, USB, dll.</text>
+
+    <rect x="650" y="431" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="458" font-weight="700" fill="#0f766e">Keamanan</text><text x="760" y="458">akun, izin akses, login</text>
+
+    <rect x="650" y="485" width="460" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="670" y="512" font-weight="700" fill="#0f766e">Antarmuka</text><text x="760" y="512">GUI (ikon/jendela) atau CLI (terminal)</text>
+  </g>
+
+  <text x="1130" y="610" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
