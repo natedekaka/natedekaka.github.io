@@ -35,6 +35,11 @@ const enPath = switchLangPath(path, 'en');
       </span>
     </a>
     <div class="nav-right">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label={lang === 'en' ? 'Open menu' : 'Buka menu'}>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+        </svg>
+      </button>
       <nav aria-label={lang === 'en' ? 'Main navigation' : 'Navigasi utama'}>
         <ul class="nav-links">
           {links.map((link) => (
@@ -59,8 +64,27 @@ const enPath = switchLangPath(path, 'en');
         <ThemePicker lang={lang} />
       </div>
     </div>
+
   </div>
 </header>
+
+<!-- Mobile drawer overlay -->
+<div class="mobile-drawer-overlay" aria-hidden="true"></div>
+<!-- Mobile drawer panel -->
+<div class="mobile-drawer" aria-hidden="true">
+  <button class="mobile-drawer-close" aria-label={lang === 'en' ? 'Close menu' : 'Tutup menu'}>
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+    </svg>
+  </button>
+  <nav aria-label={lang === 'en' ? 'Mobile navigation' : 'Navigasi seluler'}>
+    <ul class="mobile-nav-links">
+      {links.map((link) => (
+        <li><a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>{link.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+</div>
 
 <script is:inline>
   (() => {
@@ -69,5 +93,51 @@ const enPath = switchLangPath(path, 'en');
     const update = () => header.toggleAttribute('data-scrolled', window.scrollY > 8);
     update();
     window.addEventListener('scroll', update, { passive: true });
+  })();
+</script>
+
+<script is:inline>
+  (() => {
+    const toggle = document.querySelector('.nav-toggle');
+    const overlay = document.querySelector('.mobile-drawer-overlay');
+    const drawer = document.querySelector('.mobile-drawer');
+    const closeBtn = document.querySelector('.mobile-drawer-close');
+    const links = document.querySelectorAll('.mobile-nav-links a');
+
+    if (!toggle || !overlay || !drawer) return;
+
+    function open() {
+      toggle.setAttribute('aria-expanded', 'true');
+      overlay.setAttribute('aria-hidden', 'false');
+      drawer.setAttribute('aria-hidden', 'false');
+      overlay.setAttribute('data-open', 'true');
+      drawer.setAttribute('data-open', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function close() {
+      toggle.setAttribute('aria-expanded', 'false');
+      overlay.setAttribute('aria-hidden', 'true');
+      drawer.setAttribute('aria-hidden', 'true');
+      overlay.removeAttribute('data-open');
+      drawer.removeAttribute('data-open');
+      document.body.style.overflow = '';
+    }
+
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      expanded ? close() : open();
+    });
+
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', close);
+
+    links.forEach((link) => {
+      link.addEventListener('click', close);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.getAttribute('aria-hidden') === 'false') close();
+    });
   })();
 </script>
