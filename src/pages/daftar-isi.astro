@@ -26,46 +26,131 @@ const groups = kelasOrder.map((kelas) => {
       <p class="eyebrow">{i.contents.eyebrow}</p>
       <h1>{i.contents.title}</h1>
       <p>{i.contents.desc}</p>
-      <p class="meta-line">{posts.length} {i.contents.count}</p>
+      <p class="meta-line"><span class="total-badge">{posts.length} {i.contents.count}</span></p>
     </div>
   </section>
+
   <section class="section" style="padding-top:0;">
     <div class="container">
       {posts.length === 0 ? (
         <p class="empty">{i.contents.empty}</p>
       ) : (
-        <div class="toc-groups">
-          {groups.map((g) => (
-            <section class="toc-group" aria-labelledby={`kelas-${g.kelas}`}>
-              <h2 id={`kelas-${g.kelas}`}>{g.label} <span class="meta">({g.items.length})</span></h2>
-              {g.elemenGroups.map(([elemen, items]) => (
-                <div class="toc-elemen">
-                  <h3>{elemen}</h3>
-                  <ol class="toc-list">
-                    {items.map((post) => (
-                      <li>
-                        <a href={localePath(`/artikel/${post.id}/`, lang)}>{post.data.title}</a>
-                        <span class="meta"> — {formatDate(post.data.date, lang)}</span>
-                      </li>
-                    ))}
-                  </ol>
+        <>
+          <nav class="jump-nav" aria-label="Lompat ke kelas">
+            {groups.map((g) => (
+              <a class="jump-chip" href={`#kelas-${g.kelas}`}>
+                <span>{g.label}</span>
+                <span class="jump-count">{g.items.length}</span>
+              </a>
+            ))}
+          </nav>
+
+          <div class="toc-groups">
+            {groups.map((g) => (
+              <section class="toc-group" id={`kelas-${g.kelas}`} aria-labelledby={`heading-${g.kelas}`}>
+                <div class="toc-group-head">
+                  <div>
+                    <p class="toc-kicker">Kelas</p>
+                    <h2 id={`heading-${g.kelas}`}>{g.label}</h2>
+                  </div>
+                  <span class="group-count">{g.items.length} {i.contents.count}</span>
                 </div>
-              ))}
-            </section>
-          ))}
-        </div>
+
+                <div class="toc-elemen-wrap">
+                  {g.elemenGroups.map(([elemen, items]) => (
+                    <div class="toc-elemen">
+                      <div class="toc-elemen-head">
+                        <h3><span class="elemen-badge">{elemen}</span></h3>
+                        <span class="elemen-count">{items.length}</span>
+                      </div>
+                      <ol class="toc-list">
+                        {items.map((post) => (
+                          <li>
+                            <a class="toc-link" href={localePath(`/artikel/${post.id}/`, lang)}>
+                              <span class="toc-title">{post.data.title}</span>
+                              <span class="toc-meta">{formatDate(post.data.date, lang)}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ol>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        </>
       )}
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .toc-groups { display: grid; gap: 2rem; }
-  .toc-group h2 { margin: 0 0 1rem; font-size: 1.4rem; }
-  .toc-elemen { margin: 0 0 1rem; }
-  .toc-elemen h3 { margin: 0 0 0.5rem; font-size: 1rem; color: var(--color-primary); }
-  .toc-list { margin: 0; padding-left: 1.25rem; }
-  .toc-list li { margin: 0 0 0.45rem; }
-  .toc-list a { text-decoration: none; }
-  .toc-list a:hover { text-decoration: underline; }
+  .total-badge {
+    display: inline-flex; align-items: center; gap: .4rem;
+    padding: .35rem .8rem; border-radius: 999px;
+    background: var(--color-accent-soft); color: var(--color-accent-strong);
+    font-weight: 700; font-size: .92rem;
+  }
+  .jump-nav { display:flex; flex-wrap:wrap; gap:.65rem; margin: 0 0 1.5rem; }
+  .jump-chip {
+    display:inline-flex; align-items:center; gap:.55rem;
+    padding:.6rem .9rem; border-radius:999px;
+    border:1px solid var(--color-border); background:var(--color-surface);
+    color:var(--color-text); text-decoration:none; font-weight:600; font-size:.92rem;
+    transition: transform 120ms ease, border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+  }
+  .jump-chip:hover, .jump-chip:focus-visible {
+    border-color: var(--color-accent); background: var(--color-accent-soft); color: var(--color-accent-strong);
+  }
+  .jump-chip:active { transform: scale(.98); }
+  .jump-count {
+    min-width: 1.5rem; padding:.1rem .45rem; border-radius:999px;
+    background: color-mix(in srgb, var(--color-accent-soft) 75%, white); color: var(--color-accent-strong);
+    font-size:.78rem; text-align:center; line-height:1.4;
+  }
+  .toc-groups { display:grid; gap:1.25rem; }
+  .toc-group {
+    background: var(--color-surface); border:1px solid var(--color-border);
+    border-radius: 20px; padding: 1.25rem; box-shadow: 0 6px 18px rgba(15,23,42,0.04);
+    border-top: 4px solid var(--color-accent);
+  }
+  .toc-group-head {
+    display:flex; align-items:flex-start; justify-content:space-between; gap:1rem;
+    margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--color-border);
+  }
+  .toc-kicker { margin:0 0 .2rem; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--color-text-muted); }
+  .toc-group h2 { margin:0; font-size:1.5rem; line-height:1.2; }
+  .group-count {
+    display:inline-flex; align-items:center; padding:.35rem .75rem; border-radius:999px;
+    background: var(--color-accent-soft); color: var(--color-accent-strong); font-size:.82rem; font-weight:700; white-space:nowrap;
+  }
+  .toc-elemen-wrap { display:grid; gap:1rem; }
+  .toc-elemen { padding: .25rem 0; }
+  .toc-elemen-head { display:flex; align-items:center; gap:.6rem; margin-bottom:.55rem; }
+  .toc-elemen h3 { margin:0; font-size:1rem; }
+  .elemen-badge {
+    display:inline-flex; align-items:center; padding:.28rem .7rem; border-radius:999px;
+    background: color-mix(in srgb, var(--color-accent-soft) 55%, var(--color-surface));
+    color: var(--color-accent-strong); border:1px solid color-mix(in srgb, var(--color-accent) 25%, var(--color-border));
+    font-size:.8rem; font-weight:700; letter-spacing:.01em;
+  }
+  .elemen-count { color:var(--color-text-muted); font-size:.82rem; }
+  .toc-list { list-style:none; margin:0; padding:0; border:1px solid var(--color-border); border-radius:14px; overflow:hidden; background: color-mix(in srgb, var(--color-surface) 92%, var(--color-accent-soft)); }
+  .toc-list li + li { border-top:1px solid var(--color-border); }
+  .toc-link {
+    display:flex; align-items:flex-start; justify-content:space-between; gap:1rem;
+    padding:.85rem 1rem; text-decoration:none; color:inherit;
+    transition: background-color 160ms ease, color 160ms ease;
+  }
+  .toc-link:hover, .toc-link:focus-visible { background: var(--color-accent-soft); }
+  .toc-title { color: var(--color-text); font-weight:600; line-height:1.45; }
+  .toc-link:hover .toc-title, .toc-link:focus-visible .toc-title { color: var(--color-accent-strong); }
+  .toc-meta { color: var(--color-text-muted); font-size:.82rem; white-space:nowrap; padding-top:.15rem; }
+  @media (max-width: 720px) {
+    .toc-group { padding: 1rem; }
+    .toc-group-head { flex-direction:column; align-items:flex-start; }
+    .toc-link { flex-direction:column; gap:.3rem; }
+    .toc-meta { white-space:normal; padding-top:0; }
+  }
 </style>
