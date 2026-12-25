@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Alur proyek konversi bilangan biner</title>
+  <desc id="d">Alur: input desimal, DEC2BIN menghasilkan biner, BIN2DEC cek balik, IF memberi status, COUNTIF merangkum.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+  <text x="60" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">ALUR PROYEK · BILANGAN BINER · KELAS XII</text>
+  <text x="60" y="104" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Alur Konversi Otomatis</text>
+
+  <!-- boxes -->
+  <g filter="url(#soft)">
+    <rect x="60" y="200" width="190" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="290" y="200" width="190" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="520" y="200" width="190" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="750" y="200" width="190" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="980" y="200" width="160" height="120" rx="14" fill="#ecfeff" stroke="#99f6e4"/>
+  </g>
+
+  <text x="155" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1. Input</text>
+  <text x="155" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Desimal</text>
+  <text x="155" y="295" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">13</text>
+
+  <text x="385" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2. DEC2BIN</text>
+  <text x="385" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Biner 8-bit</text>
+  <text x="385" y="295" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">00001101</text>
+
+  <text x="615" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">3. BIN2DEC</text>
+  <text x="615" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Cek balik</text>
+  <text x="615" y="295" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">13</text>
+
+  <text x="845" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">4. IF</text>
+  <text x="845" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Status</text>
+  <text x="845" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Cocok</text>
+
+  <text x="1060" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">5. Ringkasan</text>
+  <text x="1060" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">COUNTIF</text>
+  <text x="1060" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">7/7 cocok</text>
+
+  <!-- arrows -->
+  <line x1="250" y1="260" x2="282" y2="260" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="260" x2="512" y2="260" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="710" y1="260" x2="742" y2="260" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="940" y1="260" x2="972" y2="260" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- note -->
+  <rect x="60" y="380" width="1080" height="120" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="90" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Contoh rumus (baris 2)</text>
+  <text x="90" y="450" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">C2 =DEC2BIN(B2, 8)     D2 =BIN2DEC(C2)     E2 =IF(B2=D2,"Cocok","Cek lagi")</text>
+  <text x="90" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#b45309">Uji batas: DEC2BIN(300,8) → #NUM! (butuh 9 bit, padahal rentang DEC2BIN masih -512..511)</text>
+
+  <text x="1130" y="610" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

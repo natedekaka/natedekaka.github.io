@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Bilangan Biner Lanjutan: DEC2BIN dan BIN2DEC</title>
+  <desc id="d">DEC2BIN dengan padding places, rentang -512 sampai 511, dan BIN2DEC dengan batas 10 bit.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XI · TIK</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">BILANGAN BINER LANJUTAN</text>
+  <text x="70" y="166" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#475569">DEC2BIN, BIN2DEC, dan Padding Bit</text>
+  <g filter="url(#soft)"><rect x="70" y="205" width="1060" height="340" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+
+  <rect x="100" y="235" width="320" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="128" cy="267" r="15" fill="#0f766e"/>
+  <text x="128" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="152" y="273" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Padding (places)</text>
+  <text x="124" y="315" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">DEC2BIN(5, 8)</text>
+  <text x="124" y="348" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f766e">00000101</text>
+  <text x="124" y="385" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Lebar bit seragam (8 bit)</text>
+  <text x="124" y="410" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Nol di depan = padding</text>
+
+  <rect x="440" y="235" width="320" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="468" cy="267" r="15" fill="#0f766e"/>
+  <text x="468" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="492" y="273" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Rentang &amp; Error</text>
+  <text x="464" y="320" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Rentang: -512 s.d. 511</text>
+  <text x="464" y="352" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">DEC2BIN(512) → #NUM!</text>
+  <text x="464" y="384" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">DEC2BIN("teks") → #VALUE!</text>
+  <text x="464" y="425" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Validasi input itu penting</text>
+
+  <rect x="780" y="235" width="320" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="808" cy="267" r="15" fill="#0f766e"/>
+  <text x="808" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text x="832" y="273" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">BIN2DEC</text>
+  <text x="804" y="320" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Maks. 10 karakter (10 bit)</text>
+  <text x="804" y="352" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">BIN2DEC("00001101") → 13</text>
+  <text x="804" y="384" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#334155">BIN2DEC("1111111111") → -1</text>
+  <text x="804" y="425" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Negatif = two's complement</text>
+
+  <rect x="70" y="568" width="1060" height="42" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="594" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">DEC2BIN(number, [places]) untuk padding; BIN2DEC membaca maks. 10 bit (termasuk negatif).</text>
+  <text x="1130" y="622" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
