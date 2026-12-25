@@ -15,7 +15,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
 ---
-<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang}>
+<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
   <article class="section">
     <div class="container prose">
       <p class="eyebrow">{i.post.article}</p>

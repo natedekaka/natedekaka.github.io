@@ -6,7 +6,7 @@ import { t } from '../../lib/i18n';
 export async function getStaticPaths() { const posts = await getKegiatan('id'); return posts.map((post) => ({ params: { slug: post.id }, props: { post } })); }
 const lang='id'; const i=t(lang); const { post } = Astro.props; const { Content } = await render(post);
 ---
-<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang}>
+<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
   <article class="section"><div class="container prose">
     <p class="eyebrow">{i.post.activity}</p><h1>{post.data.title}</h1>
     <p class="meta-line">{formatDate(post.data.date, lang)} · {post.data.jenis}</p>
