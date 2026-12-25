@@ -86,6 +86,23 @@ const enPath = switchLangPath(path, 'en');
       ))}
     </ul>
   </nav>
+  <div class="drawer-settings">
+    <span class="drawer-heading">{i.drawer.settings}</span>
+    <div class="drawer-setting-row">
+      <span class="drawer-setting-label">{i.drawer.language}</span>
+      <a class="lang-switch" href={lang === 'id' ? enPath : idPath} hreflang={lang === 'id' ? 'en' : 'id'} aria-label={lang === 'id' ? 'Ganti ke bahasa Inggris' : 'Switch to Indonesian'} title={lang === 'id' ? 'Ganti ke bahasa Inggris' : 'Switch to Indonesian'}>
+        <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M3 12h18M12 3c3 3 3 15 0 18c-3-3-3-15 0-18z" fill="none" stroke="currentColor" stroke-width="2"></path>
+        </svg>
+        <span>{lang === 'id' ? 'EN' : 'ID'}</span>
+      </a>
+    </div>
+    <div class="drawer-setting-row">
+      <span class="drawer-setting-label">{i.drawer.theme}</span>
+      <ThemePicker lang={lang} id="theme-select-drawer" />
+    </div>
+  </div>
 </div>
 
 <script is:inline>

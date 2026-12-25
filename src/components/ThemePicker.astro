@@ -1,7 +1,8 @@
 ---
 import type { Lang } from '../lib/i18n';
-interface Props { lang?: Lang }
+interface Props { lang?: Lang; id?: string }
 const lang = Astro.props.lang ?? 'id';
+const selectId = Astro.props.id ?? 'theme-select';
 const label = lang === 'en' ? 'Theme' : 'Tema';
 const themes = [
   { id: 'terang', name: lang === 'en' ? 'Light' : 'Terang' },
@@ -15,9 +16,9 @@ const themes = [
 ];
 ---
 <div class="theme-picker">
-  <label class="theme-label-sr" for="theme-select">{label}</label>
+  <label class="theme-label-sr" for={selectId}>{label}</label>
   <span class="theme-select-wrap">
-    <select id="theme-select" class="theme-select" title={lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)'}>
+    <select id={selectId} class="theme-select" title={lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)'}>
       {themes.map((th) => <option value={th.id}>{th.name}</option>)}
     </select>
     <svg class="theme-select-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
@@ -31,18 +32,31 @@ const themes = [
 </div>
 <script is:inline>
   (() => {
+    if (window.__siteThemeInit) return;
+    window.__siteThemeInit = true;
     const key = 'site-theme';
     const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
-    const select = document.getElementById('theme-select');
+    function sync(theme) {
+      document.querySelectorAll('.theme-select').forEach((el) => { el.value = theme; });
+    }
     function apply(theme, persist = true) {
       if (!themes.includes(theme)) theme = 'terang';
       document.documentElement.dataset.theme = theme;
-      if (select) select.value = theme;
+      sync(theme);
       if (persist) localStorage.setItem(key, theme);
     }
-    const saved = localStorage.getItem(key);
-    apply(themes.includes(saved) ? saved : 'terang', false);
-    select?.addEventListener('change', (e) => apply(e.target.value));
+    function init() {
+      const saved = localStorage.getItem(key);
+      apply(themes.includes(saved) ? saved : 'terang', false);
+      document.querySelectorAll('.theme-select').forEach((select) => {
+        select.addEventListener('change', (e) => apply(e.target.value));
+      });
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
     window.addEventListener('keydown', (e) => {
       if (e.key !== 't' && e.key !== 'T') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
