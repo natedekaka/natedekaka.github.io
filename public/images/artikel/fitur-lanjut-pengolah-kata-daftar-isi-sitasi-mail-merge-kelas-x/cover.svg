@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Fitur Lanjut Pengolah Kata: Daftar Isi Otomatis, Sitasi, dan Mail Merge</title>
+  <desc id="d">Tiga kartu fitur: daftar isi otomatis dari style heading, sitasi dan daftar pustaka, serta mail merge satu template untuk banyak penerima.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X · TIK</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#0f172a">FITUR LANJUT PENGOLAH KATA</text>
+  <text x="70" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#475569">Daftar isi otomatis, sitasi, dan mail merge untuk dokumen dan surat massal.</text>
+
+  <g filter="url(#soft)">
+    <rect x="70" y="220" width="1060" height="300" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- Card 1: Daftar Isi -->
+  <rect x="100" y="255" width="300" height="230" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="130" cy="285" r="15" fill="#0f766e"/>
+  <text x="130" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="156" y="291" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Daftar Isi Otomatis</text>
+  <text x="124" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Google Docs · Microsoft Word</text>
+
+  <rect x="120" y="334" width="260" height="112" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">
+    <text x="132" y="358">1  Pendahuluan</text>
+    <path d="M238 354 h108" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 4"/>
+    <text x="364" y="358" text-anchor="end">1</text>
+    <text x="132" y="382">2  Metode</text>
+    <path d="M220 378 h126" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 4"/>
+    <text x="364" y="382" text-anchor="end">3</text>
+    <text x="132" y="406">3  Hasil dan Pembahasan</text>
+    <path d="M282 402 h64" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 4"/>
+    <text x="364" y="406" text-anchor="end">5</text>
+    <text x="132" y="430">4  Kesimpulan</text>
+    <path d="M238 426 h108" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 4"/>
+    <text x="364" y="430" text-anchor="end">7</text>
+  </g>
+  <text x="124" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Otomatis dari style Heading 1–6.</text>
+
+  <!-- Card 2: Sitasi -->
+  <rect x="450" y="255" width="300" height="230" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="480" cy="285" r="15" fill="#0f766e"/>
+  <text x="480" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="504" y="291" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#0f172a">Sitasi &amp; Daftar Pustaka</text>
+  <text x="474" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Google Docs · Microsoft Word</text>
+
+  <rect x="474" y="334" width="252" height="48" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="488" y="355" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-style="italic" fill="#0f172a">"Data resmi menunjukkan…"</text>
+  <text x="488" y="373" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#0f766e">(BPS, 2025)</text>
+
+  <rect x="474" y="390" width="252" height="58" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="488" y="408" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Daftar Pustaka</text>
+  <text x="488" y="423" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">BPS. (2025). Statistik Indonesia.</text>
+  <text x="488" y="437" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">Kemendikdasmen. (2024). Panduan…</text>
+  <text x="474" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Gaya APA, MLA, atau Chicago.</text>
+
+  <!-- Card 3: Mail Merge -->
+  <rect x="800" y="255" width="300" height="230" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="830" cy="285" r="15" fill="#0f766e"/>
+  <text x="830" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text x="856" y="291" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Mail Merge</text>
+  <text x="824" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">Word · Gmail · Add-on/API</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="824" y="336" width="100" height="62" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="824" y="336" width="100" height="17" rx="6" fill="#0f766e"/>
+    <rect x="824" y="347" width="100" height="6" fill="#0f766e"/>
+    <text x="831" y="348" font-size="8.5" font-weight="700" fill="#ffffff">Nama</text>
+    <text x="831" y="365" font-size="8.5" fill="#334155">Siswa A</text>
+    <text x="831" y="380" font-size="8.5" fill="#334155">Siswa B</text>
+    <text x="831" y="395" font-size="8.5" fill="#334155">Siswa C</text>
+    <path d="M931 367 h20" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="958" y="337" width="118" height="19" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="967" y="350" font-size="9.5" fill="#0f172a">Halo, Siswa A</text>
+    <rect x="958" y="361" width="118" height="19" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="967" y="374" font-size="9.5" fill="#0f172a">Halo, Siswa B</text>
+    <rect x="958" y="385" width="118" height="19" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="967" y="398" font-size="9.5" fill="#0f172a">Halo, Siswa C</text>
+  </g>
+  <text x="824" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Satu template, banyak penerima.</text>
+
+  <!-- Bottom band -->
+  <rect x="70" y="554" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Heading rapi → daftar isi otomatis → sitasi konsisten → surat massal personal.</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

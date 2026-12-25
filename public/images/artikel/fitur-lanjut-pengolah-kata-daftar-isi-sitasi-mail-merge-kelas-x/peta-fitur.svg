@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Peta fitur lanjut pengolah kata dan pilihan mail merge</title>
+  <desc id="d">Daftar isi otomatis dan sitasi tersedia di Google Docs dan Microsoft Word. Untuk mail merge: dokumen fisik pakai Word desktop, email personal pakai Gmail mail merge, satu dokumen pakai variable chips Google Docs, dan banyak dokumen pakai add-on, Apps Script, atau Docs API.</desc>
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="0" rx="780" ry="240" fill="#ccfbf1" opacity="0.35"/>
+
+  <text x="65" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PETA FITUR · PENGOLAH KATA KELAS X</text>
+  <text x="65" y="106" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#0f172a">Peta Fitur Lanjut Pengolah Kata</text>
+  <text x="65" y="144" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Daftar isi dan sitasi tersedia di Google Docs &amp; Word; mail merge pilih jalur sesuai kebutuhan.</text>
+
+  <!-- Left panel -->
+  <g filter="url(#soft)">
+    <rect x="60" y="190" width="340" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="430" y="190" width="710" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <text x="84" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#0f766e">SELALU ADA DI KEDUANYA</text>
+
+  <!-- Box A: TOC -->
+  <rect x="84" y="246" width="292" height="122" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="102" y="278" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Daftar Isi Otomatis</text>
+  <text x="102" y="302" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Dari style Heading 1–6.</text>
+  <text x="102" y="321" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Refresh / Update setelah edit.</text>
+  <rect x="102" y="334" width="88" height="21" rx="10.5" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="146" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Google Docs</text>
+  <rect x="198" y="334" width="52" height="21" rx="10.5" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="224" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Word</text>
+
+  <!-- Box B: Citations -->
+  <rect x="84" y="384" width="292" height="142" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="102" y="416" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Sitasi &amp; Daftar Pustaka</text>
+  <text x="102" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">APA · MLA · Chicago.</text>
+  <text x="102" y="459" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Sitasi dalam teks + bibliografi.</text>
+  <rect x="102" y="474" width="88" height="21" rx="10.5" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="146" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Google Docs</text>
+  <rect x="198" y="474" width="52" height="21" rx="10.5" fill="#ffffff" stroke="#99f6e4"/>
+  <text x="224" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Word</text>
+
+  <!-- Right panel: mail merge decision -->
+  <text x="454" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#0f766e">MAIL MERGE · PILIH JALURNYA</text>
+
+  <rect x="454" y="240" width="300" height="38" rx="19" fill="#fef3c7" stroke="#fde68a"/>
+  <text x="604" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#b45309">Butuh surat atau email massal?</text>
+
+  <!-- connectors -->
+  <path d="M604 278 V294 M531 294 H1029" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <path d="M531 294 V309" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M697 294 V309" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M863 294 V309" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M1029 294 V309" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Branch 1 -->
+  <rect x="454" y="314" width="154" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="466" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Dokumen fisik</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">
+    <text x="466" y="362" font-weight="700" fill="#0f766e">Word desktop</text>
+    <text x="466" y="380">Mailings &gt; Start</text>
+    <text x="466" y="395">Mail Merge &gt; Letters</text>
+    <text x="466" y="410">Surat, label, sertifikat.</text>
+    <text x="466" y="438" font-style="italic" fill="#94a3b8">bawaan Word</text>
+  </g>
+
+  <!-- Branch 2 -->
+  <rect x="620" y="314" width="154" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="632" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Email personal</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">
+    <text x="632" y="362" font-weight="700" fill="#0f766e">Gmail mail merge</text>
+    <text x="632" y="380">Plan Workspace</text>
+    <text x="632" y="395">tertentu, maks.</text>
+    <text x="632" y="410">1.500 penerima/hari.</text>
+    <text x="632" y="438" font-style="italic" fill="#94a3b8">bawaan Gmail</text>
+  </g>
+
+  <!-- Branch 3 -->
+  <rect x="786" y="314" width="154" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="798" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Satu dokumen</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">
+    <text x="798" y="362" font-weight="700" fill="#0f766e">Variable chips</text>
+    <text x="798" y="380">Google Docs, akun</text>
+    <text x="798" y="395">kerja/sekolah. Isi</text>
+    <text x="798" y="410">nilai sekali saja.</text>
+    <text x="798" y="438" font-style="italic" fill="#94a3b8">tanpa add-on</text>
+  </g>
+
+  <!-- Branch 4 -->
+  <rect x="952" y="314" width="154" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="964" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Banyak dokumen</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">
+    <text x="964" y="362" font-weight="700" fill="#0f766e">Add-on / API</text>
+    <text x="964" y="380">Apps Script atau</text>
+    <text x="964" y="395">Docs API, generate</text>
+    <text x="964" y="410">dari baris Sheets.</text>
+    <text x="964" y="438" font-style="italic" fill="#94a3b8">otomatis</text>
+  </g>
+
+  <!-- Note -->
+  <rect x="454" y="480" width="652" height="52" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <circle cx="478" cy="506" r="11" fill="#f59e0b"/>
+  <text x="478" y="511" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">!</text>
+  <text x="498" y="502" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#92400e">Google Docs belum punya mail merge dokumen bawaan (per Des 2026).</text>
+  <text x="498" y="520" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#78350f">Pakai Gmail mail merge, variable chips, atau add-on / Apps Script / Docs API.</text>
+
+  <text x="1130" y="618" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
