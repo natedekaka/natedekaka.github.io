@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Integrasi Aplikasi Perkantoran: Dari Sheets Jadi Laporan di Docs dan Slides</title>
+  <desc id="d">Google Sheets sebagai satu sumber data terhubung ke Google Docs untuk laporan dan Google Slides untuk presentasi, dengan tombol Update all di tengahnya.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-40" rx="860" ry="280" fill="url(#sky)" opacity="0.6"/>
+
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X · TIK</text>
+  <text x="70" y="122" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0f172a">DARI SHEETS JADI LAPORAN</text>
+  <text x="70" y="170" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0f172a">DI DOCS &amp; SLIDES</text>
+  <text x="70" y="206" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#475569">Integrasi aplikasi perkantoran: satu sumber data, banyak output.</text>
+
+  <g filter="url(#soft)">
+    <rect x="70" y="238" width="1060" height="290" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- Google Sheets card -->
+  <rect x="100" y="270" width="280" height="226" rx="16" fill="#f0fdfa" stroke="#99f6e4"/>
+  <rect x="122" y="290" width="44" height="44" rx="8" fill="#0f766e"/>
+  <path d="M133 301 h22 M133 311 h22 M133 321 h22 M140 296 v30 M149 296 v30" stroke="#ccfbf1" stroke-width="2" stroke-linecap="round"/>
+  <text x="178" y="310" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Google Sheets</text>
+  <text x="178" y="332" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Sumber data</text>
+
+  <!-- Mini table -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="122" y="360" width="236" height="26" fill="#0f766e"/>
+    <rect x="122" y="386" width="236" height="22" fill="#ffffff"/>
+    <rect x="122" y="408" width="236" height="22" fill="#ecfdf5"/>
+    <rect x="122" y="430" width="236" height="22" fill="#ffffff"/>
+    <path d="M122 386 h236 M122 408 h236 M122 430 h236 M122 452 h236 M208 360 v92 M290 360 v92" stroke="#ccfbf1" stroke-width="1"/>
+    <text x="129" y="377" font-size="11" font-weight="700" fill="#ffffff">Nama</text>
+    <text x="214" y="377" font-size="11" font-weight="700" fill="#ffffff">Kelompok</text>
+    <text x="296" y="377" font-size="11" font-weight="700" fill="#ffffff">Nilai</text>
+    <text x="129" y="402" font-size="11" fill="#334155">Siswa A</text>
+    <text x="214" y="402" font-size="11" fill="#334155">A</text>
+    <text x="296" y="402" font-size="11" fill="#334155">80</text>
+    <text x="129" y="424" font-size="11" fill="#334155">Siswa D</text>
+    <text x="214" y="424" font-size="11" fill="#334155">B</text>
+    <text x="296" y="424" font-size="11" fill="#334155">90</text>
+    <text x="129" y="446" font-size="11" fill="#334155">Siswa F</text>
+    <text x="214" y="446" font-size="11" fill="#334155">B</text>
+    <text x="296" y="446" font-size="11" fill="#334155">90</text>
+    <text x="240" y="480" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">edit di sini</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M392 326 C 440 326, 440 320, 686 320" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M392 446 C 440 446, 440 452, 686 452" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Update pill -->
+  <rect x="474" y="354" width="140" height="38" rx="19" fill="#fef3c7" stroke="#fde68a"/>
+  <text x="544" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#b45309">Update all</text>
+
+  <!-- Google Docs card -->
+  <rect x="700" y="270" width="400" height="108" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="722" y="290" width="42" height="56" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <path d="M732 304 h22 M732 314 h22 M732 324 h16" stroke="#0284c7" stroke-width="2" stroke-linecap="round"/>
+  <text x="780" y="316" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Google Docs</text>
+  <text x="780" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Laporan + tabel &amp; grafik tertaut</text>
+  <rect x="1004" y="288" width="74" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="1041" y="304" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">Update</text>
+
+  <!-- Google Slides card -->
+  <rect x="700" y="394" width="400" height="108" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="722" y="414" width="42" height="52" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="730" y="432" width="7" height="20" fill="#0284c7"/>
+  <rect x="740" y="424" width="7" height="28" fill="#0284c7"/>
+  <rect x="750" y="438" width="7" height="14" fill="#0284c7"/>
+  <text x="780" y="440" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Google Slides</text>
+  <text x="780" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Presentasi + grafik tertaut</text>
+  <rect x="1004" y="412" width="74" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="1041" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0f766e">Update</text>
+
+  <!-- Bottom band -->
+  <rect x="70" y="554" width="1060" height="40" rx="20" fill="#ecfeff" stroke="#ccfbf1"/>
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Edit di Sheets → klik Update → Docs &amp; Slides ikut berubah.</text>
+  <text x="1130" y="620" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
