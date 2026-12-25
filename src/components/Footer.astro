@@ -5,15 +5,26 @@ const lang = Astro.props.lang ?? 'id';
 const i = t(lang);
 ---
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <div>
+  <div class="container footer-grid">
+    <div class="footer-brand">
       <strong>{i.siteName}</strong>
-      <p style="margin:0.35rem 0 0; max-width:560px;">{i.footer.desc}</p>
+      <p>{i.footer.desc}</p>
     </div>
-    <div class="footer-links">
-      <a href={withBase('/rss.xml')}>RSS</a>
-      <a href="https://github.com/natedekaka">GitHub</a>
-      <a href={localePath('/tentang/', lang)}>{i.nav.about}</a>
+    <nav class="footer-col" aria-label={lang === 'en' ? 'Footer navigation' : 'Navigasi footer'}>
+      <span class="footer-heading">{lang === 'en' ? 'Explore' : 'Jelajahi'}</span>
+      <ul class="footer-list">
+        <li><a href={localePath('/', lang)}>{i.nav.home}</a></li>
+        <li><a href={localePath('/artikel/', lang)}>{i.nav.articles}</a></li>
+        <li><a href={localePath('/kegiatan/', lang)}>{i.nav.activities}</a></li>
+        <li><a href={localePath('/tentang/', lang)}>{i.nav.about}</a></li>
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <span class="footer-heading">{lang === 'en' ? 'Links' : 'Tautan'}</span>
+      <ul class="footer-list">
+        <li><a href={withBase('/rss.xml')}>RSS</a></li>
+        <li><a href="https://github.com/natedekaka">GitHub</a></li>
+      </ul>
     </div>
   </div>
 </footer>

@@ -51,8 +51,9 @@ const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
     </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">{lang === 'en' ? 'Skip to content' : 'Lewati ke konten'}</a>
     <Header lang={lang} />
-    <main>
+    <main id="main-content" tabindex="-1">
       <slot />
     </main>
     <Footer lang={lang} />

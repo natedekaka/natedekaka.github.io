@@ -56,11 +56,13 @@ const enPath = switchLangPath(path, 'en');
           <span>{i.search.nav}</span>
         </a>
         <span class="nav-tools-sep" aria-hidden="true"></span>
-        <div class="lang-switch" aria-label={i.langLabel}>
-          <a href={idPath} class:list={{ active: lang === 'id' }}>ID</a>
-          <span class="sep">/</span>
-          <a href={enPath} class:list={{ active: lang === 'en' }}>EN</a>
-        </div>
+        <a class="lang-switch" href={lang === 'id' ? enPath : idPath} hreflang={lang === 'id' ? 'en' : 'id'} aria-label={lang === 'id' ? 'Ganti ke bahasa Inggris' : 'Switch to Indonesian'} title={lang === 'id' ? 'Ganti ke bahasa Inggris' : 'Switch to Indonesian'}>
+          <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M3 12h18M12 3c3 3 3 15 0 18c-3-3-3-15 0-18z" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+          <span>{lang === 'id' ? 'EN' : 'ID'}</span>
+        </a>
         <ThemePicker lang={lang} />
       </div>
     </div>

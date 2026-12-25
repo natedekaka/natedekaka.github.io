@@ -29,5 +29,6 @@ const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kel
     <h3>{title}</h3>
     <p>{description}</p>
     <p class="meta" style="margin-top:0.85rem;">{formatDate(date, lang)}</p>
+    <span class="card-more" aria-hidden="true">{lang === 'en' ? 'Read →' : 'Baca →'}</span>
   </a>
 </article>
