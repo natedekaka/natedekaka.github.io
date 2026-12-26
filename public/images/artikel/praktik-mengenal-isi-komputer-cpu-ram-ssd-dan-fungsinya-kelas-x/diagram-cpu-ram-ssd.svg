@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram alur kerja CPU, RAM, dan SSD</title>
+  <desc id="desc">Diagram menunjukkan data aplikasi dibaca dari SSD, dimuat ke RAM, lalu diproses CPU saat komputer digunakan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-8%" y="-8%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="720" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-50" rx="860" ry="260" fill="url(#bg)" opacity="0.55"/>
+  <text x="60" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">ALUR KERJA KOMPONEN · KELAS X</text>
+  <text x="60" y="100" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Saat Kamu Membuka Aplikasi, Apa yang Terjadi?</text>
+  <text x="60" y="132" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#475569">SSD menyimpan, RAM menyiapkan, CPU memproses.</text>
+
+  <!-- SSD -->
+  <g filter="url(#soft)"><rect x="70" y="260" width="260" height="220" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <rect x="70" y="260" width="260" height="54" rx="20" fill="#f0fdfa"/><rect x="70" y="296" width="260" height="18" fill="#f0fdfa"/>
+  <text x="200" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f766e">SSD</text>
+  <text x="200" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">Penyimpanan jangka panjang</text>
+  <text x="200" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">OS, aplikasi, file</text>
+  <text x="200" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Data tetap ada saat mati</text>
+  <text x="200" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b">(non-volatile)</text>
+
+  <!-- RAM -->
+  <g filter="url(#soft)"><rect x="470" y="260" width="260" height="220" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <rect x="470" y="260" width="260" height="54" rx="20" fill="#f0fdfa"/><rect x="470" y="296" width="260" height="18" fill="#f0fdfa"/>
+  <text x="600" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f766e">RAM</text>
+  <text x="600" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">Memori kerja sementara</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Data/app yang sedang aktif</text>
+  <text x="600" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Cepat diakses CPU</text>
+  <text x="600" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b">(volatile)</text>
+
+  <!-- CPU -->
+  <g filter="url(#soft)"><rect x="870" y="260" width="260" height="220" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <rect x="870" y="260" width="260" height="54" rx="20" fill="#f0fdfa"/><rect x="870" y="296" width="260" height="18" fill="#f0fdfa"/>
+  <text x="1000" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f766e">CPU</text>
+  <text x="1000" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">Otak pemroses</text>
+  <text x="1000" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Hitung &amp; jalankan instruksi</text>
+  <text x="1000" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Mengatur alur kerja</text>
+  <text x="1000" y="450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b">(processor)</text>
+
+  <!-- arrows -->
+  <line x1="330" y1="360" x2="460" y2="360" stroke="#0f766e" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="395" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0f766e" font-weight="700">1. dimuat</text>
+  <line x1="730" y1="360" x2="860" y2="360" stroke="#0f766e" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="795" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0f766e" font-weight="700">2. diproses</text>
+  <line x1="870" y1="430" x2="740" y2="430" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="805" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">hasil sementara</text>
+
+  <!-- example box -->
+  <g filter="url(#soft)"><rect x="70" y="540" width="1060" height="120" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="100" y="575" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Contoh: membuka browser</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">
+    <text x="120" y="605">1) File browser ada di <tspan font-weight="700" fill="#0f766e">SSD</tspan>.  2) Saat dibuka, bagian yang dibutuhkan dimuat ke <tspan font-weight="700" fill="#0f766e">RAM</tspan>.</text>
+    <text x="120" y="632">3) <tspan font-weight="700" fill="#0f766e">CPU</tspan> menjalankan instruksi. Jika RAM penuh, komputer terasa lambat karena harus bolak-balik ke penyimpanan.</text>
+  </g>
+  <text x="1130" y="702" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
