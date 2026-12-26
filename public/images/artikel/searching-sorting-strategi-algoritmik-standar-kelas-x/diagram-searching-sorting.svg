@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram perbandingan searching dan sorting</title>
+  <desc id="desc">Perbandingan linear search dan binary search di sisi kiri, serta bubble, selection, dan insertion sort di sisi kanan dengan karakteristik singkat.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-8%" y="-8%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-50" rx="860" ry="260" fill="url(#bg)" opacity="0.55"/>
+  <text x="60" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PETA STRATEGI ALGORITMIK · KELAS X</text>
+  <text x="60" y="100" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Membandingkan Searching dan Sorting</text>
+  <text x="60" y="132" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#475569">Pilih algoritma sesuai kondisi data dan tujuan.</text>
+
+  <!-- SEARCHING panel -->
+  <g filter="url(#soft)">
+    <rect x="50" y="170" width="530" height="500" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="50" y="170" width="530" height="56" rx="20" fill="#f0fdfa"/>
+  <rect x="50" y="208" width="530" height="18" fill="#f0fdfa"/>
+  <text x="315" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f766e">SEARCHING (Pencarian)</text>
+
+  <!-- Linear search box -->
+  <g filter="url(#soft)">
+    <rect x="85" y="255" width="460" height="175" rx="14" fill="#fcfeff" stroke="#dbeafe"/>
+  </g>
+  <text x="115" y="288" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Linear / Sequential Search</text>
+  <text x="115" y="314" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Cek satu per satu dari awal sampai ketemu.</text>
+  <!-- boxes -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="115" y="335" width="52" height="42" rx="6" fill="#e2e8f0" stroke="#94a3b8"/><text x="141" y="362" fill="#334155">2</text>
+    <rect x="173" y="335" width="52" height="42" rx="6" fill="#e2e8f0" stroke="#94a3b8"/><text x="199" y="362" fill="#334155">7</text>
+    <rect x="231" y="335" width="52" height="42" rx="6" fill="#e2e8f0" stroke="#94a3b8"/><text x="257" y="362" fill="#334155">4</text>
+    <rect x="289" y="335" width="52" height="42" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><text x="315" y="362" fill="#0f766e" font-weight="700">9</text>
+    <rect x="347" y="335" width="52" height="42" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="373" y="362" fill="#64748b">1</text>
+  </g>
+  <path d="M141 395 L141 382 M199 395 L199 382 M257 395 L257 382 M315 395 L315 382" stroke="#0f766e" stroke-width="2"/>
+  <text x="115" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0f766e">cek → cek → cek → ketemu (target 9)</text>
+  <text x="430" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">✔ Data boleh acak</text>
+  <text x="430" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">✔ Sederhana</text>
+  <text x="430" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#b45309">▲ Lambat jika data besar</text>
+
+  <!-- Binary search box -->
+  <g filter="url(#soft)">
+    <rect x="85" y="455" width="460" height="190" rx="14" fill="#fcfeff" stroke="#dbeafe"/>
+  </g>
+  <text x="115" y="488" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Binary Search</text>
+  <text x="115" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Bagi dua data terurut, buang setengah yang salah.</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="115" y="535" width="46" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="138" y="562" fill="#94a3b8">1</text>
+    <rect x="166" y="535" width="46" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="189" y="562" fill="#94a3b8">3</text>
+    <rect x="217" y="535" width="46" height="42" rx="6" fill="#e0f2fe" stroke="#7dd3fc"/><text x="240" y="562" fill="#0369a1">5</text>
+    <rect x="268" y="535" width="46" height="42" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><text x="291" y="562" fill="#0f766e" font-weight="700">7</text>
+    <rect x="319" y="535" width="46" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="342" y="562" fill="#94a3b8">9</text>
+  </g>
+  <text x="240" y="598" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0369a1">tengah</text>
+  <text x="291" y="598" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e" font-weight="700">ketemu</text>
+  <text x="115" y="625" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0f766e">data terurut → cek tengah → target lebih besar → ketemu</text>
+  <text x="400" y="555" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">✔ Cepat (data besar)</text>
+  <text x="400" y="577" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#b45309">▲ Syarat: data terurut</text>
+
+  <!-- SORTING panel -->
+  <g filter="url(#soft)">
+    <rect x="620" y="170" width="530" height="500" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="620" y="170" width="530" height="56" rx="20" fill="#f0fdfa"/>
+  <rect x="620" y="208" width="530" height="18" fill="#f0fdfa"/>
+  <text x="885" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f766e">SORTING (Pengurutan)</text>
+
+  <!-- Bubble -->
+  <g filter="url(#soft)"><rect x="655" y="255" width="460" height="110" rx="14" fill="#fcfeff" stroke="#dbeafe"/></g>
+  <text x="685" y="286" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Bubble Sort</text>
+  <text x="685" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Bandingkan tetangga, tukar jika salah urut. Ulangi sampai rapi.</text>
+  <text x="685" y="338" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">Contoh: [5,2] → tukar → [2,5]  |  Sederhana, tapi banyak langkah.</text>
+  <text x="1085" y="286" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">tukar tetangga</text>
+
+  <!-- Selection -->
+  <g filter="url(#soft)"><rect x="655" y="385" width="460" height="110" rx="14" fill="#fcfeff" stroke="#dbeafe"/></g>
+  <text x="685" y="416" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Selection Sort</text>
+  <text x="685" y="440" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Cari nilai terkecil (min), taruh di posisi depan. Ulangi sisa data.</text>
+  <text x="685" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">Contoh: [5,2,8] → min=2 → [2,5,8]  |  Jumlah tukar lebih sedikit.</text>
+  <text x="1085" y="416" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">pilih minimum</text>
+
+  <!-- Insertion -->
+  <g filter="url(#soft)"><rect x="655" y="515" width="460" height="110" rx="14" fill="#fcfeff" stroke="#dbeafe"/></g>
+  <text x="685" y="546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Insertion Sort</text>
+  <text x="685" y="570" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Ambil satu kartu/data, sisipkan ke posisi yang benar di bagian terurut.</text>
+  <text x="685" y="598" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">Contoh: kartu di tangan → sisipkan 3 ke [2,5,8] → [2,3,5,8].</text>
+  <text x="1085" y="546" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">sisipkan kartu</text>
+
+  <!-- bottom note -->
+  <g filter="url(#soft)"><rect x="50" y="690" width="1100" height="48" rx="12" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="600" y="720" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155"><tspan font-weight="700" fill="#0f766e">Inti:</tspan> Searching = menemukan. Sorting = merapikan. Data terurut sering membuat pencarian jauh lebih cepat.</text>
+  <text x="1140" y="752" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
