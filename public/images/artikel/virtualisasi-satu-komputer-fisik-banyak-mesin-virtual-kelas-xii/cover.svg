@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Virtualisasi: Satu Komputer Fisik, Banyak Mesin Virtual</title>
+  <desc id="desc">Ilustrasi satu server fisik yang menjalankan beberapa mesin virtual melalui hypervisor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-30" rx="860" ry="280" fill="url(#bg)" opacity="0.65"/>
+  <text x="70" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XII</text>
+  <text x="70" y="118" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0f172a">VIRTUALISASI</text>
+  <text x="70" y="162" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#475569">Satu Komputer Fisik, Banyak Mesin Virtual</text>
+
+  <!-- physical server -->
+  <g filter="url(#soft)">
+    <rect x="120" y="290" width="280" height="240" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="120" y="290" width="280" height="50" rx="20" fill="#f0fdfa"/><rect x="120" y="322" width="280" height="18" fill="#f0fdfa"/>
+  <text x="260" y="323" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f766e">Komputer Fisik</text>
+  <text x="260" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">CPU • RAM • Disk • Network</text>
+  <rect x="165" y="405" width="190" height="42" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="260" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0369a1">Hypervisor</text>
+  <text x="260" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">1 hardware, banyak lingkungan</text>
+
+  <!-- arrows -->
+  <path d="M410 360 L520 300" stroke="#0f766e" stroke-width="3"/><polygon points="520,292 536,302 518,310" fill="#0f766e"/>
+  <path d="M410 410 L520 410" stroke="#0f766e" stroke-width="3"/><polygon points="520,402 536,410 520,418" fill="#0f766e"/>
+  <path d="M410 460 L520 520" stroke="#0f766e" stroke-width="3"/><polygon points="520,512 536,520 518,528" fill="#0f766e"/>
+
+  <!-- VMs -->
+  <g filter="url(#soft)">
+    <rect x="550" y="240" width="220" height="110" rx="18" fill="#ffffff" stroke="#99f6e4"/>
+    <rect x="550" y="365" width="220" height="110" rx="18" fill="#ffffff" stroke="#99f6e4"/>
+    <rect x="550" y="490" width="220" height="90" rx="18" fill="#ffffff" stroke="#99f6e4"/>
+  </g>
+  <text x="660" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">VM 1</text>
+  <text x="660" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Linux + Web App</text>
+  <text x="660" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">vCPU / vRAM / vDisk</text>
+
+  <text x="660" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">VM 2</text>
+  <text x="660" y="427" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Windows + Uji Aplikasi</text>
+  <text x="660" y="453" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0f766e">terisolasi</text>
+
+  <text x="660" y="525" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f172a">VM 3</text>
+  <text x="660" y="552" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Server Lab / Testing</text>
+
+  <!-- benefits -->
+  <g filter="url(#soft)">
+    <rect x="860" y="300" width="260" height="220" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="990" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Manfaat</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155">
+    <text x="890" y="380">✓ Efisiensi hardware</text>
+    <text x="890" y="410">✓ Isolasi sistem</text>
+    <text x="890" y="440">✓ Mudah dicoba/dihapus</text>
+    <text x="890" y="470">✓ Portabel (dipindah)</text>
+  </g>
+
+  <text x="600" y="605" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">Virtualisasi memecah satu mesin fisik menjadi beberapa lingkungan virtual yang aman dipakai terpisah.</text>
+  <text x="1130" y="622" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#94a3b8">natedekaka.github.io</text>
+</svg>

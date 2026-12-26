@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram virtualisasi, hypervisor, dan perbandingan VM</title>
+  <desc id="desc">Diagram lapisan host hardware, hypervisor, dan mesin virtual, serta perbandingan hypervisor Type 1 dan Type 2.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-8%" y="-8%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-50" rx="860" ry="260" fill="url(#bg)" opacity="0.55"/>
+  <text x="60" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">ARSITEKTUR VIRTUALISASI · KELAS XII</text>
+  <text x="60" y="100" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Hypervisor, VM, dan Jenisnya</text>
+
+  <!-- Left stack -->
+  <g filter="url(#soft)">
+    <rect x="70" y="170" width="500" height="430" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="320" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Lapisan Virtualisasi</text>
+
+  <!-- VMs -->
+  <g filter="url(#soft)">
+    <rect x="100" y="240" width="130" height="150" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+    <rect x="255" y="240" width="130" height="150" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+    <rect x="410" y="240" width="130" height="150" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  </g>
+  <text x="165" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">VM 1</text>
+  <text x="320" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">VM 2</text>
+  <text x="475" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f766e">VM 3</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155" text-anchor="middle">
+    <text x="165" y="305">App</text><text x="165" y="330">Guest OS</text><text x="165" y="355">vCPU/RAM</text>
+    <text x="320" y="305">App</text><text x="320" y="330">Guest OS</text><text x="320" y="355">vCPU/RAM</text>
+    <text x="475" y="305">App</text><text x="475" y="330">Guest OS</text><text x="475" y="355">vCPU/RAM</text>
+  </g>
+  <text x="165" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">Linux</text>
+  <text x="320" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">Windows</text>
+  <text x="475" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">Linux</text>
+
+  <!-- hypervisor -->
+  <g filter="url(#soft)"><rect x="100" y="420" width="440" height="55" rx="10" fill="#0f766e"/></g>
+  <text x="320" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Hypervisor (VMM)</text>
+
+  <!-- hardware -->
+  <g filter="url(#soft)"><rect x="100" y="500" width="440" height="70" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/></g>
+  <text x="320" y="532" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0369a1">Hardware Fisik (Host)</text>
+  <text x="320" y="555" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155">CPU • RAM • Disk/SSD • NIC</text>
+
+  <!-- Right side: Type 1 vs Type 2 -->
+  <g filter="url(#soft)"><rect x="620" y="170" width="520" height="430" rx="20" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="880" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Type 1 vs Type 2</text>
+
+  <!-- Type 1 -->
+  <text x="750" y="255" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f766e">Type 1 (Bare Metal)</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="660" y="275" width="180" height="32" rx="6" fill="#f0fdfa" stroke="#99f6e4"/><text x="750" y="296" fill="#334155">VM / Guest OS</text>
+    <rect x="660" y="312" width="180" height="32" rx="6" fill="#ccfbf1" stroke="#0f766e"/><text x="750" y="333" fill="#0f766e" font-weight="700">Hypervisor</text>
+    <rect x="660" y="349" width="180" height="32" rx="6" fill="#e0f2fe" stroke="#7dd3fc"/><text x="750" y="370" fill="#0369a1">Hardware</text>
+  </g>
+  <text x="750" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Langsung di atas hardware.</text>
+  <text x="750" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Umum untuk server/data center.</text>
+
+  <!-- Type 2 -->
+  <text x="1010" y="255" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0f766e">Type 2 (Hosted)</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="920" y="275" width="180" height="32" rx="6" fill="#f0fdfa" stroke="#99f6e4"/><text x="1010" y="296" fill="#334155">VM / Guest OS</text>
+    <rect x="920" y="312" width="180" height="32" rx="6" fill="#ccfbf1" stroke="#0f766e"/><text x="1010" y="333" fill="#0f766e" font-weight="700">Hypervisor (App)</text>
+    <rect x="920" y="349" width="180" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="1010" y="370" fill="#334155">Host OS</text>
+    <rect x="920" y="386" width="180" height="32" rx="6" fill="#e0f2fe" stroke="#7dd3fc"/><text x="1010" y="407" fill="#0369a1">Hardware</text>
+  </g>
+  <text x="1010" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Berjalan di atas OS host.</text>
+  <text x="1010" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Cocok untuk belajar/desktop.</text>
+
+  <!-- bottom note -->
+  <rect x="660" y="500" width="440" height="75" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="880" y="530" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155"><tspan font-weight="700" fill="#0f766e">Catatan:</tspan> VM punya OS sendiri (lebih terisolasi).</text>
+  <text x="880" y="555" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Container berbagi kernel host (lebih ringan).</text>
+
+  <g filter="url(#soft)"><rect x="70" y="640" width="1070" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="100" y="675" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Kapan dipakai di sekolah/lab?</text>
+  <text x="100" y="703" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">• Coba OS lain tanpa instal ulang laptop.  • Uji aplikasi di lingkungan terisolasi.  • Latihan server/jaringan dengan beberapa VM.</text>
+  <text x="100" y="726" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">• Praktik snapshot: coba, rusak, pulihkan — aman untuk belajar.</text>
+  <text x="1140" y="786" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
