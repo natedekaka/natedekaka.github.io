@@ -63,7 +63,19 @@ Intinya, hypervisor "membagi" resource host ke beberapa VM. Setiap VM merasa pun
 
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*
 
-## 2. Bagaimana virtualisasi bekerja
+## 2. Contoh nyata (foto & screenshot)
+
+Contoh fisik host virtualisasi bisa berupa server/laptop yang menjalankan beberapa VM. Foto dan tangkapan layar berikut membantu melihat bentuk nyatanya.
+
+![Server fisik Wikimedia Foundation di rak data center](/images/artikel/virtualisasi-satu-komputer-fisik-banyak-mesin-virtual-kelas-xii/foto-server-fisik.jpg)
+
+*Foto: server fisik Wikimedia Foundation (contoh host/server di data center). Sumber: Victor Grigas/Wikimedia Commons, [Wikimedia Foundation Servers-8055 35](https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg), lisensi [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), akses 2026-12-27.*
+
+![Tangkapan layar VirtualBox menjalankan Ubuntu sebagai guest OS di atas host Ubuntu](/images/artikel/virtualisasi-satu-komputer-fisik-banyak-mesin-virtual-kelas-xii/screenshot-virtualbox-ubuntu.png)
+
+*Tangkapan layar: VirtualBox menjalankan Ubuntu LiveCD sebagai guest OS (contoh hypervisor Type 2). Sumber: OnionBulb/Wikimedia Commons, [Ubuntu1310 LiveCD with VirtualBox on Ubuntu1310 screenshot](https://commons.wikimedia.org/wiki/File:Ubuntu1310_LiveCD_with_VirtualBox_on_Ubuntu1310_screenshot.png), lisensi [GPL v2+](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), akses 2026-12-27. Tampilan dapat berbeda pada versi terbaru.*
+
+## 3. Bagaimana virtualisasi bekerja
 
 Alur sederhananya:
 
@@ -74,7 +86,7 @@ Alur sederhananya:
 
 Karena VM terisolasi, masalah di satu VM tidak otomatis merusak VM lain. Ini sangat berguna untuk uji coba.
 
-## 3. Jenis hypervisor
+## 4. Jenis hypervisor
 
 ### Type 1 (Bare Metal)
 
@@ -96,7 +108,7 @@ Hypervisor berjalan sebagai **aplikasi di atas OS host** (misalnya di atas Windo
 | Keterbatasan | Setup lebih teknis | Ada overhead dari OS host |
 | Contoh skenario | Host beberapa VM layanan sekolah | Coba Ubuntu/Windows test di laptop |
 
-## 4. Manfaat dan trade-off
+## 5. Manfaat dan trade-off
 
 ### Manfaat
 
@@ -113,7 +125,7 @@ Hypervisor berjalan sebagai **aplikasi di atas OS host** (misalnya di atas Windo
 - **Manajemen lebih kompleks** saat skala besar.
 - **Keamanan tetap perlu**: VM terisolasi, tapi konfigurasi buruk tetap berisiko.
 
-## 5. VM vs container (singkat)
+## 6. VM vs container (singkat)
 
 VM dan container sering disamakan, padahal berbeda.
 
@@ -127,7 +139,7 @@ VM dan container sering disamakan, padahal berbeda.
 
 Catatan: untuk belajar konsep sistem operasi dan isolasi level mesin, VM biasanya lebih mudah dipahami dulu.
 
-## 6. Contoh penggunaan di sekolah/lab
+## 7. Contoh penggunaan di sekolah/lab
 
 - **Lab Sistem Operasi**: siswa mencoba Linux/Windows tanpa mengubah OS laptop utama.
 - **Uji aplikasi**: coba instalasi software di VM agar tidak mengotori sistem utama.
@@ -135,7 +147,7 @@ Catatan: untuk belajar konsep sistem operasi dan isolasi level mesin, VM biasany
 - **Simulasi jaringan**: beberapa VM di satu host untuk belajar client-server.
 - **Pemulihan cepat saat belajar**: pakai snapshot sebelum eksperimen; jika rusak, kembali ke kondisi awal.
 
-## 7. Langkah praktis aman mencoba VM pertama
+## 8. Langkah praktis aman mencoba VM pertama
 
 ### Checklist sebelum mulai
 
@@ -161,7 +173,7 @@ Catatan: untuk belajar konsep sistem operasi dan isolasi level mesin, VM biasany
 - Gunakan data dummy, bukan data pribadi.
 - Simpan catatan konfigurasi (RAM, CPU, jaringan, akun).
 
-## 8. Kesalahan umum
+## 9. Kesalahan umum
 
 - **Memberi RAM/CPU terlalu besar ke VM** sampai host jadi lambat.
 - **Lupa memasang ISO** lalu bingung kenapa VM tidak boot.

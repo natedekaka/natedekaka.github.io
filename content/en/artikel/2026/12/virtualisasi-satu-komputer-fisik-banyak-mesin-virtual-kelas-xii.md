@@ -64,7 +64,19 @@ In short, the hypervisor "splits" host resources among multiple VMs. Each VM fee
 
 *Image: original diagram by Catatan AI dan Informatika Nate.*
 
-## 2. How virtualization works
+## 2. Real examples (photo & screenshot)
+
+A physical virtualization host can be a server/laptop running multiple VMs. The photo and screenshot below make this more concrete.
+
+![Wikimedia Foundation physical servers in a data center rack](/images/artikel/virtualisasi-satu-komputer-fisik-banyak-mesin-virtual-kelas-xii/foto-server-fisik.jpg)
+
+*Photo: Wikimedia Foundation physical servers (an example of physical host/server in a data center). Source: Victor Grigas/Wikimedia Commons, [Wikimedia Foundation Servers-8055 35](https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg), license [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), accessed 2026-12-27.*
+
+![VirtualBox screenshot running Ubuntu as a guest OS on an Ubuntu host](/images/artikel/virtualisasi-satu-komputer-fisik-banyak-mesin-virtual-kelas-xii/screenshot-virtualbox-ubuntu.png)
+
+*Screenshot: VirtualBox running an Ubuntu LiveCD as a guest OS (Type 2 hypervisor example). Source: OnionBulb/Wikimedia Commons, [Ubuntu1310 LiveCD with VirtualBox on Ubuntu1310 screenshot](https://commons.wikimedia.org/wiki/File:Ubuntu1310_LiveCD_with_VirtualBox_on_Ubuntu1310_screenshot.png), license [GPL v2+](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), accessed 2026-12-27. The UI may differ in newer versions.*
+
+## 3. How virtualization works
 
 The simple flow:
 
@@ -75,7 +87,7 @@ The simple flow:
 
 Because VMs are isolated, a problem in one VM does not automatically break another VM. This is very useful for experiments.
 
-## 3. Hypervisor types
+## 4. Hypervisor types
 
 ### Type 1 (Bare Metal)
 
@@ -97,7 +109,7 @@ The hypervisor runs as an **application on top of a host OS** (for example on Wi
 | Limitations | More technical setup | Extra overhead from host OS |
 | Example scenario | Host multiple school service VMs | Try Ubuntu/Windows test on a laptop |
 
-## 4. Benefits and trade-offs
+## 5. Benefits and trade-offs
 
 ### Benefits
 
@@ -114,7 +126,7 @@ The hypervisor runs as an **application on top of a host OS** (for example on Wi
 - **More management complexity** at larger scale.
 - **Security still matters**: VMs are isolated, but bad configuration is still risky.
 
-## 5. VM vs container (brief)
+## 6. VM vs container (brief)
 
 VMs and containers are often confused, but they are different.
 
@@ -128,7 +140,7 @@ VMs and containers are often confused, but they are different.
 
 Note: for learning OS concepts and machine-level isolation, VMs are usually easier to understand first.
 
-## 6. School/lab use cases
+## 7. School/lab use cases
 
 - **Operating system lab**: students try Linux/Windows without changing the main laptop OS.
 - **App testing**: install software in a VM so the main system stays clean.
@@ -136,7 +148,7 @@ Note: for learning OS concepts and machine-level isolation, VMs are usually easi
 - **Network simulation**: several VMs on one host for client-server learning.
 - **Fast recovery while learning**: use snapshots before experiments; if it breaks, roll back.
 
-## 7. Safe practical steps to try your first VM
+## 8. Safe practical steps to try your first VM
 
 ### Checklist before starting
 
@@ -162,7 +174,7 @@ Note: for learning OS concepts and machine-level isolation, VMs are usually easi
 - Use dummy data, not personal data.
 - Keep configuration notes (RAM, CPU, network, accounts).
 
-## 8. Common mistakes
+## 9. Common mistakes
 
 - **Giving too much RAM/CPU to the VM** so the host becomes slow.
 - **Forgetting to attach the ISO** then wondering why the VM won't boot.
