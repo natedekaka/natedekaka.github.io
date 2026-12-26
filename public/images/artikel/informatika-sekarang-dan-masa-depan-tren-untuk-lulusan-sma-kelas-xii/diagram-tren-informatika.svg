@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Peta tren informatika dan kesiapan lulusan SMA</title>
+  <desc id="desc">Diagram tren AI, data, cloud, keamanan siber, dan IoT/otomasi yang terhubung ke keterampilan dasar, etika, dan peluang karier lulusan SMA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-8%" y="-8%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  <ellipse cx="600" cy="-50" rx="860" ry="260" fill="url(#bg)" opacity="0.55"/>
+  <text x="60" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PETA TREN &amp; KESIAPAN · KELAS XII</text>
+  <text x="60" y="100" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#0f172a">Tren Informatika dan Bekal Lulusan SMA</text>
+  <text x="60" y="132" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#475569">Tren berubah cepat, tapi fondasi skill dan sikap bertanggung jawab tetap penting.</text>
+
+  <!-- center -->
+  <g filter="url(#soft)">
+    <circle cx="600" cy="390" r="105" fill="#0f766e"/>
+  </g>
+  <text x="600" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ffffff">LULUSAN</text>
+  <text x="600" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ffffff">SMA</text>
+  <text x="600" y="438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ccfbf1">adaptif · etis · siap belajar</text>
+
+  <!-- trend boxes -->
+  <g filter="url(#soft)">
+    <rect x="70" y="210" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="360" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="70" y="510" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="880" y="210" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="880" y="360" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="880" y="510" width="250" height="100" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <!-- connectors -->
+  <g stroke="#0f766e" stroke-width="2.5" opacity="0.6">
+    <line x1="320" y1="260" x2="505" y2="340"/><line x1="320" y1="410" x2="495" y2="395"/>
+    <line x1="320" y1="560" x2="505" y2="450"/><line x1="880" y1="260" x2="695" y2="340"/>
+    <line x1="880" y1="410" x2="705" y2="395"/><line x1="880" y1="560" x2="695" y2="450"/>
+  </g>
+
+  <text x="100" y="248" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">AI &amp; Asisten AI</text>
+  <text x="100" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Otomasi, produktivitas,</text>
+  <text x="100" y="295" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">perlu verifikasi &amp; etika.</text>
+
+  <text x="100" y="398" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Data &amp; Analitik</text>
+  <text x="100" y="425" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Keputusan berbasis data,</text>
+  <text x="100" y="445" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">visualisasi &amp; privasi.</text>
+
+  <text x="100" y="548" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Cloud &amp; Kolaborasi</text>
+  <text x="100" y="575" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Kerja lintas tempat,</text>
+  <text x="100" y="595" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">layanan digital.</text>
+
+  <text x="910" y="248" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Keamanan Siber</text>
+  <text x="910" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Akun, data, perangkat,</text>
+  <text x="910" y="295" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">keamanan jadi dasar.</text>
+
+  <text x="910" y="398" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">IoT &amp; Otomasi</text>
+  <text x="910" y="425" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Perangkat pintar,</text>
+  <text x="910" y="445" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">sistem &amp; sensor.</text>
+
+  <text x="910" y="548" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Karier &amp; Lintas Bidang</text>
+  <text x="910" y="575" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Teknologi bertemu bisnis,</text>
+  <text x="910" y="595" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">kesehatan, pendidikan.</text>
+
+  <!-- bottom skills -->
+  <g filter="url(#soft)"><rect x="180" y="660" width="840" height="85" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <text x="600" y="692" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Bekal inti: dasar komputasi + problem solving + komunikasi + etika digital + belajar terus</text>
+  <text x="600" y="722" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Pilih 1 jalur, buat proyek kecil, dokumentasikan portofolio, dan jaga keamanan/privasi.</text>
+  <text x="1140" y="786" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">natedekaka.github.io</text>
+</svg>
