@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram observasi DNS dan DHCP</title>
+  <desc id="desc">Alur DHCP memberi konfigurasi IP dan DNS menerjemahkan nama domain saat klien mengakses situs.</desc>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PRAKTIK JARINGAN SEKOLAH · KELAS XI</text>
+  <text x="60" y="100" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#0f172a">Apa yang Terlihat Saat DHCP &amp; DNS Bekerja?</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="70" y="180" width="220" height="120" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="180" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Klien</text>
+    <text x="180" y="258" text-anchor="middle" font-size="14" fill="#64748b">Laptop/HP siswa</text>
+    <rect x="470" y="150" width="260" height="120" rx="18" fill="#ecfeff" stroke="#0f766e" stroke-width="2"/>
+    <text x="600" y="195" text-anchor="middle" font-size="24" font-weight="700" fill="#0f766e">DHCP Server</text>
+    <text x="600" y="225" text-anchor="middle" font-size="14" fill="#475569">Memberi IP, gateway, DNS</text>
+    <text x="600" y="248" text-anchor="middle" font-size="13" fill="#64748b">ada lease (masa berlaku)</text>
+    <rect x="470" y="360" width="260" height="120" rx="18" fill="#ecfeff" stroke="#0f766e" stroke-width="2"/>
+    <text x="600" y="405" text-anchor="middle" font-size="24" font-weight="700" fill="#0f766e">DNS Server</text>
+    <text x="600" y="435" text-anchor="middle" font-size="14" fill="#475569">nama domain → alamat IP</text>
+    <text x="600" y="458" text-anchor="middle" font-size="13" fill="#64748b">contoh: wikipedia.org → IP</text>
+    <rect x="900" y="270" width="230" height="120" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="1015" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Situs/layanan</text>
+    <text x="1015" y="348" text-anchor="middle" font-size="14" fill="#64748b">tujuan koneksi</text>
+
+    <line x1="290" y1="220" x2="460" y2="205" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+    <text x="370" y="195" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="700">1. minta IP</text>
+    <line x1="470" y1="245" x2="300" y2="255" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+    <text x="390" y="278" text-anchor="middle" font-size="12" fill="#64748b">2. IP + DNS + gateway</text>
+
+    <line x1="260" y1="300" x2="460" y2="400" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+    <text x="335" y="372" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="700">3. tanya nama domain</text>
+    <line x1="730" y1="430" x2="890" y2="360" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+    <text x="820" y="420" text-anchor="middle" font-size="12" fill="#64748b">4. IP tujuan dipakai</text>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="70" y="560" width="1060" height="90" rx="14" fill="#fff" stroke="#e2e8f0"/>
+    <text x="100" y="595" font-size="17" font-weight="700" fill="#0f172a">Yang kamu cek di klien:</text>
+    <text x="100" y="625" font-size="14" fill="#334155">DHCP → IP address, DHCP server, lease.   DNS → DNS server, hasil nslookup/resolvectl query.   Jika salah satu bermasalah, koneksi bisa gagal meski Wi-Fi "nyambung".</text>
+  </g>
+</svg>
