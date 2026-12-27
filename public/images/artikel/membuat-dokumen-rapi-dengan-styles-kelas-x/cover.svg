@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Membuat Dokumen Rapi dengan Styles</title>
+  <desc id="desc">Ilustrasi dokumen dengan judul, subjudul, dan paragraf yang konsisten.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X</text>
+  <text x="70" y="114" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Dokumen Rapi dengan Styles</text>
+  <text x="70" y="156" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">Judul, Subjudul, dan Paragraf Konsisten</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="240" y="220" width="430" height="320" rx="10" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="240" y="220" width="430" height="36" rx="10" fill="#f1f5f9"/>
+    <text x="280" y="280" font-size="28" font-weight="700" fill="#0f172a">Judul Laporan</text>
+    <rect x="520" y="262" width="70" height="20" rx="10" fill="#ccfbf1"/><text x="555" y="276" text-anchor="middle" font-size="10" fill="#0f766e" font-weight="700">Title</text>
+    <text x="280" y="330" font-size="20" font-weight="700" fill="#0f766e">Pendahuluan</text>
+    <rect x="430" y="314" width="80" height="20" rx="10" fill="#e0f2fe"/><text x="470" y="328" text-anchor="middle" font-size="10" fill="#0369a1" font-weight="700">Heading 1</text>
+    <text x="280" y="365" font-size="14" fill="#475569">Paragraf isi yang rapi dan konsisten...</text>
+    <text x="280" y="390" font-size="14" fill="#475569">Paragraf berikutnya dengan gaya sama...</text>
+    <text x="280" y="435" font-size="17" font-weight="700" fill="#334155">Subjudul</text>
+    <rect x="370" y="420" width="80" height="20" rx="10" fill="#e0f2fe"/><text x="410" y="434" text-anchor="middle" font-size="10" fill="#0369a1" font-weight="700">Heading 2</text>
+    <text x="280" y="470" font-size="14" fill="#475569">Isi subbagian...</text>
+    <rect x="760" y="260" width="260" height="220" rx="16" fill="#fff" stroke="#e2e8f0"/>
+    <text x="890" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Manfaat Styles</text>
+    <text x="790" y="340" font-size="14" fill="#334155">✓ Konsisten</text>
+    <text x="790" y="370" font-size="14" fill="#334155">✓ Cepat diubah</text>
+    <text x="790" y="400" font-size="14" fill="#334155">✓ Daftar isi otomatis</text>
+    <text x="790" y="430" font-size="14" fill="#334155">✓ Mudah dinavigasi</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Sekali atur style, seluruh dokumen ikut rapi.</text>
+</svg>
