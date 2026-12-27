@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Grafik Batang dan Lingkaran dari Data Survei</title>
+  <desc id="desc">Diagram yang menunjukkan data survei kelas diubah menjadi grafik batang untuk membandingkan kategori dan grafik lingkaran untuk melihat proporsi.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .card{fill:#ffffff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .th{font:700 17px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#334155}
+      .note{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#2563eb"/>
+  <text class="title" x="60" y="68">Grafik Batang &amp; Lingkaran dari Data Survei</text>
+  <text class="sub" x="60" y="100">Contoh: hasil survei "Media belajar favorit" kelas X → grafik siap presentasi</text>
+
+  <!-- Data table -->
+  <rect class="card" x="60" y="140" rx="14" width="300" height="390"/>
+  <rect x="60" y="140" rx="14" width="300" height="48" fill="#e8eef5"/>
+  <text class="label" x="90" y="172">Data Survei</text>
+  <text class="th" x="90" y="225">Media</text><text class="th" x="255" y="225">Suara</text>
+  <line x1="90" y1="236" x2="330" y2="236" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="td" x="90" y="275">Video</text><text class="td" x="275" y="275">12</text>
+  <text class="td" x="90" y="315">Buku</text><text class="td" x="282" y="315">8</text>
+  <text class="td" x="90" y="355">Kuis interaktif</text><text class="td" x="282" y="355">6</text>
+  <text class="td" x="90" y="395">Podcast</text><text class="td" x="282" y="395">4</text>
+  <line x1="90" y1="420" x2="330" y2="420" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="th" x="90" y="452">Total</text><text class="th" x="275" y="452">30</text>
+  <text class="small" x="90" y="500">Hasil Google Forms</text>
+
+  <!-- Arrows -->
+  <path d="M380 280 L450 250" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <polygon points="450,242 468,250 448,258" fill="#2563eb"/>
+  <path d="M380 400 L450 430" stroke="#0f766e" stroke-width="3" fill="none"/>
+  <polygon points="448,422 468,430 450,438" fill="#0f766e"/>
+
+  <!-- Bar chart -->
+  <rect class="card" x="480" y="140" rx="14" width="330" height="250"/>
+  <rect x="480" y="140" rx="14" width="330" height="48" fill="#e8f0fe"/>
+  <text class="label" x="510" y="172">Grafik Batang</text>
+  <text class="note" x="510" y="215">Bandingkan jumlah per kategori</text>
+  <line x1="530" y1="360" x2="780" y2="360" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="530" y1="235" x2="530" y2="360" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="545" y="252" width="40" height="108" rx="4" fill="#2563eb"/>
+  <rect x="600" y="288" width="40" height="72" rx="4" fill="#60a5fa"/>
+  <rect x="655" y="306" width="40" height="54" rx="4" fill="#93c5fd"/>
+  <rect x="710" y="324" width="40" height="36" rx="4" fill="#bfdbfe"/>
+  <text class="note" x="548" y="378">Video</text>
+  <text class="note" x="603" y="378">Buku</text>
+  <text class="note" x="660" y="378">Kuis</text>
+  <text class="note" x="706" y="378">Podcast</text>
+  <text class="note" x="555" y="248">12</text>
+  <text class="note" x="612" y="284">8</text>
+  <text class="note" x="667" y="302">6</text>
+  <text class="note" x="722" y="320">4</text>
+
+  <!-- Pie chart -->
+  <rect class="card" x="480" y="410" rx="14" width="660" height="170"/>
+  <rect x="480" y="410" rx="14" width="660" height="48" fill="#e6f6f4"/>
+  <text class="label" x="510" y="442">Grafik Lingkaran</text>
+  <text class="note" x="720" y="442">Lihat proporsi/persen dari keseluruhan</text>
+  <!-- pie -->
+  <g transform="translate(610,515)">
+    <circle r="58" fill="#bfdbfe"/>
+    <path d="M0 0 L0 -58 A58 58 0 0 1 55.2 17.9 Z" fill="#2563eb"/>
+    <path d="M0 0 L55.2 17.9 A58 58 0 0 1 -17.9 55.2 Z" fill="#60a5fa"/>
+    <path d="M0 0 L-17.9 55.2 A58 58 0 0 1 -55.2 -17.9 Z" fill="#93c5fd"/>
+    <circle r="22" fill="#ffffff"/>
+  </g>
+  <rect x="730" y="475" width="16" height="16" rx="3" fill="#2563eb"/><text class="td" x="754" y="489">Video 40%</text>
+  <rect x="730" y="505" width="16" height="16" rx="3" fill="#60a5fa"/><text class="td" x="754" y="519">Buku 27%</text>
+  <rect x="900" y="475" width="16" height="16" rx="3" fill="#93c5fd"/><text class="td" x="924" y="489">Kuis interaktif 20%</text>
+  <rect x="900" y="505" width="16" height="16" rx="3" fill="#bfdbfe"/><text class="td" x="924" y="519">Podcast 13%</text>
+
+  <!-- right side note -->
+  <rect class="card" x="840" y="140" rx="14" width="300" height="250"/>
+  <text class="label" x="870" y="185">Kapan dipakai?</text>
+  <text class="td" x="870" y="225">Grafik batang:</text>
+  <text class="note" x="870" y="250">membandingkan jumlah</text>
+  <text class="note" x="870" y="272">antar kategori.</text>
+  <text class="td" x="870" y="315">Grafik lingkaran:</text>
+  <text class="note" x="870" y="340">melihat porsi/bagian</text>
+  <text class="note" x="870" y="362">dari keseluruhan (100%).</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
