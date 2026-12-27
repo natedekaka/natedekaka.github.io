@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Membersihkan Data Kotor di Spreadsheet</title>
+  <desc id="desc">Ilustrasi data berantakan menjadi tabel rapi setelah dibersihkan.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X</text>
+  <text x="70" y="114" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Bersihkan Data Kotor di Spreadsheet</text>
+  <text x="70" y="156" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">Hapus Duplikat dan Perbaiki Salah Ketik</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="120" y="240" width="390" height="250" rx="14" fill="#fff" stroke="#fecaca"/>
+    <text x="315" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626">Data Kotor</text>
+    <text x="150" y="320" font-size="14" fill="#475569">  aNDi  Saputra  (spasi/kapital)</text>
+    <text x="150" y="350" font-size="14" fill="#475569">Siti Nurhaliza</text>
+    <text x="150" y="380" font-size="14" fill="#475569">Siti Nurhaliza  (duplikat)</text>
+    <text x="150" y="410" font-size="14" fill="#475569">Budi Santsoo  (salah ketik)</text>
+    <text x="150" y="450" font-size="12" fill="#dc2626">berantakan &amp; tidak siap dianalisis</text>
+
+    <line x1="520" y1="365" x2="620" y2="365" stroke="#0f766e" stroke-width="5"/>
+    <polygon points="620,355 640,365 620,375" fill="#0f766e"/>
+    <text x="580" y="345" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="700">cleaning</text>
+
+    <rect x="650" y="240" width="390" height="250" rx="14" fill="#fff" stroke="#86efac"/>
+    <text x="845" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a">Data Bersih</text>
+    <text x="680" y="320" font-size="14" fill="#334155">Andi Saputra</text>
+    <text x="680" y="350" font-size="14" fill="#334155">Siti Nurhaliza</text>
+    <text x="680" y="380" font-size="14" fill="#334155">Budi Santoso</text>
+    <text x="680" y="410" font-size="14" fill="#334155">Rina Putri</text>
+    <text x="680" y="450" font-size="12" fill="#16a34a">rapi, unik, siap dipakai</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Data bersih = analisis lebih akurat.</text>
+</svg>
