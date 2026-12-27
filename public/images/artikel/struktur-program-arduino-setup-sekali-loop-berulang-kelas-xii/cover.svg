@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Struktur Program Arduino: setup() Sekali, loop() Berulang</title>
+  <desc id="desc">Ilustrasi alur setup sekali lalu loop berulang.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XII</text>
+  <text x="70" y="114" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Struktur Program Arduino</text>
+  <text x="70" y="156" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">setup() Sekali, loop() Berulang</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="170" y="280" width="260" height="120" rx="20" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <text x="300" y="335" text-anchor="middle" font-size="34" font-weight="700" fill="#0f766e">setup()</text>
+    <text x="300" y="370" text-anchor="middle" font-size="16" fill="#475569">jalan 1 kali</text>
+    <line x1="440" y1="340" x2="560" y2="340" stroke="#0f766e" stroke-width="4"/>
+    <polygon points="560,330 580,340 560,350" fill="#0f766e"/>
+    <rect x="590" y="260" width="320" height="170" rx="20" fill="#ecfeff" stroke="#0f766e" stroke-width="3"/>
+    <text x="750" y="325" text-anchor="middle" font-size="34" font-weight="700" fill="#0f766e">loop()</text>
+    <text x="750" y="360" text-anchor="middle" font-size="16" fill="#475569">berulang terus</text>
+    <path d="M 910 345 C 980 345, 980 440, 750 440 C 560 440, 560 390, 590 370" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="790" y="470" text-anchor="middle" font-size="13" fill="#64748b">kembali ke awal loop</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Siapkan sekali, jalankan terus.</text>
+</svg>
