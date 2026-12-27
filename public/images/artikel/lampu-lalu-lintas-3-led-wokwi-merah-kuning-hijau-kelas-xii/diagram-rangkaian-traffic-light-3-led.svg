@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram rangkaian lampu lalu lintas 3 LED di Wokwi</title>
+  <desc id="desc">Rangkaian Arduino/ESP32 dengan 3 LED merah kuning hijau masing-masing lewat resistor ke GND.</desc>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">PRAKTIK WOKWI · KELAS XII</text>
+  <text x="60" y="98" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#0f172a">Rangkaian 3 LED Lampu Lalu Lintas</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="120" y="170" width="320" height="360" rx="20" fill="#ecfeff" stroke="#0f766e" stroke-width="2"/>
+    <text x="280" y="220" text-anchor="middle" font-size="28" font-weight="700" fill="#0f766e">Arduino / ESP32</text>
+    <text x="280" y="248" text-anchor="middle" font-size="14" fill="#475569">(contoh: Arduino Uno)</text>
+    <rect x="390" y="290" width="90" height="34" rx="8" fill="#fff" stroke="#94a3b8"/><text x="435" y="313" text-anchor="middle" font-size="14" font-weight="700">Pin 8</text>
+    <rect x="390" y="350" width="90" height="34" rx="8" fill="#fff" stroke="#94a3b8"/><text x="435" y="373" text-anchor="middle" font-size="14" font-weight="700">Pin 9</text>
+    <rect x="390" y="410" width="90" height="34" rx="8" fill="#fff" stroke="#94a3b8"/><text x="435" y="433" text-anchor="middle" font-size="14" font-weight="700">Pin 10</text>
+    <rect x="390" y="480" width="90" height="34" rx="8" fill="#fff" stroke="#94a3b8"/><text x="435" y="503" text-anchor="middle" font-size="14" font-weight="700">GND</text>
+
+    <!-- Red -->
+    <line x1="480" y1="307" x2="650" y2="307" stroke="#ef4444" stroke-width="3"/>
+    <rect x="650" y="291" width="80" height="32" rx="6" fill="#fef3c7" stroke="#f59e0b"/><text x="690" y="312" text-anchor="middle" font-size="12" fill="#92400e">220Ω</text>
+    <line x1="730" y1="307" x2="810" y2="307" stroke="#ef4444" stroke-width="3"/>
+    <polygon points="810,286 845,307 810,328" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/><line x1="845" y1="286" x2="845" y2="328" stroke="#ef4444" stroke-width="3"/>
+    <text x="870" y="313" font-size="14" fill="#ef4444" font-weight="700">LED Merah</text>
+
+    <!-- Yellow -->
+    <line x1="480" y1="367" x2="650" y2="367" stroke="#ca8a04" stroke-width="3"/>
+    <rect x="650" y="351" width="80" height="32" rx="6" fill="#fef3c7" stroke="#f59e0b"/><text x="690" y="372" text-anchor="middle" font-size="12" fill="#92400e">220Ω</text>
+    <line x1="730" y1="367" x2="810" y2="367" stroke="#ca8a04" stroke-width="3"/>
+    <polygon points="810,346 845,367 810,388" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><line x1="845" y1="346" x2="845" y2="388" stroke="#ca8a04" stroke-width="3"/>
+    <text x="870" y="373" font-size="14" fill="#ca8a04" font-weight="700">LED Kuning</text>
+
+    <!-- Green -->
+    <line x1="480" y1="427" x2="650" y2="427" stroke="#16a34a" stroke-width="3"/>
+    <rect x="650" y="411" width="80" height="32" rx="6" fill="#fef3c7" stroke="#f59e0b"/><text x="690" y="432" text-anchor="middle" font-size="12" fill="#92400e">220Ω</text>
+    <line x1="730" y1="427" x2="810" y2="427" stroke="#16a34a" stroke-width="3"/>
+    <polygon points="810,406 845,427 810,448" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><line x1="845" y1="406" x2="845" y2="448" stroke="#16a34a" stroke-width="3"/>
+    <text x="870" y="433" font-size="14" fill="#16a34a" font-weight="700">LED Hijau</text>
+
+    <!-- GND common -->
+    <line x1="845" y1="307" x2="1000" y2="307" stroke="#334155" stroke-width="2"/>
+    <line x1="845" y1="367" x2="1000" y2="367" stroke="#334155" stroke-width="2"/>
+    <line x1="845" y1="427" x2="1000" y2="427" stroke="#334155" stroke-width="2"/>
+    <line x1="1000" y1="307" x2="1000" y2="497" stroke="#334155" stroke-width="2"/>
+    <line x1="1000" y1="497" x2="480" y2="497" stroke="#334155" stroke-width="2"/>
+    <text x="1000" y="530" text-anchor="middle" font-size="12" fill="#64748b">semua katoda (-) ke GND</text>
+  </g>
+  <text x="600" y="650" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#475569">Setiap LED punya resistor sendiri. Pin bisa disesuaikan (contoh: 8=merah, 9=kuning, 10=hijau).</text>
+</svg>
