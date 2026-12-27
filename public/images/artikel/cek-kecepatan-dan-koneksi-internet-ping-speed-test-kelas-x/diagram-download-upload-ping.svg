@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Arti download, upload, dan ping</title>
+  <desc id="desc">Download adalah data masuk, upload data keluar, ping adalah waktu bolak-balik.</desc>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/></marker></defs>
+  <rect width="1200" height="500" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">KONSEP DASAR</text>
+  <text x="60" y="98" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f172a">Apa Arti Download, Upload, dan Ping?</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="120" y="170" width="220" height="160" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="230" y="230" text-anchor="middle" font-size="34">💻</text>
+    <text x="230" y="275" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Perangkatmu</text>
+    <text x="230" y="300" text-anchor="middle" font-size="13" fill="#64748b">HP / laptop</text>
+
+    <rect x="860" y="170" width="220" height="160" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="970" y="230" text-anchor="middle" font-size="34">🌐</text>
+    <text x="970" y="275" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Internet/Server</text>
+    <text x="970" y="300" text-anchor="middle" font-size="13" fill="#64748b">website / layanan</text>
+
+    <line x1="860" y1="210" x2="350" y2="210" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arr)"/>
+    <text x="600" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">Download (data masuk)</text>
+    <text x="600" y="230" text-anchor="middle" font-size="12" fill="#64748b">contoh: streaming, buka web, unduh file</text>
+
+    <line x1="340" y1="290" x2="850" y2="290" stroke="#60a5fa" stroke-width="4" marker-end="url(#arr)"/>
+    <text x="600" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#2563eb">Upload (data keluar)</text>
+    <text x="600" y="345" text-anchor="middle" font-size="12" fill="#64748b">contoh: kirim tugas, upload video, video call</text>
+
+    <path d="M 340 390 C 500 360, 700 360, 860 390" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+    <path d="M 860 420 C 700 450, 500 450, 340 420" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+    <text x="600" y="410" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">Ping/Latency (bolak-balik)</text>
+    <text x="600" y="470" text-anchor="middle" font-size="12" fill="#64748b">diukur dalam milidetik (ms) — makin kecil, makin responsif</text>
+  </g>
+</svg>
