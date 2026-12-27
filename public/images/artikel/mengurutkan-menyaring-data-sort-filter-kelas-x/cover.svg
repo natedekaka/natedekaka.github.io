@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Sort dan Filter di Spreadsheet</title>
+  <desc id="desc">Diagram yang menunjukkan perbedaan Sort (mengurutkan) dan Filter (menyaring) data nilai siswa di spreadsheet.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .card{fill:#ffffff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .th{font:700 17px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#334155}
+      .muted{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#94a3b8}
+      .accent{font:700 17px 'DejaVu Sans',Arial,sans-serif;fill:#0f766e}
+      .badge{font:700 16px 'DejaVu Sans',Arial,sans-serif;fill:#ffffff}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="630"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+  <text class="title" x="60" y="68">Sort &amp; Filter di Spreadsheet</text>
+  <text class="sub" x="60" y="100">Contoh: menyaring siswa dengan nilai di atas KKM (75) lalu mengurutkan</text>
+
+  <!-- Original data -->
+  <rect class="card" x="60" y="140" rx="14" ry="14" width="300" height="420"/>
+  <rect x="60" y="140" rx="14" ry="14" width="300" height="48" fill="#e8eef5"/>
+  <text class="label" x="90" y="172">Data Awal</text>
+  <text class="th" x="90" y="225">Nama</text><text class="th" x="240" y="225">Nilai</text>
+  <line x1="90" y1="236" x2="330" y2="236" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="td" x="90" y="265">Adit</text><text class="td" x="250" y="265">82</text>
+  <text class="td" x="90" y="295">Bima</text><text class="td" x="250" y="295">70</text>
+  <text class="td" x="90" y="325">Citra</text><text class="td" x="250" y="325">90</text>
+  <text class="td" x="90" y="355">Dena</text><text class="td" x="250" y="355">75</text>
+  <text class="td" x="90" y="385">Eka</text><text class="td" x="250" y="385">68</text>
+  <text class="td" x="90" y="415">Farah</text><text class="td" x="250" y="415">88</text>
+  <text class="td" x="90" y="445">Galih</text><text class="td" x="250" y="445">95</text>
+  <text class="td" x="90" y="475">Hana</text><text class="td" x="250" y="475">74</text>
+  <text class="small" x="90" y="525">8 siswa, belum ditata</text>
+
+  <!-- Arrow 1 -->
+  <path d="M380 350 L450 350" stroke="#0f766e" stroke-width="3" fill="none"/>
+  <polygon points="450,342 468,350 450,358" fill="#0f766e"/>
+  <rect x="382" y="300" rx="10" ry="10" width="70" height="30" fill="#0f766e"/>
+  <text class="badge" x="395" y="321">Filter</text>
+  <text class="small" x="378" y="382">Nilai &gt; 75</text>
+
+  <!-- Filtered -->
+  <rect class="card" x="480" y="140" rx="14" ry="14" width="300" height="420"/>
+  <rect x="480" y="140" rx="14" ry="14" width="300" height="48" fill="#e6f6f4"/>
+  <text class="label" x="510" y="172">Hasil Filter</text>
+  <text class="th" x="510" y="225">Nama</text><text class="th" x="660" y="225">Nilai</text>
+  <line x1="510" y1="236" x2="750" y2="236" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="td" x="510" y="265">Adit</text><text class="accent" x="670" y="265">82</text>
+  <text class="muted" x="510" y="295">Bima</text><text class="muted" x="670" y="295">70</text>
+  <text class="td" x="510" y="325">Citra</text><text class="accent" x="670" y="325">90</text>
+  <text class="muted" x="510" y="355">Dena</text><text class="muted" x="670" y="355">75</text>
+  <text class="muted" x="510" y="385">Eka</text><text class="muted" x="670" y="385">68</text>
+  <text class="td" x="510" y="415">Farah</text><text class="accent" x="670" y="415">88</text>
+  <text class="td" x="510" y="445">Galih</text><text class="accent" x="670" y="445">95</text>
+  <text class="muted" x="510" y="475">Hana</text><text class="muted" x="670" y="475">74</text>
+  <text class="small" x="510" y="525">4 siswa lolos (&gt; 75)</text>
+
+  <!-- Arrow 2 -->
+  <path d="M800 350 L870 350" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <polygon points="870,342 888,350 870,358" fill="#2563eb"/>
+  <rect x="802" y="300" rx="10" ry="10" width="60" height="30" fill="#2563eb"/>
+  <text class="badge" x="814" y="321">Sort</text>
+  <text class="small" x="795" y="382">Nilai ↓</text>
+
+  <!-- Sorted -->
+  <rect class="card" x="900" y="140" rx="14" ry="14" width="240" height="420"/>
+  <rect x="900" y="140" rx="14" ry="14" width="240" height="48" fill="#e8f0fe"/>
+  <text class="label" x="930" y="172">Hasil Akhir</text>
+  <text class="th" x="930" y="225">Nama</text><text class="th" x="1060" y="225">Nilai</text>
+  <line x1="930" y1="236" x2="1110" y2="236" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="td" x="930" y="280">Galih</text><text class="accent" x="1070" y="280">95</text>
+  <text class="td" x="930" y="330">Citra</text><text class="accent" x="1070" y="330">90</text>
+  <text class="td" x="930" y="380">Farah</text><text class="accent" x="1070" y="380">88</text>
+  <text class="td" x="930" y="430">Adit</text><text class="accent" x="1070" y="430">82</text>
+  <text class="small" x="930" y="500">Terurut tertinggi</text>
+  <text class="small" x="930" y="525">ke terendah</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
