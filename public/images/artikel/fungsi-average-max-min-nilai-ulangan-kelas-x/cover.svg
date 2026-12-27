@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AVERAGE, MAX, MIN di Spreadsheet</title>
+  <desc id="desc">Diagram contoh perhitungan rata-rata, nilai tertinggi, dan nilai terendah dari data nilai ulangan kelas menggunakan fungsi AVERAGE, MAX, dan MIN.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .th{font:700 17px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#334155}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .fn{font:700 24px 'DejaVu Sans Mono',monospace;fill:#0f766e}
+      .res{font:700 30px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .desc2{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#0f766e"/>
+  <text class="title" x="60" y="68">AVERAGE, MAX, MIN di Spreadsheet</text>
+  <text class="sub" x="60" y="100">Praktik: mengolah nilai ulangan satu kelas dengan cepat dan akurat</text>
+
+  <!-- Table -->
+  <rect class="card" x="60" y="140" rx="14" width="420" height="420"/>
+  <rect x="60" y="140" rx="14" width="420" height="48" fill="#e8eef5"/>
+  <text class="label" x="90" y="172">Data Nilai Ulangan</text>
+  <text class="th" x="95" y="225">Nama</text><text class="th" x="320" y="225">Nilai</text>
+  <line x1="90" y1="236" x2="445" y2="236" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="td" x="95" y="268">Adit</text><text class="td" x="335" y="268">82</text>
+  <text class="td" x="95" y="298">Bima</text><text class="td" x="335" y="298">70</text>
+  <text class="td" x="95" y="328">Citra</text><text class="td" x="335" y="328">90</text>
+  <text class="td" x="95" y="358">Dena</text><text class="td" x="335" y="358">75</text>
+  <text class="td" x="95" y="388">Eka</text><text class="td" x="335" y="388">68</text>
+  <text class="td" x="95" y="418">Farah</text><text class="td" x="335" y="418">88</text>
+  <text class="td" x="95" y="448">Galih</text><text class="td" x="335" y="448">95</text>
+  <text class="td" x="95" y="478">Hana</text><text class="td" x="335" y="478">74</text>
+  <line x1="90" y1="495" x2="445" y2="495" stroke="#d7e0ea" stroke-width="1.5"/>
+  <text class="small" x="95" y="530">Rentang data: B2:B9</text>
+
+  <!-- Arrows -->
+  <path d="M500 350 L560 350" stroke="#94a3b8" stroke-width="3" fill="none"/>
+  <polygon points="560,342 578,350 560,358" fill="#94a3b8"/>
+
+  <!-- Result cards -->
+  <rect class="card" x="590" y="150" rx="14" width="520" height="110"/>
+  <rect x="590" y="150" rx="14" width="10" height="110" fill="#2563eb"/>
+  <text class="fn" x="630" y="192">=AVERAGE(B2:B9)</text>
+  <text class="desc2" x="630" y="225">Rata-rata nilai kelas</text>
+  <text class="res" x="1020" y="210">80,25</text>
+
+  <rect class="card" x="590" y="290" rx="14" width="520" height="110"/>
+  <rect x="590" y="290" rx="14" width="10" height="110" fill="#16a34a"/>
+  <text class="fn" x="630" y="332">=MAX(B2:B9)</text>
+  <text class="desc2" x="630" y="365">Nilai tertinggi</text>
+  <text class="res" x="1045" y="350">95</text>
+
+  <rect class="card" x="590" y="430" rx="14" width="520" height="110"/>
+  <rect x="590" y="430" rx="14" width="10" height="110" fill="#dc2626"/>
+  <text class="fn" x="630" y="472">=MIN(B2:B9)</text>
+  <text class="desc2" x="630" y="505">Nilai terendah</text>
+  <text class="res" x="1045" y="490">68</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
