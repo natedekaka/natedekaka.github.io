@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Mengenal Arduino dan ESP32: Otak Kecil di Balik Proyek IoT</title>
+  <desc id="desc">Ilustrasi dua board mikrokontroler Arduino dan ESP32 untuk proyek IoT.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XII</text>
+  <text x="70" y="116" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Mengenal Arduino &amp; ESP32</text>
+  <text x="70" y="158" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">Otak Kecil di Balik Proyek IoT</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="140" y="250" width="360" height="220" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="140" y="250" width="360" height="54" rx="22" fill="#f0fdfa"/><rect x="140" y="286" width="360" height="18" fill="#f0fdfa"/>
+    <text x="320" y="286" text-anchor="middle" font-size="26" font-weight="700" fill="#0f766e">Arduino</text>
+    <text x="320" y="345" text-anchor="middle" font-size="16" fill="#334155">Mikrokontroler populer</text>
+    <text x="320" y="375" text-anchor="middle" font-size="16" fill="#334155">Mudah belajar &amp; prototipe</text>
+    <text x="320" y="415" text-anchor="middle" font-size="14" fill="#64748b">contoh: Arduino Uno</text>
+    <rect x="700" y="250" width="360" height="220" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="700" y="250" width="360" height="54" rx="22" fill="#f0fdfa"/><rect x="700" y="286" width="360" height="18" fill="#f0fdfa"/>
+    <text x="880" y="286" text-anchor="middle" font-size="26" font-weight="700" fill="#0f766e">ESP32</text>
+    <text x="880" y="345" text-anchor="middle" font-size="16" fill="#334155">Mikrokontroler + Wi-Fi/Bluetooth</text>
+    <text x="880" y="375" text-anchor="middle" font-size="16" fill="#334155">Cocok untuk proyek IoT</text>
+    <text x="880" y="415" text-anchor="middle" font-size="14" fill="#64748b">dari Espressif</text>
+    <text x="600" y="540" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Sensor → Proses (Board) → Aksi / Internet</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Pilih board sesuai kebutuhan proyek.</text>
+</svg>
