@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard Spreadsheet Sederhana</title>
+  <desc id="desc">Contoh layout dashboard satu layar dengan kartu KPI total, rata-rata, tertinggi, dan grafik mini.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .klabel{font:700 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .kval{font:700 40px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .kfn{font:400 14px 'DejaVu Sans Mono',monospace;fill:#64748b}
+      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .td{font:400 15px 'DejaVu Sans',Arial,sans-serif;fill:#334155}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#2563eb"/>
+  <text class="title" x="60" y="68">Dashboard Spreadsheet Sederhana</text>
+  <text class="sub" x="60" y="100">Angka penting dalam satu layar: kartu KPI + grafik mini</text>
+
+  <!-- KPI cards -->
+  <rect class="card" x="60" y="140" rx="14" width="240" height="130"/>
+  <rect x="60" y="140" rx="14" width="240" height="6" fill="#2563eb"/>
+  <text class="klabel" x="90" y="180">TOTAL</text>
+  <text class="kval" x="90" y="235">804</text>
+  <text class="kfn" x="90" y="258">=SUM(C2:C11)</text>
+
+  <rect class="card" x="330" y="140" rx="14" width="240" height="130"/>
+  <rect x="330" y="140" rx="14" width="240" height="6" fill="#0f766e"/>
+  <text class="klabel" x="360" y="180">RATA-RATA</text>
+  <text class="kval" x="360" y="235">80,4</text>
+  <text class="kfn" x="360" y="258">=AVERAGE(C2:C11)</text>
+
+  <rect class="card" x="600" y="140" rx="14" width="240" height="130"/>
+  <rect x="600" y="140" rx="14" width="240" height="6" fill="#16a34a"/>
+  <text class="klabel" x="630" y="180">TERTINGGI</text>
+  <text class="kval" x="630" y="235">95</text>
+  <text class="kfn" x="630" y="258">=MAX(C2:C11)</text>
+
+  <rect class="card" x="870" y="140" rx="14" width="240" height="130"/>
+  <rect x="870" y="140" rx="14" width="240" height="6" fill="#dc2626"/>
+  <text class="klabel" x="900" y="180">TERENDAH</text>
+  <text class="kval" x="900" y="235">68</text>
+  <text class="kfn" x="900" y="258">=MIN(C2:C11)</text>
+
+  <!-- Mini chart -->
+  <rect class="card" x="60" y="300" rx="14" width="700" height="260"/>
+  <text class="label" x="90" y="340">Grafik Mini Nilai per Siswa</text>
+  <line x1="110" y1="520" x2="720" y2="520" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="110" y1="370" x2="110" y2="520" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="140" y="410" width="38" height="110" rx="4" fill="#60a5fa"/>
+  <rect x="195" y="440" width="38" height="80" rx="4" fill="#93c5fd"/>
+  <rect x="250" y="390" width="38" height="130" rx="4" fill="#60a5fa"/>
+  <rect x="305" y="430" width="38" height="90" rx="4" fill="#93c5fd"/>
+  <rect x="360" y="445" width="38" height="75" rx="4" fill="#fca5a5"/>
+  <rect x="415" y="395" width="38" height="125" rx="4" fill="#60a5fa"/>
+  <rect x="470" y="378" width="38" height="142" rx="4" fill="#4ade80"/>
+  <rect x="525" y="432" width="38" height="88" rx="4" fill="#93c5fd"/>
+  <rect x="580" y="408" width="38" height="112" rx="4" fill="#60a5fa"/>
+  <rect x="635" y="418" width="38" height="102" rx="4" fill="#93c5fd"/>
+  <text class="small" x="145" y="542">Adit</text><text class="small" x="198" y="542">Bima</text>
+  <text class="small" x="253" y="542">Citra</text><text class="small" x="308" y="542">Dena</text>
+  <text class="small" x="366" y="542">Eka</text><text class="small" x="418" y="542">Farah</text>
+  <text class="small" x="472" y="542">Galih</text><text class="small" x="528" y="542">Hana</text>
+  <text class="small" x="581" y="542">Indra</text><text class="small" x="638" y="542">Joko</text>
+
+  <!-- Side notes -->
+  <rect class="card" x="790" y="300" rx="14" width="350" height="260"/>
+  <text class="label" x="825" y="345">Prinsip Dashboard</text>
+  <text class="td" x="825" y="385">✓ 1 layar, langsung terbaca</text>
+  <text class="td" x="825" y="420">✓ Angka penting di atas (KPI)</text>
+  <text class="td" x="825" y="455">✓ Grafik sederhana, bukan ramai</text>
+  <text class="td" x="825" y="490">✓ Data sumber rapi &amp; terpisah</text>
+  <text class="td" x="825" y="525">✓ Update otomatis dari rumus</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
