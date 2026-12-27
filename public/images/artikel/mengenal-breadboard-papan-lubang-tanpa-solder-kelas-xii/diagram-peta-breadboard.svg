@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Peta koneksi breadboard</title>
+  <desc id="desc">Diagram koneksi breadboard: rail daya horizontal, baris terminal vertikal dalam satu sisi, terpisah oleh celah tengah.</desc>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">DASAR ELEKTRONIKA · KELAS XII</text>
+  <text x="60" y="98" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#0f172a">Peta Koneksi Breadboard</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <!-- board -->
+    <rect x="140" y="150" width="760" height="430" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- power rails -->
+    <rect x="170" y="175" width="700" height="28" rx="6" fill="#fee2e2" stroke="#fecaca"/>
+    <text x="520" y="194" text-anchor="middle" font-size="13" fill="#dc2626" font-weight="700">Rail + (biasanya terhubung mendatar sepanjang baris)</text>
+    <rect x="170" y="210" width="700" height="28" rx="6" fill="#dbeafe" stroke="#bfdbfe"/>
+    <text x="520" y="229" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="700">Rail - / GND (terhubung mendatar)</text>
+
+    <!-- labels -->
+    <text x="200" y="280" font-size="13" fill="#475569" font-weight="700">a  b  c  d  e</text>
+    <text x="200" y="500" font-size="13" fill="#475569" font-weight="700">f  g  h  i  j</text>
+
+    <!-- terminal strips top (connected vertically in 5) -->
+    <g>
+      <rect x="195" y="290" width="150" height="120" rx="8" fill="#dcfce7" opacity=".55" stroke="#86efac"/>
+      <text x="270" y="355" text-anchor="middle" font-size="12" fill="#166534">terhubung</text>
+      <text x="270" y="373" text-anchor="middle" font-size="12" fill="#166534">vertikal (a-e)</text>
+      <text x="270" y="392" text-anchor="middle" font-size="11" fill="#166534">1 kolom</text>
+    </g>
+    <!-- show separate column -->
+    <rect x="365" y="290" width="150" height="120" rx="8" fill="#fef9c3" opacity=".55" stroke="#fde68a"/>
+    <text x="440" y="355" text-anchor="middle" font-size="12" fill="#854d0e">kolom lain</text>
+    <text x="440" y="373" text-anchor="middle" font-size="12" fill="#854d0e">TERPISAH</text>
+
+    <!-- center gap -->
+    <rect x="170" y="420" width="700" height="34" rx="6" fill="#e2e8f0"/>
+    <text x="520" y="442" text-anchor="middle" font-size="14" fill="#475569" font-weight="700">CELAH TENGAH (atas &amp; bawah tidak nyambung)</text>
+
+    <!-- bottom strip -->
+    <rect x="195" y="465" width="150" height="90" rx="8" fill="#dcfce7" opacity=".55" stroke="#86efac"/>
+    <text x="270" y="510" text-anchor="middle" font-size="12" fill="#166534">terhubung</text>
+    <text x="270" y="528" text-anchor="middle" font-size="12" fill="#166534">vertikal (f-j)</text>
+
+    <!-- holes dots -->
+    <g fill="#64748b">
+      <circle cx="215" cy="305" r="4"/><circle cx="245" cy="305" r="4"/><circle cx="275" cy="305" r="4"/><circle cx="305" cy="305" r="4"/><circle cx="335" cy="305" r="4"/>
+      <circle cx="215" cy="335" r="4"/><circle cx="245" cy="335" r="4"/><circle cx="275" cy="335" r="4"/><circle cx="305" cy="335" r="4"/><circle cx="335" cy="335" r="4"/>
+      <circle cx="215" cy="365" r="4"/><circle cx="245" cy="365" r="4"/><circle cx="275" cy="365" r="4"/><circle cx="305" cy="365" r="4"/><circle cx="335" cy="365" r="4"/>
+      <circle cx="215" cy="395" r="4"/><circle cx="245" cy="395" r="4"/><circle cx="275" cy="395" r="4"/><circle cx="305" cy="395" r="4"/><circle cx="335" cy="395" r="4"/>
+      <circle cx="385" cy="305" r="4"/><circle cx="415" cy="305" r="4"/><circle cx="445" cy="305" r="4"/><circle cx="475" cy="305" r="4"/><circle cx="505" cy="305" r="4"/>
+    </g>
+
+    <!-- right notes -->
+    <rect x="940" y="180" width="210" height="360" rx="14" fill="#fff" stroke="#e2e8f0"/>
+    <text x="1045" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Aturan penting</text>
+    <text x="960" y="260" font-size="13" fill="#334155">• Rail + / - : mendatar</text>
+    <text x="960" y="290" font-size="13" fill="#334155">• a-e : nyambung vertikal</text>
+    <text x="960" y="320" font-size="13" fill="#334155">• f-j : nyambung vertikal</text>
+    <text x="960" y="350" font-size="13" fill="#334155">• a-e TIDAK nyambung ke f-j</text>
+    <text x="960" y="380" font-size="13" fill="#334155">  (dipisah celah tengah)</text>
+    <text x="960" y="420" font-size="13" fill="#334155">• Kolom berbeda = terpisah</text>
+    <text x="960" y="460" font-size="13" fill="#0f766e" font-weight="700">Gunakan celah tengah</text>
+    <text x="960" y="485" font-size="13" fill="#0f766e" font-weight="700">untuk pasang IC/komponen</text>
+  </g>
+  <text x="600" y="660" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#475569">Sebelum pasang komponen, pahami dulu mana lubang yang saling terhubung.</text>
+</svg>
