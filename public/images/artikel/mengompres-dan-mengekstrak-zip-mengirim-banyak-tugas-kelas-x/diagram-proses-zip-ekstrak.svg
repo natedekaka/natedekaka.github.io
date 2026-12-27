@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Proses kompres, kirim, ekstrak ZIP</title>
+  <desc id="desc">Alur: folder tugas dikompres jadi ZIP, dikirim, diekstrak, lalu dicek isinya.</desc>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/></marker></defs>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">ALUR PRAKTIK</text>
+  <text x="60" y="98" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f172a">Kompres → Kirim → Ekstrak → Cek</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="70" y="190" width="210" height="150" rx="16" fill="#fff" stroke="#e2e8f0"/>
+    <text x="175" y="245" text-anchor="middle" font-size="34">📁</text>
+    <text x="175" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">Folder Tugas</text>
+    <text x="175" y="310" text-anchor="middle" font-size="12" fill="#64748b">banyak file</text>
+
+    <line x1="280" y1="265" x2="350" y2="265" stroke="#0f766e" stroke-width="3" marker-end="url(#arr)"/>
+    <text x="315" y="250" text-anchor="middle" font-size="12" fill="#0f766e" font-weight="700">kompres</text>
+
+    <rect x="360" y="190" width="180" height="150" rx="16" fill="#ecfeff" stroke="#99f6e4" stroke-width="2"/>
+    <text x="450" y="245" text-anchor="middle" font-size="34">📦</text>
+    <text x="450" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Tugas.zip</text>
+    <text x="450" y="310" text-anchor="middle" font-size="12" fill="#64748b">1 file paket</text>
+
+    <line x1="540" y1="265" x2="610" y2="265" stroke="#0f766e" stroke-width="3" marker-end="url(#arr)"/>
+    <text x="575" y="250" text-anchor="middle" font-size="12" fill="#0f766e" font-weight="700">kirim</text>
+
+    <rect x="620" y="190" width="180" height="150" rx="16" fill="#fff" stroke="#e2e8f0"/>
+    <text x="710" y="245" text-anchor="middle" font-size="34">✉️</text>
+    <text x="710" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">Terkirim</text>
+    <text x="710" y="310" text-anchor="middle" font-size="12" fill="#64748b">email/chat/drive</text>
+
+    <line x1="800" y1="265" x2="870" y2="265" stroke="#0f766e" stroke-width="3" marker-end="url(#arr)"/>
+    <text x="835" y="250" text-anchor="middle" font-size="12" fill="#0f766e" font-weight="700">ekstrak</text>
+
+    <rect x="880" y="190" width="250" height="150" rx="16" fill="#fff" stroke="#e2e8f0"/>
+    <text x="1005" y="245" text-anchor="middle" font-size="34">✅</text>
+    <text x="1005" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">Folder utuh kembali</text>
+    <text x="1005" y="310" text-anchor="middle" font-size="12" fill="#64748b">cek jumlah &amp; buka file</text>
+
+    <rect x="120" y="400" width="960" height="90" rx="14" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="150" y="435" font-size="14" font-weight="700" fill="#c2410c">Yang dicek setelah ekstrak:</text>
+    <text x="150" y="462" font-size="14" fill="#334155">jumlah file sama • nama file tidak berubah • file bisa dibuka • tidak ada folder dobel (nested)</text>
+  </g>
+</svg>

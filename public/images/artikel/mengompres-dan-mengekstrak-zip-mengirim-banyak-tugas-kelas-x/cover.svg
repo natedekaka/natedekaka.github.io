@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Mengompres dan Mengekstrak File ZIP</title>
+  <desc id="desc">Ilustrasi folder dikompres menjadi ZIP lalu dikirim dan diekstrak.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS X</text>
+  <text x="70" y="114" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Kompres &amp; Ekstrak ZIP</text>
+  <text x="70" y="156" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">Mengirim Banyak Tugas dalam Satu File</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="140" y="270" width="250" height="170" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="265" y="325" text-anchor="middle" font-size="44">📁</text>
+    <text x="265" y="370" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">Banyak file tugas</text>
+    <text x="265" y="400" text-anchor="middle" font-size="13" fill="#64748b">folder berisi dokumen</text>
+
+    <line x1="400" y1="355" x2="500" y2="355" stroke="#0f766e" stroke-width="4"/>
+    <polygon points="500,345 520,355 500,365" fill="#0f766e"/>
+    <text x="460" y="335" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="700">kompres</text>
+
+    <rect x="530" y="270" width="200" height="170" rx="18" fill="#ecfeff" stroke="#99f6e4" stroke-width="2"/>
+    <text x="630" y="325" text-anchor="middle" font-size="44">📦</text>
+    <text x="630" y="370" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">.ZIP</text>
+    <text x="630" y="400" text-anchor="middle" font-size="13" fill="#64748b">1 file ringkas</text>
+
+    <line x1="740" y1="355" x2="840" y2="355" stroke="#0f766e" stroke-width="4"/>
+    <polygon points="840,345 860,355 840,365" fill="#0f766e"/>
+    <text x="800" y="335" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="700">ekstrak</text>
+
+    <rect x="870" y="270" width="210" height="170" rx="18" fill="#fff" stroke="#e2e8f0"/>
+    <text x="975" y="325" text-anchor="middle" font-size="44">✅</text>
+    <text x="975" y="370" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">Isi utuh kembali</text>
+    <text x="975" y="400" text-anchor="middle" font-size="13" fill="#64748b">cek jumlah &amp; buka</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Satu paket, lebih mudah dikirim.</text>
+</svg>
