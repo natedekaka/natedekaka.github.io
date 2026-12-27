@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram pola blink LED</title>
+  <desc id="desc">Contoh pola kedip cepat-cepat-panjang dengan durasi delay.</desc>
+  <rect width="1200" height="420" fill="#f8fafc"/>
+  <text x="60" y="56" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0f766e">POLA TIMING</text>
+  <text x="60" y="98" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f172a">Contoh Pola: Cepat – Cepat – Panjang</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <line x1="100" y1="300" x2="1100" y2="300" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="80" y="245" font-size="13" fill="#16a34a" font-weight="700">HIGH</text>
+    <text x="80" y="305" font-size="13" fill="#64748b">LOW</text>
+    <!-- short 1 -->
+    <polyline points="120,300 120,230 200,230 200,300 280,300" fill="none" stroke="#ef4444" stroke-width="4"/>
+    <text x="160" y="220" text-anchor="middle" font-size="12" fill="#475569">200ms</text>
+    <text x="240" y="325" text-anchor="middle" font-size="12" fill="#64748b">200ms</text>
+    <!-- short 2 -->
+    <polyline points="280,300 280,230 360,230 360,300 440,300" fill="none" stroke="#ef4444" stroke-width="4"/>
+    <text x="320" y="220" text-anchor="middle" font-size="12" fill="#475569">200ms</text>
+    <text x="400" y="325" text-anchor="middle" font-size="12" fill="#64748b">200ms</text>
+    <!-- long -->
+    <polyline points="440,300 440,230 700,230 700,300 900,300" fill="none" stroke="#ef4444" stroke-width="4"/>
+    <text x="570" y="220" text-anchor="middle" font-size="12" fill="#475569">800ms</text>
+    <text x="800" y="325" text-anchor="middle" font-size="12" fill="#64748b">600ms (jeda)</text>
+    <!-- repeat -->
+    <text x="980" y="265" font-size="16" fill="#0f766e" font-weight="700">...ulang</text>
+
+    <rect x="120" y="350" width="860" height="45" rx="10" fill="#fff" stroke="#e2e8f0"/>
+    <text x="550" y="378" text-anchor="middle" font-size="14" fill="#334155">Pola dibuat dari kombinasi <tspan font-weight="700">digitalWrite(HIGH/LOW)</tspan> + <tspan font-weight="700">delay(ms)</tspan>.</text>
+  </g>
+</svg>
