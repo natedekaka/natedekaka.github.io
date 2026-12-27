@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Tombol Toggle: Sekali Tekan LED Menyala, Tekan Lagi LED Mati</title>
+  <desc id="desc">Ilustrasi tombol toggle yang menyimpan keadaan LED nyala atau mati.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <ellipse cx="620" cy="-10" rx="860" ry="260" fill="url(#bg)" opacity=".65"/>
+  <text x="70" y="64" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0f766e">CATATAN AI &amp; INFORMATIKA · KELAS XII</text>
+  <text x="70" y="114" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" fill="#0f172a">Tombol Toggle LED</text>
+  <text x="70" y="156" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#475569">Sekali Tekan Nyala, Tekan Lagi Mati</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="170" y="260" width="240" height="220" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <text x="290" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Tekan 1x</text>
+    <circle cx="290" cy="370" r="34" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+    <rect x="270" y="430" width="40" height="20" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="290" y="445" text-anchor="middle" font-size="10" fill="#92400e">OFF</text>
+    <text x="450" y="375" font-size="36" fill="#0f766e" font-weight="700">→</text>
+    <rect x="500" y="260" width="240" height="220" rx="22" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+    <text x="620" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">State: ON</text>
+    <circle cx="620" cy="370" r="34" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>
+    <circle cx="620" cy="370" r="18" fill="#fbbf24"/>
+    <text x="620" y="455" text-anchor="middle" font-size="13" fill="#475569">LED menyala</text>
+    <text x="780" y="375" font-size="36" fill="#0f766e" font-weight="700">→</text>
+    <rect x="830" y="260" width="240" height="220" rx="22" fill="#fff" stroke="#e2e8f0"/>
+    <text x="950" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Tekan lagi</text>
+    <circle cx="950" cy="370" r="34" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+    <text x="950" y="455" text-anchor="middle" font-size="13" fill="#475569">LED mati (OFF)</text>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#0f766e">Kuncinya: simpan keadaan (state), bukan hanya baca tombol.</text>
+</svg>
