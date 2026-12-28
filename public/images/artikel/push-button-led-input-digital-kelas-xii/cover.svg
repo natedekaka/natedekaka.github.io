@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Push Button LED dengan Pull-Down</title>
+  <desc id="desc">Skema sederhana rangkaian push button dengan resistor pull-down ke Arduino untuk menyalakan LED saat tombol ditekan.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 18px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 15px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .wire{stroke:#334155;stroke-width:2.5;fill:none}
+      .red{stroke:#dc2626;stroke-width:2.5;fill:none}
+      .blue{stroke:#2563eb;stroke-width:2.5;fill:none}
+      .g{stroke:#475569;stroke-width:2.5;fill:none}
+      .pin{font:700 15px 'DejaVu Sans Mono',monospace;fill:#0f766e}
+      .note{font:400 14px 'DejaVu Sans',Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#0f766e"/>
+  <text class="title" x="60" y="68">Push Button Menyalakan LED</text>
+  <text class="sub" x="60" y="100">Pin digital sebagai input (pull-down): LED menyala hanya saat tombol ditekan</text>
+
+  <!-- Arduino board -->
+  <rect x="120" y="180" rx="12" width="260" height="360" fill="#1f7a6b" stroke="#145a4f" stroke-width="2"/>
+  <text x="185" y="230" font-size="24" font-family="DejaVu Sans,Arial" font-weight="700" fill="#e6fffa">Arduino</text>
+  <text x="215" y="255" font-size="16" font-family="DejaVu Sans,Arial" fill="#d1fae5">UNO</text>
+  <rect x="150" y="290" width="200" height="40" rx="6" fill="#166b5f"/>
+  <text class="pin" x="165" y="315" fill="#ecfeff">D2  (INPUT)</text>
+  <rect x="150" y="345" width="200" height="40" rx="6" fill="#166b5f"/>
+  <text class="pin" x="165" y="370" fill="#ecfeff">D8  (OUTPUT)</text>
+  <rect x="150" y="400" width="200" height="40" rx="6" fill="#166b5f"/>
+  <text class="pin" x="165" y="425" fill="#ecfeff">5V</text>
+  <rect x="150" y="455" width="200" height="40" rx="6" fill="#166b5f"/>
+  <text class="pin" x="165" y="480" fill="#ecfeff">GND</text>
+
+  <!-- Button circuit (pull-down) -->
+  <text class="label" x="560" y="190">Rangkaian Tombol (Pull-Down)</text>
+  <!-- 5V to button -->
+  <path class="red" d="M350 420 L470 420 L470 260 L560 260"/>
+  <text class="small" x="430" y="410">5V</text>
+  <!-- button -->
+  <line class="wire" x1="560" y1="260" x2="600" y2="260"/>
+  <line class="wire" x1="600" y1="260" x2="640" y2="240"/>
+  <circle cx="600" cy="260" r="4" fill="#334155"/>
+  <circle cx="650" cy="260" r="4" fill="#334155"/>
+  <line class="wire" x1="650" y1="260" x2="700" y2="260"/>
+  <text class="note" x="590" y="225">Push Button</text>
+  <!-- junction to D2 -->
+  <path class="blue" d="M700 260 L700 310 L350 310"/>
+  <circle cx="700" cy="310" r="4" fill="#2563eb"/>
+  <text class="small" x="500" y="300">ke D2 (baca input)</text>
+  <!-- pull-down resistor to GND -->
+  <line class="wire" x1="700" y1="310" x2="700" y2="360"/>
+  <rect x="688" y="360" width="24" height="70" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <text class="note" x="720" y="400">10KΩ</text>
+  <text class="note" x="720" y="418">(pull-down)</text>
+  <line class="wire" x1="700" y1="430" x2="700" y2="475"/>
+  <path class="g" d="M700 475 L470 475 L350 475"/>
+  <text class="small" x="430" y="492">GND</text>
+  <!-- ground symbol -->
+  <line class="g" x1="685" y1="475" x2="715" y2="475"/>
+  <line class="g" x1="690" y1="485" x2="710" y2="485"/>
+  <line class="g" x1="695" y1="495" x2="705" y2="495"/>
+
+  <!-- LED circuit -->
+  <text class="label" x="860" y="190">Rangkaian LED</text>
+  <path class="blue" d="M350 365 L820 365 L820 260 L900 260"/>
+  <text class="small" x="760" y="355">D8</text>
+  <!-- resistor -->
+  <rect x="900" y="248" width="70" height="24" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <text class="note" x="915" y="240">220Ω</text>
+  <line class="wire" x1="970" y1="260" x2="1010" y2="260"/>
+  <!-- LED symbol -->
+  <polygon points="1010,245 1010,275 1040,260" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  <line x1="1040" y1="245" x2="1040" y2="275" stroke="#ca8a04" stroke-width="2"/>
+  <line class="wire" x1="1040" y1="260" x2="1080" y2="260"/>
+  <path class="g" d="M1080 260 L1080 475 L700 475"/>
+  <text class="note" x="1020" y="300">LED</text>
+  <!-- glow -->
+  <circle cx="1025" cy="260" r="26" fill="none" stroke="#facc15" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="1025" cy="260" r="34" fill="none" stroke="#fde047" stroke-width="1" opacity="0.4"/>
+
+  <!-- Logic box -->
+  <rect class="card" x="860" y="390" rx="12" width="280" height="140"/>
+  <text class="label" x="890" y="425">Logika</text>
+  <text class="note" x="890" y="452">Tombol ditekan → D2 HIGH → LED ON</text>
+  <text class="note" x="890" y="478">Tombol lepas  → D2 LOW  → LED OFF</text>
+  <text class="small" x="890" y="510">(karena pull-down ke GND)</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal (skema sederhana) · Catatan AI dan Informatika Nate</text>
+</svg>
