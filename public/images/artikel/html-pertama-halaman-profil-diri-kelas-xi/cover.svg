@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">HTML Pertama: Halaman Profil Diri</title>
+  <desc id="desc">Ilustrasi halaman profil HTML sederhana berisi judul, paragraf, gambar, tautan, dan daftar.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 18px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .code{font:400 15px 'DejaVu Sans Mono',monospace;fill:#334155}
+      .tag{font:400 15px 'DejaVu Sans Mono',monospace;fill:#0f766e}
+      .h1{font:700 30px 'DejaVu Serif',Georgia,serif;fill:#1f2a37}
+      .p{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#475569}
+      .a{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#2563eb}
+      .li{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#334155}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#2563eb"/>
+  <text class="title" x="60" y="68">HTML Pertama: Halaman Profil Diri</text>
+  <text class="sub" x="60" y="100">Satu file .html berisi judul, paragraf, gambar, tautan, dan daftar</text>
+
+  <!-- Code side -->
+  <rect class="card" x="60" y="140" rx="14" width="470" height="420"/>
+  <rect x="60" y="140" rx="14" width="470" height="44" fill="#1e293b"/>
+  <circle cx="86" cy="162" r="7" fill="#ef4444"/><circle cx="108" cy="162" r="7" fill="#f59e0b"/><circle cx="130" cy="162" r="7" fill="#22c55e"/>
+  <text x="170" y="168" font-size="15" font-family="DejaVu Sans Mono,monospace" fill="#e2e8f0">profil.html</text>
+  <text class="tag" x="90" y="225">&lt;h1&gt;</text><text class="code" x="135" y="225">Halo, saya Nate</text><text class="tag" x="285" y="225">&lt;/h1&gt;</text>
+  <text class="tag" x="90" y="260">&lt;p&gt;</text><text class="code" x="125" y="260">Saya siswa kelas XI...</text><text class="tag" x="330" y="260">&lt;/p&gt;</text>
+  <text class="tag" x="90" y="295">&lt;img</text><text class="code" x="135" y="295"> src="foto.jpg" alt="Foto profil"&gt;</text>
+  <text class="tag" x="90" y="330">&lt;a</text><text class="code" x="115" y="330"> href="..."&gt;GitHub saya&lt;/a&gt;</text>
+  <text class="tag" x="90" y="370">&lt;ul&gt;</text>
+  <text class="tag" x="110" y="400">&lt;li&gt;</text><text class="code" x="150" y="400">Hobi: Membaca</text><text class="tag" x="290" y="400">&lt;/li&gt;</text>
+  <text class="tag" x="110" y="430">&lt;li&gt;</text><text class="code" x="150" y="430">Minat: Informatika</text><text class="tag" x="315" y="430">&lt;/li&gt;</text>
+  <text class="tag" x="90" y="460">&lt;/ul&gt;</text>
+  <text class="small" x="90" y="520">Tag HTML = struktur konten</text>
+
+  <!-- Arrow -->
+  <path d="M550 350 L610 350" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <polygon points="610,341 632,350 610,359" fill="#2563eb"/>
+
+  <!-- Browser side -->
+  <rect class="card" x="650" y="140" rx="14" width="490" height="420"/>
+  <rect x="650" y="140" rx="14" width="490" height="44" fill="#e8eef5"/>
+  <text class="small" x="690" y="168">● ● ●  localhost/profil.html</text>
+  <text class="h1" x="690" y="235">Halo, saya Nate</text>
+  <text class="p" x="690" y="270">Saya siswa kelas XI yang suka belajar</text>
+  <text class="p" x="690" y="292">informatika dan membuat proyek web.</text>
+  <rect x="690" y="315" width="120" height="90" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="720" y="367" font-size="14" font-family="DejaVu Sans,Arial" fill="#3b82f6">[foto]</text>
+  <text class="a" x="830" y="355" text-decoration="underline">GitHub saya</text>
+  <text class="li" x="690" y="445">• Hobi: Membaca</text>
+  <text class="li" x="690" y="472">• Minat: Informatika</text>
+  <text class="small" x="690" y="525">Tampil di browser</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
