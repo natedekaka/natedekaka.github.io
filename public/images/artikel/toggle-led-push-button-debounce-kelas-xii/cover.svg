@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Toggle LED dengan Push Button</title>
+  <desc id="desc">Diagram toggle LED: tekan sekali nyala, tekan sekali mati, dengan konsep debounce untuk mengatasi bouncing.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 20px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .note{font:400 15px 'DejaVu Sans',Arial,sans-serif;fill:#475569}
+      .mono{font:400 14px 'DejaVu Sans Mono',monospace;fill:#334155}
+      .state{font:700 18px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#7c3aed"/>
+  <text class="title" x="60" y="68">Logika Tombol: Toggle LED</text>
+  <text class="sub" x="60" y="100">Sekali tekan nyala, sekali tekan mati — dengan debounce</text>
+
+  <!-- Toggle states -->
+  <rect class="card" x="60" y="150" rx="14" width="520" height="200"/>
+  <text class="label" x="95" y="190">Toggle (simpan keadaan)</text>
+  <rect x="110" y="220" rx="10" width="170" height="90" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="state" x="145" y="255">Tekan #1</text>
+  <text class="small" x="135" y="285">LED = ON</text>
+  <circle cx="245" cy="255" r="10" fill="#facc15" stroke="#ca8a04"/>
+  <path d="M300 265 L350 265" stroke="#64748b" stroke-width="2.5" fill="none"/>
+  <polygon points="350,258 365,265 350,272" fill="#64748b"/>
+  <rect x="385" y="220" rx="10" width="170" height="90" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="state" x="420" y="255">Tekan #2</text>
+  <text class="small" x="420" y="285">LED = OFF</text>
+  <circle cx="520" cy="255" r="10" fill="#e2e8f0" stroke="#94a3b8"/>
+
+  <!-- Code idea -->
+  <rect class="card" x="60" y="380" rx="14" width="520" height="180"/>
+  <text class="label" x="95" y="420">Ide kode</text>
+  <text class="mono" x="95" y="455">if (tombol BARU ditekan) {</text>
+  <text class="mono" x="125" y="480">  keadaanLED = !keadaanLED;</text>
+  <text class="mono" x="125" y="505">  digitalWrite(LED, keadaanLED);</text>
+  <text class="mono" x="95" y="530">}</text>
+
+  <!-- Bouncing -->
+  <rect class="card" x="620" y="150" rx="14" width="520" height="410"/>
+  <text class="label" x="655" y="190">Masalah: Bouncing</text>
+  <text class="note" x="655" y="220">Tombol mekanik "bergetar" sebentar saat ditekan,</text>
+  <text class="note" x="655" y="242">sehingga terbaca berkali-kali.</text>
+  <!-- signal -->
+  <line x1="670" y1="360" x2="1100" y2="360" stroke="#94a3b8" stroke-width="1.5"/>
+  <text class="small" x="655" y="330">HIGH</text>
+  <text class="small" x="655" y="380">LOW</text>
+  <polyline points="670,360 740,360 740,300 760,300 760,360 770,360 770,300 785,300 785,360 800,360 800,300 900,300 900,360 920,360 920,300 930,300 930,360 940,360 940,300 960,300 960,360 1100,360" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="small" x="760" y="405">bouncing</text>
+  <text class="small" x="830" y="285">ditekan</text>
+  <text class="small" x="930" y="405">bouncing</text>
+  <text class="note" x="655" y="455">Solusi debounce: baca perubahan (LOW→HIGH)</text>
+  <text class="note" x="655" y="480">+ beri jeda kecil (delay 50ms / millis).</text>
+  <text class="note" x="655" y="520">Hasil: 1 tekan = 1 aksi toggle.</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
