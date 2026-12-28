@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">CSS Pertama: Halaman Profil</title>
+  <desc id="desc">Perbandingan halaman HTML polos dan halaman profil dengan CSS berupa kartu rapi berwarna.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .label{font:700 20px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .plain{font:400 16px 'Times New Roman',serif;fill:#111}
+      .plainh{font:700 28px 'Times New Roman',serif;fill:#111}
+      .niceh{font:700 28px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .nicet{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#475569}
+      .tag{font:700 13px 'DejaVu Sans',Arial,sans-serif;fill:#2563eb}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#2563eb"/>
+  <text class="title" x="60" y="68">CSS Pertama: dari Polos jadi Enak Dilihat</text>
+  <text class="sub" x="60" y="100">Warna, font, jarak, dan kartu profil sederhana</text>
+
+  <!-- Before -->
+  <text class="label" x="120" y="150">Sebelum (HTML saja)</text>
+  <rect class="card" x="60" y="170" rx="10" width="430" height="370"/>
+  <text class="plainh" x="95" y="230">Halo, saya Nate</text>
+  <text class="plain" x="95" y="265">Saya siswa kelas XI.</text>
+  <text class="plain" x="95" y="300" fill="#0000ee" text-decoration="underline">GitHub saya</text>
+  <text class="plain" x="95" y="340">- Membaca</text>
+  <text class="plain" x="95" y="365">- Desain</text>
+  <text class="plain" x="95" y="390">- Belajar pemrograman</text>
+  <text class="small" x="95" y="500">Tampilannya masih default browser.</text>
+
+  <!-- Arrow -->
+  <path d="M520 360 L610 360" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <polygon points="610,351 632,360 610,369" fill="#2563eb"/>
+  <rect x="535" y="315" rx="10" width="60" height="30" fill="#2563eb"/>
+  <text x="549" y="336" font-size="16" font-family="DejaVu Sans,Arial" font-weight="700" fill="#fff">CSS</text>
+
+  <!-- After -->
+  <text class="label" x="760" y="150">Sesudah (HTML + CSS)</text>
+  <rect x="650" y="170" rx="10" width="490" height="370" fill="#eef4ff" stroke="#d7e0ea" stroke-width="2"/>
+  <rect x="700" y="210" rx="18" width="390" height="290" fill="#ffffff" stroke="#dbe3ef" stroke-width="2"/>
+  <circle cx="760" cy="270" r="34" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <text x="748" y="277" font-size="22" font-family="DejaVu Sans,Arial" fill="#2563eb">N</text>
+  <text class="niceh" x="810" y="262">Halo, saya Nate</text>
+  <text class="tag" x="810" y="288">SISWA KELAS XI • INFORMATIKA</text>
+  <text class="nicet" x="735" y="340">Saya siswa kelas XI yang suka belajar web</text>
+  <text class="nicet" x="735" y="362">dan membuat proyek sederhana.</text>
+  <rect x="735" y="388" rx="14" width="86" height="30" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="753" y="408" font-size="13" font-family="DejaVu Sans,Arial" fill="#2563eb">Membaca</text>
+  <rect x="830" y="388" rx="14" width="64" height="30" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="846" y="408" font-size="13" font-family="DejaVu Sans,Arial" fill="#2563eb">Desain</text>
+  <rect x="903" y="388" rx="14" width="82" height="30" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="918" y="408" font-size="13" font-family="DejaVu Sans,Arial" fill="#2563eb">Coding</text>
+  <rect x="735" y="438" rx="10" width="120" height="36" fill="#2563eb"/>
+  <text x="758" y="462" font-size="14" font-family="DejaVu Sans,Arial" font-weight="700" fill="#fff">GitHub saya</text>
+
+  <text class="small" x="700" y="565">Lebih rapi: warna, font, jarak, dan kartu.</text>
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
