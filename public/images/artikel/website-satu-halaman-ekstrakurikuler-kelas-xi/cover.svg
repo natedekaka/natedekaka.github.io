@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Website Satu Halaman Ekstrakurikuler</title>
+  <desc id="desc">Sketsa website satu halaman untuk ekstrakurikuler dengan bagian hero, tentang, kegiatan, jadwal, dan kontak.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.card{fill:#fff;stroke:#d7e0ea;stroke-width:2}
+      .title{font:700 36px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#52606d}
+      .sec{font:700 14px 'DejaVu Sans',Arial,sans-serif;fill:#2563eb}
+      .h{font:700 24px 'DejaVu Sans',Arial,sans-serif;fill:#fff}
+      .p{font:400 13px 'DejaVu Sans',Arial,sans-serif;fill:#e2e8f0}
+      .label{font:700 18px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .small{font:400 14px 'DejaVu Sans',Arial,sans-serif;fill:#64748b}
+      .txt{font:400 13px 'DejaVu Sans',Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <rect width="1200" height="8" fill="#2563eb"/>
+  <text class="title" x="60" y="68">Website Satu Halaman untuk Ekstrakurikuler</text>
+  <text class="sub" x="60" y="100">Gabungan HTML + CSS: satu file, siap dibuka di browser dan dibagikan</text>
+
+  <!-- Browser mock -->
+  <rect class="card" x="250" y="140" rx="14" width="700" height="440"/>
+  <rect x="250" y="140" rx="14" width="700" height="42" fill="#e8eef5"/>
+  <circle cx="276" cy="161" r="6" fill="#ef4444"/><circle cx="296" cy="161" r="6" fill="#f59e0b"/><circle cx="316" cy="161" r="6" fill="#22c55e"/>
+  <text class="small" x="350" y="166">index.html — Klub Coding Sekolah</text>
+
+  <!-- Hero -->
+  <rect x="270" y="200" width="660" height="95" rx="8" fill="#2563eb"/>
+  <text class="h" x="310" y="242">Klub Coding Sekolah</text>
+  <text class="p" x="310" y="268">Belajar, bikin proyek, dan tumbuh bareng.</text>
+  <rect x="700" y="235" rx="8" width="110" height="30" fill="#fff"/>
+  <text x="722" y="255" font-size="13" font-family="DejaVu Sans,Arial" font-weight="700" fill="#2563eb">Gabung Yuk</text>
+
+  <!-- About -->
+  <rect x="270" y="310" width="320" height="85" rx="8" fill="#f8fafc" stroke="#e5e7eb"/>
+  <text class="sec" x="290" y="335">TENTANG</text>
+  <text class="txt" x="290" y="358">Ekstrakurikuler untuk belajar web,</text>
+  <text class="txt" x="290" y="378">aplikasi, dan proyek digital.</text>
+
+  <!-- Kegiatan -->
+  <rect x="610" y="310" width="320" height="85" rx="8" fill="#f8fafc" stroke="#e5e7eb"/>
+  <text class="sec" x="630" y="335">KEGIATAN</text>
+  <text class="txt" x="630" y="358">• Latihan HTML &amp; CSS</text>
+  <text class="txt" x="630" y="378">• Proyek mini tim</text>
+
+  <!-- Jadwal -->
+  <rect x="270" y="410" width="320" height="90" rx="8" fill="#f8fafc" stroke="#e5e7eb"/>
+  <text class="sec" x="290" y="435">JADWAL</text>
+  <text class="txt" x="290" y="458">Jumat · 15.00–17.00</text>
+  <text class="txt" x="290" y="478">Lab Komputer</text>
+
+  <!-- Kontak -->
+  <rect x="610" y="410" width="320" height="90" rx="8" fill="#f8fafc" stroke="#e5e7eb"/>
+  <text class="sec" x="630" y="435">KONTAK</text>
+  <text class="txt" x="630" y="458">Instagram: @klubcoding</text>
+  <text class="txt" x="630" y="478">Email: klub@sekolah.sch.id</text>
+
+  <!-- Footer -->
+  <rect x="270" y="515" width="660" height="45" rx="8" fill="#1e293b"/>
+  <text x="480" y="543" font-size="13" font-family="DejaVu Sans,Arial" fill="#cbd5e1">© 2026 Klub Coding Sekolah</text>
+
+  <text class="small" x="60" y="605">Diagram orisinal · Catatan AI dan Informatika Nate</text>
+</svg>
