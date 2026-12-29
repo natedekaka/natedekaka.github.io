@@ -16,7 +16,7 @@ const kegiatan = [
 ].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 3);
 const topTopics = await getTopTopics(lang, 8);
 ---
-<BaseLayout title={i.siteName} lang={lang} description={i.byline}>
+<BaseLayout title={i.siteName} lang={lang} description={i.byline} image="/og-home.jpg" imageWidth={1200} imageHeight={630}>
   <section class="hero">
     <div class="container">
       <p class="eyebrow">{i.home.eyebrow}</p>
