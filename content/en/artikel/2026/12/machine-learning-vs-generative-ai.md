@@ -258,6 +258,13 @@ Open your phone and find 3 tools you used today. For each, write:
 - Category: ML, GenAI, or a mix.
 - What evidence makes you think so?
 
+
+## Supporting video
+
+[AI, Machine Learning, Deep Learning and Generative AI Explained](https://www.youtube.com/watch?v=qYNweeDHiyU)
+
+*Access note: A clear explainer on the differences between AI, machine learning, deep learning, and generative AI (English). Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - AI is the umbrella; machine learning is one way to build it; generative AI is the ability to produce new content.

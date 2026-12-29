@@ -108,6 +108,13 @@ Agent diminta mencari halaman dokumentasi resmi, membuka browser, membaca tabel,
 3. Minta agent menjelaskan satu konsep pelajaran. Tandai bagian mana yang sudah kamu verifikasi di buku teks dan mana yang belum.
 4. Tulis daftar data yang **tidak boleh** kamu berikan ke agent (minimal 4 contoh).
 
+
+## Video pendukung
+
+[Apa itu AI Agent dalam 10 Menit!](https://www.youtube.com/watch?v=MACAV4SSzxU)
+
+*Catatan akses: Video pengantar konsep AI agent secara umum. Artikel ini menerapkan konsep tersebut pada konteks penggunaan AI/agent di Omarchy. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - AI model menjawab; agent AI menjalankan tugas memakai alat, konteks, izin, dan loop.

@@ -173,6 +173,13 @@ The example data is **dummy data**. In real communication, a packet carries data
 4. Explain why TTL exists in the IP header and what happens when TTL runs out.
 5. (Optional) Take one existing networking article and write the step-by-step journey of its data packet.
 
+
+## Supporting video
+
+[OSI LAYER & TCP/IP | Jaringan Komputer dan Komunikasi Data](https://www.youtube.com/watch?v=wxdbLWFcEUo)
+
+*Access note: A learning video about OSI and TCP/IP models for computer networks. The video is in Indonesian but the concept matches this lesson. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 The OSI and TCP/IP models are two ways to explain network communication with layers. The OSI model splits communication into seven layers (Application, Presentation, Session, Transport, Network, Data Link, Physical), while the TCP/IP model splits it into five layers (Application, Transport, Internet, Data Link, Physical). They match on layers 1–4; the top three OSI layers are merged into the TCP/IP Application layer. One packet is encapsulated layer by layer, becomes Data → … → Bit, then is decapsulated back to Data at the receiver.

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getAllTopics, topikLabel } from '../../../lib/content';
+import { t, localePath } from '../../../lib/i18n';
+
+const lang = 'en';
+const i = t(lang);
+const topics = await getAllTopics(lang);
+---
+<BaseLayout title={i.topicsIndex.title} description={i.topicsIndex.desc} lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">{i.topicsIndex.eyebrow}</p>
+      <h1>{i.topicsIndex.title}</h1>
+      <p>{i.topicsIndex.desc}</p>
+      <p class="meta-line"><span class="total-badge">{topics.length} {i.topicsIndex.count}</span></p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      {topics.length === 0 ? (
+        <p class="empty">{i.topic.empty}</p>
+      ) : (
+        <div class="topic-chips">
+          {topics.map(({ topic, count }) => (
+            <a class="topic-chip" href={localePath(`/topik/${topic}/`, lang)}>
+              <span>{topikLabel(topic)}</span>
+              <small>{count}</small>
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

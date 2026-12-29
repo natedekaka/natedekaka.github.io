@@ -199,6 +199,13 @@ Catatan: dokumentasi Microsoft menyebut detail error/rentang secara eksplisit. U
 4. Buat validasi data agar kolom Desimal hanya menerima bilangan bulat -512 sampai 511.
 5. (Lanjutan) Pecah angka 700 menjadi dua bagian (mis. 512 + 188) dan jelaskan kenapa satu sel `DEC2BIN` tidak cukup.
 
+
+## Video pendukung
+
+[Cara Mudah Konversi Bilangan Biner, Oktal dan Desimal](https://www.youtube.com/watch?v=6EGYnFxG0as)
+
+*Catatan akses: Video konsep konversi biner/desimal (relevan sebagai pengantar). Fokus artikel ini tetap pada fungsi DEC2BIN/BIN2DEC di spreadsheet. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 `DEC2BIN` dan `BIN2DEC` adalah pasangan konversi biner yang praktis di Google Sheets dan Excel. Kunci pemakaiannya: pahami `places` untuk padding, batas rentang -512..511, serta fakta bahwa negatif direpresentasikan sebagai 10-bit two's complement. Selalu sediakan cek balik (`BIN2DEC(DEC2BIN(x))`) agar hasil konversi bisa dipercaya.

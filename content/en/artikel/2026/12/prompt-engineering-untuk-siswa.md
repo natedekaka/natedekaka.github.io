@@ -382,6 +382,13 @@ More practice:
 
 </details>
 
+
+## Supporting video
+
+[Cara Mudah menulis prompt ChatGPT untuk Siswa](https://www.youtube.com/watch?v=Xfjz0cllcWE)
+
+*Access note: A practical example video on writing prompts for students. The concept is relevant as an introduction; verify and adapt for your class context. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - A good prompt is a clear brief: task, context, format, constraints.

@@ -559,6 +559,13 @@ Ubah nilai X004 di `Data_Nilai` dari 64 menjadi 74. Kolom Predikat IFS dan Predi
 5. Buat satu sel berisi teks di kolom nilai, lalu bandingkan hasil `IFERROR` dan `IFNA` saat dipakai membungkus rumus rata-rata. Tuliskan kesimpulan kapan masing-masing sebaiknya dipakai.
 6. (Opsional) Gabungkan IF dengan `AND`: tandai siswa "Perlu pendampingan" bila nilai di bawah 75 **dan** alpa lebih dari 1.
 
+
+## Video pendukung
+
+[How to Use IF and IFS Functions in Google Sheets Fast!](https://www.youtube.com/watch?v=CletssiiZ2w)
+
+*Catatan akses: Video ini berfokus pada fungsi IF/IFS/IFERROR di Google Sheets (sebagian besar fungsi inti artikel). Untuk XLOOKUP, ikuti contoh langkah di artikel. Video berbahasa Inggris. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Logika bercabang tidak harus ditulis sebagai IF bertingkat yang panjang. **IF bertingkat** tetap berguna untuk sedikit cabang dan selalu harus diurutkan dari ambang tertinggi; untuk banyak kondisi berurutan, **IFS** lebih datar, dengan catatan ia mengembalikan `#N/A` bila tidak ada kondisi TRUE sehingga perlu nilai default `TRUE`. **IFERROR** menangani semua jenis error—di Google Sheets argumen keduanya opsional, di Excel wajib—sedangkan **IFNA** hanya menangani `#N/A`; gunakan keduanya secara sadar agar tidak menutupi masalah data. **XLOOKUP** makin fleksibel lewat `missing_value`/`if_not_found`, `match_mode` (wildcard dan rentang nilai), `search_mode` (entri terbaru dan binary search pada data terurut), serta hasil multi-kolom. Lanjutkan ke [proyek dashboard sekolah Kelas XII](/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/) untuk memakai semuanya dalam satu proyek utuh.

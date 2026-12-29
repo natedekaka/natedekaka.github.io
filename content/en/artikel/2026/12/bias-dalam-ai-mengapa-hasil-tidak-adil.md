@@ -188,6 +188,13 @@ Bias cannot always be removed entirely, but it can be reduced:
 4. Test the prompts "image of a nurse" and "image of a technician" in one AI image tool (AI search results are fine). Record what you get.
 5. In your opinion, should a school use an AI system that is proven biased if it helps 80% of students? Write a short pro and con argument.
 
+
+## Supporting video
+
+[KOK BISA AI PUNYA BIAS? INI PENJELASANNYA!](https://www.youtube.com/watch?v=YWos44ACdwo)
+
+*Access note: A short Indonesian video explaining why AI can have bias (relevant to this AI literacy lesson). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - AI bias is systematically unfair output for particular groups, not evil intent.

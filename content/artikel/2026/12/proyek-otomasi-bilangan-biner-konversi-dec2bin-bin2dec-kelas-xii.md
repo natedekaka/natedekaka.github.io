@@ -195,6 +195,13 @@ Proyek ini memakai **data dummy** (angka acak). Jika kamu mengembangkan proyek s
 - Tambahkan conditional formatting: hijau untuk "Cocok", merah untuk "Cek lagi"/error.
 - Buat versi untuk konversi negatif (-1 s.d. -8) dan amati hasil 10-bit.
 
+
+## Video pendukung
+
+[Cara Mudah Konversi Bilangan Biner, Oktal dan Desimal](https://www.youtube.com/watch?v=6EGYnFxG0as)
+
+*Catatan akses: Video konsep konversi biner/desimal (relevan sebagai pengantar). Fokus proyek ini tetap pada fungsi DEC2BIN/BIN2DEC dan validasi di spreadsheet. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Proyek ini merakit `DEC2BIN`, `BIN2DEC`, `IF`, dan `COUNTIF` menjadi satu alur: input → konversi → cek balik → ringkasan. Pelajaran pentingnya: otomatisasi yang baik bukan hanya "rumusnya jalan", tapi juga punya validasi, cek balik, dan penanganan batas (rentang nilai dan lebar bit).

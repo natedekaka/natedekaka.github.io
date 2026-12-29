@@ -11,12 +11,13 @@ interface Props {
   kelas?: string;
   topik?: string;
   isAI?: boolean;
+  isTutorial?: boolean;
   jenis?: string;
   lang?: Lang;
   /** Show a "translation coming soon" badge (content is still in Indonesian). */
   fallback?: boolean;
 }
-const { href, title, description, date, kind, kelas, topik, isAI, jenis, lang = 'id', fallback = false } = Astro.props;
+const { href, title, description, date, kind, kelas, topik, isAI, isTutorial = false, jenis, lang = 'id', fallback = false } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 const showTopik = kind === 'artikel' && topik && topik !== 'ai';
 ---
@@ -25,6 +26,7 @@ const showTopik = kind === 'artikel' && topik && topik !== 'ai';
     <div class="badges">
       {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
       {isAI && <span class="badge badge-ai">AI</span>}
+      {isTutorial && <span class="badge badge-tutorial">{t(lang).post.tutorial}</span>}
       {showTopik && <span class="badge">{topikLabel(topik)}</span>}
       {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
       {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}

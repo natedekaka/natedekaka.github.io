@@ -196,6 +196,13 @@ This project uses **dummy data** (arbitrary numbers). If you develop a similar p
 - Add conditional formatting: green for "Cocok", red for "Cek lagi"/error.
 - Make a version for negative conversion (-1 to -8) and observe the 10-bit result.
 
+
+## Supporting video
+
+[Cara Mudah Konversi Bilangan Biner, Oktal dan Desimal](https://www.youtube.com/watch?v=6EGYnFxG0as)
+
+*Access note: A video on binary/decimal conversion concepts (relevant as an introduction). This project focuses on DEC2BIN/BIN2DEC functions and validation in spreadsheets. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 This project assembles `DEC2BIN`, `BIN2DEC`, `IF`, and `COUNTIF` into one flow: input → conversion → check-back → summary. The key lesson: good automation is not just "the formula works", but also has validation, a check-back, and boundary handling (value range and bit width).

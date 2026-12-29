@@ -31,6 +31,10 @@ When that happens, the problem has usually moved to the next layer: **IP address
 
 ![Illustration: a lab topology with a router, switch, and two IP-labeled laptops next to a terminal running ipconfig, ping, and nslookup](/images/artikel/jaringan-komputer-lanjutan-ip-subnetting-troubleshooting/cover.svg)
 
+![Photo of Ethernet and fiber optic cables in a computer/networking lab cable tray](/images/artikel/jaringan-lanjutan/comp-lab-cables.jpg)
+
+*Photo: Ethernet and fiber optic cables in a computer/networking lab (a real-world cabling example). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comp_lab_cables_20171121_131906.jpg), by [Kbh3rd](https://commons.wikimedia.org/wiki/User:Kbh3rd), license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ## Learning goals
 
 After this practice, you should be able to:

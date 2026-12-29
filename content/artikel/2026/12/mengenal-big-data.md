@@ -114,6 +114,13 @@ Data besar adalah **bahan bakar** kecerdasan artifisial. Model AI belajar dari b
 2. Mengapa aplikasi pengolah angka seperti Microsoft Excel atau Google Sheets tidak cukup untuk mengolah Big Data? Hubungkan jawabanmu dengan *Volume* dan *Variety*.
 3. Diskusikan bersama teman: data apa saja yang dikumpulkan aplikasi gratis, dan apa yang mungkin kamu "bayar" dengan data tersebut?
 
+
+## Video pendukung
+
+[Pengantar Sains Data 01 - Pendahuluan Sains Data & Big Data](https://www.youtube.com/watch?v=ybxwS6rTSU8)
+
+*Catatan akses: Video kuliah pengantar yang membahas sains data dan big data (relevan sebagai pengantar konsep big data). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - Big Data adalah data berukuran besar, cepat, dan beragam yang diolah untuk menemukan pola bernilai.

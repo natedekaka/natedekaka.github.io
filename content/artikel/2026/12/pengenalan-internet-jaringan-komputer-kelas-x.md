@@ -36,6 +36,10 @@ Siswa mampu dengan baik:
 
 ![Ilustrasi: laptop siswa terhubung ke router Wi-Fi, modem/ISP, hingga server website di seluruh dunia](/images/artikel/pengenalan-internet-jaringan-komputer-kelas-x/cover.svg)
 
+![Foto saklar jaringan (network switch) dengan kabel Ethernet terpasang di rak server](/images/artikel/pengenalan-internet-jaringan/network-switches-rack.jpg)
+
+*Foto: Saklar jaringan (network switch) dengan indikator LED koneksi pada rak server. Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg), oleh [Shixart1985](https://commons.wikimedia.org/wiki/User:Shixart1985), lisensi [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ---
 
 ## Konsep inti
@@ -261,6 +265,14 @@ Bayangkan siswa di kelas X ingin membuka website **`https://google.com`** di kom
    - Apakah enkripsi diterapkan? (WPA2 atau WPA3, jangan WEP yang sudah usang).
    - Apakah pengadminan router dilakukan dengan password yang kuat?
 3. **Tugas rumah**: Tanya orang tua tentang password router dan cara mengubahnya, lalu laporkan di kelas esok harinya.
+
+---
+
+## Video pendukung
+
+[Jaringan Komputer & Internet | Informatika Kelas X Kurikulum Merdeka | Ngode with Kang Aldi](https://www.youtube.com/watch?v=XQl9OfA9nLA)
+
+*Catatan akses: video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
 ---
 

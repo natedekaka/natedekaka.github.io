@@ -36,6 +36,10 @@ Three services that most often work behind a school network are **DHCP**, **DNS*
 
 *Image: original diagram by Catatan AI dan Informatika Nate.*
 
+![Photo of an Ethernet switch with colorful network cables connected](/images/artikel/dns-dhcp-nat/ethernet-switch.jpg)
+
+*Photo: An Ethernet switch with connected network cables. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg), by [Raysonho @ Open Grid Scheduler / Grid Engine](https://commons.wikimedia.org/wiki/User:Raysonho), license [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ## Learning objectives
 
 After this lesson, you can:

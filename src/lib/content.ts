@@ -87,3 +87,20 @@ export async function getTopTopics(lang: Lang = 'id', limit = 8) {
     .slice(0, limit)
     .map(([topic, count]) => ({ topic, count }));
 }
+
+export async function getAllTopics(lang: Lang = 'id') {
+  const items = lang === 'en'
+    ? [...await getArtikel('en'), ...await getArtikelFallback()]
+    : await getArtikel('id');
+  const counts = new Map<string, number>();
+  for (const post of items) {
+    const keys = new Set([...(post.data.topik ?? []), ...(post.data.tags ?? [])]);
+    for (const topic of keys) {
+      if (!topic) continue;
+      counts.set(topic, (counts.get(topic) ?? 0) + 1);
+    }
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([topic, count]) => ({ topic, count }));
+}

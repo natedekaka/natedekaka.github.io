@@ -28,6 +28,10 @@ Computers are used for studying, typing, browsing, and running apps. But for a c
 
 *Image: original diagram by Catatan AI dan Informatika Nate.*
 
+![Photo of the inside of a desktop computer showing the motherboard, CPU fan, RAM, and graphics card](/images/artikel/komponen-komputer/gaming-pc-interior.png)
+
+*Photo: Inside a desktop computer (motherboard, CPU cooler, RAM, and graphics card). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08249_RAW-Export_20220714004140.png), by [PantheraLeo1359531](https://commons.wikimedia.org/wiki/User:PantheraLeo1359531), license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ## Learning objectives
 
 After this lesson, you can:

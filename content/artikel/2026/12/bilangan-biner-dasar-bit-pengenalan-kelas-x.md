@@ -105,6 +105,13 @@ Contoh:
 2. Konversi biner `1111` ke desimal, lalu cocokkan dengan hasil BIN2DEC.
 3. Gunakan DEC2BIN pada dua angka berbeda dan perhatikan apakah digit sama.
 
+
+## Video pendukung
+
+[Konversi Bilangan Biner](https://www.youtube.com/watch?v=zHPwFkeK9VA)
+
+*Catatan akses: Video pembelajaran Informatika tentang konversi bilangan biner (materi pengantar yang relevan untuk Kelas X). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Bilangan biner adalah penulisan angka dengan dua digit, 0 dan 1, di mana setiap digit mewakili pangkat 2^i. Konversi desimal↔biner bisa dilakukan manual atau otomatis dengan DEC2BIN dan BIN2DEC di Google Sheets dan Microsoft Excel.

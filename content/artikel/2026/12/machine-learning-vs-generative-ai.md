@@ -257,6 +257,13 @@ Buka HP-mu dan temukan 3 alat yang kamu pakai hari ini. Untuk masing-masing, tul
 - Kategori: ML, GenAI, atau campuran.
 - Bukti apa yang membuatmu berpikir begitu?
 
+
+## Video pendukung
+
+[AI, Machine Learning, Deep Learning and Generative AI Explained](https://www.youtube.com/watch?v=qYNweeDHiyU)
+
+*Catatan akses: Video penjelasan perbedaan AI, machine learning, deep learning, dan generative AI (bahasa Inggris, konsep cocok sebagai pelengkap). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - AI adalah payung; machine learning adalah salah satu caranya; generative AI adalah kemampuan menghasilkan konten baru.

@@ -378,6 +378,13 @@ Coba ubah nilai X002 di sel C3 dari 72 menjadi 80. Status di D3 otomatis berubah
 4. Tambahkan aturan conditional formatting untuk menyorot NIS yang duplikat di `A2:A7` dengan custom formula `=COUNTIF($A$2:$A$7, A2)>1`.
 5. Ganti dua aturan single color pada kolom Nilai dengan **Color scale**, lalu tuliskan satu kelebihan dan satu kekurangan tampilannya dibanding aturan warna tunggal.
 
+
+## Video pendukung
+
+[How to Use IF and IFS Functions in Google Sheets Fast!](https://www.youtube.com/watch?v=CletssiiZ2w)
+
+*Catatan akses: Video ini berfokus pada fungsi IF/IFS di Google Sheets (bagian inti artikel). Untuk XLOOKUP dan conditional formatting, ikuti contoh langkah di artikel. Video berbahasa Inggris. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Otomasi spreadsheet dimulai dari data yang rapi dan tiga alat dasar. **IF** mengambil keputusan dua pilihan dengan urutan *kondisi → nilai jika benar → nilai jika salah*. **XLOOKUP** mengambil data dari tabel lain dengan pencocokan persis, tanpa perlu menghitung nomor kolom, dan bisa mencari ke kiri; ingat bahwa XLOOKUP tidak tersedia di Excel 2016/2019. **Conditional formatting** mewarnai sel otomatis berdasarkan aturan atau custom formula—dengan urutan evaluasi yang menentukan bila ada beberapa aturan. Setelah dasar ini dikuasai, lanjutkan ke [IF bertingkat, IFS, IFERROR, dan XLOOKUP fleksibel untuk Kelas XI](/artikel/2026/12/otomasi-spreadsheet-lanjutan-if-ifs-iferror-xlookup-kelas-xi/), lalu ke [proyek dashboard sekolah Kelas XII](/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/).

@@ -187,6 +187,13 @@ Bias tidak bisa selalu dihapus sepenuhnya, tetapi bisa dikurangi:
 4. Uji prompt "gambar seorang perawat" dan "gambar seorang teknik" di satu alat gambar AI (boleh gambar hasil pencarian AI). Catat hasilnya.
 5. Menurutmu, bolehkah sekolah memakai sistem AI yang terbukti bias jika sistem itu membantu 80% siswa? Tulis argumen pro dan kontra singkat.
 
+
+## Video pendukung
+
+[KOK BISA AI PUNYA BIAS? INI PENJELASANNYA!](https://www.youtube.com/watch?v=YWos44ACdwo)
+
+*Catatan akses: Video penjelasan singkat tentang mengapa AI bisa memiliki bias (relevan dengan materi literasi AI di artikel ini). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - Bias AI adalah hasil sistematis yang tidak adil bagi kelompok tertentu, bukan niat jahat.

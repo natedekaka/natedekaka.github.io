@@ -30,6 +30,10 @@ Saat itu terjadi, masalahnya biasanya sudah pindah ke lapisan berikutnya: **alam
 
 ![Ilustrasi: topologi lab dengan router, switch, dan dua laptop berlabel IP, di samping terminal berisi ipconfig, ping, dan nslookup](/images/artikel/jaringan-komputer-lanjutan-ip-subnetting-troubleshooting/cover.svg)
 
+![Foto kabel Ethernet dan fiber optik di tray lab komputer/jaringan](/images/artikel/jaringan-lanjutan/comp-lab-cables.jpg)
+
+*Foto: Kabel Ethernet dan fiber optik di lab komputer/jaringan (contoh nyata penataan kabel). Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comp_lab_cables_20171121_131906.jpg), oleh [Kbh3rd](https://commons.wikimedia.org/wiki/User:Kbh3rd), lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ## Tujuan belajar
 
 Setelah praktik ini, kamu diharapkan dapat:

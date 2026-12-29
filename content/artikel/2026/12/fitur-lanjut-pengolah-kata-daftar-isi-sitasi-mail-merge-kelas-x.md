@@ -329,6 +329,13 @@ Misalkan kelas X akan mengirim undangan rapat orang tua. Data dummy di Sheets/Ex
 4. Di Google Docs, buat template surat dengan **variable chips** untuk `Nama` dan `Kelas`, lalu isi untuk satu siswa dummy.
 5. (Opsional) Rancang data dummy empat penerima untuk **Gmail mail merge** dan tuliskan batas pengiriman yang perlu diperhatikan.
 
+
+## Video pendukung
+
+[Cara Membuat Daftar Isi Otomatis di Word dengan Mudah Bisa untuk Skripsi | Tutorial Microsoft Word](https://www.youtube.com/watch?v=ztvpsb9z11g)
+
+*Catatan akses: Video ini berfokus pada pembuatan daftar isi otomatis di Word (salah satu fitur yang dibahas). Untuk sitasi dan mail merge, ikuti langkah pada artikel dan panduan aplikasi resmi. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Tiga fitur lanjut pengolah kata membuat dokumen lebih rapi dan pekerjaan massal lebih cepat. Kuncinya: **daftar isi otomatis** lahir dari style Heading yang konsisten—tinggal Refresh atau Update; **sitasi dan daftar pustaka** dibuat otomatis setelah data sumber diisi dengan benar dan diverifikasi; dan **mail merge** tersedia bawaan di Microsoft Word (desktop), sedangkan di Google Docs pilih jalur resmi yang sesuai—Gmail mail merge untuk email, variable chips untuk satu dokumen, atau add-on/Apps Script/Docs API untuk banyak dokumen. Sebelum mengirim apa pun, uji coba dulu dan lindungi data pribadi penerima.

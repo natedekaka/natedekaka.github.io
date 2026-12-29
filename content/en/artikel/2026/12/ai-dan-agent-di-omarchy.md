@@ -109,6 +109,13 @@ The agent is asked to find the official documentation page, open the browser, re
 3. Ask an agent to explain one lesson concept. Mark which parts you verified in the textbook and which you have not.
 4. Write a list of data you must **never** give to an agent (at least 4 examples).
 
+
+## Supporting video
+
+[Apa itu AI Agent dalam 10 Menit!](https://www.youtube.com/watch?v=MACAV4SSzxU)
+
+*Access note: A general introductory video about AI agents. This article applies the concept in the Omarchy context. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - An AI model answers; an AI agent performs tasks using tools, context, permissions, and a loop.

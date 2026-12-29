@@ -28,6 +28,10 @@ A tidy cable with the right color order is the foundation of a stable network. M
 
 ![Illustration: a computer connected to a switch with a network cable, tested with a LAN tester](/images/artikel/jaringan-komputer-utp-t568a-t568b-crimping-rj45/cover.svg)
 
+![Photo of a cable stripper, LAN tester, LSA tool, and crimping tool for RJ45 connectors](/images/artikel/utp-crimping/rj45-crimping-tools.jpg)
+
+*Photo: Cable stripper, LAN tester, LSA tool, and crimping tool for RJ45/RJ11 connectors. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_%28RJ45,_RJ11%29,_LSA-Tool_and_crimping_tool.jpg), by [heimnetzwerke.net](https://heimnetzwerke.net/heimnetzwerk-mediathek/), license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ## Learning objectives
 
 After studying this article, students should be able to:

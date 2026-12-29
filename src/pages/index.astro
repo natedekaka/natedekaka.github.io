@@ -57,7 +57,7 @@ const topTopics = await getTopTopics(lang, 8);
       ) : (
         <div class="grid">
           {artikel.map((post) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} lang={lang} />
           ))}
         </div>
       )}
@@ -71,6 +71,7 @@ const topTopics = await getTopTopics(lang, 8);
           <h2>{i.home.exploreTopics}</h2>
           <p>{i.home.exploreTopicsDesc}</p>
         </div>
+        <a class="section-link" href={localePath('/topik/', lang)}>{i.home.allTopics} →</a>
       </div>
       {topTopics.length > 0 && (
         <div class="topic-chips">

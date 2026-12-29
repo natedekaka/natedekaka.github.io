@@ -560,6 +560,13 @@ Change X004's score in `Data_Nilai` from 64 to 74. Both the Predikat IFS and Pre
 5. Put text in one score cell, then compare the results of `IFERROR` and `IFNA` when wrapping the average formula. Write a conclusion on when to use each.
 6. (Optional) Combine IF with `AND`: mark a student "Perlu pendampingan" when the score is below 75 **and** absences are more than 1.
 
+
+## Supporting video
+
+[How to Use IF and IFS Functions in Google Sheets Fast!](https://www.youtube.com/watch?v=CletssiiZ2w)
+
+*Access note: This video focuses on IF/IFS/IFERROR functions in Google Sheets (most of the core functions in this lesson). For XLOOKUP, follow the step-by-step examples in the article. The video is in English. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 Branching logic does not have to be a long nested IF. **Nested IF** is still useful for a few branches and must always be ordered from the highest threshold; for many ordered conditions, **IFS** is flatter, with the caveat that it returns `#N/A` when no condition is TRUE, so it needs a `TRUE` default. **IFERROR** handles all kinds of errors—in Google Sheets its second argument is optional, in Excel it is required—while **IFNA** handles only `#N/A`; use both deliberately so they do not hide data problems. **XLOOKUP** becomes more flexible through `missing_value`/`if_not_found`, `match_mode` (wildcards and value ranges), `search_mode` (latest entry and binary search on sorted data), and multi-column results. Continue with the [Grade XII school dashboard project](/en/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/) to put all of it into one complete project.

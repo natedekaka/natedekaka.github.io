@@ -311,6 +311,13 @@ Pick one of these problems:
 3. **Independent practice:** Each student creates a flowchart for "Calculate factorial of number n" or "Check if a number is prime."
 4. **Class discussion:** Share the resulting flowcharts and provide feedback.
 
+
+## Supporting video
+
+[Algoritma & Pemrograman: Flowchart](https://www.youtube.com/watch?v=BVzBSWkmEDk)
+
+*Access note: A flowchart explanation video that supports this algorithm topic. The video is in Indonesian but the concepts match. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 Algorithms and flowcharts are **two sides of the same coin** in computational thinking: algorithms are **written steps**, while flowcharts are **visual representations**. The ability to create correct flowcharts is a fundamental skill that must be mastered before learning programming. Through standard symbols, structural rules, and everyday problem practice, class XI students can develop logical thinking skills that will help not only in Informatics lessons but also in general problem-solving.

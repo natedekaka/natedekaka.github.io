@@ -27,6 +27,10 @@ Kabel yang rapi dan benar urutannya adalah fondasi jaringan yang stabil. Banyak 
 
 ![Ilustrasi: komputer terhubung ke switch dengan kabel jaringan, diuji memakai LAN tester](/images/artikel/jaringan-komputer-utp-t568a-t568b-crimping-rj45/cover.svg)
 
+![Foto alat pengupas kabel, LAN tester, LSA-tool, dan crimping tool untuk konektor RJ45](/images/artikel/utp-crimping/rj45-crimping-tools.jpg)
+
+*Foto: Alat pengupas kabel, LAN tester, LSA-tool, dan crimping tool untuk konektor RJ45/RJ11. Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_%28RJ45,_RJ11%29,_LSA-Tool_and_crimping_tool.jpg), oleh [heimnetzwerke.net](https://heimnetzwerke.net/heimnetzwerk-mediathek/), lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ## Tujuan belajar
 
 Setelah mempelajari artikel ini, siswa diharapkan dapat:

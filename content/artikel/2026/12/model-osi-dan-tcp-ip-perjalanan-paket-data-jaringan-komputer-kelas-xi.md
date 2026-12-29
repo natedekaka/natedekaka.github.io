@@ -172,6 +172,13 @@ Data dalam contoh adalah **data dummy**. Dalam komunikasi nyata, paket berisi da
 4. Jelaskan mengapa TTL ada di header IP dan apa yang terjadi bila TTL habis.
 5. (Opsional) Ambil satu artikel jaringan yang sudah ada dan tuliskan langkah-langkah perjalanan paketnya.
 
+
+## Video pendukung
+
+[OSI LAYER & TCP/IP | Jaringan Komputer dan Komunikasi Data](https://www.youtube.com/watch?v=wxdbLWFcEUo)
+
+*Catatan akses: Video pembelajaran tentang model OSI dan TCP/IP untuk jaringan komputer (Bahasa Indonesia). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Model OSI dan model TCP/IP adalah dua cara untuk menjelaskan komunikasi jaringan dengan lapisan. Model OSI memecah komunikasi menjadi tujuh lapisan (Application, Presentation, Session, Transport, Network, Data Link, Physical), sementara model TCP/IP memecahnya menjadi lima lapisan (Application, Transport, Internet, Data Link, Physical). Dua model mirip pada lapisan 1–4; lapisan 5–7 OSI digabung ke lapisan 5 TCP/IP. Perjalanan satu paket dimulai dari data (PDU: Data) di lapisan atas, bertambah header di tiap lapisan, menghasilkan segmen, paket, frame, dan bit di lapisan bawah, lalu dibongkar kembali di sisi penerima.

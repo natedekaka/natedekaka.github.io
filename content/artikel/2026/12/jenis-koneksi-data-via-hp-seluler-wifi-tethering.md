@@ -27,6 +27,10 @@ HP bisa terhubung ke internet dengan beberapa cara. Kadang kita pakai data selul
 
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*
 
+![Foto ponsel yang ditambatkan (tethering) ke laptop melalui kabel USB](/images/artikel/tethering-hp/phone-tethering-laptop.jpg)
+
+*Foto: Contoh tethering ponsel ke laptop. Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phone_tethering_on_laptop.jpg), oleh [Paowee](https://commons.wikimedia.org/wiki/User:Paowee), lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ## Tujuan belajar
 
 Setelah mempelajari materi ini, kamu dapat:

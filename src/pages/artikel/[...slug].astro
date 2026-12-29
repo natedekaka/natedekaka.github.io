@@ -1,19 +1,41 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getArtikel, formatDate, kelasLabel, topikLabel } from '../../lib/content';
+import PostCard from '../../components/PostCard.astro';
+import { getArtikel, formatDate, kelasLabel, topikLabel, compareNewest } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 
 export async function getStaticPaths() {
   const posts = await getArtikel('id');
-  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+  return posts.map((post, i) => {
+    const topics = new Set(post.data.topik);
+    const tags = new Set(post.data.tags);
+    const related = posts
+      .filter((p) => p.id !== post.id)
+      .map((p) => {
+        let score = 0;
+        for (const topic of p.data.topik) if (topics.has(topic)) score += 3;
+        for (const tag of p.data.tags) if (tags.has(tag)) score += 1;
+        if (p.data.kelas === post.data.kelas) score += 2;
+        return { post: p, score };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score || compareNewest(a.post, b.post))
+      .slice(0, 3)
+      .map((x) => x.post);
+    return {
+      params: { slug: post.id },
+      props: { post, newer: posts[i - 1] ?? null, older: posts[i + 1] ?? null, related },
+    };
+  });
 }
 
 const lang = 'id';
 const i = t(lang);
-const { post } = Astro.props;
-const { Content } = await render(post);
+const { post, newer, older, related } = Astro.props;
+const { Content, headings } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 ---
 <BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
   <article class="section">
@@ -28,6 +50,19 @@ const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
       {post.data.topik.length > 0 && (
         <p class="meta-line">{i.post.topic}: {post.data.topik.map((topic) => <a href={localePath(`/topik/${topic}/`, lang)} style="margin-right:0.5rem;">{topikLabel(topic)}</a>)}</p>
       )}
+      {post.data.tags.length > 0 && (
+        <p class="meta-line">{i.post.tags}: {post.data.tags.map((tag) => <span class="tag-chip">{tag}</span>)}</p>
+      )}
+      {toc.length >= 2 && (
+        <details class="toc" open>
+          <summary class="toc-title">{i.post.toc}</summary>
+          <ol class="toc-list-nav">
+            {toc.map((h) => (
+              <li class={h.depth === 3 ? 'toc-sub' : ''}><a href={`#${h.slug}`}>{h.text}</a></li>
+            ))}
+          </ol>
+        </details>
+      )}
       <Content />
       {post.data.sumber.length > 0 && (
         <section>
@@ -37,6 +72,36 @@ const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
               <li><a href={s.url}>{s.nama}</a>{s.catatan ? <span class="meta"> — {s.catatan}</span> : ''}</li>
             ))}
           </ul>
+        </section>
+      )}
+      {(newer || older) && (
+        <nav class="post-nav" aria-label={i.post.navLabel}>
+          <div class="post-nav-item">
+            {newer && (
+              <a class="post-nav-link" href={localePath(`/artikel/${newer.id}/`, lang)}>
+                <span class="post-nav-kicker">← {i.post.newer}</span>
+                <span class="post-nav-title">{newer.data.title}</span>
+              </a>
+            )}
+          </div>
+          <div class="post-nav-item post-nav-item-next">
+            {older && (
+              <a class="post-nav-link" href={localePath(`/artikel/${older.id}/`, lang)}>
+                <span class="post-nav-kicker">{i.post.older} →</span>
+                <span class="post-nav-title">{older.data.title}</span>
+              </a>
+            )}
+          </div>
+        </nav>
+      )}
+      {related.length > 0 && (
+        <section class="related-posts">
+          <h2>{i.post.related}</h2>
+          <div class="grid">
+            {related.map((p) => (
+              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} lang={lang} />
+            ))}
+          </div>
         </section>
       )}
     </div>

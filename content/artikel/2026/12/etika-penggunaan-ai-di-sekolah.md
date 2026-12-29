@@ -292,6 +292,13 @@ Ambil satu aturan di kelasmu yang terlalu umum, misalnya "Jangan menyontek denga
 - Bagaimana cara mengungkapkannya?
 - Apa konsekuensinya?
 
+
+## Video pendukung
+
+[Mengajarkan Penggunaan AI secara Bertanggung Jawab: Fondasi Etika AI](https://www.youtube.com/watch?v=e4a4fYj2nUQ)
+
+*Catatan akses: Video pengantar tentang penggunaan AI secara bertanggung jawab di konteks pendidikan. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - Larangan saja tidak cukup. Kesepakatan yang dibangun bersama lebih jelas dan lebih adil.

@@ -200,6 +200,13 @@ Note: Microsoft documentation states error/range details explicitly. For Google 
 4. Add data validation so the Desimal column only accepts integers from -512 to 511.
 5. (Extension) Split 700 into two parts (e.g. 512 + 188) and explain why a single `DEC2BIN` cell is not enough.
 
+
+## Supporting video
+
+[Cara Mudah Konversi Bilangan Biner, Oktal dan Desimal](https://www.youtube.com/watch?v=6EGYnFxG0as)
+
+*Access note: A video on binary/decimal conversion concepts (relevant as an introduction). This article focuses on DEC2BIN/BIN2DEC functions in spreadsheets. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 `DEC2BIN` and `BIN2DEC` are a practical binary conversion pair in Google Sheets and Excel. The keys: understand `places` for padding, the -512..511 range, and the fact that negatives are represented as 10-bit two's complement. Always provide a check-back (`BIN2DEC(DEC2BIN(x))`) so the conversion can be trusted.

@@ -211,6 +211,13 @@ Siswa baru [4 jam belajar, 60% kehadiran] -> [0]
 3. Jalankan kode Colab di atas dengan `random_state=7`. Apakah akurasinya masih 1.0? Mengapa berbeda?
 4. **Diskusi kelas:** aplikasi apa di ponselmu yang menurutmu memakai supervised learning? Apa fitur dan labelnya?
 
+
+## Video pendukung
+
+[Jenis Machine Learning #1 - Mengenal Supervised Learning | Episode AI #2](https://www.youtube.com/watch?v=dSY3DEFgnwk)
+
+*Catatan akses: Video pengantar supervised learning dalam Bahasa Indonesia (konsep dasar yang sesuai dengan topik artikel). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - AI *belajar* dengan menemukan pola dari data, bukan dari aturan yang ditulis manusia.

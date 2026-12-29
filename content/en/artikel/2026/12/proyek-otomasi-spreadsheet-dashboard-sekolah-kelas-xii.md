@@ -429,6 +429,13 @@ These are the numbers shown on the dashboard cards and chart: **10 students, 7 m
 5. **Documentation**: complete the `Catatan` sheet with the formula list, owner, and update date.
 6. **Move on to visualization**: once the spreadsheet dashboard is done, connect the data to Looker Studio as in the [school dashboard practice with Looker Studio and Google Sheets](/en/artikel/2026/12/big-data-visualisasi-data-looker-studio-google-sheets/).
 
+
+## Supporting video
+
+[🚀 Mau belajar bikin dashboard profesional di Google Sheets? Lihat caranya di video ini!](https://www.youtube.com/watch?v=B5r1NOlIb5U)
+
+*Access note: An example video on building a dashboard in Google Sheets (relevant to this dashboard project concept). Adapt the data structure/rubric to your class needs. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 A dashboard project turns separate formulas into one small, complete system. The key is **separating the layers**: `Data_Siswa` and the input in `Data_Nilai` as raw data; `Referensi` as the threshold source; derived columns using **IF**, **IFS**, **XLOOKUP**, and **IFERROR**; `Ringkasan` using **COUNTIF** and **COUNTIFS**; then **conditional formatting** and charts on the `Dashboard` make the results easy to read. Once it works, protect the sheets, validate input, document formulas, and most importantly—**protect personal data** by using dummy data and setting sharing permissions.

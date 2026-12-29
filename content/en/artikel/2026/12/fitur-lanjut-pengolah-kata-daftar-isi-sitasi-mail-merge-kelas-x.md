@@ -330,6 +330,13 @@ Suppose Grade X is sending parent meeting invitations. Dummy data in Sheets/Exce
 4. In Google Docs, create a letter template with **variable chips** for `Nama` and `Kelas`, then fill it in for one dummy student.
 5. (Optional) Design dummy data for four recipients for **Gmail mail merge** and list the sending limits to watch.
 
+
+## Supporting video
+
+[Cara Membuat Daftar Isi Otomatis di Word dengan Mudah Bisa untuk Skripsi | Tutorial Microsoft Word](https://www.youtube.com/watch?v=ztvpsb9z11g)
+
+*Access note: This video focuses on creating an automatic table of contents in Word (one feature covered in this lesson). For citations and mail merge, follow the steps in the article and official app guidance. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 Three advanced word processing features make documents tidier and batch work faster. The keys: an **automatic table of contents** comes from consistent heading styles—just Refresh or Update; **citations and bibliography** are generated automatically once source data is entered correctly and verified; and **mail merge** is built into Microsoft Word (desktop), while in Google Docs you choose the official route that fits—Gmail mail merge for email, variable chips for a single document, or add-ons/Apps Script/Docs API for many documents. Before sending anything, test first and protect recipients' personal data.

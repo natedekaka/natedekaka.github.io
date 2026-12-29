@@ -115,6 +115,13 @@ Big data is the **fuel** of artificial intelligence. AI models learn from many e
 2. Why are spreadsheet apps like Microsoft Excel or Google Sheets not enough for Big Data? Connect your answer to *Volume* and *Variety*.
 3. Discuss with a friend: what data do free apps collect, and what might you be "paying" with that data?
 
+
+## Supporting video
+
+[Pengantar Sains Data 01 - Pendahuluan Sains Data & Big Data](https://www.youtube.com/watch?v=ybxwS6rTSU8)
+
+*Access note: An introductory lecture video covering data science and big data (relevant as a big data concept introduction). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - Big Data is large, fast, and varied data processed to find valuable patterns.

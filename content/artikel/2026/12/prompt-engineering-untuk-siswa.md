@@ -383,6 +383,13 @@ Latihan tambahan:
 
 </details>
 
+
+## Video pendukung
+
+[Cara Mudah menulis prompt ChatGPT untuk Siswa](https://www.youtube.com/watch?v=Xfjz0cllcWE)
+
+*Catatan akses: Contoh video praktis cara menulis prompt untuk siswa. Konsepnya relevan sebagai pengantar; verifikasi dan sesuaikan dengan kebutuhan kelas. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - Prompt yang baik adalah brief yang jelas: tugas, konteks, format, batasan.

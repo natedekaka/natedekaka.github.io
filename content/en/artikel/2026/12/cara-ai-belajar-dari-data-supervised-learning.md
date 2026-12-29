@@ -212,6 +212,13 @@ Siswa baru [4 jam belajar, 60% kehadiran] -> [0]
 3. Run the Colab code above with `random_state=7`. Is the accuracy still 1.0? Why is it different?
 4. **Class discussion:** which app on your phone do you think uses supervised learning? What are its features and labels?
 
+
+## Supporting video
+
+[Jenis Machine Learning #1 - Mengenal Supervised Learning | Episode AI #2](https://www.youtube.com/watch?v=dSY3DEFgnwk)
+
+*Access note: An introductory supervised learning video in Indonesian (basic concepts that match this article). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - AI *learns* by finding patterns in data, not from rules written by humans.

@@ -27,6 +27,10 @@ Komputer dipakai untuk belajar, mengetik, browsing, sampai menjalankan aplikasi.
 
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*
 
+![Foto bagian dalam komputer desktop yang memperlihatkan motherboard, kipas CPU, RAM, dan kartu grafis](/images/artikel/komponen-komputer/gaming-pc-interior.png)
+
+*Foto: Bagian dalam komputer desktop (motherboard, CPU cooler, RAM, dan kartu grafis). Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Das_Innenleben_eines_Gaming-PCs_aus_2021_20211126_HOF08249_RAW-Export_20220714004140.png), oleh [PantheraLeo1359531](https://commons.wikimedia.org/wiki/User:PantheraLeo1359531), lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ## Tujuan belajar
 
 Setelah mempelajari materi ini, kamu dapat:

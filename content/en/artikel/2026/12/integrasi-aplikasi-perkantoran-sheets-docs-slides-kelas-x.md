@@ -263,6 +263,13 @@ Suppose Grade X is reporting on **Digital Literacy Week**. All the data below is
 5. Create a 4-slide Google Slides deck: title, linked summary table, linked chart, and conclusion.
 6. Change one score in Sheets, then run **Update** in Docs and **Update all** in Slides. Note what changed, and write down when an object should be Unlinked.
 
+
+## Supporting video
+
+[Link Google Sheets to Google Slides](https://www.youtube.com/watch?v=-BqYgo4MNmA)
+
+*Access note: An example video showing how to link Google Sheets data/charts to Google Slides (relevant to the cross-app integration concept). The video is in English. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 Office application integration is not a complicated feature. The key is **one data source in Google Sheets**, then **linked objects** in Google Docs and Google Slides. Clean up the table, name your ranges, create charts at the source, link with **Link to spreadsheet**, and get into the habit of clicking **Update** or **Update all** before sending. Remember the 400-cell limit for linked tables as well as access and data privacy rules. With this workflow, reports and presentations always use the same numbers—without repeated copy-paste.

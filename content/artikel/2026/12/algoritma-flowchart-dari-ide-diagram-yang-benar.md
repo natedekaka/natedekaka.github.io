@@ -307,6 +307,13 @@ Pilih salah satu masalah di bawah ini:
 3. **Latihan mandiri:** Setiap siswa membuat flowchart untuk "Menghitung faktorial bilangan n" atau "Mengecek bilangan prima".
 4. **Diskusi kelas:** Bagi flowchart hasil mandiri dan berikan umpan balik bersama.
 
+
+## Video pendukung
+
+[Algoritma & Pemrograman: Flowchart](https://www.youtube.com/watch?v=BVzBSWkmEDk)
+
+*Catatan akses: Video penjelasan konsep flowchart sebagai pendukung materi algoritma dan pemrograman. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Algoritma dan flowchart adalah ** dua sisi sama mata** dalam pemikiran komputasional: algoritma adalah **langkah tertulis**, sedangkan flowchart adalah **representasi visual**. Kemampuan membuat flowchart yang benar adalah skill fundamental yang harus dikuasai sebelum mempelajari pemrograman. Melalui simbol standar, aturan struktur, dan praktik masalah sehari-hari, siswa kelas XI bisa mengembangkan kemampuan logika yang akan membantu tidak hanya di pelajaran Informatika, tetapi juga dalam pemecahan masalah umum.

@@ -260,6 +260,13 @@ Tulis satu aturan pribadi untuk dirimu, misalnya: *"Saya tidak meneruskan apa pu
 - **Laporkan penipuan** ke platform atau pihak berwenang.
 - **Lindungi orang di sekitarmu**, terutama teman yang mungkin jadi korban video palsu.
 
+
+## Video pendukung
+
+[Kenali tanda-tanda Taktik Manipulasi Gambar / Video #RecheckSebelumKegocek](https://www.youtube.com/watch?v=H4hvqKYrpKw)
+
+*Catatan akses: Video edukasi literasi digital tentang mengenali manipulasi gambar/video (relevan untuk topik deepfake dan misinformasi). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - Berita palsu dan deepfake tidak selalu bisa dikenali dari tampilannya. Mulailah dari sumber dan konteks.

@@ -119,6 +119,13 @@ AI pembuat gambar menghasilkan ilustrasi poster kelas. Sebelum dipakai, perlu di
 - **Akui penggunaan** sesuai aturan.
 - **Anggap AI sebagai asisten**, bukan pengganti penilaian manusia.
 
+
+## Video pendukung
+
+[Intro to Generative AI | Tutorial AI Bahasa Indonesia](https://www.youtube.com/watch?v=g0d0CieDlYc)
+
+*Catatan akses: Video pengantar AI generatif dalam Bahasa Indonesia (konsep dasar, alat, dan contoh penggunaan). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 - AI generatif membuat konten baru berdasarkan pola dari data pelatihan.

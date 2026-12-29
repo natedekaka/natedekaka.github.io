@@ -31,6 +31,17 @@ const year = new Date().getFullYear();
       </ul>
     </nav>
     <div class="footer-col">
+      <span class="footer-heading">{i.footer.classesTopics}</span>
+      <ul class="footer-list footer-nav-grid">
+        <li><a class="footer-link" href={localePath('/kelas/x/', lang)}>{i.nav.classX}</a></li>
+        <li><a class="footer-link" href={localePath('/kelas/xi/', lang)}>{i.nav.classXI}</a></li>
+        <li><a class="footer-link" href={localePath('/kelas/xii/', lang)}>{i.nav.classXII}</a></li>
+        <li><a class="footer-link" href={localePath('/kelas/umum/', lang)}>{i.nav.classUmum}</a></li>
+        <li><a class="footer-link" href={localePath('/topik/ai/', lang)}>AI</a></li>
+        <li><a class="footer-link" href={localePath('/topik/', lang)}>{i.nav.topics}</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
       <span class="footer-heading">{i.footer.links}</span>
       <ul class="footer-list footer-pills">
         <li>

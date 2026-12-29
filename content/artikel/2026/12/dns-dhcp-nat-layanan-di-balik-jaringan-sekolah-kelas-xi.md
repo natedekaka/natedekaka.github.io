@@ -35,6 +35,10 @@ Tiga layanan yang paling sering bekerja di balik jaringan sekolah adalah **DHCP*
 
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*
 
+![Foto switch Ethernet dengan kabel jaringan berwarna-warni terpasang](/images/artikel/dns-dhcp-nat/ethernet-switch.jpg)
+
+*Foto: Switch Ethernet dengan kabel jaringan yang terpasang. Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg), oleh [Raysonho @ Open Grid Scheduler / Grid Engine](https://commons.wikimedia.org/wiki/User:Raysonho), lisensi [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domain publik). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
+
 ## Tujuan belajar
 
 Setelah mempelajari materi ini, kamu dapat:

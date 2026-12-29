@@ -106,6 +106,13 @@ Examples:
 2. Convert binary `1111` to decimal, then check it against the BIN2DEC result.
 3. Use DEC2BIN on two different numbers and notice whether the digits match.
 
+
+## Supporting video
+
+[Konversi Bilangan Biner](https://www.youtube.com/watch?v=zHPwFkeK9VA)
+
+*Access note: An Indonesian Informatics learning video about binary number conversion (introductory material relevant to Grade 10). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 A binary number is written with two digits, 0 and 1, where each digit represents a power of 2^i. Conversion between decimal and binary can be done manually or automatically with DEC2BIN and BIN2DEC in Google Sheets and Microsoft Excel.

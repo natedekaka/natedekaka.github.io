@@ -39,6 +39,10 @@ Students are able to:
 
 ## Core concepts
 
+![Photo of network switches with Ethernet cables mounted in a server rack](/images/artikel/pengenalan-internet-jaringan/network-switches-rack.jpg)
+
+*Photo: Network switches with connection LED indicators in a server rack. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg), by [Shixart1985](https://commons.wikimedia.org/wiki/User:Shixart1985), license [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ### 1. What is the Internet?
 
 **The internet** (Interconnected Networks) is a global network that connects millions of independent computer networks around the world into one integrated system. The concept was formulated in the 1960s by DARPA (Defense Advanced Research Projects Agency) in the US as a research project to build a network that could survive failures.
@@ -258,6 +262,14 @@ Imagine a Grade 10 student opening **`https://google.com`** on a computer in the
    - Is encryption enabled? (WPA2 or WPA3, not outdated WEP).
    - Is the router's admin page protected by a strong password?
 3. **Homework**: Ask your parents about the router password and how to change it, then report back in class tomorrow.
+
+---
+
+## Supporting video
+
+[Jaringan Komputer & Internet | Informatika Kelas X Kurikulum Merdeka | Ngode with Kang Aldi](https://www.youtube.com/watch?v=XQl9OfA9nLA)
+
+*Access note: video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change. The video is in Indonesian but the concept matches this lesson.*
 
 ---
 

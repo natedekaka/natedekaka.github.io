@@ -428,6 +428,13 @@ Angka inilah yang muncul di kartu dan chart dashboard: **10 siswa, 7 tuntas (70%
 5. **Dokumentasi**: lengkapi sheet `Catatan` dengan daftar rumus, pemilik, dan tanggal pembaruan.
 6. **Lanjut ke visualisasi**: setelah dashboard spreadsheet selesai, hubungkan data ke Looker Studio seperti di [praktik dashboard sekolah dengan Looker Studio dan Google Sheets](/artikel/2026/12/big-data-visualisasi-data-looker-studio-google-sheets/).
 
+
+## Video pendukung
+
+[🚀 Mau belajar bikin dashboard profesional di Google Sheets? Lihat caranya di video ini!](https://www.youtube.com/watch?v=B5r1NOlIb5U)
+
+*Catatan akses: Video contoh pembuatan dashboard di Google Sheets (relevan dengan konsep proyek dashboard). Sesuaikan struktur data/rubrik dengan kebutuhan kelas Anda. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
+
 ## Ringkasan
 
 Proyek dashboard mengubah rumus-rumus terpisah menjadi sistem kecil yang utuh. Kuncinya adalah **memisahkan lapisan**: `Data_Siswa` dan input di `Data_Nilai` sebagai data mentah; `Referensi` sebagai sumber ambang; kolom turunan memakai **IF**, **IFS**, **XLOOKUP**, dan **IFERROR**; `Ringkasan` memakai **COUNTIF** dan **COUNTIFS**; lalu **conditional formatting** dan chart di `Dashboard` membuat hasilnya mudah dibaca. Setelah fungsional, lindungi sheet, validasi input, dokumentasikan rumus, dan yang terpenting—**lindungi data pribadi** dengan memakai data dummy dan mengatur izin berbagi.

@@ -31,9 +31,13 @@ const posts = page.data;
         <p class="empty">{i.articles.empty}</p>
       ) : (
         <>
+          <div class="filter-bar" aria-label="Filter artikel">
+            <a class="topic-chip" href={localePath('/artikel/', lang)} aria-current="page"><span>{i.post.allArticles}</span></a>
+            <a class="topic-chip" href={localePath('/topik/tutorial/', lang)}><span>{i.post.tutorialOnly}</span></a>
+          </div>
           <div class="grid">
             {posts.map((post) => (
-              <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+              <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} lang={lang} />
             ))}
           </div>
           {(page.url.prev || page.url.next) && (

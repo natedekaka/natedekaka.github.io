@@ -28,6 +28,10 @@ A phone can connect to the internet in several ways. Sometimes we use cellular d
 
 *Image: original diagram by Catatan AI dan Informatika Nate.*
 
+![Photo of a phone tethered to a laptop via USB cable](/images/artikel/tethering-hp/phone-tethering-laptop.jpg)
+
+*Photo: Example of phone tethering to a laptop. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phone_tethering_on_laptop.jpg), by [Paowee](https://commons.wikimedia.org/wiki/User:Paowee), license [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Accessed 2026-12-29. Resized from the original (1280px).*
+
 ## Learning objectives
 
 After this lesson, you can:

@@ -293,6 +293,13 @@ Take one rule in your class that is too vague, such as "No cheating with AI". Re
 - How is it disclosed?
 - What is the consequence?
 
+
+## Supporting video
+
+[Mengajarkan Penggunaan AI secara Bertanggung Jawab: Fondasi Etika AI](https://www.youtube.com/watch?v=e4a4fYj2nUQ)
+
+*Access note: An introductory video on responsible AI use in education. The video is in Indonesian but the concept matches this lesson. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - Bans alone are not enough. A jointly built agreement is clearer and fairer.

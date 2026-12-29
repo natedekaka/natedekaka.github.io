@@ -120,6 +120,13 @@ An AI image generator produces a class poster illustration. Before using it, che
 - **Disclose AI use** according to the rules.
 - **Treat AI as an assistant**, not a replacement for human judgment.
 
+
+## Supporting video
+
+[Intro to Generative AI | Tutorial AI Bahasa Indonesia](https://www.youtube.com/watch?v=g0d0CieDlYc)
+
+*Access note: An introductory generative AI video in Indonesian (basic concepts, tools, and examples). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 - Generative AI creates new content based on patterns from training data.

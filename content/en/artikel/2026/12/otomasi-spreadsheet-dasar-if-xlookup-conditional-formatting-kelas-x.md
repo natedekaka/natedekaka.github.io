@@ -379,6 +379,13 @@ Try changing Siswa B's score in cell C3 from 72 to 80. The status in D3 automati
 4. Add a conditional formatting rule to highlight duplicate NIS values in `A2:A7` using the custom formula `=COUNTIF($A$2:$A$7, A2)>1`.
 5. Replace the two single-color rules on the Score column with a **Color scale**, then write one advantage and one disadvantage of its appearance compared with single-color rules.
 
+
+## Supporting video
+
+[How to Use IF and IFS Functions in Google Sheets Fast!](https://www.youtube.com/watch?v=CletssiiZ2w)
+
+*Access note: This video focuses on IF/IFS functions in Google Sheets (a core part of this lesson). For XLOOKUP and conditional formatting, follow the step-by-step examples in the article. The video is in English. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
+
 ## Summary
 
 Spreadsheet automation starts with clean data and three basic tools. **IF** makes a two-way decision with the order *condition → value if true → value if false*. **XLOOKUP** pulls data from another table with an exact match, without counting column numbers, and can look to the left; remember that XLOOKUP is not available in Excel 2016/2019. **Conditional formatting** colors cells automatically based on rules or custom formulas—with evaluation order deciding when several rules apply. Once you master these basics, continue with [nested IF, IFS, IFERROR, and flexible XLOOKUP for Grade XI](/en/artikel/2026/12/otomasi-spreadsheet-lanjutan-if-ifs-iferror-xlookup-kelas-xi/), then the [Grade XII school dashboard project](/en/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/).
