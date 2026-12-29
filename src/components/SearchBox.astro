@@ -13,6 +13,11 @@ const statusId = `search-status-${lang}`;
 const resultsId = `search-results-${lang}`;
 const hintId = `search-hint-${lang}`;
 const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
+const classLinks = [
+  { href: localePath('/kelas/x/', lang), label: i.nav.classX },
+  { href: localePath('/kelas/xi/', lang), label: i.nav.classXI },
+  { href: localePath('/kelas/xii/', lang), label: i.nav.classXII },
+];
 ---
 
 <div
@@ -25,24 +30,37 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
   data-label-empty={i.search.noResults}
   data-label-error={i.search.error}
 >
-  <form class="search-form" role="search" onsubmit="return false">
-    <label class="search-label" for={inputId}>{i.search.label}</label>
-    <input
-      class="search-input"
-      id={inputId}
-      type="search"
-      placeholder={i.search.placeholder}
-      autocomplete="off"
-      aria-describedby={`${hintId} ${statusId}`}
-    />
-  </form>
-  <p class="search-hint" id={hintId}>{i.search.hint}</p>
-  <p class="search-status" id={statusId} aria-live="polite"></p>
-  <ul class="search-results" id={resultsId}></ul>
-  <div class="search-topics">
-    <span>{i.search.topics}</span>
-    {topics.map((topic) => <a href={localePath(`/topik/${topic}/`, lang)}>{topic}</a>)}
+  <div class="search-panel">
+    <form class="search-form" role="search" onsubmit="return false">
+      <label class="search-label" for={inputId}>{i.search.label}</label>
+      <div class="search-input-wrap">
+        <svg class="search-input-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <input
+          class="search-input"
+          id={inputId}
+          type="search"
+          placeholder={i.search.placeholder}
+          autocomplete="off"
+          aria-describedby={`${hintId} ${statusId}`}
+        />
+      </div>
+    </form>
+    <p class="search-hint" id={hintId}>{i.search.hint}</p>
+    <p class="search-status" id={statusId} aria-live="polite"></p>
+
+    <div class="search-suggestions" aria-label={i.search.topics}>
+      <span class="search-suggestions-label">{i.search.topics}</span>
+      <div class="search-suggestions-links">
+        {topics.map((topic) => <a class="search-suggestion" href={localePath(`/topik/${topic}/`, lang)}>{topic}</a>)}
+        {classLinks.map((item) => <a class="search-suggestion" href={item.href}>{item.label}</a>)}
+      </div>
+    </div>
   </div>
+
+  <ul class="search-results" id={resultsId}></ul>
 </div>
 
 <script>
@@ -86,6 +104,7 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
       if (loading) return null;
       loading = true;
       status.textContent = labels.loading;
+      status.dataset.state = 'loading';
 
       try {
         const response = await fetch(indexUrl);
@@ -107,6 +126,7 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
         return engine;
       } catch {
         status.textContent = labels.error;
+        status.dataset.state = 'error';
         return null;
       } finally {
         loading = false;
@@ -119,6 +139,7 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
 
       if (query.length < 2) {
         status.textContent = labels.min;
+        status.dataset.state = 'hint';
         return;
       }
 
@@ -129,10 +150,12 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
 
       if (hits.length === 0) {
         status.textContent = labels.empty;
+        status.dataset.state = 'empty';
         return;
       }
 
       status.textContent = `${hits.length} ${labels.results} “${query}”`;
+      status.dataset.state = 'results';
 
       for (const hit of hits) {
         const item = document.createElement('li');
@@ -146,10 +169,13 @@ const topics = ['ai', 'literasi-ai', 'web', 'deepfake'];
 
         const meta = document.createElement('p');
         meta.className = 'search-meta';
-        meta.textContent = `${hit.date} · ${hit.kelas}`;
+        const date = String(hit.date ?? '');
+        const kelas = String(hit.kelas ?? '');
+        meta.textContent = [date, kelas].filter(Boolean).join(' · ');
 
         const description = document.createElement('p');
-        description.textContent = String(hit.description);
+        description.className = 'search-desc';
+        description.textContent = String(hit.description ?? '');
 
         item.append(heading, meta, description);
         results.append(item);
