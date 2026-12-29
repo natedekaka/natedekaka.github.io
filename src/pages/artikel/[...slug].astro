@@ -46,7 +46,7 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
       <p class="eyebrow">{i.post.article}</p>
       <h1>{post.data.title}</h1>
       <p class="meta-line">
-        {formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
+        {showUpdated ? `Dipublikasikan: ${formatDate(post.data.date, lang)}` : formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
         {post.data.elemen ? ` · ${post.data.elemen}` : ''}
         {isAI ? ' · AI' : ''}
         {showUpdated && <span> · Diperbarui: {formatDate(updated, lang)}</span>}

@@ -37,6 +37,7 @@ const thumbIsSvg = (image ?? '').toLowerCase().split('?')[0].endsWith('.svg');
         {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
         {isAI && <span class="badge badge-ai">AI</span>}
         {isTutorial && <span class="badge badge-tutorial">{t(lang).post.tutorial}</span>}
+        {updatedAt && updatedAt.toISOString().slice(0,10) !== date.toISOString().slice(0,10) && <span class="badge badge-updated">{lang === 'en' ? 'Updated' : 'Diperbarui'}</span>}
         {showTopik && <span class="badge">{topikLabel(topik)}</span>}
         {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
         {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}
