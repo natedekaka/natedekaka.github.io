@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { t, localePath } from '../../lib/i18n';
+import { t, localePath, withBase } from '../../lib/i18n';
 const lang = 'en';
 const i = t(lang);
 ---
@@ -13,7 +13,7 @@ const i = t(lang);
         </div>
         <p class="eyebrow">{i.about.eyebrow}</p>
         <div class="about-profile">
-          <span class="about-avatar" aria-hidden="true"></span>
+          <img class="about-avatar about-avatar-photo" src={withBase('/images/profil/daniarsyah-nate.jpg')} alt="Photo of Daniarsyah (Nate)" width="96" height="96" loading="eager" decoding="async" />
           <div class="about-profile-text">
             <h1>{i.about.title}</h1>
             <p class="meta-line">{i.about.meta}</p>

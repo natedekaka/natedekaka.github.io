@@ -99,7 +99,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
           <h2>{i.post.related}</h2>
           <div class="grid">
             {related.map((p) => (
-              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} lang={lang} />
+              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} image={p.data.image} lang={lang} />
             ))}
           </div>
         </section>

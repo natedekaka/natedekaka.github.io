@@ -1,6 +1,6 @@
 ---
 import { formatDate, kelasLabel, topikLabel } from '../lib/content';
-import { t, type Lang } from '../lib/i18n';
+import { t, withBase, type Lang } from '../lib/i18n';
 
 interface Props {
   href: string;
@@ -13,27 +13,36 @@ interface Props {
   isAI?: boolean;
   isTutorial?: boolean;
   jenis?: string;
+  image?: string;
   lang?: Lang;
   /** Show a "translation coming soon" badge (content is still in Indonesian). */
   fallback?: boolean;
 }
-const { href, title, description, date, kind, kelas, topik, isAI, isTutorial = false, jenis, lang = 'id', fallback = false } = Astro.props;
+const { href, title, description, date, kind, kelas, topik, isAI, isTutorial = false, jenis, image, lang = 'id', fallback = false } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 const showTopik = kind === 'artikel' && topik && topik !== 'ai';
+const thumb = image ? (image.startsWith('http') ? image : withBase(image)) : undefined;
 ---
-<article class="card">
+<article class:list={["card", { "card-has-thumb": !!thumb }]}>
   <a class="card-link" href={href} style="border:0; box-shadow:none; padding:0; background:transparent;">
-    <div class="badges">
-      {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
-      {isAI && <span class="badge badge-ai">AI</span>}
-      {isTutorial && <span class="badge badge-tutorial">{t(lang).post.tutorial}</span>}
-      {showTopik && <span class="badge">{topikLabel(topik)}</span>}
-      {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
-      {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}
+    {thumb && (
+      <div class="card-thumb">
+        <img src={thumb} alt="" width="640" height="360" loading="lazy" decoding="async" />
+      </div>
+    )}
+    <div class="card-body">
+      <div class="badges">
+        {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
+        {isAI && <span class="badge badge-ai">AI</span>}
+        {isTutorial && <span class="badge badge-tutorial">{t(lang).post.tutorial}</span>}
+        {showTopik && <span class="badge">{topikLabel(topik)}</span>}
+        {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
+        {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}
+      </div>
+      <h3>{title}</h3>
+      <p>{description}</p>
+      <p class="meta" style="margin-top:0.85rem;">{formatDate(date, lang)}</p>
+      <span class="card-more" aria-hidden="true">{lang === 'en' ? 'Read →' : 'Baca →'}</span>
     </div>
-    <h3>{title}</h3>
-    <p>{description}</p>
-    <p class="meta" style="margin-top:0.85rem;">{formatDate(date, lang)}</p>
-    <span class="card-more" aria-hidden="true">{lang === 'en' ? 'Read →' : 'Baca →'}</span>
   </a>
 </article>
