@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback, compareNewest } from '../../lib/content';
+import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback, compareNewest, getTopTopics, topikLabel } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 
 const lang = 'en';
@@ -14,6 +14,7 @@ const kegiatan = [
   ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
   ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
 ].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 3);
+const topTopics = await getTopTopics(lang, 8);
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline}>
   <section class="hero">
@@ -31,6 +32,41 @@ const kegiatan = [
         <a class="quick-link" href={localePath('/kelas/xii/', lang)}><small>High School Informatics</small>{i.nav.classXII}</a>
         <a class="quick-link" href={localePath('/topik/ai/', lang)}><small>{i.post.topic}</small>AI</a>
       </div>
+      <div class="hero-panel" aria-label="Site overview">
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">Focus</span>
+          <p>High school Informatics (Grades 10–12) + AI (SMA &amp; General).</p>
+        </div>
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">What’s here</span>
+          <p>Learning materials, step-by-step tutorials, and teaching/reflection notes.</p>
+        </div>
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">For</span>
+          <p>High school students, fellow teachers, and general readers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>{i.home.latestArticles}</h2>
+          <p>{i.home.latestArticlesDesc}</p>
+        </div>
+        <a class="section-link" href={localePath('/artikel/', lang)}>{i.home.all} →</a>
+      </div>
+      {artikel.length === 0 ? (
+        <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
+      ) : (
+        <div class="grid">
+          {artikel.map(({ post, fallback }) => (
+            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} fallback={fallback} />
+          ))}
+        </div>
+      )}
     </div>
   </section>
 
@@ -38,17 +74,17 @@ const kegiatan = [
     <div class="container">
       <div class="section-header">
         <div>
-          <h2>{i.home.latestArticles}</h2>
-          <p>{i.home.latestArticlesDesc}</p>
+          <h2>{i.home.exploreTopics}</h2>
+          <p>{i.home.exploreTopicsDesc}</p>
         </div>
-        <a href={localePath('/artikel/', lang)}>{i.home.all} →</a>
       </div>
-      {artikel.length === 0 ? (
-        <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
-      ) : (
-        <div class="grid">
-          {artikel.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} fallback={fallback} />
+      {topTopics.length > 0 && (
+        <div class="topic-chips">
+          {topTopics.map(({ topic, count }) => (
+            <a class="topic-chip" href={localePath(`/topik/${topic}/`, lang)}>
+              <span>{topikLabel(topic)}</span>
+              <small>{count}</small>
+            </a>
           ))}
         </div>
       )}
@@ -62,7 +98,7 @@ const kegiatan = [
           <h2>{i.home.latestActivities}</h2>
           <p>{i.home.latestActivitiesDesc}</p>
         </div>
-        <a href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
+        <a class="section-link" href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
       </div>
       {kegiatan.length === 0 ? (
         <p class="empty">{i.home.noActivities} <code>content/en/kegiatan/</code>.</p>
@@ -73,6 +109,21 @@ const kegiatan = [
           ))}
         </div>
       )}
+    </div>
+  </section>
+
+  <section class="section section-band">
+    <div class="container">
+      <div class="home-about">
+        <div>
+          <p class="eyebrow">About Nate</p>
+          <h2>Notes you can bring back to class</h2>
+          <p class="home-about-desc">I am <strong>Daniarsyah (Nate)</strong>, a high school Informatics teacher. I write learning materials, tutorials, and teaching reflections so they are easy to understand and practical to reuse.</p>
+        </div>
+        <div class="home-about-actions">
+          <a class="button button-secondary" href={localePath('/tentang/', lang)}>More about Nate</a>
+        </div>
+      </div>
     </div>
   </section>
 </BaseLayout>

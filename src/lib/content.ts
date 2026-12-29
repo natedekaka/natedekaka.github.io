@@ -70,3 +70,20 @@ export function topikLabel(topik: string) {
   };
   return map[topik] || topik.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 }
+
+export async function getTopTopics(lang: Lang = 'id', limit = 8) {
+  const items = lang === 'en'
+    ? [...await getArtikel('en'), ...await getArtikelFallback()]
+    : await getArtikel('id');
+  const counts = new Map<string, number>();
+  for (const post of items) {
+    for (const topic of post.data.topik ?? []) {
+      if (!topic || topic === 'ai') continue;
+      counts.set(topic, (counts.get(topic) ?? 0) + 1);
+    }
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, limit)
+    .map(([topic, count]) => ({ topic, count }));
+}

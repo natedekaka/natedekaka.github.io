@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { getArtikel, getKegiatan } from '../lib/content';
+import { getArtikel, getKegiatan, getTopTopics, topikLabel } from '../lib/content';
 import { t, localePath } from '../lib/i18n';
 
 const lang = 'id';
 const i = t(lang);
 const artikel = (await getArtikel(lang)).slice(0, 6);
 const kegiatan = (await getKegiatan(lang)).slice(0, 3);
+const topTopics = await getTopTopics(lang, 8);
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline}>
   <section class="hero">
@@ -25,6 +26,20 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
         <a class="quick-link" href={localePath('/kelas/xii/', lang)}><small>Informatika SMA</small>{i.nav.classXII}</a>
         <a class="quick-link" href={localePath('/topik/ai/', lang)}><small>{i.post.topic}</small>AI</a>
       </div>
+      <div class="hero-panel" aria-label="Ringkasan situs">
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">Fokus</span>
+          <p>Informatika SMA Kelas X–XII + AI (SMA &amp; Umum).</p>
+        </div>
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">Isi</span>
+          <p>Materi, tutorial langkah demi langkah, dan catatan kegiatan/refleksi.</p>
+        </div>
+        <div class="hero-panel-item">
+          <span class="hero-panel-label">Untuk siapa</span>
+          <p>Siswa SMA, rekan guru, dan pembaca umum.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -35,14 +50,35 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
           <h2>{i.home.latestArticles}</h2>
           <p>{i.home.latestArticlesDesc}</p>
         </div>
-        <a href={localePath('/artikel/', lang)}>{i.home.all} →</a>
+        <a class="section-link" href={localePath('/artikel/', lang)}>{i.home.all} →</a>
       </div>
       {artikel.length === 0 ? (
         <p class="empty">{i.home.noArticles} <code>content/artikel/</code>.</p>
       ) : (
         <div class="grid">
           {artikel.map((post) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} lang={lang} />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>{i.home.exploreTopics}</h2>
+          <p>{i.home.exploreTopicsDesc}</p>
+        </div>
+      </div>
+      {topTopics.length > 0 && (
+        <div class="topic-chips">
+          {topTopics.map(({ topic, count }) => (
+            <a class="topic-chip" href={localePath(`/topik/${topic}/`, lang)}>
+              <span>{topikLabel(topic)}</span>
+              <small>{count}</small>
+            </a>
           ))}
         </div>
       )}
@@ -56,7 +92,7 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
           <h2>{i.home.latestActivities}</h2>
           <p>{i.home.latestActivitiesDesc}</p>
         </div>
-        <a href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
+        <a class="section-link" href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
       </div>
       {kegiatan.length === 0 ? (
         <p class="empty">{i.home.noActivities} <code>content/kegiatan/</code>.</p>
@@ -67,6 +103,21 @@ const kegiatan = (await getKegiatan(lang)).slice(0, 3);
           ))}
         </div>
       )}
+    </div>
+  </section>
+
+  <section class="section section-band">
+    <div class="container">
+      <div class="home-about">
+        <div>
+          <p class="eyebrow">Tentang Nate</p>
+          <h2>Catatan yang bisa dipakai kembali di kelas</h2>
+          <p class="home-about-desc">Saya <strong>Daniarsyah (Nate)</strong>, guru Informatika SMA. Saya menulis materi, tutorial, dan refleksi mengajar agar mudah dipahami dan bisa dipraktikkan kembali.</p>
+        </div>
+        <div class="home-about-actions">
+          <a class="button button-secondary" href={localePath('/tentang/', lang)}>Selengkapnya tentang Nate</a>
+        </div>
+      </div>
     </div>
   </section>
 </BaseLayout>

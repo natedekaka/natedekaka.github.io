@@ -1,6 +1,6 @@
 ---
-import { formatDate, kelasLabel } from '../lib/content';
-import { localePath, t, type Lang } from '../lib/i18n';
+import { formatDate, kelasLabel, topikLabel } from '../lib/content';
+import { t, type Lang } from '../lib/i18n';
 
 interface Props {
   href: string;
@@ -9,20 +9,23 @@ interface Props {
   date: Date;
   kind: 'artikel' | 'kegiatan';
   kelas?: string;
+  topik?: string;
   isAI?: boolean;
   jenis?: string;
   lang?: Lang;
   /** Show a "translation coming soon" badge (content is still in Indonesian). */
   fallback?: boolean;
 }
-const { href, title, description, date, kind, kelas, isAI, jenis, lang = 'id', fallback = false } = Astro.props;
+const { href, title, description, date, kind, kelas, topik, isAI, jenis, lang = 'id', fallback = false } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
+const showTopik = kind === 'artikel' && topik && topik !== 'ai';
 ---
 <article class="card">
   <a class="card-link" href={href} style="border:0; box-shadow:none; padding:0; background:transparent;">
     <div class="badges">
       {kind === 'artikel' && kelas && <span class={`badge ${kelasClass}`}>{kelasLabel(kelas, lang)}</span>}
       {isAI && <span class="badge badge-ai">AI</span>}
+      {showTopik && <span class="badge">{topikLabel(topik)}</span>}
       {kind === 'kegiatan' && <span class="badge badge-kegiatan">{jenis || (lang === 'en' ? 'Activity' : 'Kegiatan')}</span>}
       {fallback && <span class="badge badge-fallback">{t(lang).fallbackBadge}</span>}
     </div>
