@@ -556,7 +556,10 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
 .search-result h2 a { color: var(--color-text); text-decoration: none; }
 .search-result h2 a:hover, .search-result h2 a:focus-visible { color: var(--color-accent-strong); text-decoration: underline; }
 .search-meta { margin: 0 0 0.4rem; color: var(--color-text-muted); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
-.search-desc, .search-result > p:last-child { margin: 0; color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.search-desc { margin: 0; color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.search-section { margin: 0.45rem 0 0; font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.6; }
+.search-section-label { font-weight: 700; color: var(--color-accent-strong); }
+.search-mark { background: color-mix(in srgb, #f59e0b 28%, transparent); color: inherit; padding: 0 0.12em; border-radius: 0.2em; box-shadow: inset 0 -0.35em 0 color-mix(in srgb, #f59e0b 18%, transparent); }
 @media (max-width: 640px) {
   .search-panel { padding: 1rem; }
   .search-input { font-size: 1rem; }

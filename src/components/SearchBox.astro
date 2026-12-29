@@ -29,6 +29,7 @@ const classLinks = [
   data-label-results={i.search.results}
   data-label-empty={i.search.noResults}
   data-label-error={i.search.error}
+  data-label-section={lang === 'en' ? 'Found in section' : 'Ditemukan di bagian'}
 >
   <div class="search-panel">
     <form class="search-form" role="search" onsubmit="return false">
@@ -80,6 +81,46 @@ const classLinks = [
 
   const boxes = document.querySelectorAll<HTMLElement>('[data-search]');
 
+  function escapeRegExp(s: string) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function appendHighlighted(parent: HTMLElement, text: string, terms: string[]) {
+    const clean = terms.filter((t) => t.length >= 2).sort((a, b) => b.length - a.length);
+    if (clean.length === 0) {
+      parent.textContent = text;
+      return;
+    }
+    const re = new RegExp(`(${clean.map(escapeRegExp).join('|')})`, 'ig');
+    let last = 0;
+    for (const m of text.matchAll(re)) {
+      const idx = m.index ?? 0;
+      if (idx > last) parent.append(document.createTextNode(text.slice(last, idx)));
+      const mark = document.createElement('mark');
+      mark.className = 'search-mark';
+      mark.textContent = m[0];
+      parent.append(mark);
+      last = idx + m[0].length;
+    }
+    if (last < text.length) parent.append(document.createTextNode(text.slice(last)));
+    if (!parent.hasChildNodes()) parent.textContent = text;
+  }
+
+  function bestHeading(headings: string, terms: string[]) {
+    const parts = headings.split(' · ').map((s) => s.trim()).filter(Boolean);
+    if (parts.length === 0) return '';
+    const lowerTerms = terms.map((t) => t.toLowerCase());
+    let best = '';
+    let bestScore = -1;
+    for (const p of parts) {
+      const lp = p.toLowerCase();
+      let score = 0;
+      for (const t of lowerTerms) if (t && lp.includes(t)) score += 1;
+      if (score > bestScore) { bestScore = score; best = p; }
+    }
+    return bestScore > 0 ? best : '';
+  }
+
   boxes.forEach((box) => {
     const input = box.querySelector<HTMLInputElement>('input[type="search"]');
     const results = box.querySelector<HTMLUListElement>('.search-results');
@@ -92,6 +133,7 @@ const classLinks = [
       results: box.dataset.labelResults ?? '',
       empty: box.dataset.labelEmpty ?? '',
       error: box.dataset.labelError ?? '',
+      section: box.dataset.labelSection ?? '',
     };
     const indexUrl = box.dataset.index ?? '/search-id.json';
 
@@ -113,7 +155,7 @@ const classLinks = [
 
         const instance = new MiniSearch<Entry>({
           fields: ['title', 'description', 'topik', 'tags', 'headings', 'kelas'],
-          storeFields: ['title', 'description', 'url', 'date', 'kelas'],
+          storeFields: ['title', 'description', 'url', 'date', 'kelas', 'topik', 'headings'],
           searchOptions: {
             boost: { title: 3, description: 2, topik: 1.5, tags: 1.5, headings: 1 },
             fuzzy: 0.2,
@@ -133,6 +175,13 @@ const classLinks = [
       }
     }
 
+    function syncUrl(query: string) {
+      const url = new URL(window.location.href);
+      if (query) url.searchParams.set('q', query);
+      else url.searchParams.delete('q');
+      window.history.replaceState({}, '', url.toString());
+    }
+
     async function render(rawQuery: string) {
       const query = rawQuery.trim();
       results.replaceChildren();
@@ -147,6 +196,7 @@ const classLinks = [
       if (!instance) return;
 
       const hits = instance.search(query).slice(0, 20);
+      const terms = query.split(/\s+/).filter(Boolean);
 
       if (hits.length === 0) {
         status.textContent = labels.empty;
@@ -164,31 +214,59 @@ const classLinks = [
         const heading = document.createElement('h2');
         const link = document.createElement('a');
         link.href = String(hit.url);
-        link.textContent = String(hit.title);
+        appendHighlighted(link, String(hit.title ?? ''), terms);
         heading.append(link);
 
         const meta = document.createElement('p');
         meta.className = 'search-meta';
         const date = String(hit.date ?? '');
         const kelas = String(hit.kelas ?? '');
-        meta.textContent = [date, kelas].filter(Boolean).join(' · ');
+        const topik = Array.isArray(hit.topik) ? (hit.topik as string[]).slice(0, 2).join(', ') : '';
+        meta.textContent = [date, kelas, topik].filter(Boolean).join(' · ');
 
         const description = document.createElement('p');
         description.className = 'search-desc';
-        description.textContent = String(hit.description ?? '');
+        appendHighlighted(description, String(hit.description ?? ''), terms);
 
         item.append(heading, meta, description);
+
+        const headingMatch = bestHeading(String(hit.headings ?? ''), terms);
+        if (headingMatch) {
+          const section = document.createElement('p');
+          section.className = 'search-section';
+          const label = document.createElement('span');
+          label.className = 'search-section-label';
+          label.textContent = `${labels.section}: `;
+          section.append(label);
+          appendHighlighted(section, headingMatch, terms);
+          item.append(section);
+        }
+
         results.append(item);
       }
     }
 
+    const initial = new URL(window.location.href).searchParams.get('q') || '';
+    if (initial) {
+      input.value = initial;
+      void render(initial);
+    } else {
+      status.textContent = labels.min;
+      status.dataset.state = 'hint';
+    }
+
     input.addEventListener('input', () => {
       window.clearTimeout(timer);
-      timer = window.setTimeout(() => void render(input.value), 120);
+      const q = input.value;
+      timer = window.setTimeout(() => {
+        syncUrl(q.trim());
+        void render(q);
+      }, 120);
     });
 
     input.form?.addEventListener('submit', (event) => {
       event.preventDefault();
+      syncUrl(input.value.trim());
       void render(input.value);
     });
   });
