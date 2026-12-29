@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Membuat rencana pembelajaran dari tujuan belajar dengan AI</title>
+  <desc id="desc">Satu tujuan belajar diolah AI menjadi draf alur kegiatan, asesmen, dan diferensiasi, lalu ditinjau guru.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .box{fill:#ffffff;stroke:#d3dceb;stroke-width:2}
+      .goal{fill:#eaf3ff;stroke:#9fc0f0;stroke-width:2}
+      .ai{fill:#fff6dd;stroke:#efd48a;stroke-width:2}
+      .out1{fill:#eaf8f0;stroke:#9fd3b6;stroke-width:2}
+      .out2{fill:#f3efff;stroke:#c9bdf0;stroke-width:2}
+      .out3{fill:#fdeeee;stroke:#efb6b6;stroke-width:2}
+      .review{fill:#1f4b99}
+      .txt{font-family:Arial,Helvetica,sans-serif;fill:#1f2a3a}
+      .mut{font-family:Arial,Helvetica,sans-serif;fill:#4a5a70}
+      .w{font-family:Arial,Helvetica,sans-serif;fill:#ffffff}
+      .title{font-size:36px;font-weight:700}
+      .h{font-size:24px;font-weight:700}
+      .s{font-size:17px}
+    </style>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#5b6f8f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <text class="txt title" x="60" y="60">Dari 1 Tujuan Belajar → Rencana Pembelajaran</text>
+  <text class="mut" x="60" y="92" font-size="22">AI membantu menyusun draf, guru tetap meninjau dan menyesuaikan.</text>
+
+  <rect class="goal" x="60" y="220" rx="16" width="250" height="200"/>
+  <text class="txt h" x="95" y="265">1 Tujuan Belajar</text>
+  <text class="mut s" x="95" y="305">"Siswa dapat ..."</text>
+  <text class="mut s" x="95" y="335">• Audiens/kelas</text>
+  <text class="mut s" x="95" y="360">• Kompetensi</text>
+  <text class="mut s" x="95" y="385">• Konteks</text>
+
+  <path d="M320 320 L400 320" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+  <text class="mut s" x="335" y="305">prompt</text>
+
+  <rect class="ai" x="410" y="260" rx="16" width="140" height="120"/>
+  <text class="txt h" x="460" y="315">AI</text>
+  <text class="mut s" x="442" y="345">buat draf</text>
+
+  <path d="M560 290 L650 200" stroke="#5b6f8f" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+  <path d="M560 320 L650 340" stroke="#5b6f8f" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+  <path d="M560 350 L650 480" stroke="#5b6f8f" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="out1" x="660" y="140" rx="14" width="290" height="120"/>
+  <text class="txt h" x="730" y="185">Alur Kegiatan</text>
+  <text class="mut s" x="700" y="218">Pembuka • Inti • Penutup</text>
+
+  <rect class="out2" x="660" y="280" rx="14" width="290" height="120"/>
+  <text class="txt h" x="752" y="325">Asesmen</text>
+  <text class="mut s" x="700" y="358">Formatif + kriteria cek</text>
+
+  <rect class="out3" x="660" y="420" rx="14" width="290" height="120"/>
+  <text class="txt h" x="740" y="465">Diferensiasi</text>
+  <text class="mut s" x="695" y="498">Dukungan • Tantangan lanjut</text>
+
+  <path d="M960 340 L1035 340" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="review" x="1045" y="270" rx="16" width="110" height="140"/>
+  <text class="w h" x="1062" y="330">Guru</text>
+  <text class="w s" x="1062" y="360">review</text>
+  <text class="w s" x="1058" y="385">&amp; sesuaikan</text>
+
+  <text class="mut" x="60" y="640" font-size="16">Diagram orisinal Catatan AI dan Informatika Nate.</text>
+</svg>

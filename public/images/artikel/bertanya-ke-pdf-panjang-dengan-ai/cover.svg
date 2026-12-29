@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Bertanya ke PDF panjang dengan AI</title>
+  <desc id="desc">Alur: unggah PDF panjang, ajukan pertanyaan bab tertentu, dapat jawaban dengan kutipan halaman, lalu verifikasi.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.box{fill:#fff;stroke:#d3dceb;stroke-width:2}
+      .pdf{fill:#fdeeee;stroke:#efb6b6;stroke-width:2}
+      .ai{fill:#eaf3ff;stroke:#9fc0f0;stroke-width:2}
+      .ans{fill:#eaf8f0;stroke:#9fd3b6;stroke-width:2}
+      .ver{fill:#fff6dd;stroke:#efd48a;stroke-width:2}
+      .txt{font-family:Arial,Helvetica,sans-serif;fill:#1f2a3a}
+      .mut{font-family:Arial,Helvetica,sans-serif;fill:#4a5a70}
+      .title{font-size:36px;font-weight:700}.h{font-size:24px;font-weight:700}.s{font-size:17px}
+    </style>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#5b6f8f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <text class="txt title" x="60" y="60">Bertanya ke PDF Panjang dengan AI</text>
+  <text class="mut" x="60" y="92" font-size="22">Tanya isi bab tertentu, minta kutipan halaman, lalu verifikasi ke sumber.</text>
+
+  <rect class="pdf" x="60" y="180" rx="16" width="220" height="320"/>
+  <text class="txt h" x="115" y="225">PDF panjang</text>
+  <rect x="95" y="250" rx="6" width="150" height="190" fill="#fff" stroke="#e3c8c0"/>
+  <text class="mut s" x="115" y="285">Bab 1 ...</text>
+  <text class="mut s" x="115" y="315">Bab 2 ...</text>
+  <text class="mut s" x="115" y="345">Bab 3 ...</text>
+  <text class="mut s" x="115" y="375">...</text>
+  <text class="mut s" x="115" y="415">120 halaman</text>
+  <text class="mut s" x="95" y="475">Terlalu panjang dibaca</text>
+  <text class="mut s" x="110" y="497">semua sekaligus</text>
+
+  <path d="M290 340 L360 340" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+  <text class="mut s" x="295" y="325">unggah</text>
+
+  <rect class="ai" x="370" y="240" rx="16" width="200" height="200"/>
+  <text class="txt h" x="450" y="290">AI</text>
+  <text class="mut s" x="400" y="330">"Jelaskan Bab 3.</text>
+  <text class="mut s" x="400" y="355">Sebut halaman."</text>
+  <text class="mut s" x="410" y="400">jawab dari dokumen</text>
+
+  <path d="M580 340 L660 340" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="ans" x="670" y="200" rx="16" width="260" height="280"/>
+  <text class="txt h" x="740" y="245">Jawaban + bukti</text>
+  <text class="mut s" x="700" y="285">Ringkasan Bab 3:</text>
+  <text class="mut s" x="700" y="315">• poin penting 1</text>
+  <text class="mut s" x="700" y="340">• poin penting 2</text>
+  <text class="mut s" x="700" y="380">Kutipan/halaman:</text>
+  <text class="mut s" x="700" y="410">"..." (hlm. 42)</text>
+  <text class="mut s" x="700" y="440">"..." (hlm. 45)</text>
+
+  <path d="M940 340 L1010 340" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="ver" x="1020" y="250" rx="16" width="140" height="180"/>
+  <text class="txt h" x="1045" y="300">Verifikasi</text>
+  <text class="mut s" x="1040" y="340">Buka hlm. 42</text>
+  <text class="mut s" x="1040" y="365">Cocokkan isi</text>
+  <text class="mut s" x="1040" y="400">✅ / ❌</text>
+
+  <text class="mut" x="60" y="640" font-size="16">Diagram orisinal Catatan AI dan Informatika Nate.</text>
+</svg>
