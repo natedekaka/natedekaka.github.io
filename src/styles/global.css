@@ -305,6 +305,10 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
   .quick-links { grid-template-columns: 1fr; }
 }
 
+@media (max-width: 360px) {
+  .brand-sub { display: none; }
+}
+
 /* Mobile menu toggle */
 .nav-toggle {
   display: none;

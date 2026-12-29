@@ -11,8 +11,10 @@ type NavItem = { href: string; label: string } | { label: string; children: { hr
 
 const links: NavItem[] = [
   { href: localePath('/', lang), label: i.nav.home },
-  { href: localePath('/artikel/', lang), label: i.nav.articles },
-  { href: localePath('/daftar-isi/', lang), label: i.nav.contents },
+  { label: i.nav.articles, children: [
+    { href: localePath('/artikel/', lang), label: i.nav.allArticles },
+    { href: localePath('/daftar-isi/', lang), label: i.nav.contents },
+  ]},
   { label: i.nav.classes, children: [
     { href: localePath('/kelas/x/', lang), label: i.nav.classX },
     { href: localePath('/kelas/xi/', lang), label: i.nav.classXI },
@@ -240,30 +242,69 @@ const enPath = switchLangPath(path, 'en');
   (() => {
     // Desktop submenu
     const menus = Array.from(document.querySelectorAll('[data-submenu]'));
-    function closeAll(except) {
+    function closeAll(except, returnFocus = false) {
       menus.forEach((menu) => {
         if (except && menu === except) return;
         const btn = menu.querySelector('.nav-submenu-toggle');
+        const wasOpen = btn?.getAttribute('aria-expanded') === 'true';
         btn?.setAttribute('aria-expanded', 'false');
         menu.removeAttribute('data-open');
+        if (returnFocus && wasOpen && btn) btn.focus();
       });
     }
     menus.forEach((menu) => {
       const btn = menu.querySelector('.nav-submenu-toggle');
+      const items = Array.from(menu.querySelectorAll('.submenu a'));
       if (!btn) return;
+      function open(focusIndex = -1) {
+        closeAll(menu);
+        btn.setAttribute('aria-expanded', 'true');
+        menu.setAttribute('data-open', '');
+        if (focusIndex >= 0 && items[focusIndex]) items[focusIndex].focus();
+      }
+      function close(focusBtn = false) {
+        btn.setAttribute('aria-expanded', 'false');
+        menu.removeAttribute('data-open');
+        if (focusBtn) btn.focus();
+      }
       btn.addEventListener('click', (e) => {
         e.preventDefault();
-        const open = btn.getAttribute('aria-expanded') === 'true';
-        closeAll(menu);
-        btn.setAttribute('aria-expanded', String(!open));
-        menu.toggleAttribute('data-open', !open);
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        if (isOpen) close();
+        else open();
+      });
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          open(0);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          open(items.length - 1);
+        } else if (e.key === 'Escape') {
+          close(true);
+        }
+      });
+      menu.addEventListener('keydown', (e) => {
+        const current = document.activeElement;
+        if (!items.includes(current)) return;
+        const idx = items.indexOf(current);
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          close(true);
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          items[(idx + 1) % items.length]?.focus();
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          items[(idx - 1 + items.length) % items.length]?.focus();
+        }
       });
     });
     document.addEventListener('click', (e) => {
       if (!e.target.closest('[data-submenu]')) closeAll();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeAll();
+      if (e.key === 'Escape') closeAll(undefined, true);
     });
 
     // Mobile accordion

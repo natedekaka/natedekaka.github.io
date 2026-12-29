@@ -27,6 +27,7 @@ export const ui = {
     nav: {
       home: 'Beranda',
       articles: 'Artikel',
+      allArticles: 'Semua Artikel',
       contents: 'Daftar Isi',
       classes: 'Kelas',
       classX: 'Kelas X',
@@ -125,6 +126,7 @@ export const ui = {
     nav: {
       home: 'Home',
       articles: 'Articles',
+      allArticles: 'All Articles',
       contents: 'Contents',
       classes: 'Grades',
       classX: 'Grade 10',
