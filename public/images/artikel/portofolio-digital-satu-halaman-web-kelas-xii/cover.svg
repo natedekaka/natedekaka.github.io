@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Portofolio digital satu halaman web</title>
+  <desc id="desc">Diagram struktur portofolio satu halaman: hero, tentang, karya Kelas X-XI-XII, refleksi, dan kontak.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .panel{fill:#ffffff;stroke:#d7deea;stroke-width:2}
+      .panel2{fill:#f0f5ff;stroke:#c7d7f5;stroke-width:2}
+      .head{fill:#1f4b99}
+      .hero{fill:#2f6fdf}
+      .sec{fill:#eef3fb;stroke:#cfd8e6;stroke-width:1.5}
+      .x{fill:#e8f7ef;stroke:#9fd3b6;stroke-width:1.5}
+      .xi{fill:#fff6dd;stroke:#efd48a;stroke-width:1.5}
+      .xii{fill:#fdeeee;stroke:#efb6b6;stroke-width:1.5}
+      .ref{fill:#f3efff;stroke:#c9bdf0;stroke-width:1.5}
+      .foot{fill:#e9eef5;stroke:#cfd8e6;stroke-width:1.5}
+      .t{font-family:Arial, Helvetica, sans-serif;fill:#1f2a3a}
+      .tw{font-family:Arial, Helvetica, sans-serif;fill:#ffffff}
+      .tm{font-family:Arial, Helvetica, sans-serif;fill:#4a5a70}
+      .small{font-size:18px}.med{font-size:22px}.big{font-size:30px;font-weight:700}.title{font-size:34px;font-weight:700}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="675"/>
+  <text class="t title" x="60" y="58">Portofolio Digital: Satu Halaman Web</text>
+  <text class="tm med" x="60" y="88">Kumpulkan karya Kelas X–XII, tulis refleksi, tampilkan dalam satu halaman.</text>
+
+  <!-- browser frame -->
+  <rect class="panel" x="330" y="120" rx="14" ry="14" width="540" height="500"/>
+  <rect class="head" x="330" y="120" rx="14" ry="14" width="540" height="44"/>
+  <rect class="head" x="330" y="150" width="540" height="14"/>
+  <circle cx="352" cy="142" r="6" fill="#ff7b72"/>
+  <circle cx="372" cy="142" r="6" fill="#f2cc60"/>
+  <circle cx="392" cy="142" r="6" fill="#7ee787"/>
+  <text class="tw small" x="430" y="148">portfolio-saya/index.html</text>
+
+  <!-- page sections -->
+  <rect class="hero" x="350" y="180" rx="8" width="500" height="70"/>
+  <text class="tw big" x="475" y="215">Hero / Nama &amp; Peran</text>
+  <text class="tw small" x="470" y="238">“Siswa Kelas XII — Portofolio Informatika”</text>
+
+  <rect class="sec" x="350" y="260" rx="6" width="500" height="40"/>
+  <text class="t small" x="555" y="286" font-weight="700">Tentang Saya</text>
+
+  <rect class="sec" x="350" y="310" rx="6" width="500" height="150"/>
+  <text class="t med" x="520" y="336" font-weight="700">Karya Pilihan</text>
+  <rect class="x" x="365" y="348" rx="6" width="150" height="98"/>
+  <text class="t small" x="415" y="372" font-weight="700">Kelas X</text>
+  <text class="tm" x="382" y="396" font-size="15">Proyek + bukti</text>
+  <text class="tm" x="382" y="418" font-size="15">Refleksi singkat</text>
+  <rect class="xi" x="525" y="348" rx="6" width="150" height="98"/>
+  <text class="t small" x="573" y="372" font-weight="700">Kelas XI</text>
+  <text class="tm" x="542" y="396" font-size="15">Proyek + bukti</text>
+  <text class="tm" x="542" y="418" font-size="15">Refleksi singkat</text>
+  <rect class="xii" x="685" y="348" rx="6" width="150" height="98"/>
+  <text class="t small" x="732" y="372" font-weight="700">Kelas XII</text>
+  <text class="tm" x="702" y="396" font-size="15">Proyek + bukti</text>
+  <text class="tm" x="702" y="418" font-size="15">Refleksi singkat</text>
+
+  <rect class="ref" x="350" y="470" rx="6" width="500" height="52"/>
+  <text class="t small" x="500" y="493" font-weight="700">Refleksi Belajar</text>
+  <text class="tm" x="430" y="512" font-size="15">Apa yang berkembang dari X → XI → XII</text>
+
+  <rect class="foot" x="350" y="532" rx="6" width="500" height="38"/>
+  <text class="tm small" x="545" y="557">Kontak / Footer</text>
+
+  <!-- left notes -->
+  <rect class="panel2" x="60" y="170" rx="10" width="230" height="150"/>
+  <text class="t med" x="82" y="205" font-weight="700">Isi tiap karya</text>
+  <text class="tm small" x="82" y="235">• Judul proyek</text>
+  <text class="tm small" x="82" y="262">• Bukti (tautan/SS)</text>
+  <text class="tm small" x="82" y="289">• Refleksi singkat</text>
+
+  <rect class="panel2" x="60" y="350" rx="10" width="230" height="150"/>
+  <text class="t med" x="82" y="385" font-weight="700">Refleksi singkat</text>
+  <text class="tm small" x="82" y="415">• Konteks &amp; peran</text>
+  <text class="tm small" x="82" y="442">• Proses &amp; hasil</text>
+  <text class="tm small" x="82" y="469">• Pelajaran</text>
+
+  <!-- right note -->
+  <rect class="panel2" x="910" y="260" rx="10" width="230" height="140"/>
+  <text class="t med" x="940" y="296" font-weight="700">Satu halaman</text>
+  <text class="tm small" x="940" y="326">HTML + CSS</text>
+  <text class="tm small" x="940" y="353">Mudah dibagikan</text>
+  <text class="tm small" x="940" y="380">Bukti belajar nyata</text>
+
+  <text class="tm" x="60" y="645" font-size="16">Diagram orisinal Catatan AI dan Informatika Nate.</text>
+</svg>
