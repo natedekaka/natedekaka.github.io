@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Catatan berantakan jadi ringkasan dan flashcard</title>
+  <desc id="desc">Alur: catatan berantakan diproses AI menjadi ringkasan dan 10 kartu tanya-jawab.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .card{fill:#ffffff;stroke:#d3dceb;stroke-width:2}
+      .messy{fill:#fff6f2;stroke:#f0c2b2;stroke-width:2}
+      .ai{fill:#eaf3ff;stroke:#9fc0f0;stroke-width:2}
+      .sum{fill:#eaf8f0;stroke:#9fd3b6;stroke-width:2}
+      .fc{fill:#f3efff;stroke:#c9bdf0;stroke-width:2}
+      .txt{font-family:Arial,Helvetica,sans-serif;fill:#1f2a3a}
+      .mut{font-family:Arial,Helvetica,sans-serif;fill:#4a5a70}
+      .w{font-family:Arial,Helvetica,sans-serif;fill:#ffffff}
+      .title{font-size:36px;font-weight:700}
+      .h{font-size:26px;font-weight:700}
+      .s{font-size:18px}
+    </style>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#5b6f8f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <text class="txt title" x="60" y="60">Catatan Berantakan → Ringkasan + Flashcard</text>
+  <text class="mut" x="60" y="92" font-size="22">Pakai AI untuk merapikan catatan, lalu belajar dengan 10 kartu tanya-jawab.</text>
+
+  <rect class="messy" x="60" y="170" rx="16" width="290" height="360"/>
+  <text class="txt h" x="100" y="215">Catatan berantakan</text>
+  <text class="mut s" x="95" y="255">- poin campur aduk</text>
+  <text class="mut s" x="95" y="285">- kalimat setengah jadi</text>
+  <text class="mut s" x="95" y="315">- foto catatan buram?</text>
+  <text class="mut s" x="95" y="345">- teks panjang banget</text>
+  <text class="mut s" x="95" y="390">Sulit dipelajari ulang</text>
+  <rect x="95" y="420" rx="8" width="220" height="75" fill="#fff" stroke="#e3c8c0"/>
+  <text class="mut" x="115" y="450" font-size="15">"materi AI ...  ada ML</text>
+  <text class="mut" x="115" y="472" font-size="15"> data? contoh???"</text>
+
+  <path d="M360 350 L440 350" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+  <text class="mut s" x="370" y="335">prompt</text>
+
+  <rect class="ai" x="450" y="250" rx="16" width="180" height="200"/>
+  <text class="txt h" x="510" y="300">AI</text>
+  <text class="mut s" x="480" y="335">rapikan +</text>
+  <text class="mut s" x="475" y="362">strukturkan</text>
+  <text class="mut s" x="482" y="400">cek ulang!</text>
+
+  <path d="M640 320 L720 280" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+  <path d="M640 380 L720 430" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="sum" x="730" y="160" rx="16" width="410" height="180"/>
+  <text class="txt h" x="860" y="205">Ringkasan</text>
+  <text class="mut s" x="765" y="240">• Poin utama jelas</text>
+  <text class="mut s" x="765" y="268">• Bahasa sederhana</text>
+  <text class="mut s" x="765" y="296">• Siap dibaca ulang</text>
+
+  <rect class="fc" x="730" y="380" rx="16" width="410" height="200"/>
+  <text class="txt h" x="820" y="425">10 Flashcard (Tanya-Jawab)</text>
+  <rect x="760" y="445" rx="8" width="165" height="55" fill="#fff" stroke="#c9bdf0"/>
+  <text class="txt s" x="775" y="478">Q: Apa itu AI?</text>
+  <rect x="945" y="445" rx="8" width="165" height="55" fill="#fff" stroke="#c9bdf0"/>
+  <text class="txt s" x="960" y="478">A: ...</text>
+  <text class="mut s" x="860" y="535">Ulangi sampai paham</text>
+
+  <text class="mut" x="60" y="640" font-size="16">Diagram orisinal Catatan AI dan Informatika Nate.</text>
+</svg>
