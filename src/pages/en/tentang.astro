@@ -1,37 +1,67 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { t } from '../../lib/i18n';
+import { t, localePath } from '../../lib/i18n';
 const lang = 'en';
 const i = t(lang);
 ---
 <BaseLayout title={i.nav.about} description="About Daniarsyah (Nate), Informatics teacher, and the purpose of Catatan AI dan Informatika Nate." lang={lang}>
   <section class="page-header">
-    <div class="container prose">
-      <p class="eyebrow">{i.about.eyebrow}</p>
-      <h1>{i.about.title}</h1>
-      <p class="meta-line">{i.about.meta}</p>
+    <div class="container">
+      <div class="about-hero">
+        <p class="eyebrow">{i.about.eyebrow}</p>
+        <div class="about-profile">
+          <span class="about-avatar" aria-hidden="true">N</span>
+          <div class="about-profile-text">
+            <h1>{i.about.title}</h1>
+            <p class="meta-line">{i.about.meta}</p>
+          </div>
+        </div>
+        <p class="about-lead" set:html={i.about.p1} />
+      </div>
     </div>
   </section>
+
   <section class="section" style="padding-top:0;">
-    <div class="container prose">
-      <p set:html={i.about.p1} />
-      <p set:html={i.about.p2} />
-      <ul>
-        {i.about.list.map((item) => <li set:html={item} />)}
-      </ul>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-main">
+          <article class="about-card">
+            <p class="eyebrow">What’s on this site</p>
+            <h2 class="about-card-title" set:html={i.about.p2} />
+            <ul class="about-list">
+              {i.about.list.map((item) => <li set:html={item} />)}
+            </ul>
+          </article>
 
-      <div class="callout">
-        <div class="callout-title">{i.about.sourceTitle}</div>
-        <p style="margin:0;">{i.about.sourceBody}</p>
+          <div class="callout about-callout">
+            <div class="callout-title">{i.about.sourceTitle}</div>
+            <p style="margin:0;">{i.about.sourceBody}</p>
+          </div>
+        </div>
+
+        <aside class="about-side">
+          <article class="about-card about-card-soft">
+            <p class="eyebrow">{i.about.personalTitle}</p>
+            <h2 class="about-card-title">Outside the classroom</h2>
+            <p class="about-card-text">{i.about.personalBody}</p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">{i.about.linksTitle}</p>
+            <h2 class="about-card-title">Find me</h2>
+            <div class="about-links">
+              <a class="footer-pill" href="https://github.com/natedekaka">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+            <div class="about-cta">
+              <a class="button button-primary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
+              <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
+            </div>
+          </article>
+        </aside>
       </div>
-
-      <h2>{i.about.personalTitle}</h2>
-      <p>{i.about.personalBody}</p>
-
-      <h2>{i.about.linksTitle}</h2>
-      <ul>
-        <li>GitHub: <a href="https://github.com/natedekaka">github.com/natedekaka</a></li>
-      </ul>
     </div>
   </section>
 </BaseLayout>
