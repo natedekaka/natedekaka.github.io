@@ -36,8 +36,11 @@ const { post, newer, older, related } = Astro.props;
 const { Content, headings } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const published = post.data.publishedAt ?? post.data.date;
+const updated = post.data.updatedAt;
+const showUpdated = updated && updated.toISOString().slice(0,10) !== published.toISOString().slice(0,10);
 ---
-<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} ogKelas={post.data.kelas} ogAI={isAI} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
+<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} ogKelas={post.data.kelas} ogAI={isAI} publishedTime={published.toISOString()} modifiedTime={updated?.toISOString()}>
   <article class="section">
     <div class="container prose">
       <p class="eyebrow">{i.post.article}</p>
@@ -46,6 +49,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
         {formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
         {post.data.elemen ? ` · ${post.data.elemen}` : ''}
         {isAI ? ' · AI' : ''}
+        {showUpdated && <span> · Updated: {formatDate(updated, lang)}</span>}
       </p>
       {post.data.topik.length > 0 && (
         <p class="meta-line">{i.post.topic}: {post.data.topik.map((topic) => <a href={localePath(`/topik/${topic}/`, lang)} style="margin-right:0.5rem;">{topikLabel(topic)}</a>)}</p>
@@ -99,7 +103,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
           <h2>{i.post.related}</h2>
           <div class="grid">
             {related.map((p) => (
-              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} image={p.data.image} lang={lang} />
+              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} image={p.data.image} updatedAt={p.data.updatedAt} lang={lang} />
             ))}
           </div>
         </section>

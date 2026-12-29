@@ -107,7 +107,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       ) : (
         <div class="grid">
           {artikel.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} lang={lang} fallback={fallback} />
+            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} />
           ))}
         </div>
       )}
@@ -150,7 +150,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       ) : (
         <div class="grid">
           {kegiatan.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} lang={lang} fallback={fallback} />
+            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} />
           ))}
         </div>
       )}

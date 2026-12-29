@@ -7,6 +7,7 @@ interface Props {
   title: string;
   description: string;
   date: Date;
+  updatedAt?: Date;
   kind: 'artikel' | 'kegiatan';
   kelas?: string;
   topik?: string;
@@ -18,7 +19,7 @@ interface Props {
   /** Show a "translation coming soon" badge (content is still in Indonesian). */
   fallback?: boolean;
 }
-const { href, title, description, date, kind, kelas, topik, isAI, isTutorial = false, jenis, image, lang = 'id', fallback = false } = Astro.props;
+const { href, title, description, date, updatedAt, kind, kelas, topik, isAI, isTutorial = false, jenis, image, lang = 'id', fallback = false } = Astro.props;
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 const showTopik = kind === 'artikel' && topik && topik !== 'ai';
 const thumb = image ? (image.startsWith('http') ? image : withBase(image)) : undefined;
@@ -42,7 +43,10 @@ const thumbIsSvg = (image ?? '').toLowerCase().split('?')[0].endsWith('.svg');
       </div>
       <h3>{title}</h3>
       <p>{description}</p>
-      <p class="meta" style="margin-top:0.85rem;">{formatDate(date, lang)}</p>
+      <p class="meta" style="margin-top:0.85rem;">
+        {formatDate(date, lang)}
+        {updatedAt && updatedAt.toISOString().slice(0,10) !== date.toISOString().slice(0,10) && <span class="card-updated"> · {lang === 'en' ? 'Updated' : 'Diperbarui'} {formatDate(updatedAt, lang)}</span>}
+      </p>
       <span class="card-more" aria-hidden="true">{lang === 'en' ? 'Read →' : 'Baca →'}</span>
     </div>
   </a>

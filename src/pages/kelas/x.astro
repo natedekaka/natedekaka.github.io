@@ -11,6 +11,6 @@ const posts = (await getArtikel(lang)).filter((p) => p.data.kelas === 'X');
   <section class="page-header"><div class="container"><p class="eyebrow">{i.classPage.eyebrow}</p><h1>Kelas X</h1><p>{i.classPage.descPrefix} Kelas X.</p></div></section>
   <section class="section" style="padding-top:0;"><div class="container">
     <ClassSummary posts={posts} lang={lang} />
-    {posts.length === 0 ? <p class="empty">{i.classPage.empty} Kelas X.</p> : <div class="grid">{posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} lang={lang} />)}</div>}
+    {posts.length === 0 ? <p class="empty">{i.classPage.empty} Kelas X.</p> : <div class="grid">{posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} />)}</div>}
   </div></section>
 </BaseLayout>

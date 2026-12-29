@@ -42,8 +42,8 @@ const label = topikLabel(topik);
     <div class="container">
       {posts.length === 0 && fallbackPosts.length === 0 ? <p class="empty">{i.topic.empty}</p> : (
         <div class="grid">
-          {posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} lang={lang} />)}
-          {fallbackPosts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, 'id')} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} lang={lang} fallback={true} />)}
+          {posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} />)}
+          {fallbackPosts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, 'id')} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={true} />)}
         </div>
       )}
     </div>

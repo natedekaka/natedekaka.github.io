@@ -13,6 +13,7 @@ interface Props {
   type?: string;
   lang?: Lang;
   publishedTime?: string;
+  modifiedTime?: string;
   ogKelas?: string;
   ogAI?: boolean;
 }
@@ -26,6 +27,7 @@ const {
   imageHeight,
   type = 'website',
   publishedTime,
+  modifiedTime,
   ogKelas,
   ogAI = false,
 } = Astro.props;
@@ -74,6 +76,8 @@ const ogImageHeight = imageHeight ?? (isFallbackOg ? 630 : undefined);
     {ogImageWidth && <meta property="og:image:width" content={String(ogImageWidth)} />}
     {ogImageHeight && <meta property="og:image:height" content={String(ogImageHeight)} />}
     {publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+    {(modifiedTime || publishedTime) && <meta property="og:updated_time" content={modifiedTime || publishedTime} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />

@@ -7,6 +7,8 @@ const baseSchema = {
   date: z.coerce.date(),
   // Full publish timestamp used to order posts deterministically when several share the same `date`.
   publishedAt: z.coerce.date().optional(),
+  // Last substantive content update (optional). Show only when intentionally set.
+  updatedAt: z.coerce.date().optional(),
   description: z.string(),
   image: z.string().optional(),
   draft: z.boolean().default(false),
