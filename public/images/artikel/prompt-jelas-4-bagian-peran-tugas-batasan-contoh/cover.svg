@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt jelas dalam 4 bagian</title>
+  <desc id="desc">Diagram empat bagian prompt: Peran, Tugas, Batasan, dan Contoh menghasilkan prompt yang lebih jelas dan mudah dipakai.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .card{fill:#ffffff;stroke:#d3dceb;stroke-width:2}
+      .p{fill:#eaf3ff;stroke:#9fc0f0;stroke-width:2}
+      .t{fill:#eaf8f0;stroke:#9fd3b6;stroke-width:2}
+      .b{fill:#fff6dd;stroke:#efd48a;stroke-width:2}
+      .c{fill:#f3efff;stroke:#c9bdf0;stroke-width:2}
+      .out{fill:#1f4b99}
+      .txt{font-family:Arial,Helvetica,sans-serif;fill:#1f2a3a}
+      .mut{font-family:Arial,Helvetica,sans-serif;fill:#4a5a70}
+      .w{font-family:Arial,Helvetica,sans-serif;fill:#ffffff}
+      .title{font-size:36px;font-weight:700}
+      .h{font-size:26px;font-weight:700}
+      .s{font-size:18px}
+    </style>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#5b6f8f"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <text class="txt title" x="60" y="60">Prompt yang Jelas dalam 4 Bagian</text>
+  <text class="mut" x="60" y="92" font-size="22">Ubah permintaan asal-asalan jadi instruksi yang mudah dipahami AI.</text>
+
+  <rect class="card" x="60" y="140" rx="18" width="470" height="430"/>
+  <text class="txt h" x="210" y="185">Prompt asal</text>
+  <rect x="100" y="220" rx="10" width="390" height="90" fill="#fdeeee" stroke="#efb6b6" stroke-width="2"/>
+  <text class="txt" x="130" y="258" font-size="24">"Buatkan materi AI"</text>
+  <text class="mut s" x="130" y="290">Terlalu umum, hasilnya bisa ngawur.</text>
+  <text class="mut s" x="130" y="390">❌ Tanpa konteks</text>
+  <text class="mut s" x="130" y="425">❌ Tanpa batasan</text>
+  <text class="mut s" x="130" y="460">❌ Tanpa contoh hasil</text>
+  <text class="mut s" x="130" y="495">❌ Sulit langsung dipakai</text>
+
+  <path d="M545 355 L610 355" stroke="#5b6f8f" stroke-width="4" fill="none" marker-end="url(#ah)"/>
+  <text class="mut s" x="548" y="340">ubah</text>
+
+  <rect class="card" x="620" y="140" rx="18" width="520" height="430"/>
+  <text class="txt h" x="790" y="185">Prompt 4 bagian</text>
+  <rect class="p" x="655" y="210" rx="10" width="450" height="65"/>
+  <text class="txt h" x="680" y="252">1. Peran</text>
+  <text class="mut s" x="800" y="252">Siapa AI membantu sebagai apa</text>
+  <rect class="t" x="655" y="285" rx="10" width="450" height="65"/>
+  <text class="txt h" x="680" y="327">2. Tugas</text>
+  <text class="mut s" x="800" y="327">Apa yang harus dibuat/dilakukan</text>
+  <rect class="b" x="655" y="360" rx="10" width="450" height="65"/>
+  <text class="txt h" x="680" y="402">3. Batasan</text>
+  <text class="mut s" x="820" y="402">Format, panjang, bahasa, aturan</text>
+  <rect class="c" x="655" y="435" rx="10" width="450" height="65"/>
+  <text class="txt h" x="680" y="477">4. Contoh</text>
+  <text class="mut s" x="800" y="477">Contoh hasil/gaya yang diinginkan</text>
+  <rect class="out" x="720" y="515" rx="10" width="320" height="40"/>
+  <text class="w" x="760" y="541" font-size="20" font-weight="700">Hasil lebih jelas &amp; siap pakai</text>
+
+  <text class="mut" x="60" y="640" font-size="16">Diagram orisinal Catatan AI dan Informatika Nate.</text>
+</svg>
