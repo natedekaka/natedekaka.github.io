@@ -37,7 +37,7 @@ const { Content, headings } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 ---
-<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
+<BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} ogKelas={post.data.kelas} ogAI={isAI} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
   <article class="section">
     <div class="container prose">
       <p class="eyebrow">{i.post.article}</p>

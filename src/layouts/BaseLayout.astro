@@ -13,6 +13,8 @@ interface Props {
   type?: string;
   lang?: Lang;
   publishedTime?: string;
+  ogKelas?: string;
+  ogAI?: boolean;
 }
 const lang = Astro.props.lang ?? 'id';
 const i = t(lang);
@@ -24,13 +26,23 @@ const {
   imageHeight,
   type = 'website',
   publishedTime,
+  ogKelas,
+  ogAI = false,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
 const locale = lang === 'en' ? 'en_US' : 'id_ID';
 const imageExt = image.split('.').pop()?.toLowerCase();
+const ogByKelas: Record<string, string> = {
+  X: '/og-kelas-x.png',
+  XI: '/og-kelas-xi.png',
+  XII: '/og-kelas-xii.png',
+  Umum: '/og-kelas-umum.png',
+};
+const contextualOg = ogAI ? '/og-ai.png' : (ogKelas ? (ogByKelas[ogKelas] ?? '/og-default.png') : '/og-default.png');
 // WhatsApp/Facebook often ignore SVG previews; fall back to branded PNG for social tags.
-const socialImage = imageExt === 'svg' ? '/og-default.png' : image;
+const isDefaultImage = !image || image === '/og-default.png';
+const socialImage = (imageExt === 'svg' || isDefaultImage) ? contextualOg : image;
 const imageUrl = new URL(withBase(socialImage), Astro.site).toString();
 const socialExt = socialImage.split('.').pop()?.toLowerCase();
 const imageType = socialExt === 'png' ? 'image/png'
@@ -38,9 +50,9 @@ const imageType = socialExt === 'png' ? 'image/png'
   : socialExt === 'webp' ? 'image/webp'
   : socialExt === 'svg' ? 'image/svg+xml'
   : undefined;
-const isDefaultOg = socialImage === '/og-default.png';
-const ogImageWidth = imageWidth ?? (isDefaultOg ? 1200 : undefined);
-const ogImageHeight = imageHeight ?? (isDefaultOg ? 630 : undefined);
+const isFallbackOg = ['/og-default.png', '/og-kelas-x.png', '/og-kelas-xi.png', '/og-kelas-xii.png', '/og-kelas-umum.png', '/og-ai.png'].includes(socialImage);
+const ogImageWidth = imageWidth ?? (isFallbackOg ? 1200 : undefined);
+const ogImageHeight = imageHeight ?? (isFallbackOg ? 630 : undefined);
 ---
 <!doctype html>
 <html lang={lang}>

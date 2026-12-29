@@ -23,7 +23,7 @@ const i = t(lang);
 const { topik, posts } = Astro.props;
 const label = topikLabel(topik);
 ---
-<BaseLayout title={`Topik: ${label}`} description={`${i.topic.descPrefix} ${label}.`} lang={lang}>
+<BaseLayout title={`Topik: ${label}`} description={`${i.topic.descPrefix} ${label}.`} lang={lang} ogAI={topik === 'ai'}>
   <section class="page-header">
     <div class="container">
       <p class="eyebrow">{i.topic.eyebrow}</p>
