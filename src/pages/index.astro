@@ -1,14 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { getArtikel, getKegiatan, getTopTopics, topikLabel } from '../lib/content';
+import { getArtikel, getKegiatan, getTopTopics, topikLabel, kelasLabel } from '../lib/content';
 import { t, localePath } from '../lib/i18n';
 
 const lang = 'id';
 const i = t(lang);
-const artikel = (await getArtikel(lang)).slice(0, 6);
+const allArtikel = await getArtikel(lang);
+const artikel = allArtikel.slice(0, 6);
 const kegiatan = (await getKegiatan(lang)).slice(0, 3);
 const topTopics = await getTopTopics(lang, 8);
+
+function classStats(kelas: 'X' | 'XI' | 'XII') {
+  const items = allArtikel.filter((a) => a.data.kelas === kelas);
+  const counts = new Map<string, number>();
+  for (const p of items) for (const top of p.data.topik) if (top !== 'ai') counts.set(top, (counts.get(top) || 0) + 1);
+  const topikUnggulan = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
+  return { count: items.length, topikUnggulan };
+}
+const x = classStats('X');
+const xi = classStats('XI');
+const xii = classStats('XII');
+const aiItems = allArtikel.filter((a) => a.data.topik.includes('ai') || a.data.tags.includes('ai'));
+const aiCount = aiItems.length;
+const aiCounts = new Map<string, number>();
+for (const p of aiItems) for (const top of p.data.topik) if (top !== 'ai') aiCounts.set(top, (aiCounts.get(top) || 0) + 1);
+const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline} image="/og-home.jpg" imageWidth={1200} imageHeight={630}>
   <section class="hero">
@@ -21,23 +38,43 @@ const topTopics = await getTopTopics(lang, 8);
         <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
       </div>
       <div class="quick-links" aria-label={i.home.shortcuts}>
-        <a class="quick-link" href={localePath('/kelas/x/', lang)}><small>Informatika SMA</small>{i.nav.classX}</a>
-        <a class="quick-link" href={localePath('/kelas/xi/', lang)}><small>Informatika SMA</small>{i.nav.classXI}</a>
-        <a class="quick-link" href={localePath('/kelas/xii/', lang)}><small>Informatika SMA</small>{i.nav.classXII}</a>
-        <a class="quick-link" href={localePath('/topik/ai/', lang)}><small>{i.post.topic}</small>AI</a>
+        <a class="quick-link" href={localePath('/kelas/x/', lang)}>
+          <small>Informatika SMA</small>
+          <span class="quick-link-title">{i.nav.classX}</span>
+          <span class="quick-link-meta">{x.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{x.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/kelas/xi/', lang)}>
+          <small>Informatika SMA</small>
+          <span class="quick-link-title">{i.nav.classXI}</span>
+          <span class="quick-link-meta">{xi.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{xi.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/kelas/xii/', lang)}>
+          <small>Informatika SMA</small>
+          <span class="quick-link-title">{i.nav.classXII}</span>
+          <span class="quick-link-meta">{xii.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{xii.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/topik/ai/', lang)}>
+          <small>{i.post.topic}</small>
+          <span class="quick-link-title">AI</span>
+          <span class="quick-link-meta">{aiCount} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
+        </a>
       </div>
       <div class="hero-panel" aria-label="Ringkasan situs">
         <div class="hero-panel-item">
-          <span class="hero-panel-label">Fokus</span>
-          <p>Informatika SMA Kelas X–XII + AI (SMA &amp; Umum).</p>
+          <span class="hero-panel-label">{i.home.panelFocusLabel}</span>
+          <p>{i.home.panelFocus}</p>
         </div>
         <div class="hero-panel-item">
-          <span class="hero-panel-label">Isi</span>
-          <p>Materi, tutorial langkah demi langkah, dan catatan kegiatan/refleksi.</p>
+          <span class="hero-panel-label">{i.home.panelContentLabel}</span>
+          <p>{i.home.panelContent}</p>
         </div>
         <div class="hero-panel-item">
-          <span class="hero-panel-label">Untuk siapa</span>
-          <p>Siswa SMA, rekan guru, dan pembaca umum.</p>
+          <span class="hero-panel-label">{i.home.panelForLabel}</span>
+          <p>{i.home.panelFor}</p>
         </div>
       </div>
     </div>

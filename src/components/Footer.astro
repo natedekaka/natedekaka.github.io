@@ -3,7 +3,9 @@ import { t, localePath, withBase, type Lang } from '../lib/i18n';
 interface Props { lang?: Lang }
 const lang = Astro.props.lang ?? 'id';
 const i = t(lang);
-const year = new Date().getFullYear();
+const now = new Date();
+const year = now.getFullYear();
+const lastUpdated = now.toLocaleDateString(lang === 'en' ? 'en-US' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <footer class="site-footer">
   <div class="container footer-grid">
@@ -26,6 +28,7 @@ const year = new Date().getFullYear();
       <ul class="footer-list footer-nav-grid">
         <li><a class="footer-link" href={localePath('/', lang)}>{i.nav.home}</a></li>
         <li><a class="footer-link" href={localePath('/artikel/', lang)}>{i.nav.articles}</a></li>
+        <li><a class="footer-link" href={localePath('/daftar-isi/', lang)}>{i.nav.contents}</a></li>
         <li><a class="footer-link" href={localePath('/kegiatan/', lang)}>{i.nav.activities}</a></li>
         <li><a class="footer-link" href={localePath('/tentang/', lang)}>{i.nav.about}</a></li>
       </ul>
@@ -66,7 +69,7 @@ const year = new Date().getFullYear();
     </div>
   </div>
   <div class="container footer-bottom">
-    <p class="footer-copy">© {year} {i.siteName}</p>
+    <p class="footer-copy">© {year} {i.siteName} · <span class="footer-updated">{i.footer.lastUpdated}: {lastUpdated}</span></p>
     <a class="footer-top" href="#top">
       {i.footer.backToTop}
       <span aria-hidden="true">↑</span>

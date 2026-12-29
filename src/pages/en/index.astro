@@ -6,8 +6,9 @@ import { t, localePath } from '../../lib/i18n';
 
 const lang = 'en';
 const i = t(lang);
+const allArtikel = await getArtikel(lang);
 const artikel = [
-  ...(await getArtikel(lang)).map((post) => ({ post, fallback: false })),
+  ...allArtikel.map((post) => ({ post, fallback: false })),
   ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
 ].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 6);
 const kegiatan = [
@@ -15,6 +16,22 @@ const kegiatan = [
   ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
 ].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 3);
 const topTopics = await getTopTopics(lang, 8);
+
+function classStats(kelas: 'X' | 'XI' | 'XII') {
+  const items = allArtikel.filter((a) => a.data.kelas === kelas);
+  const counts = new Map<string, number>();
+  for (const p of items) for (const top of p.data.topik) if (top !== 'ai') counts.set(top, (counts.get(top) || 0) + 1);
+  const topikUnggulan = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
+  return { count: items.length, topikUnggulan };
+}
+const x = classStats('X');
+const xi = classStats('XI');
+const xii = classStats('XII');
+const aiItems = allArtikel.filter((a) => a.data.topik.includes('ai') || a.data.tags.includes('ai'));
+const aiCount = aiItems.length;
+const aiCounts = new Map<string, number>();
+for (const p of aiItems) for (const top of p.data.topik) if (top !== 'ai') aiCounts.set(top, (aiCounts.get(top) || 0) + 1);
+const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline} image="/og-home.jpg" imageWidth={1200} imageHeight={630}>
   <section class="hero">
@@ -27,23 +44,43 @@ const topTopics = await getTopTopics(lang, 8);
         <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
       </div>
       <div class="quick-links" aria-label={i.home.shortcuts}>
-        <a class="quick-link" href={localePath('/kelas/x/', lang)}><small>High School Informatics</small>{i.nav.classX}</a>
-        <a class="quick-link" href={localePath('/kelas/xi/', lang)}><small>High School Informatics</small>{i.nav.classXI}</a>
-        <a class="quick-link" href={localePath('/kelas/xii/', lang)}><small>High School Informatics</small>{i.nav.classXII}</a>
-        <a class="quick-link" href={localePath('/topik/ai/', lang)}><small>{i.post.topic}</small>AI</a>
+        <a class="quick-link" href={localePath('/kelas/x/', lang)}>
+          <small>High School Informatics</small>
+          <span class="quick-link-title">{i.nav.classX}</span>
+          <span class="quick-link-meta">{x.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{x.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/kelas/xi/', lang)}>
+          <small>High School Informatics</small>
+          <span class="quick-link-title">{i.nav.classXI}</span>
+          <span class="quick-link-meta">{xi.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{xi.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/kelas/xii/', lang)}>
+          <small>High School Informatics</small>
+          <span class="quick-link-title">{i.nav.classXII}</span>
+          <span class="quick-link-meta">{xii.count} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{xii.topikUnggulan.join(' · ')}</span>
+        </a>
+        <a class="quick-link" href={localePath('/topik/ai/', lang)}>
+          <small>{i.post.topic}</small>
+          <span class="quick-link-title">AI</span>
+          <span class="quick-link-meta">{aiCount} {i.home.articleCount}</span>
+          <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
+        </a>
       </div>
       <div class="hero-panel" aria-label="Site overview">
         <div class="hero-panel-item">
-          <span class="hero-panel-label">Focus</span>
-          <p>High school Informatics (Grades 10–12) + AI (SMA &amp; General).</p>
+          <span class="hero-panel-label">{i.home.panelFocusLabel}</span>
+          <p>{i.home.panelFocus}</p>
         </div>
         <div class="hero-panel-item">
-          <span class="hero-panel-label">What’s here</span>
-          <p>Learning materials, step-by-step tutorials, and teaching/reflection notes.</p>
+          <span class="hero-panel-label">{i.home.panelContentLabel}</span>
+          <p>{i.home.panelContent}</p>
         </div>
         <div class="hero-panel-item">
-          <span class="hero-panel-label">For</span>
-          <p>High school students, fellow teachers, and general readers.</p>
+          <span class="hero-panel-label">{i.home.panelForLabel}</span>
+          <p>{i.home.panelFor}</p>
         </div>
       </div>
     </div>
