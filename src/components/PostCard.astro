@@ -22,11 +22,12 @@ const { href, title, description, date, kind, kelas, topik, isAI, isTutorial = f
 const kelasClass = kelas === 'X' ? 'badge-x' : kelas === 'XI' ? 'badge-xi' : kelas === 'XII' ? 'badge-xii' : 'badge-umum';
 const showTopik = kind === 'artikel' && topik && topik !== 'ai';
 const thumb = image ? (image.startsWith('http') ? image : withBase(image)) : undefined;
+const thumbIsSvg = (image ?? '').toLowerCase().split('?')[0].endsWith('.svg');
 ---
 <article class:list={["card", { "card-has-thumb": !!thumb }]}>
   <a class="card-link" href={href} style="border:0; box-shadow:none; padding:0; background:transparent;">
     {thumb && (
-      <div class="card-thumb">
+      <div class:list={["card-thumb", { "card-thumb-svg": thumbIsSvg }]}>
         <img src={thumb} alt="" width="640" height="360" loading="lazy" decoding="async" />
       </div>
     )}
