@@ -29,6 +29,27 @@ const i = t(lang);
       <div class="about-grid">
         <div class="about-main">
           <article class="about-card">
+            <p class="eyebrow">Why this site exists</p>
+            <h2 class="about-card-title">Notes you can reuse</h2>
+            <ul class="about-list">
+              <li><strong>Practical for class.</strong> Notes are written to be clear, practical, and ready to use or reuse when teaching.</li>
+              <li><strong>Step-by-step learning.</strong> You’ll find materials, step-by-step tutorials, and activity reflections so learners can start where they need.</li>
+              <li><strong>Easy to maintain.</strong> Notes are kept organized so they can be updated when curriculum, tools, or technology change.</li>
+            </ul>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Writing principles</p>
+            <h2 class="about-card-title">Clear, checkable, and practical</h2>
+            <ul class="about-list">
+              <li><strong>Prefer official/primary sources.</strong> Curriculum topics point to official sources; AI/tech topics use credible sources.</li>
+              <li><strong>Separate facts from opinions.</strong> Claims, AI outputs, and opinions are not presented as facts.</li>
+              <li><strong>Include practice.</strong> Posts aim to include examples, exercises, or steps you can try.</li>
+              <li><strong>Note what changes.</strong> For fast-changing topics, include access dates/versions when relevant.</li>
+            </ul>
+          </article>
+
+          <article class="about-card">
             <p class="eyebrow">What’s on this site</p>
             <h2 class="about-card-title" set:html={i.about.p2} />
             <ul class="about-list">
@@ -63,7 +84,8 @@ const i = t(lang);
               </a>
             </div>
             <div class="about-cta">
-              <a class="button button-primary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
+              <a class="button button-primary" href={localePath('/mulai/', lang)}>{i.nav.start}</a>
+              <a class="button button-secondary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
               <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
             </div>
           </article>

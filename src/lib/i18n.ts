@@ -38,6 +38,7 @@ export const ui = {
       topics: 'Topik',
       activities: 'Kegiatan',
       about: 'Tentang',
+      start: 'Mulai di Sini',
     },
     home: {
       eyebrow: 'Guru Informatika SMA',
@@ -153,6 +154,7 @@ export const ui = {
       topics: 'Topics',
       activities: 'Activities',
       about: 'About',
+      start: 'Start Here',
     },
     home: {
       eyebrow: 'Informatics Teacher',

@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t, localePath } from '../lib/i18n';
+
+const lang = 'id';
+const i = t(lang);
+---
+<BaseLayout title={i.nav.start} description="Panduan mulai belajar Informatika SMA dan AI di Catatan AI dan Informatika Nate." lang={lang}>
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Panduan</p>
+      <h1>Mulai di Sini</h1>
+      <p>Pilih jalur belajar sesuai kebutuhan Anda. Semua tautan di bawah mengarah ke materi yang sudah tersedia di situs ini.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-main">
+          <article class="about-card">
+            <p class="eyebrow">Kelas X</p>
+            <h2 class="about-card-title">Mulai dari dasar Informatika</h2>
+            <p class="about-card-text">Cocok untuk siswa yang baru masuk topik Informatika SMA.</p>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/2026/12/komputer-dan-komponen-kelas-x/', lang)}>Komputer dan Komponen</a></li>
+              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-langkah-urut-logis-kelas-x/', lang)}>Berpikir Komputasional: Langkah Urut &amp; Logis</a></li>
+              <li><a href={localePath('/artikel/2026/12/pengenalan-internet-jaringan-komputer-kelas-x/', lang)}>Pengenalan Internet &amp; Jaringan Komputer</a></li>
+              <li><a href={localePath('/kelas/x/', lang)}>Lihat semua materi Kelas X →</a></li>
+            </ul>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Kelas XI</p>
+            <h2 class="about-card-title">Perdalam logika, jaringan, dan praktik</h2>
+            <p class="about-card-text">Lanjutkan ke materi yang lebih teknis dan terstruktur.</p>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/2026/12/algoritma-flowchart-dari-ide-diagram-yang-benar/', lang)}>Algoritma &amp; Flowchart</a></li>
+              <li><a href={localePath('/artikel/2026/12/jaringan-komputer-lanjutan-ip-subnetting-troubleshooting/', lang)}>Jaringan Lanjutan: IP, Subnetting, Troubleshooting</a></li>
+              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Etika Penggunaan AI di Sekolah</a></li>
+              <li><a href={localePath('/kelas/xi/', lang)}>Lihat semua materi Kelas XI →</a></li>
+            </ul>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Kelas XII</p>
+            <h2 class="about-card-title">Proyek dan persiapan lanjut</h2>
+            <p class="about-card-text">Fokus pada strategi algoritmik, proyek, dan penerapan.</p>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-dekomposisi-pola-abstraksi-kelas-xii/', lang)}>Berpikir Komputasional: Dekomposisi, Pola, Abstraksi</a></li>
+              <li><a href={localePath('/artikel/2026/12/deploy-website-github-pages-cloudflare-kelas-xii/', lang)}>Deploy Website (GitHub Pages &amp; Cloudflare)</a></li>
+              <li><a href={localePath('/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/', lang)}>Proyek Dashboard Spreadsheet Sekolah</a></li>
+              <li><a href={localePath('/kelas/xii/', lang)}>Lihat semua materi Kelas XII →</a></li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="about-side">
+          <article class="about-card about-card-soft">
+            <p class="eyebrow">Jalur AI</p>
+            <h2 class="about-card-title">Belajar AI dengan aman</h2>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Memahami AI Generatif</a></li>
+              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Etika Penggunaan AI di Sekolah</a></li>
+              <li><a href={localePath('/artikel/2026/12/prompt-engineering-untuk-siswa/', lang)}>Prompt Engineering untuk Siswa</a></li>
+              <li><a href={localePath('/artikel/2026/12/ai-untuk-mendeteksi-berita-palsu-dan-deepfake/', lang)}>AI untuk Mendeteksi Berita Palsu &amp; Deepfake</a></li>
+              <li><a href={localePath('/topik/ai/', lang)}>Lihat semua topik AI →</a></li>
+            </ul>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Praktik cepat</p>
+            <h2 class="about-card-title">Mau langsung praktik?</h2>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/?filter=tutorial', lang)}>Lihat artikel bertag Tutorial</a></li>
+              <li><a href={localePath('/topik/spreadsheet/', lang)}>Topik Spreadsheet</a></li>
+              <li><a href={localePath('/topik/jaringan-komputer/', lang)}>Topik Jaringan Komputer</a></li>
+              <li><a href={localePath('/topik/html/', lang)}>Topik HTML/Web</a></li>
+            </ul>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Untuk guru</p>
+            <h2 class="about-card-title">Referensi mengajar</h2>
+            <ul class="about-list">
+              <li><a href={localePath('/daftar-isi/', lang)}>Daftar isi lengkap artikel</a></li>
+              <li><a href={localePath('/kegiatan/', lang)}>Catatan kegiatan &amp; refleksi</a></li>
+              <li><a href={localePath('/tentang/', lang)}>Tentang situs &amp; prinsip penulisan</a></li>
+            </ul>
+          </article>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

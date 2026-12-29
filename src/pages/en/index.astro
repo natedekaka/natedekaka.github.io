@@ -46,7 +46,8 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       <h1>{i.siteName}</h1>
       <p class="hero-intro">{i.home.intro}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
+        <a class="button button-primary" href={localePath('/mulai/', lang)}>{i.nav.start}</a>
+        <a class="button button-secondary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
         <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
       </div>
       <div class="quick-links" aria-label={i.home.shortcuts}>
