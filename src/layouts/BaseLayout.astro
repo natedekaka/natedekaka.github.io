@@ -90,7 +90,9 @@ const ogImageHeight = imageHeight ?? (isFallbackOg ? 630 : undefined);
           const key = 'site-theme';
           const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
           const saved = localStorage.getItem(key);
-          const theme = themes.includes(saved) ? saved : 'terang';
+          const pref = (saved === 'sistem' || themes.includes(saved)) ? saved : 'terang';
+          const systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme = pref === 'sistem' ? (systemDark ? 'gelap' : 'terang') : pref;
           document.documentElement.dataset.theme = theme;
         } catch {}
       })();

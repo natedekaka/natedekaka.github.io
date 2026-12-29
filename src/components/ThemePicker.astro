@@ -5,6 +5,7 @@ const lang = Astro.props.lang ?? 'id';
 const selectId = Astro.props.id ?? 'theme-select';
 const label = lang === 'en' ? 'Theme' : 'Tema';
 const themes = [
+  { id: 'sistem', name: lang === 'en' ? 'System' : 'Sistem' },
   { id: 'terang', name: lang === 'en' ? 'Light' : 'Terang' },
   { id: 'kertas', name: lang === 'en' ? 'Paper' : 'Kertas' },
   { id: 'laut', name: lang === 'en' ? 'Sea' : 'Laut' },
@@ -21,6 +22,7 @@ const themes = [
     <select id={selectId} class="theme-select" title={lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)'}>
       {themes.map((th) => <option value={th.id}>{th.name}</option>)}
     </select>
+    <span class="theme-swatch" aria-hidden="true"></span>
     <svg class="theme-select-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
       <path d="M12 3a9 9 0 1 0 0 18c1.7 0 2.4-1 2.4-2.1 0-.8-.4-1.3-.4-2 0-1.1.9-1.9 2-1.9H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
       <circle cx="7.6" cy="9.2" r="1.2" fill="var(--color-accent)"></circle>
@@ -36,18 +38,23 @@ const themes = [
     window.__siteThemeInit = true;
     const key = 'site-theme';
     const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
-    function sync(theme) {
-      document.querySelectorAll('.theme-select').forEach((el) => { el.value = theme; });
+    const isValidPref = (v) => v === 'sistem' || themes.includes(v);
+    const systemTheme = () => (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang');
+    const resolve = (pref) => (pref === 'sistem' ? systemTheme() : (themes.includes(pref) ? pref : 'terang'));
+    let pref = 'terang';
+    function sync(nextPref) {
+      document.querySelectorAll('.theme-select').forEach((el) => { if (el.value !== nextPref) el.value = nextPref; });
     }
-    function apply(theme, persist = true) {
-      if (!themes.includes(theme)) theme = 'terang';
+    function apply(nextPref, persist = true) {
+      pref = isValidPref(nextPref) ? nextPref : 'terang';
+      const theme = resolve(pref);
       document.documentElement.dataset.theme = theme;
-      sync(theme);
-      if (persist) localStorage.setItem(key, theme);
+      sync(pref);
+      if (persist) localStorage.setItem(key, pref);
     }
     function init() {
       const saved = localStorage.getItem(key);
-      apply(themes.includes(saved) ? saved : 'terang', false);
+      apply(isValidPref(saved) ? saved : (document.documentElement.dataset.theme || 'terang'), false);
       document.querySelectorAll('.theme-select').forEach((select) => {
         select.addEventListener('change', (e) => apply(e.target.value));
       });
@@ -63,8 +70,19 @@ const themes = [
       const tag = (document.activeElement?.tagName || '').toLowerCase();
       if (['input','textarea','select'].includes(tag) || document.activeElement?.isContentEditable) return;
       const current = document.documentElement.dataset.theme || 'terang';
-      const idx = themes.indexOf(current);
-      apply(themes[(idx + 1) % themes.length]);
+      apply(current === 'gelap' ? 'terang' : 'gelap');
     });
+    window.addEventListener('storage', (e) => {
+      if (e.key !== key) return;
+      const next = e.newValue || 'terang';
+      if (!isValidPref(next)) return;
+      apply(next, false);
+    });
+    const mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    if (mql) {
+      const onSystemChange = () => { if (pref === 'sistem') apply('sistem', false); };
+      if (mql.addEventListener) mql.addEventListener('change', onSystemChange);
+      else if (mql.addListener) mql.addListener(onSystemChange);
+    }
   })();
 </script>
