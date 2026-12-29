@@ -32,8 +32,15 @@ const posts = page.data;
       ) : (
         <>
           <div class="filter-bar" aria-label="Filter artikel">
+            <span class="filter-label">Filter cepat:</span>
             <a class="topic-chip" href={localePath('/artikel/', lang)} aria-current="page"><span>{i.post.allArticles}</span></a>
+            <a class="topic-chip" href={localePath('/kelas/x/', lang)}><span>{i.nav.classX}</span></a>
+            <a class="topic-chip" href={localePath('/kelas/xi/', lang)}><span>{i.nav.classXI}</span></a>
+            <a class="topic-chip" href={localePath('/kelas/xii/', lang)}><span>{i.nav.classXII}</span></a>
+            <a class="topic-chip" href={localePath('/kelas/umum/', lang)}><span>{i.nav.classUmum}</span></a>
+            <a class="topic-chip" href={localePath('/topik/ai/', lang)}><span>AI</span></a>
             <a class="topic-chip" href={localePath('/topik/tutorial/', lang)}><span>{i.post.tutorialOnly}</span></a>
+            <a class="topic-chip" href={localePath('/topik/', lang)}><span>{i.nav.topics}</span></a>
           </div>
           <div class="grid">
             {posts.map((post) => (

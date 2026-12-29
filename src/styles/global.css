@@ -823,7 +823,8 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 
 /* Article list filter */
-.filter-bar { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0 0 1rem; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0 0 1rem; align-items: center; }
+.filter-label { font-size: 0.85rem; font-weight: 700; color: var(--color-text-muted); margin-right: 0.15rem; }
 .filter-bar .topic-chip[aria-current="page"] { border-color: var(--color-accent); background: var(--color-accent-soft); color: var(--color-accent-strong); }
 
 /* Class summary */
