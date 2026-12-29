@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import ClassSummary from '../../components/ClassSummary.astro';
 import { getArtikel } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 const lang = 'id'; const i = t(lang);
@@ -9,6 +10,7 @@ const posts = (await getArtikel(lang)).filter((p) => p.data.kelas === 'XI');
 <BaseLayout title="Kelas XI" description="Materi dan catatan Informatika SMA untuk Kelas XI." lang={lang} ogKelas="XI">
   <section class="page-header"><div class="container"><p class="eyebrow">{i.classPage.eyebrow}</p><h1>Kelas XI</h1><p>{i.classPage.descPrefix} Kelas XI.</p></div></section>
   <section class="section" style="padding-top:0;"><div class="container">
+    <ClassSummary posts={posts} lang={lang} />
     {posts.length === 0 ? <p class="empty">{i.classPage.empty} Kelas XI.</p> : <div class="grid">{posts.map((post) => <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} lang={lang} />)}</div>}
   </div></section>
 </BaseLayout>

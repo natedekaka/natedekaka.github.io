@@ -1,0 +1,69 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t, type Lang } from '../lib/i18n';
+
+type Post = CollectionEntry<'artikel'> | CollectionEntry<'artikelEn'>;
+interface Props {
+  posts: Post[];
+  lang: Lang;
+}
+
+const { posts, lang } = Astro.props;
+const i = t(lang);
+
+const elemenNames: Record<string, { id: string; en: string }> = {
+  BK: { id: 'Berpikir Komputasional', en: 'Computational Thinking' },
+  TIK: { id: 'Teknologi Informasi & Komunikasi', en: 'ICT' },
+  SK: { id: 'Sistem Komputer', en: 'Computer Systems' },
+  JKI: { id: 'Jaringan Komputer & Internet', en: 'Networks & Internet' },
+  AD: { id: 'Analisis Data', en: 'Data Analysis' },
+  AP: { id: 'Algoritma & Pemrograman', en: 'Algorithms & Programming' },
+  DSI: { id: 'Dampak Sosial Informatika', en: 'Social Impact of Informatics' },
+  PLB: { id: 'Praktik Lintas Bidang', en: 'Cross-Domain Practice' },
+  'AI-Umum': { id: 'AI Umum', en: 'General AI' },
+  Lainnya: { id: 'Lainnya', en: 'Other' },
+};
+
+const total = posts.length;
+const tutorialCount = posts.filter((p) => p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')).length;
+const counts = new Map<string, number>();
+for (const p of posts) {
+  const key = p.data.elemen || 'Lainnya';
+  counts.set(key, (counts.get(key) || 0) + 1);
+}
+const elemenList = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+function elemenLabel(code: string) {
+  const item = elemenNames[code];
+  if (!item) return code;
+  return lang === 'en' ? item.en : item.id;
+}
+---
+<div class="class-summary" aria-label={lang === 'en' ? 'Class summary' : 'Ringkasan kelas'}>
+  <div class="class-summary-stats">
+    <div class="class-summary-stat">
+      <span class="class-summary-number">{total}</span>
+      <span class="class-summary-label">{lang === 'en' ? 'articles' : 'artikel'}</span>
+    </div>
+    <div class="class-summary-stat">
+      <span class="class-summary-number">{tutorialCount}</span>
+      <span class="class-summary-label">tutorial</span>
+    </div>
+    <div class="class-summary-stat">
+      <span class="class-summary-number">{elemenList.length}</span>
+      <span class="class-summary-label">{lang === 'en' ? 'elements' : 'elemen'}</span>
+    </div>
+  </div>
+  <div class="class-summary-elemen">
+    <p class="class-summary-title">{lang === 'en' ? 'By curriculum element' : 'Per elemen kurikulum'}</p>
+    <ul class="class-summary-chips">
+      {elemenList.map(([code, count]) => (
+        <li class="class-summary-chip">
+          <span class="class-summary-chip-code">{code}</span>
+          <span class="class-summary-chip-name">{elemenLabel(code)}</span>
+          <span class="class-summary-chip-count">{count}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>
