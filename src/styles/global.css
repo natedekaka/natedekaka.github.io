@@ -44,10 +44,10 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
   top: 0;
   z-index: 20;
   background:
-    radial-gradient(620px 150px at 8% 0%, color-mix(in srgb, var(--color-accent-soft) 62%, transparent), transparent 72%),
-    color-mix(in srgb, var(--color-bg) 92%, transparent);
+    radial-gradient(1100px 280px at 8% 0%, color-mix(in srgb, var(--color-accent) 45%, var(--color-accent-soft)), transparent 58%),
+    linear-gradient(180deg, color-mix(in srgb, var(--color-accent-soft) 75%, var(--color-surface)) 0%, color-mix(in srgb, var(--color-accent-soft) 40%, var(--color-surface)) 100%);
   backdrop-filter: blur(10px) saturate(1.2);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-accent) 16%, var(--color-border));
+  border-bottom: 1px solid color-mix(in srgb, var(--color-accent) 28%, var(--color-border));
   transition: box-shadow 180ms ease, border-color 180ms ease;
 }
 .site-header::after {
