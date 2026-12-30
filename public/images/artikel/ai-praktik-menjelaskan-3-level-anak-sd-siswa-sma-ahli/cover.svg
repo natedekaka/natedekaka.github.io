@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI Praktik: Menjelaskan dengan 3 Level</title>
+  <desc id="desc">Diagram tiga kartu level penjelasan: Anak SD, Siswa SMA, dan Ahli untuk satu topik yang sama.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#eef6f5"/>
+    </linearGradient>
+    <style>
+      .title{font:700 44px 'Segoe UI',Inter,Arial,sans-serif;fill:#16324f}
+      .sub{font:400 24px 'Segoe UI',Inter,Arial,sans-serif;fill:#4b647a}
+      .label{font:700 24px 'Segoe UI',Inter,Arial,sans-serif;fill:#16324f}
+      .body{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#35516a}
+      .small{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b7288}
+      .badge{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#0f766e}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#7aa7a0" />
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="110" r="140" fill="#dff3ef" opacity="0.9"/>
+  <circle cx="140" cy="560" r="170" fill="#e6eefc" opacity="0.9"/>
+  <text x="70" y="92" class="badge">CATATAN AI DAN INFORMATIKA NATE</text>
+  <text x="70" y="150" class="title">Minta AI Menjelaskan dengan 3 Level</text>
+  <text x="70" y="190" class="sub">Satu topik sulit → dijelaskan bertahap sampai benar-benar paham</text>
+
+  <!-- Topic pill -->
+  <rect x="70" y="225" rx="18" ry="18" width="520" height="54" fill="#ffffff" stroke="#cfe0ea"/>
+  <circle cx="98" cy="252" r="8" fill="#0f766e"/>
+  <text x="118" y="259" class="body">Topik contoh: "Bagaimana AI mengenali gambar?"</text>
+
+  <!-- Cards -->
+  <g transform="translate(70,320)">
+    <rect rx="20" ry="20" width="320" height="230" fill="#ffffff" stroke="#bfe3d8" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="120" height="36" fill="#e9f8f2"/>
+    <text x="40" y="48" class="badge" fill="#0f766e">LEVEL 1</text>
+    <text x="24" y="96" class="label">Anak SD</text>
+    <text x="24" y="132" class="body">Bahasa sederhana,</text>
+    <text x="24" y="158" class="body">contoh sehari-hari,</text>
+    <text x="24" y="184" class="body">kalimat pendek.</text>
+    <text x="24" y="214" class="small">"Seperti belajar dari banyak foto."</text>
+  </g>
+
+  <g transform="translate(440,320)">
+    <rect rx="20" ry="20" width="320" height="230" fill="#ffffff" stroke="#c9d9f2" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="120" height="36" fill="#eef4ff"/>
+    <text x="40" y="48" class="badge" fill="#2f5ea8">LEVEL 2</text>
+    <text x="24" y="96" class="label">Siswa SMA</text>
+    <text x="24" y="132" class="body">Istilah kunci dijelaskan,</text>
+    <text x="24" y="158" class="body">alur proses,</text>
+    <text x="24" y="184" class="body">contoh + latihan cek.</text>
+    <text x="24" y="214" class="small">"Data, pola, model, evaluasi."</text>
+  </g>
+
+  <g transform="translate(810,320)">
+    <rect rx="20" ry="20" width="320" height="230" fill="#ffffff" stroke="#eadcc5" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="120" height="36" fill="#fbf5e8"/>
+    <text x="40" y="48" class="badge" fill="#9a6700">LEVEL 3</text>
+    <text x="24" y="96" class="label">Ahli</text>
+    <text x="24" y="132" class="body">Istilah teknis tepat,</text>
+    <text x="24" y="158" class="body">asumsi &amp; batasan,</text>
+    <text x="24" y="184" class="body">trade-off/risiko.</text>
+    <text x="24" y="214" class="small">"Dataset, generalisasi, bias."</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M395 435 L430 435" stroke="#7aa7a0" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M765 435 L800 435" stroke="#7aa7a0" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+</svg>
