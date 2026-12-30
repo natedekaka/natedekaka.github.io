@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI Praktik: Memperbaiki Jawaban AI dengan Prompt Lanjutan</title>
+  <desc id="desc">Diagram tiga langkah: jawaban AI berantakan, prompt lanjutan, hasil rapi sesuai format.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#eef7f2"/>
+    </linearGradient>
+    <style>
+      .badge{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#0f766e}
+      .title{font:700 44px 'Segoe UI',Inter,Arial,sans-serif;fill:#16324f}
+      .sub{font:400 24px 'Segoe UI',Inter,Arial,sans-serif;fill:#4b647a}
+      .label{font:700 24px 'Segoe UI',Inter,Arial,sans-serif;fill:#16324f}
+      .body{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#35516a}
+      .small{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b7288}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#7aa7a0" />
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="140" fill="#dff3ef" opacity="0.9"/>
+  <circle cx="120" cy="560" r="170" fill="#e8eefc" opacity="0.9"/>
+  <text x="70" y="92" class="badge">CATATAN AI DAN INFORMATIKA NATE</text>
+  <text x="70" y="150" class="title">Memperbaiki Jawaban AI dengan Prompt Lanjutan</text>
+  <text x="70" y="190" class="sub">Dari jawaban berantakan menjadi ringkas, rapi, dan sesuai format</text>
+
+  <g transform="translate(70,300)">
+    <rect rx="20" ry="20" width="320" height="250" fill="#ffffff" stroke="#f0c9c9" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="120" height="36" fill="#fff1f1"/>
+    <text x="40" y="48" class="badge" fill="#b45353">MASALAH</text>
+    <text x="24" y="96" class="label">Jawaban Awal</text>
+    <text x="24" y="132" class="body">Terlalu panjang,</text>
+    <text x="24" y="158" class="body">format berantakan,</text>
+    <text x="24" y="184" class="body">tidak sesuai kebutuhan.</text>
+    <text x="24" y="220" class="small">"Belum bisa langsung dipakai."</text>
+  </g>
+
+  <g transform="translate(440,300)">
+    <rect rx="20" ry="20" width="320" height="250" fill="#ffffff" stroke="#c9d9f2" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="150" height="36" fill="#eef4ff"/>
+    <text x="40" y="48" class="badge" fill="#2f5ea8">PROMPT LANJUTAN</text>
+    <text x="24" y="96" class="label">Perbaiki</text>
+    <text x="24" y="132" class="body">Beri batasan jelas,</text>
+    <text x="24" y="158" class="body">tentukan format,</text>
+    <text x="24" y="184" class="body">minta revisi bertahap.</text>
+    <text x="24" y="220" class="small">"Singkatkan, buat tabel, cek ulang."</text>
+  </g>
+
+  <g transform="translate(810,300)">
+    <rect rx="20" ry="20" width="320" height="250" fill="#ffffff" stroke="#bfe3d8" stroke-width="2"/>
+    <rect x="24" y="24" rx="14" ry="14" width="100" height="36" fill="#e9f8f2"/>
+    <text x="40" y="48" class="badge" fill="#0f766e">HASIL</text>
+    <text x="24" y="96" class="label">Jawaban Rapi</text>
+    <text x="24" y="132" class="body">Ringkas,</text>
+    <text x="24" y="158" class="body">mudah dibaca,</text>
+    <text x="24" y="184" class="body">sesuai format yang diminta.</text>
+    <text x="24" y="220" class="small">"Siap dipakai dan dicek."</text>
+  </g>
+
+  <path d="M395 425 L430 425" stroke="#7aa7a0" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M765 425 L800 425" stroke="#7aa7a0" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+</svg>
