@@ -1,21 +1,22 @@
 :root,
 [data-theme="terang"] {
-  --color-bg: #f8fafc;
+  /* Varian A: Indigo akademik (utama) + teal pendukung AI/info */
+  --color-bg: #f7f8fc;
   --color-surface: #ffffff;
-  --color-surface-alt: #f1f5f9;
-  --color-text: #0f172a;
-  --color-text-muted: #475569;
-  --color-border: #e2e8f0;
-  --color-accent: #0f766e;
-  --color-accent-strong: #115e59;
-  --color-accent-soft: #ccfbf1;
-  --color-focus: #0d9488;
-  --color-code-bg: #0f172a;
-  --color-code-text: #e2e8f0;
-  --color-inline-code-bg: #e2e8f0;
-  --color-hero-glow: rgba(15, 118, 110, 0.08);
+  --color-surface-alt: #eef2f8;
+  --color-text: #111827;
+  --color-text-muted: #4b5568;
+  --color-border: #dbe3ee;
+  --color-accent: #3730a3;
+  --color-accent-strong: #312e81;
+  --color-accent-soft: #e0e7ff;
+  --color-focus: #4f46e5;
+  --color-code-bg: #111827;
+  --color-code-text: #e5e7eb;
+  --color-inline-code-bg: #e8ecf5;
+  --color-hero-glow: rgba(55, 48, 163, 0.10);
   --radius: 12px;
-  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 16px rgba(15, 23, 42, 0.04);
+  --shadow: 0 1px 2px rgba(17, 24, 39, 0.04), 0 6px 16px rgba(17, 24, 39, 0.04);
   --max-width: 1120px;
 }
 
@@ -56,20 +57,20 @@
 }
 
 [data-theme="gelap"] {
-  --color-bg: #0f172a;
-  --color-surface: #111c33;
-  --color-surface-alt: #18243f;
-  --color-text: #e5eefb;
-  --color-text-muted: #a8b8d0;
-  --color-border: #24324f;
-  --color-accent: #2dd4bf;
-  --color-accent-strong: #5eead4;
-  --color-accent-soft: #153b3a;
-  --color-focus: #2dd4bf;
+  --color-bg: #0b1220;
+  --color-surface: #121a2b;
+  --color-surface-alt: #182235;
+  --color-text: #edf2fb;
+  --color-text-muted: #b3c0d6;
+  --color-border: #2a3852;
+  --color-accent: #818cf8;
+  --color-accent-strong: #a5b4fc;
+  --color-accent-soft: #1e2342;
+  --color-focus: #a5b4fc;
   --color-code-bg: #020617;
   --color-code-text: #e2e8f0;
   --color-inline-code-bg: #1e293b;
-  --color-hero-glow: rgba(45, 212, 191, 0.1);
+  --color-hero-glow: rgba(129, 140, 248, 0.14);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
@@ -80,14 +81,14 @@
   --color-text: #1f2d22;
   --color-text-muted: #526357;
   --color-border: #dbe7dd;
-  --color-accent: #2f855a;
+  --color-accent: #2f7a55;
   --color-accent-strong: #276749;
   --color-accent-soft: #dcfce7;
-  --color-focus: #38a169;
+  --color-focus: #34a06a;
   --color-code-bg: #1f2d22;
   --color-code-text: #e8f3ea;
   --color-inline-code-bg: #e3eee5;
-  --color-hero-glow: rgba(47, 133, 90, 0.08);
+  --color-hero-glow: rgba(47, 122, 85, 0.08);
   --shadow: 0 1px 2px rgba(31, 45, 34, 0.04), 0 6px 16px rgba(31, 45, 34, 0.04);
 }
 
@@ -119,7 +120,7 @@
   --color-accent: #be185d;
   --color-accent-strong: #9d174d;
   --color-accent-soft: #fce7f3;
-  --color-focus: #be185d;
+  --color-focus: #db2777;
   --color-code-bg: #2b1620;
   --color-code-text: #fce7f3;
   --color-inline-code-bg: #fce7f3;
@@ -134,13 +135,13 @@
   --color-text: #292015;
   --color-text-muted: #5c4a2e;
   --color-border: #f3e3b8;
-  --color-accent: #a16207;
-  --color-accent-strong: #854d0e;
+  --color-accent: #92400e;
+  --color-accent-strong: #78350f;
   --color-accent-soft: #fef9c3;
-  --color-focus: #a16207;
+  --color-focus: #b45309;
   --color-code-bg: #292015;
   --color-code-text: #fef9c3;
   --color-inline-code-bg: #fef9c3;
-  --color-hero-glow: rgba(161, 98, 7, 0.10);
+  --color-hero-glow: rgba(146, 64, 14, 0.10);
   --shadow: 0 1px 2px rgba(41, 32, 21, 0.04), 0 6px 16px rgba(41, 32, 21, 0.04);
 }

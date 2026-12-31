@@ -46,24 +46,28 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       </div>
       <div class="quick-links" aria-label={i.home.shortcuts}>
         <a class="quick-link" href={localePath('/kelas/x/', lang)}>
+          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <small>Informatika SMA</small>
           <span class="quick-link-title">{i.nav.classX}</span>
           <span class="quick-link-meta">{x.count} {i.home.articleCount}</span>
           <span class="quick-link-topics">{x.topikUnggulan.join(' · ')}</span>
         </a>
         <a class="quick-link" href={localePath('/kelas/xi/', lang)}>
+          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <small>Informatika SMA</small>
           <span class="quick-link-title">{i.nav.classXI}</span>
           <span class="quick-link-meta">{xi.count} {i.home.articleCount}</span>
           <span class="quick-link-topics">{xi.topikUnggulan.join(' · ')}</span>
         </a>
         <a class="quick-link" href={localePath('/kelas/xii/', lang)}>
+          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <small>Informatika SMA</small>
           <span class="quick-link-title">{i.nav.classXII}</span>
           <span class="quick-link-meta">{xii.count} {i.home.articleCount}</span>
           <span class="quick-link-topics">{xii.topikUnggulan.join(' · ')}</span>
         </a>
         <a class="quick-link" href={localePath('/topik/ai/', lang)}>
+          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
           <small>{i.post.topic}</small>
           <span class="quick-link-title">AI</span>
           <span class="quick-link-meta">{aiCount} {i.home.articleCount}</span>
@@ -99,21 +103,25 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       </div>
       <div class="path-grid">
         <a class="path-card" href={localePath('/kelas/x/', lang)}>
+          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <span class="path-label">Kelas X</span>
           <strong>Dasar Informatika</strong>
           <span>Komputer, berpikir komputasional, dan pengenalan internet.</span>
         </a>
         <a class="path-card" href={localePath('/kelas/xi/', lang)}>
+          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <span class="path-label">Kelas XI</span>
           <strong>Logika &amp; praktik</strong>
           <span>Algoritma, jaringan, data, dan penggunaan AI yang aman.</span>
         </a>
         <a class="path-card" href={localePath('/kelas/xii/', lang)}>
+          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
           <span class="path-label">Kelas XII</span>
           <strong>Proyek &amp; penerapan</strong>
           <span>Strategi algoritmik, proyek digital, dan persiapan lanjut.</span>
         </a>
         <a class="path-card" href={localePath('/topik/ai/', lang)}>
+          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
           <span class="path-label">AI &amp; Guru</span>
           <strong>AI untuk belajar</strong>
           <span>Literasi AI, etika, prompt, dan pemanfaatan praktis di kelas.</span>
