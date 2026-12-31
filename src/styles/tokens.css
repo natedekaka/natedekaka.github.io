@@ -10,6 +10,7 @@
   --color-accent: #3730a3;
   --color-accent-strong: #312e81;
   --color-accent-soft: #e0e7ff;
+  --color-on-accent: #ffffff;
   --color-focus: #4f46e5;
   --color-code-bg: #111827;
   --color-code-text: #e5e7eb;
@@ -66,6 +67,7 @@
   --color-accent: #818cf8;
   --color-accent-strong: #a5b4fc;
   --color-accent-soft: #1e2342;
+  --color-on-accent: #0b1220;
   --color-focus: #a5b4fc;
   --color-code-bg: #020617;
   --color-code-text: #e2e8f0;

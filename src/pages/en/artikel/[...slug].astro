@@ -60,7 +60,7 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
         <p class="meta-line">{i.post.tags}: {post.data.tags.map((tag) => <span class="tag-chip">{tag}</span>)}</p>
       )}
       {toc.length >= 2 && (
-        <details class="toc" open>
+        <details class="toc">
           <summary class="toc-title">{i.post.toc}</summary>
           <ol class="toc-list-nav">
             {toc.map((h) => (

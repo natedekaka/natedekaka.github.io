@@ -180,7 +180,7 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
           const key = 'site-theme';
           const themes = ['terang','kertas','laut','hutan','ungu','pink','gelap'];
           const saved = localStorage.getItem(key);
-          const pref = (saved === 'sistem' || themes.includes(saved)) ? saved : 'terang';
+          const pref = (saved === 'sistem' || themes.includes(saved)) ? saved : 'sistem';
           const systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
           const theme = pref === 'sistem' ? (systemDark ? 'gelap' : 'terang') : pref;
           document.documentElement.dataset.theme = theme;
@@ -195,5 +195,26 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
       <slot />
     </main>
     <Footer lang={lang} />
+    <script is:inline define:vars={{ tableHint: lang === 'en' ? 'Swipe to see more →' : 'Geser untuk lihat selengkapnya →' }}>
+      (() => {
+        document.querySelectorAll('.prose table').forEach((table) => {
+          if (table.parentElement?.classList.contains('table-scroll-inner')) return;
+          const wrap = document.createElement('div');
+          wrap.className = 'table-scroll';
+          const hint = document.createElement('p');
+          hint.className = 'table-scroll-hint';
+          hint.textContent = tableHint;
+          const inner = document.createElement('div');
+          inner.className = 'table-scroll-inner';
+          inner.setAttribute('tabindex', '0');
+          inner.setAttribute('role', 'region');
+          inner.setAttribute('aria-label', tableHint.replace(' →', ''));
+          table.parentNode.insertBefore(wrap, table);
+          wrap.appendChild(hint);
+          wrap.appendChild(inner);
+          inner.appendChild(table);
+        });
+      })();
+    </script>
   </body>
 </html>

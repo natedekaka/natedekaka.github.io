@@ -74,59 +74,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
           <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
         </a>
       </div>
-      <div class="hero-panel" aria-label="Ringkasan situs">
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelFocusLabel}</span>
-          <p>{i.home.panelFocus}</p>
-        </div>
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelContentLabel}</span>
-          <p>{i.home.panelContent}</p>
-        </div>
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelForLabel}</span>
-          <p>{i.home.panelFor}</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">Jalur Belajar</p>
-          <h2>Mulai dari yang paling cocok</h2>
-          <p>Pilih jalur sesuai kelas atau kebutuhan. Panduan lengkap ada di halaman Mulai di Sini.</p>
-        </div>
-        <a class="section-link" href={localePath('/mulai/', lang)}>Lihat panduan →</a>
-      </div>
-      <div class="path-grid">
-        <a class="path-card" href={localePath('/kelas/x/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Kelas X</span>
-          <strong>Dasar Informatika</strong>
-          <span>Komputer, berpikir komputasional, dan pengenalan internet.</span>
-        </a>
-        <a class="path-card" href={localePath('/kelas/xi/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Kelas XI</span>
-          <strong>Logika &amp; praktik</strong>
-          <span>Algoritma, jaringan, data, dan penggunaan AI yang aman.</span>
-        </a>
-        <a class="path-card" href={localePath('/kelas/xii/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Kelas XII</span>
-          <strong>Proyek &amp; penerapan</strong>
-          <span>Strategi algoritmik, proyek digital, dan persiapan lanjut.</span>
-        </a>
-        <a class="path-card" href={localePath('/topik/ai/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
-          <span class="path-label">AI &amp; Guru</span>
-          <strong>AI untuk belajar</strong>
-          <span>Literasi AI, etika, prompt, dan pemanfaatan praktis di kelas.</span>
-        </a>
-      </div>
+      <p class="hero-summary">Materi Informatika SMA (Kelas X–XII), catatan AI, dan dokumentasi kegiatan belajar — untuk siswa, guru, dan pembaca umum.</p>
     </div>
   </section>
 
@@ -185,7 +133,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       {kegiatan.length === 0 ? (
         <p class="empty">{i.home.noActivities} <code>content/kegiatan/</code>.</p>
       ) : (
-        <div class="grid">
+        <div class="grid grid-wide-cards">
           {kegiatan.map((post) => (
             <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} />
           ))}

@@ -80,59 +80,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
           <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
         </a>
       </div>
-      <div class="hero-panel" aria-label="Site overview">
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelFocusLabel}</span>
-          <p>{i.home.panelFocus}</p>
-        </div>
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelContentLabel}</span>
-          <p>{i.home.panelContent}</p>
-        </div>
-        <div class="hero-panel-item">
-          <span class="hero-panel-label">{i.home.panelForLabel}</span>
-          <p>{i.home.panelFor}</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">Learning Paths</p>
-          <h2>Start where it fits you</h2>
-          <p>Pick a path by grade or need. The full curated guide is on the Start Here page.</p>
-        </div>
-        <a class="section-link" href={localePath('/mulai/', lang)}>View guide →</a>
-      </div>
-      <div class="path-grid">
-        <a class="path-card" href={localePath('/kelas/x/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Grade 10</span>
-          <strong>Informatics basics</strong>
-          <span>Computers, computational thinking, and internet fundamentals.</span>
-        </a>
-        <a class="path-card" href={localePath('/kelas/xi/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Grade 11</span>
-          <strong>Logic &amp; practice</strong>
-          <span>Algorithms, networks, data, and safe AI use.</span>
-        </a>
-        <a class="path-card" href={localePath('/kelas/xii/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <span class="path-label">Grade 12</span>
-          <strong>Projects &amp; application</strong>
-          <span>Algorithmic strategies, digital projects, and next steps.</span>
-        </a>
-        <a class="path-card" href={localePath('/topik/ai/', lang)}>
-          <span class="path-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
-          <span class="path-label">AI &amp; Teachers</span>
-          <strong>AI for learning</strong>
-          <span>AI literacy, ethics, prompts, and practical classroom use.</span>
-        </a>
-      </div>
+      <p class="hero-summary">High school Informatics materials (Grades 10–12), AI notes, and learning activity documentation — for students, teachers, and curious readers.</p>
     </div>
   </section>
 
@@ -191,7 +139,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       {kegiatan.length === 0 ? (
         <p class="empty">{i.home.noActivities} <code>content/en/kegiatan/</code>.</p>
       ) : (
-        <div class="grid">
+        <div class="grid grid-wide-cards">
           {kegiatan.map(({ post, fallback }) => (
             <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} />
           ))}

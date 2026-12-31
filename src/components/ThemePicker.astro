@@ -39,13 +39,13 @@ const themes = [
     const themes = ['terang','kertas','laut','hutan','ungu','pink','gelap'];
     const isValidPref = (v) => v === 'sistem' || themes.includes(v);
     const systemTheme = () => (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang');
-    const resolve = (pref) => (pref === 'sistem' ? systemTheme() : (themes.includes(pref) ? pref : 'terang'));
-    let pref = 'terang';
+    const resolve = (pref) => (pref === 'sistem' ? systemTheme() : (themes.includes(pref) ? pref : 'sistem'));
+    let pref = 'sistem';
     function sync(nextPref) {
       document.querySelectorAll('.theme-select').forEach((el) => { if (el.value !== nextPref) el.value = nextPref; });
     }
     function apply(nextPref, persist = true) {
-      pref = isValidPref(nextPref) ? nextPref : 'terang';
+      pref = isValidPref(nextPref) ? nextPref : 'sistem';
       const theme = resolve(pref);
       document.documentElement.dataset.theme = theme;
       sync(pref);
@@ -53,7 +53,7 @@ const themes = [
     }
     function init() {
       const saved = localStorage.getItem(key);
-      apply(isValidPref(saved) ? saved : (document.documentElement.dataset.theme || 'terang'), false);
+      apply(isValidPref(saved) ? saved : 'sistem', false);
       document.querySelectorAll('.theme-select').forEach((select) => {
         select.addEventListener('change', (e) => apply(e.target.value));
       });
