@@ -128,20 +128,3 @@
   --shadow: 0 1px 2px rgba(43, 22, 32, 0.04), 0 6px 16px rgba(43, 22, 32, 0.04);
 }
 
-[data-theme="kuning"] {
-  --color-bg: #fffbeb;
-  --color-surface: #fffdf5;
-  --color-surface-alt: #fef3c7;
-  --color-text: #292015;
-  --color-text-muted: #5c4a2e;
-  --color-border: #f3e3b8;
-  --color-accent: #92400e;
-  --color-accent-strong: #78350f;
-  --color-accent-soft: #fef9c3;
-  --color-focus: #b45309;
-  --color-code-bg: #292015;
-  --color-code-text: #fef9c3;
-  --color-inline-code-bg: #fef9c3;
-  --color-hero-glow: rgba(146, 64, 14, 0.10);
-  --shadow: 0 1px 2px rgba(41, 32, 21, 0.04), 0 6px 16px rgba(41, 32, 21, 0.04);
-}

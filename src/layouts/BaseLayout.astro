@@ -178,7 +178,7 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
       (() => {
         try {
           const key = 'site-theme';
-          const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
+          const themes = ['terang','kertas','laut','hutan','ungu','pink','gelap'];
           const saved = localStorage.getItem(key);
           const pref = (saved === 'sistem' || themes.includes(saved)) ? saved : 'terang';
           const systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;

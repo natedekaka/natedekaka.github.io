@@ -12,7 +12,6 @@ const themes = [
   { id: 'hutan', name: lang === 'en' ? 'Forest' : 'Hutan' },
   { id: 'ungu', name: lang === 'en' ? 'Purple' : 'Ungu' },
   { id: 'pink', name: 'Pink' },
-  { id: 'kuning', name: lang === 'en' ? 'Yellow' : 'Kuning' },
   { id: 'gelap', name: lang === 'en' ? 'Dark' : 'Gelap' },
 ];
 ---
@@ -37,7 +36,7 @@ const themes = [
     if (window.__siteThemeInit) return;
     window.__siteThemeInit = true;
     const key = 'site-theme';
-    const themes = ['terang','kertas','laut','hutan','ungu','pink','kuning','gelap'];
+    const themes = ['terang','kertas','laut','hutan','ungu','pink','gelap'];
     const isValidPref = (v) => v === 'sistem' || themes.includes(v);
     const systemTheme = () => (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang');
     const resolve = (pref) => (pref === 'sistem' ? systemTheme() : (themes.includes(pref) ? pref : 'terang'));
