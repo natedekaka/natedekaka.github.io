@@ -926,3 +926,15 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
 .checklist input[type="checkbox"] { margin-top:0.2rem; width:1.05rem; height:1.05rem; accent-color: var(--color-accent); flex:0 0 auto; }
 .checklist .item-meta { display:block; color:var(--color-text-muted); font-size:0.86rem; margin-top:0.15rem; }
 .progress-note { color:var(--color-text-muted); font-size:0.9rem; margin-top:0.75rem; }
+
+/* Author + follow CTA */
+.author-cta { margin: 1.75rem 0 0; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: 16px; background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent-soft) 35%, var(--color-surface)) 0%, var(--color-surface) 100%); display: grid; gap: 1rem; }
+.author-card { display: flex; gap: 1rem; align-items: flex-start; }
+.author-avatar { width: 72px; height: 72px; border-radius: 999px; object-fit: cover; object-position: center 20%; border: 3px solid var(--color-surface); box-shadow: 0 0 0 1px var(--color-border); flex: 0 0 auto; }
+.author-body { min-width: 0; }
+.author-eyebrow { margin: 0 0 0.25rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-accent-strong); }
+.author-name { margin: 0; font-size: 1.2rem; line-height: 1.3; }
+.author-bio, .follow-text { margin: 0.45rem 0 0; color: var(--color-text-muted); max-width: 62ch; }
+.author-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.85rem; }
+.follow-card { padding-top: 1rem; border-top: 1px solid var(--color-border); }
+@media (max-width: 640px) { .author-card { flex-direction: column; } .author-avatar { width: 64px; height: 64px; } }

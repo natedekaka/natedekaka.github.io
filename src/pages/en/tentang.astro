@@ -3,8 +3,26 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { t, localePath, withBase } from '../../lib/i18n';
 const lang = 'en';
 const i = t(lang);
+const profileSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Daniarsyah (Nate)',
+    jobTitle: 'Informatics Teacher',
+    description: 'High school Informatics teacher and author of Catatan AI dan Informatika Nate.',
+    image: new URL(withBase('/images/profil/daniarsyah-nate.jpg'), Astro.site).toString(),
+    url: new URL(Astro.url.pathname, Astro.site).toString(),
+    sameAs: [
+      'https://github.com/natedekaka',
+      'https://www.instagram.com/natedekaka',
+      'https://x.com/DekakaNate',
+      'https://wa.me/6282133333045'
+    ]
+  }
+};
 ---
-<BaseLayout title={i.nav.about} description="About Daniarsyah (Nate), Informatics teacher, and the purpose of Catatan AI dan Informatika Nate." lang={lang}>
+<BaseLayout title={i.nav.about} description="About Daniarsyah (Nate), Informatics teacher, and the purpose of Catatan AI dan Informatika Nate." lang={lang} extraSchema={profileSchema}>
   <section class="page-header">
     <div class="container">
       <div class="about-hero">

@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
 import ShareBar from '../../../components/ShareBar.astro';
+import ArticleAuthorCta from '../../../components/ArticleAuthorCta.astro';
 import { getArtikel, formatDate, kelasLabel, topikLabel, compareNewest } from '../../../lib/content';
 import { t, localePath } from '../../../lib/i18n';
 
@@ -80,6 +81,7 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
         </section>
       )}
       <ShareBar url={new URL(Astro.url.pathname, Astro.site).toString()} title={post.data.title} lang={lang} />
+      <ArticleAuthorCta lang={lang} />
       {(newer || older) && (
         <nav class="post-nav" aria-label={i.post.navLabel}>
           <div class="post-nav-item">

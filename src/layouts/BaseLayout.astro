@@ -16,6 +16,7 @@ interface Props {
   modifiedTime?: string;
   ogKelas?: string;
   ogAI?: boolean;
+  extraSchema?: Record<string, unknown> | Record<string, unknown>[];
 }
 const lang = Astro.props.lang ?? 'id';
 const i = t(lang);
@@ -30,6 +31,7 @@ const {
   modifiedTime,
   ogKelas,
   ogAI = false,
+  extraSchema,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const fullTitle = title === i.siteName ? title : `${title} | ${i.siteName}`;
@@ -171,6 +173,7 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
     {articleSchema && <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />}
     {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
+    {extraSchema && <script type="application/ld+json" set:html={JSON.stringify(extraSchema)} />}
     <script is:inline>
       (() => {
         try {
