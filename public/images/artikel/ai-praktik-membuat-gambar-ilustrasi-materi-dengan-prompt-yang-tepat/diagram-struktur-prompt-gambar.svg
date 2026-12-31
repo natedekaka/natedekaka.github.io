@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Struktur prompt gambar ilustrasi materi</title>
+  <desc id="desc">Enam bagian prompt: subjek, konteks audiens, gaya visual, komposisi, warna suasana, dan batasan.</desc>
+  <style>
+    .h { font: 700 30px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+    .num { font: 700 16px 'Segoe UI', Arial, sans-serif; fill: #4f46e5; }
+    .label { font: 700 19px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .txt { font: 400 15px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    .ex { font: 400 14px ui-monospace, 'SFMono-Regular', monospace; fill: #334155; }
+  </style>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <text x="60" y="58" class="h">Struktur prompt gambar yang layak untuk slide</text>
+  <text x="60" y="88" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#475569">Semakin jelas pesan visualnya, semakin kecil kemungkinan hasil AI melenceng.</text>
+
+  <rect x="60" y="120" width="330" height="120" rx="16" class="box"/>
+  <text x="85" y="150" class="num">1</text><text x="110" y="150" class="label">Subjek utama</text>
+  <text x="85" y="178" class="txt">Konsep/objek apa yang harus terlihat?</text>
+  <text x="85" y="210" class="ex">"ilustrasi konsep jejak digital"</text>
+
+  <rect x="435" y="120" width="330" height="120" rx="16" class="box"/>
+  <text x="460" y="150" class="num">2</text><text x="485" y="150" class="label">Konteks &amp; audiens</text>
+  <text x="460" y="178" class="txt">Untuk siapa? Dipakai di mana?</text>
+  <text x="460" y="210" class="ex">"untuk slide siswa SMA"</text>
+
+  <rect x="810" y="120" width="330" height="120" rx="16" class="box"/>
+  <text x="835" y="150" class="num">3</text><text x="860" y="150" class="label">Gaya visual</text>
+  <text x="835" y="178" class="txt">Flat, ikon, foto-realistik, dll.</text>
+  <text x="835" y="210" class="ex">"ilustrasi flat, sederhana"</text>
+
+  <rect x="60" y="280" width="330" height="120" rx="16" class="box"/>
+  <text x="85" y="310" class="num">4</text><text x="110" y="310" class="label">Komposisi</text>
+  <text x="85" y="338" class="txt">Tata letak, ruang kosong, rasio.</text>
+  <text x="85" y="370" class="ex">"16:9, ruang teks di kanan"</text>
+
+  <rect x="435" y="280" width="330" height="120" rx="16" class="box"/>
+  <text x="460" y="310" class="num">5</text><text x="485" y="310" class="label">Warna &amp; suasana</text>
+  <text x="460" y="338" class="txt">Mood yang mendukung materi.</text>
+  <text x="460" y="370" class="ex">"warna biru-hijau, bersih, tenang"</text>
+
+  <rect x="810" y="280" width="330" height="120" rx="16" class="box"/>
+  <text x="835" y="310" class="num">6</text><text x="860" y="310" class="label">Batasan / hindari</text>
+  <text x="835" y="338" class="txt">Apa yang tidak boleh muncul?</text>
+  <text x="835" y="370" class="ex">"tanpa teks kecil, tanpa wajah nyata"</text>
+
+  <rect x="60" y="440" width="1080" height="74" rx="14" fill="#eef2ff" stroke="#a5b4fc" stroke-width="2"/>
+  <text x="90" y="472" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" fill="#3730a3">Tips slide:</text>
+  <text x="190" y="472" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#334155">1 pesan visual, kontras cukup, sedikit elemen, dan sisakan ruang untuk judul/teks guru.</text>
+</svg>
