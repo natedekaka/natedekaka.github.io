@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Tips subtitle rapi dan mudah dibaca</title>
+  <desc id="desc">Empat tips: baris pendek, timing pas, koreksi istilah, kontras terbaca.</desc>
+  <style>
+    .h { font: 700 30px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .box { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+    .label { font: 700 19px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .txt { font: 400 15px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    .good { font: 400 14px 'Segoe UI', Arial, sans-serif; fill: #047857; }
+    .bad { font: 400 14px 'Segoe UI', Arial, sans-serif; fill: #b91c1c; }
+  </style>
+  <rect width="1200" height="500" fill="#f8fafc"/>
+  <text x="60" y="58" class="h">Tips subtitle yang rapi dan mudah dibaca</text>
+  <text x="60" y="88" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#475569">Subtitle yang baik membantu paham, bukan mengalihkan perhatian.</text>
+
+  <rect x="60" y="120" width="250" height="280" rx="16" class="box"/>
+  <text x="85" y="155" class="label">1. Baris pendek</text>
+  <text x="85" y="190" class="bad">❌ Satu kalimat panjang</text>
+  <text x="85" y="212" class="bad">tanpa jeda yang pas.</text>
+  <text x="85" y="250" class="good">✅ Pecah jadi 1–2 baris.</text>
+  <text x="85" y="272" class="good">Maksimal mudah dibaca.</text>
+  <text x="85" y="320" class="txt">Jangan pakai paragraf</text>
+  <text x="85" y="342" class="txt">panjang di layar.</text>
+
+  <rect x="340" y="120" width="250" height="280" rx="16" class="box"/>
+  <text x="365" y="155" class="label">2. Timing pas</text>
+  <text x="365" y="190" class="txt">Subtitle muncul saat</text>
+  <text x="365" y="212" class="txt">kalimat diucapkan.</text>
+  <text x="365" y="250" class="bad">❌ Terlalu cepat/hilang.</text>
+  <text x="365" y="280" class="good">✅ Cukup waktu baca.</text>
+  <text x="365" y="320" class="txt">Cek di HP, karena layar</text>
+  <text x="365" y="342" class="txt">lebih kecil.</text>
+
+  <rect x="620" y="120" width="250" height="280" rx="16" class="box"/>
+  <text x="645" y="155" class="label">3. Koreksi makna</text>
+  <text x="645" y="190" class="bad">❌ "OTP code" jadi kata asing</text>
+  <text x="645" y="212" class="bad">yang salah/aneh.</text>
+  <text x="645" y="250" class="good">✅ Perbaiki nama,</text>
+  <text x="645" y="272" class="good">istilah, singkatan.</text>
+  <text x="645" y="320" class="txt">Terjemahan: utamakan</text>
+  <text x="645" y="342" class="txt">makna, bukan kata per kata.</text>
+
+  <rect x="900" y="120" width="240" height="280" rx="16" class="box"/>
+  <text x="925" y="155" class="label">4. Kontras jelas</text>
+  <rect x="930" y="185" width="180" height="70" rx="8" fill="#1e293b"/>
+  <rect x="950" y="215" width="140" height="24" rx="6" fill="#000" fill-opacity="0.7"/>
+  <text x="965" y="232" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#fff">Teks mudah dibaca</text>
+  <text x="925" y="290" class="good">✅ Teks putih, latar gelap.</text>
+  <text x="925" y="320" class="txt">Hindari warna yang</text>
+  <text x="925" y="342" class="txt">tenggelam di video.</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Alur membuat subtitle otomatis dan menerjemahkannya</title>
+  <desc id="desc">Lima langkah: siapkan video, buat subtitle otomatis, koreksi, terjemahkan, ekspor dan cek.</desc>
+  <style>
+    .num { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #4f46e5; }
+    .head { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .txt { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    .arrow { stroke: #6366f1; stroke-width: 4; fill: none; stroke-linecap: round; }
+  </style>
+  <rect width="1200" height="420" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b">Alur: video pendek → subtitle ID → subtitle EN</text>
+
+  <rect x="40" y="110" width="200" height="210" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="60" y="145" class="num">1</text><text x="90" y="145" class="head">Siapkan video</text>
+  <text x="60" y="180" class="txt">Video pendek.</text>
+  <text x="60" y="204" class="txt">Audio jelas.</text>
+  <text x="60" y="228" class="txt">1 topik utama.</text>
+  <text x="60" y="272" class="txt">Hindari video</text>
+  <text x="60" y="296" class="txt">sensitif.</text>
+
+  <path d="M245 215 L275 215" class="arrow"/><path d="M265 205 L280 215 L265 225" class="arrow"/>
+
+  <rect x="285" y="110" width="200" height="210" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="305" y="145" class="num">2</text><text x="335" y="145" class="head">Auto caption</text>
+  <text x="305" y="180" class="txt">Pilih bahasa</text>
+  <text x="305" y="204" class="txt">Indonesia.</text>
+  <text x="305" y="228" class="txt">Generate</text>
+  <text x="305" y="252" class="txt">transkrip/</text>
+  <text x="305" y="276" class="txt">subtitle.</text>
+
+  <path d="M490 215 L520 215" class="arrow"/><path d="M510 205 L525 215 L510 225" class="arrow"/>
+
+  <rect x="530" y="110" width="200" height="210" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="550" y="145" class="num">3</text><text x="580" y="145" class="head">Koreksi</text>
+  <text x="550" y="180" class="txt">Perbaiki kata,</text>
+  <text x="550" y="204" class="txt">nama, istilah.</text>
+  <text x="550" y="228" class="txt">Rapikan tanda</text>
+  <text x="550" y="252" class="txt">baca &amp; timing.</text>
+
+  <path d="M735 215 L765 215" class="arrow"/><path d="M755 205 L770 215 L755 225" class="arrow"/>
+
+  <rect x="775" y="110" width="180" height="210" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="795" y="145" class="num">4</text><text x="825" y="145" class="head">Terjemahkan</text>
+  <text x="795" y="180" class="txt">Buat subtitle</text>
+  <text x="795" y="204" class="txt">Inggris.</text>
+  <text x="795" y="228" class="txt">Cek makna,</text>
+  <text x="795" y="252" class="txt">bukan kata</text>
+  <text x="795" y="276" class="txt">per kata.</text>
+
+  <path d="M960 215 L990 215" class="arrow"/><path d="M980 205 L995 215 L980 225" class="arrow"/>
+
+  <rect x="1000" y="110" width="160" height="210" rx="16" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="1020" y="145" class="num" fill="#059669">5</text><text x="1050" y="145" class="head">Ekspor</text>
+  <text x="1020" y="180" class="txt">SRT/VTT atau</text>
+  <text x="1020" y="204" class="txt">burn-in.</text>
+  <text x="1020" y="228" class="txt">Cek di HP &amp;</text>
+  <text x="1020" y="252" class="txt">laptop.</text>
+
+  <text x="60" y="375" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#64748b">Subtitle otomatis itu draf cepat. Kualitas final datang dari koreksi manusia.</text>
+</svg>
