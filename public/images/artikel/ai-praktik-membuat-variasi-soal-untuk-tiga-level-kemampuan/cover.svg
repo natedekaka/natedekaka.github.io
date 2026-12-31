@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Membuat variasi soal untuk tiga level kemampuan dengan AI</title>
+  <desc id="desc">Satu soal dasar diubah menjadi versi mudah, sedang, dan tantangan.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}
+      .title{font:700 36px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .label{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .base{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .easy{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .mid{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .hard{fill:#f3f0ff;stroke:#b9a7e6;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:2.5;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <text class="title" x="60" y="72">Satu Soal Dasar, Tiga Level Kemampuan</text>
+  <text class="sub" x="60" y="104">Gunakan AI untuk membuat versi mudah, sedang, dan tantangan.</text>
+
+  <rect class="base" x="60" y="200" width="280" height="220" rx="18"/>
+  <text class="label" x="90" y="250">Soal dasar</text>
+  <text class="body" x="90" y="290">1 kompetensi</text>
+  <text class="body" x="90" y="316">yang sama,</text>
+  <text class="body" x="90" y="342">konteks jelas.</text>
+  <text class="small" x="90" y="385">Contoh: hitung rata-rata</text>
+
+  <path class="arrow" d="M345 260 L430 200" marker-end="url(#a)"/>
+  <path class="arrow" d="M345 310 L430 310" marker-end="url(#a)"/>
+  <path class="arrow" d="M345 360 L430 420" marker-end="url(#a)"/>
+
+  <rect class="easy" x="435" y="150" width="320" height="110" rx="16"/>
+  <text class="label" x="460" y="190">Mudah</text>
+  <text class="body" x="460" y="222">Langkah lebih dipandu, angka sederhana.</text>
+
+  <rect class="mid" x="435" y="285" width="320" height="110" rx="16"/>
+  <text class="label" x="460" y="325">Sedang</text>
+  <text class="body" x="460" y="357">Soal standar sesuai target kelas.</text>
+
+  <rect class="hard" x="435" y="420" width="320" height="110" rx="16"/>
+  <text class="label" x="460" y="460">Tantangan</text>
+  <text class="body" x="460" y="492">Butuh analisis/pilihan strategi.</text>
+
+  <path class="arrow" d="M760 205 L820 250" marker-end="url(#a)"/>
+  <path class="arrow" d="M760 340 L820 340" marker-end="url(#a)"/>
+  <path class="arrow" d="M760 475 L820 430" marker-end="url(#a)"/>
+
+  <rect class="base" x="825" y="200" width="315" height="260" rx="18"/>
+  <text class="label" x="855" y="250">Paket soal siap tinjau</text>
+  <text class="body" x="855" y="290">+ kunci jawaban</text>
+  <text class="body" x="855" y="318">+ alasan level</text>
+  <text class="body" x="855" y="346">+ catatan verifikasi</text>
+  <text class="small" x="855" y="395">Guru cek sebelum dipakai.</text>
+
+  <rect x="60" y="560" width="1080" height="44" rx="10" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="85" y="588">Prinsip: bedakan tingkat dukungan/kompleksitas, bukan mengubah topik pembelajaran.</text>
+</svg>

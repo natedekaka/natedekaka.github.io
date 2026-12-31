@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Membuat rubrik penilaian proyek dengan AI dalam 10 menit</title>
+  <desc id="desc">Diagram alur: tulis konteks proyek, minta draf rubrik ke AI, tinjau dan sesuaikan, rubrik siap dipakai.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}
+      .title{font:700 36px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .label{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .c1{fill:#eef6ff;stroke:#8ab4e8;stroke-width:2}
+      .c2{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .c3{fill:#f3f0ff;stroke:#b9a7e6;stroke-width:2}
+      .c4{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <text class="title" x="60" y="72">Membuat Rubrik Penilaian Proyek dengan AI</text>
+  <text class="sub" x="60" y="104">Draf cepat, lalu guru meninjau agar adil, jelas, dan siap dipakai.</text>
+
+  <rect class="c1" x="60" y="170" width="240" height="300" rx="18"/>
+  <rect x="80" y="190" width="44" height="28" rx="14" fill="#cfe7ff"/><text class="badge" x="96" y="209">1</text>
+  <text class="label" x="80" y="250">Konteks proyek</text>
+  <text class="body" x="80" y="286">Tujuan, tugas,</text>
+  <text class="body" x="80" y="312">kelas, batas waktu,</text>
+  <text class="body" x="80" y="338">bukti yang dinilai.</text>
+
+  <path class="arrow" d="M305 320 L350 320" marker-end="url(#a)"/>
+  <rect class="c2" x="355" y="170" width="240" height="300" rx="18"/>
+  <rect x="375" y="190" width="44" height="28" rx="14" fill="#fde9b0"/><text class="badge" x="391" y="209">2</text>
+  <text class="label" x="375" y="250">Draf AI</text>
+  <text class="body" x="375" y="286">Minta tabel rubrik:</text>
+  <text class="body" x="375" y="312">kriteria, level,</text>
+  <text class="body" x="375" y="338">deskriptor.</text>
+
+  <path class="arrow" d="M600 320 L645 320" marker-end="url(#a)"/>
+  <rect class="c3" x="650" y="170" width="240" height="300" rx="18"/>
+  <rect x="670" y="190" width="44" height="28" rx="14" fill="#ddd6fe"/><text class="badge" x="686" y="209">3</text>
+  <text class="label" x="670" y="250">Tinjau</text>
+  <text class="body" x="670" y="286">Cek kejelasan,</text>
+  <text class="body" x="670" y="312">keadilan, bobot,</text>
+  <text class="body" x="670" y="338">dan bahasa siswa.</text>
+
+  <path class="arrow" d="M895 320 L940 320" marker-end="url(#a)"/>
+  <rect class="c4" x="945" y="170" width="195" height="300" rx="18"/>
+  <rect x="965" y="190" width="44" height="28" rx="14" fill="#cfead9"/><text class="badge" x="981" y="209">4</text>
+  <text class="label" x="965" y="250">Siap pakai</text>
+  <text class="body" x="965" y="286">Rubrik final</text>
+  <text class="body" x="965" y="312">untuk menilai</text>
+  <text class="body" x="965" y="338">proyek siswa.</text>
+
+  <rect x="60" y="520" width="1080" height="56" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="90" y="555">Ingat: AI membantu menyusun draf. Guru tetap menentukan kriteria yang sesuai konteks kelas.</text>
+</svg>

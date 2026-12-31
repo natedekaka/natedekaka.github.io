@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Latihan bahasa Inggris dengan AI: percakapan, koreksi, dan kosakata baru</title>
+  <desc id="desc">Diagram tiga langkah: roleplay percakapan, koreksi kalimat, dan simpan kosakata baru.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}
+      .title{font:700 36px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .label{font:700 24px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .card{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .c1{fill:#eef6ff;stroke:#8ab4e8;stroke-width:2}
+      .c2{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .c3{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
+      .prompt{font:400 15px 'JetBrains Mono',ui-monospace,monospace;fill:#334155}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <text class="title" x="60" y="72">Latihan Bahasa Inggris dengan AI</text>
+  <text class="sub" x="60" y="104">Roleplay percakapan, dapat koreksi, lalu kumpulkan kosakata baru.</text>
+
+  <rect class="c1" x="60" y="165" width="320" height="320" rx="18"/>
+  <rect x="84" y="188" width="44" height="28" rx="14" fill="#cfe7ff"/><text class="badge" x="100" y="207">1</text>
+  <text class="label" x="84" y="248">Roleplay</text>
+  <text class="body" x="84" y="286">Pilih skenario:</text>
+  <text class="body" x="84" y="312">memesan makanan /</text>
+  <text class="body" x="84" y="338">wawancara kerja.</text>
+  <rect x="84" y="365" width="272" height="86" rx="10" fill="#ffffff" stroke="#d7e0ea"/>
+  <text class="prompt" x="98" y="392">"Let's roleplay.</text>
+  <text class="prompt" x="98" y="414">You are a waiter..."</text>
+
+  <path class="arrow" d="M388 325 L438 325" marker-end="url(#a)"/>
+
+  <rect class="c2" x="445" y="165" width="320" height="320" rx="18"/>
+  <rect x="469" y="188" width="44" height="28" rx="14" fill="#fde9b0"/><text class="badge" x="485" y="207">2</text>
+  <text class="label" x="469" y="248">Koreksi</text>
+  <text class="body" x="469" y="286">AI memperbaiki</text>
+  <text class="body" x="469" y="312">kalimatmu:</text>
+  <text class="body" x="469" y="346">- lebih natural</text>
+  <text class="body" x="469" y="372">- alasan singkat</text>
+  <text class="body" x="469" y="398">- contoh alternatif</text>
+  <text class="small" x="469" y="440">Salah itu wajar, jadi bahan belajar.</text>
+
+  <path class="arrow" d="M773 325 L823 325" marker-end="url(#a)"/>
+
+  <rect class="c3" x="830" y="165" width="310" height="320" rx="18"/>
+  <rect x="854" y="188" width="44" height="28" rx="14" fill="#cfead9"/><text class="badge" x="870" y="207">3</text>
+  <text class="label" x="854" y="248">Kosakata baru</text>
+  <text class="body" x="854" y="286">Simpan frasa penting</text>
+  <text class="body" x="854" y="312">dalam tabel:</text>
+  <text class="body" x="854" y="346">frasa - arti - contoh</text>
+  <text class="small" x="854" y="392">Lalu ulangi roleplay</text>
+  <text class="small" x="854" y="414">dengan frasa baru.</text>
+
+  <rect x="60" y="525" width="1080" height="56" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="90" y="559">Tips: minta AI "correct my sentence gently and explain briefly" agar belajar tetap nyaman.</text>
+</svg>

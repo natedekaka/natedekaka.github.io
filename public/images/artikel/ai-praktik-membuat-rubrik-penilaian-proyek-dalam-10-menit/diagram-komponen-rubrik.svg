@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Komponen rubrik penilaian proyek</title>
+  <desc id="desc">Tabel contoh rubrik dengan kriteria, level capaian, dan deskriptor.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfe}
+      .title{font:700 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .th{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .line{stroke:#d7e0ea;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="520"/>
+  <text class="title" x="50" y="58">Komponen Rubrik: Kriteria, Level, Deskriptor</text>
+  <text class="sub" x="50" y="88">Contoh sederhana untuk proyek poster/produk kelas.</text>
+
+  <rect x="50" y="120" width="1100" height="320" rx="14" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+  <rect x="50" y="120" width="1100" height="54" rx="14" fill="#eef6ff"/>
+  <rect x="50" y="160" width="1100" height="14" fill="#eef6ff"/>
+  <line class="line" x1="50" y1="174" x2="1150" y2="174"/>
+  <line class="line" x1="300" y1="120" x2="300" y2="440"/>
+  <line class="line" x1="512" y1="120" x2="512" y2="440"/>
+  <line class="line" x1="724" y1="120" x2="724" y2="440"/>
+  <line class="line" x1="936" y1="120" x2="936" y2="440"/>
+  <line class="line" x1="50" y1="262" x2="1150" y2="262"/>
+  <line class="line" x1="50" y1="350" x2="1150" y2="350"/>
+
+  <text class="th" x="75" y="154">Kriteria</text>
+  <text class="th" x="325" y="154">4 (Sangat baik)</text>
+  <text class="th" x="537" y="154">3 (Baik)</text>
+  <text class="th" x="749" y="154">2 (Cukup)</text>
+  <text class="th" x="961" y="154">1 (Perlu bimbingan)</text>
+
+  <text class="th" x="75" y="210">Isi/konten</text>
+  <text class="td" x="325" y="210">Lengkap, akurat,</text><text class="td" x="325" y="230">relevan dengan tujuan.</text>
+  <text class="td" x="537" y="210">Lengkap, ada</text><text class="td" x="537" y="230">sedikit kekurangan.</text>
+  <text class="td" x="749" y="210">Sebagian isi</text><text class="td" x="749" y="230">kurang tepat.</text>
+  <text class="td" x="961" y="210">Isi belum sesuai</text><text class="td" x="961" y="230">tujuan proyek.</text>
+
+  <text class="th" x="75" y="298">Kerapian/desain</text>
+  <text class="td" x="325" y="298">Rapi, mudah dibaca,</text><text class="td" x="325" y="318">tata letak jelas.</text>
+  <text class="td" x="537" y="298">Cukup rapi,</text><text class="td" x="537" y="318">masih mudah dibaca.</text>
+  <text class="td" x="749" y="298">Kurang rapi,</text><text class="td" x="749" y="318">agak sulit dibaca.</text>
+  <text class="td" x="961" y="298">Sulit dibaca/</text><text class="td" x="961" y="318">tidak teratur.</text>
+
+  <text class="th" x="75" y="386">Kerja sama/proses</text>
+  <text class="td" x="325" y="386">Peran jelas, semua</text><text class="td" x="325" y="406">anggota berkontribusi.</text>
+  <text class="td" x="537" y="386">Sebagian besar</text><text class="td" x="537" y="406">anggota aktif.</text>
+  <text class="td" x="749" y="386">Kontribusi tidak</text><text class="td" x="749" y="406">merata.</text>
+  <text class="td" x="961" y="386">Kerja sama belum</text><text class="td" x="961" y="406">terlihat.</text>
+
+  <text class="small" x="50" y="470">Tips: deskriptor yang baik itu spesifik dan bisa diamati (bukan "bagus", tapi apa buktinya "bagus").</text>
+</svg>

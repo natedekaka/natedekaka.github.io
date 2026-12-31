@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Contoh variasi soal tiga level</title>
+  <desc id="desc">Tabel contoh satu soal dasar dibuat versi mudah, sedang, dan tantangan.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfe}
+      .title{font:700 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .th{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .line{stroke:#d7e0ea;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="520"/>
+  <text class="title" x="50" y="58">Contoh: Satu Soal, Tiga Level</text>
+  <text class="sub" x="50" y="88">Topik sama (rata-rata), tingkat dukungan/kompleksitas berbeda.</text>
+
+  <rect x="50" y="120" width="1100" height="320" rx="14" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+  <rect x="50" y="120" width="1100" height="54" rx="14" fill="#eef6ff"/>
+  <rect x="50" y="160" width="1100" height="14" fill="#eef6ff"/>
+  <line class="line" x1="50" y1="174" x2="1150" y2="174"/>
+  <line class="line" x1="220" y1="120" x2="220" y2="440"/>
+  <line class="line" x1="760" y1="120" x2="760" y2="440"/>
+  <line class="line" x1="50" y1="262" x2="1150" y2="262"/>
+  <line class="line" x1="50" y1="350" x2="1150" y2="350"/>
+
+  <text class="th" x="75" y="154">Level</text>
+  <text class="th" x="245" y="154">Soal</text>
+  <text class="th" x="785" y="154">Ciri level</text>
+
+  <text class="th" x="75" y="210">Mudah</text>
+  <text class="td" x="245" y="210">Nilai ulangan Ani: 70, 80, 90. Hitung rata-ratanya.</text>
+  <text class="td" x="785" y="210">Angka sederhana,</text><text class="td" x="785" y="230">langsung 1 langkah.</text>
+
+  <text class="th" x="75" y="298">Sedang</text>
+  <text class="td" x="245" y="298">Nilai ulangan Ani: 72, 85, 79, 84. Hitung rata-ratanya.</text>
+  <text class="td" x="785" y="298">Data lebih banyak,</text><text class="td" x="785" y="318">perlu hitung teliti.</text>
+
+  <text class="th" x="75" y="386">Tantangan</text>
+  <text class="td" x="245" y="386">Rata-rata 4 ulangan Ani adalah 80. Tiga nilainya 72, 85, 79.</text>
+  <text class="td" x="245" y="406">Berapa nilai ulangan ke-4?</text>
+  <text class="td" x="785" y="386">Perlu membalik</text><text class="td" x="785" y="406">konsep (penalaran).</text>
+
+  <text class="small" x="50" y="470">Guru tetap memeriksa kebenaran jawaban, kesesuaian materi, dan kejelasan bahasa.</text>
+</svg>
