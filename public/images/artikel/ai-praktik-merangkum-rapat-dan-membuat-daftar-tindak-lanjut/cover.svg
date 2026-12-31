@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Merangkum rapat dan membuat daftar tindak lanjut dengan AI</title>
+  <desc id="desc">Alur: catatan rapat berantakan menjadi ringkasan keputusan dan tabel tindak lanjut.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}
+      .title{font:700 36px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .label{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .c1{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .c2{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .c3{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
+      .mono{font:400 14px 'JetBrains Mono',ui-monospace,monospace;fill:#334155}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <text class="title" x="60" y="72">Merangkum Rapat dengan AI</text>
+  <text class="sub" x="60" y="104">Dari catatan berantakan menjadi keputusan, PIC, dan tenggat.</text>
+
+  <rect class="c1" x="60" y="165" width="320" height="320" rx="18"/>
+  <rect x="84" y="188" width="44" height="28" rx="14" fill="#e5e7eb"/><text class="badge" x="100" y="207">1</text>
+  <text class="label" x="84" y="248">Catatan rapat</text>
+  <rect x="84" y="270" width="272" height="170" rx="10" fill="#f8fafc" stroke="#d7e0ea"/>
+  <text class="mono" x="98" y="300">- bahas lomba</text>
+  <text class="mono" x="98" y="325">- Rina urus poster?</text>
+  <text class="mono" x="98" y="350">- perlu dana...</text>
+  <text class="mono" x="98" y="375">- kapan selesai?</text>
+  <text class="mono" x="98" y="400">- next meeting Jumat</text>
+
+  <path class="arrow" d="M388 325 L448 325" marker-end="url(#a)"/>
+
+  <rect class="c2" x="455" y="165" width="280" height="320" rx="18"/>
+  <rect x="479" y="188" width="44" height="28" rx="14" fill="#fde9b0"/><text class="badge" x="495" y="207">2</text>
+  <text class="label" x="479" y="248">Prompt AI</text>
+  <text class="body" x="479" y="290">"Ringkas rapat ini."</text>
+  <text class="body" x="479" y="322">"Buat tabel:</text>
+  <text class="body" x="479" y="348">tindakan, PIC,</text>
+  <text class="body" x="479" y="374">tenggat, status."</text>
+  <text class="small" x="479" y="420">Tandai yang ambigu</text>
+  <text class="small" x="479" y="442">sebagai Perlu verifikasi.</text>
+
+  <path class="arrow" d="M742 325 L802 325" marker-end="url(#a)"/>
+
+  <rect class="c3" x="810" y="165" width="330" height="320" rx="18"/>
+  <rect x="834" y="188" width="44" height="28" rx="14" fill="#cfead9"/><text class="badge" x="850" y="207">3</text>
+  <text class="label" x="834" y="248">Tindak lanjut</text>
+  <text class="body" x="834" y="290">Keputusan rapat jelas.</text>
+  <text class="body" x="834" y="322">Action items rapi:</text>
+  <text class="body" x="834" y="354">- siapa</text>
+  <text class="body" x="834" y="380">- melakukan apa</text>
+  <text class="body" x="834" y="406">- kapan selesai</text>
+  <text class="small" x="834" y="448">Siap dikirim ke tim.</text>
+
+  <rect x="60" y="525" width="1080" height="56" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="90" y="559">Penting: hapus data sensitif sebelum dikirim ke AI, dan verifikasi hasilnya sebelum dibagikan.</text>
+</svg>

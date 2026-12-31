@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Contoh hasil tindak lanjut rapat</title>
+  <desc id="desc">Tabel action items berisi tindakan, PIC, tenggat, dan status.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfe}
+      .title{font:700 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .th{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .line{stroke:#d7e0ea;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="520"/>
+  <text class="title" x="50" y="58">Contoh Tabel Tindak Lanjut Rapat</text>
+  <text class="sub" x="50" y="88">Setiap tugas punya PIC dan tenggat yang jelas.</text>
+
+  <rect x="50" y="120" width="1100" height="320" rx="14" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+  <rect x="50" y="120" width="1100" height="54" rx="14" fill="#eef6ff"/>
+  <rect x="50" y="160" width="1100" height="14" fill="#eef6ff"/>
+  <line class="line" x1="50" y1="174" x2="1150" y2="174"/>
+  <line class="line" x1="430" y1="120" x2="430" y2="440"/>
+  <line class="line" x1="650" y1="120" x2="650" y2="440"/>
+  <line class="line" x1="860" y1="120" x2="860" y2="440"/>
+  <line class="line" x1="1000" y1="120" x2="1000" y2="440"/>
+  <line class="line" x1="50" y1="262" x2="1150" y2="262"/>
+  <line class="line" x1="50" y1="350" x2="1150" y2="350"/>
+
+  <text class="th" x="75" y="154">Tindakan</text>
+  <text class="th" x="455" y="154">PIC</text>
+  <text class="th" x="675" y="154">Tenggat</text>
+  <text class="th" x="885" y="154">Status</text>
+  <text class="th" x="1025" y="154">Catatan</text>
+
+  <text class="td" x="75" y="210">Buat desain poster acara</text>
+  <text class="td" x="455" y="210">Rina</text>
+  <text class="td" x="675" y="210">2026-01-03</text>
+  <text class="td" x="885" y="210">Belum</text>
+  <text class="td" x="1025" y="210">Draft awal</text>
+
+  <text class="th" x="75" y="298">Cek kebutuhan dana</text>
+  <text class="td" x="455" y="298">Budi</text>
+  <text class="td" x="675" y="298">2026-01-02</text>
+  <text class="td" x="885" y="298">Belum</text>
+  <text class="td" x="1025" y="298">Kirim ke grup</text>
+
+  <text class="th" x="75" y="386">Konfirmasi tempat rapat</text>
+  <text class="td" x="455" y="386">Perlu verifikasi</text>
+  <text class="td" x="675" y="386">Sebelum Jumat</text>
+  <text class="td" x="885" y="386">Belum</text>
+  <text class="td" x="1025" y="386">PIC belum jelas</text>
+
+  <text class="small" x="50" y="470">Jika PIC/tenggat tidak disebut di rapat, tulis "Perlu verifikasi" — jangan mengarang.</text>
+</svg>
