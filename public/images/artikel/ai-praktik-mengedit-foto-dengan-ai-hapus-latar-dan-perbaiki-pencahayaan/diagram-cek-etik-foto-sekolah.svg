@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">Cek etis sebelum publikasi foto kegiatan sekolah</title>
+  <desc id="desc">Empat cek: izin, keaslian, privasi, dan kesesuaian konteks.</desc>
+  <style>
+    .h { font: 700 30px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .box { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+    .label { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .txt { font: 400 15px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+  </style>
+  <rect width="1200" height="460" fill="#f8fafc"/>
+  <text x="60" y="58" class="h">Cek etis sebelum foto dipakai/posting</text>
+  <text x="60" y="88" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#475569">Foto kegiatan sekolah menyangkut orang nyata. Rapikan fotonya, jaga juga martabat dan privasinya.</text>
+
+  <rect x="60" y="120" width="250" height="250" rx="16" class="box"/>
+  <text x="85" y="160" class="label">1. Izin</text>
+  <text x="85" y="195" class="txt">Ada izin memotret &amp;</text>
+  <text x="85" y="218" class="txt">mempublikasikan?</text>
+  <text x="85" y="255" class="txt">Khusus siswa/anak:</text>
+  <text x="85" y="278" class="txt">ikuti aturan sekolah</text>
+  <text x="85" y="301" class="txt">dan izin wali bila perlu.</text>
+
+  <rect x="340" y="120" width="250" height="250" rx="16" class="box"/>
+  <text x="365" y="160" class="label">2. Keaslian</text>
+  <text x="365" y="195" class="txt">Edit tidak mengubah</text>
+  <text x="365" y="218" class="txt">makna kejadian.</text>
+  <text x="365" y="255" class="txt">Jangan menambah/</text>
+  <text x="365" y="278" class="txt">menghapus hal yang</text>
+  <text x="365" y="301" class="txt">menyesatkan.</text>
+
+  <rect x="620" y="120" width="250" height="250" rx="16" class="box"/>
+  <text x="645" y="160" class="label">3. Privasi</text>
+  <text x="645" y="195" class="txt">Blur wajah/plat/</text>
+  <text x="645" y="218" class="txt">data pribadi bila perlu.</text>
+  <text x="645" y="255" class="txt">Hindari unggah detail</text>
+  <text x="645" y="278" class="txt">lokasi/data sensitif</text>
+  <text x="645" y="301" class="txt">secara sembarangan.</text>
+
+  <rect x="900" y="120" width="240" height="250" rx="16" class="box"/>
+  <text x="925" y="160" class="label">4. Konteks</text>
+  <text x="925" y="195" class="txt">Caption jujur:</text>
+  <text x="925" y="218" class="txt">kegiatan apa, kapan.</text>
+  <text x="925" y="255" class="txt">Simpan file asli.</text>
+  <text x="925" y="278" class="txt">Versi poster boleh</text>
+  <text x="925" y="301" class="txt">estetik, tapi tidak palsu.</text>
+</svg>

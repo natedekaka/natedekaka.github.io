@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Rapikan Foto Kegiatan Sekolah dengan AI</title>
+  <desc id="desc">Perbandingan foto sebelum dan sesudah: pencahayaan diperbaiki dan latar dirapikan untuk poster.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 44px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .sub { font: 400 24px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .label { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #334155; }
+      .small { font: 400 17px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="550" rx="28" fill="#fff" fill-opacity="0.72" stroke="#c7d2fe"/>
+  <text x="90" y="105" class="title">Rapikan Foto Kegiatan dengan AI</text>
+  <text x="90" y="140" class="sub">Perbaiki pencahayaan, hapus gangguan latar, lalu siapkan untuk dokumentasi atau poster.</text>
+
+  <!-- before -->
+  <text x="210" y="200" class="label">Sebelum</text>
+  <rect x="90" y="220" width="420" height="280" rx="18" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+  <rect x="110" y="240" width="380" height="240" rx="10" fill="#64748b"/>
+  <!-- dull scene -->
+  <circle cx="250" cy="360" r="42" fill="#475569"/>
+  <circle cx="250" cy="348" r="16" fill="#94a3b8"/>
+  <path d="M215 405 C225 380 275 380 285 405" fill="#94a3b8"/>
+  <rect x="340" y="320" width="120" height="100" rx="6" fill="#475569"/>
+  <circle cx="170" cy="290" r="18" fill="#78716c"/>
+  <circle cx="430" cy="280" r="14" fill="#78716c"/>
+  <text x="150" y="470" class="small" fill="#334155">Gelap, latar ramai</text>
+
+  <!-- arrow -->
+  <path d="M540 360 L640 360" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M625 345 L645 360 L625 375" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="560" y="315" width="55" height="30" rx="10" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="574" y="336" font-family="'Segoe UI',Arial,sans-serif" font-size="16" fill="#4338ca">AI</text>
+
+  <!-- after -->
+  <text x="860" y="200" class="label">Sesudah</text>
+  <rect x="680" y="220" width="420" height="280" rx="18" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="700" y="240" width="380" height="240" rx="10" fill="#eff6ff"/>
+  <!-- clean scene -->
+  <circle cx="840" cy="350" r="42" fill="#c7d2fe" stroke="#818cf8"/>
+  <circle cx="840" cy="338" r="16" fill="#818cf8"/>
+  <path d="M805 395 C815 370 865 370 875 395" fill="#818cf8"/>
+  <rect x="930" y="290" width="110" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="945" y="325" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#1e293b">DOKUMENTASI</text>
+  <text x="950" y="350" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#475569">Upacara Sekolah</text>
+  <text x="950" y="372" font-family="'Segoe UI',Arial,sans-serif" font-size="12" fill="#64748b">Rapi &amp; terang</text>
+  <text x="760" y="470" class="small" fill="#334155">Lebih terang, siap dipakai</text>
+</svg>
