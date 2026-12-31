@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Panduan memilih grafik sesuai pertanyaan</title>
+  <desc id="desc">Empat contoh: batang untuk perbandingan kategori, garis untuk tren waktu, lingkaran untuk proporsi sederhana, dan sebar untuk hubungan dua angka.</desc>
+  <style>
+    .card { fill:#fff; stroke:#cbd5e1; stroke-width:2; }
+    .h { font: 700 22px 'Segoe UI', Arial, sans-serif; fill:#1e293b; }
+    .q { font: 600 17px 'Segoe UI', Arial, sans-serif; fill:#4338ca; }
+    .t { font: 400 16px 'Segoe UI', Arial, sans-serif; fill:#475569; }
+    .note { font: 400 15px 'Segoe UI', Arial, sans-serif; fill:#64748b; }
+  </style>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#1e293b">Pilih grafik dari pertanyaannya</text>
+  <text x="60" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="18" fill="#475569">Grafik yang bagus bukan yang paling ramai, tapi yang menjawab pertanyaan dengan jujur.</text>
+
+  <!-- Bar -->
+  <rect x="40" y="120" width="260" height="330" rx="18" class="card"/>
+  <text x="65" y="160" class="h">Batang</text>
+  <text x="65" y="188" class="q">Membandingkan kategori</text>
+  <line x1="75" y1="390" x2="265" y2="390" stroke="#64748b" stroke-width="2"/>
+  <line x1="75" y1="240" x2="75" y2="390" stroke="#64748b" stroke-width="2"/>
+  <rect x="95" y="290" width="32" height="100" rx="4" fill="#818cf8"/>
+  <rect x="140" y="250" width="32" height="140" rx="4" fill="#6366f1"/>
+  <rect x="185" y="320" width="32" height="70" rx="4" fill="#a5b4fc"/>
+  <text x="95" y="410" class="t">A</text><text x="145" y="410" class="t">B</text><text x="190" y="410" class="t">C</text>
+  <text x="65" y="435" class="note">Contoh: peminjaman per kelas.</text>
+
+  <!-- Line -->
+  <rect x="330" y="120" width="260" height="330" rx="18" class="card"/>
+  <text x="355" y="160" class="h">Garis</text>
+  <text x="355" y="188" class="q">Melihat tren waktu</text>
+  <line x1="365" y1="390" x2="555" y2="390" stroke="#64748b" stroke-width="2"/>
+  <line x1="365" y1="240" x2="365" y2="390" stroke="#64748b" stroke-width="2"/>
+  <polyline points="385,360 425,340 465,290 505,300 535,260" fill="none" stroke="#0ea5e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="385" cy="360" r="5" fill="#0ea5e9"/><circle cx="425" cy="340" r="5" fill="#0ea5e9"/>
+  <circle cx="465" cy="290" r="5" fill="#0ea5e9"/><circle cx="505" cy="300" r="5" fill="#0ea5e9"/>
+  <circle cx="535" cy="260" r="5" fill="#0ea5e9"/>
+  <text x="355" y="435" class="note">Contoh: peminjaman per bulan.</text>
+
+  <!-- Pie -->
+  <rect x="620" y="120" width="260" height="330" rx="18" class="card"/>
+  <text x="645" y="160" class="h">Lingkaran</text>
+  <text x="645" y="188" class="q">Proporsi (sedikit kategori)</text>
+  <circle cx="750" cy="305" r="78" fill="#e0e7ff" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M750 305 L750 227 A78 78 0 0 1 820 338 Z" fill="#6366f1"/>
+  <path d="M750 305 L820 338 A78 78 0 0 1 700 365 Z" fill="#14b8a6"/>
+  <path d="M750 305 L700 365 A78 78 0 0 1 750 227 Z" fill="#a5b4fc"/>
+  <text x="645" y="435" class="note">Pakai bila kategori sedikit (2–5).</text>
+
+  <!-- Scatter -->
+  <rect x="910" y="120" width="250" height="330" rx="18" class="card"/>
+  <text x="935" y="160" class="h">Sebar</text>
+  <text x="935" y="188" class="q">Hubungan dua angka</text>
+  <line x1="945" y1="390" x2="1125" y2="390" stroke="#64748b" stroke-width="2"/>
+  <line x1="945" y1="240" x2="945" y2="390" stroke="#64748b" stroke-width="2"/>
+  <circle cx="970" cy="360" r="5" fill="#6366f1"/><circle cx="990" cy="345" r="5" fill="#6366f1"/>
+  <circle cx="1015" cy="330" r="5" fill="#6366f1"/><circle cx="1030" cy="340" r="5" fill="#6366f1"/>
+  <circle cx="1050" cy="300" r="5" fill="#6366f1"/><circle cx="1075" cy="285" r="5" fill="#6366f1"/>
+  <circle cx="1095" cy="270" r="5" fill="#6366f1"/><circle cx="1110" cy="290" r="5" fill="#6366f1"/>
+  <text x="935" y="435" class="note">Contoh: jam belajar vs nilai.</text>
+</svg>
