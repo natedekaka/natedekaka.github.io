@@ -913,3 +913,16 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
 .share-actions { display:flex; flex-wrap:wrap; gap:0.6rem; }
 .share-btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0.55rem 0.9rem; border:1px solid var(--color-border); border-radius:999px; background:var(--color-surface); color:var(--color-text); font:inherit; font-size:0.84rem; font-weight:700; text-decoration:none; cursor:pointer; transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease; }
 .share-btn:hover, .share-btn:focus-visible { border-color:var(--color-accent); background:var(--color-accent-soft); color:var(--color-accent-strong); }
+
+/* Downloads / roadmap checklist */
+.download-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.75rem; }
+.download-list li { margin: 0; }
+.download-item { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; padding:0.9rem 1rem; border:1px solid var(--color-border); border-radius:12px; background:var(--color-surface); }
+.download-item a { font-weight:700; }
+.download-meta { display:block; margin-top:0.2rem; color:var(--color-text-muted); font-size:0.86rem; }
+.checklist { list-style:none; padding:0; margin:1rem 0 0; display:grid; gap:0.65rem; }
+.checklist li { margin:0; }
+.checklist label { display:flex; gap:0.75rem; align-items:flex-start; padding:0.75rem 0.9rem; border:1px solid var(--color-border); border-radius:12px; background:var(--color-surface); cursor:pointer; }
+.checklist input[type="checkbox"] { margin-top:0.2rem; width:1.05rem; height:1.05rem; accent-color: var(--color-accent); flex:0 0 auto; }
+.checklist .item-meta { display:block; color:var(--color-text-muted); font-size:0.86rem; margin-top:0.15rem; }
+.progress-note { color:var(--color-text-muted); font-size:0.9rem; margin-top:0.75rem; }

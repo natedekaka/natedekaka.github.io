@@ -2,16 +2,53 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ShareBar from '../../../components/ShareBar.astro';
-import { getKegiatan, formatDate } from '../../../lib/content';
-import { t } from '../../../lib/i18n';
-export async function getStaticPaths() { const posts = await getKegiatan('en'); return posts.map((post) => ({ params: { slug: post.id }, props: { post } })); }
-const lang='en'; const i=t(lang); const { post } = Astro.props; const { Content } = await render(post);
+import PostCard from '../../../components/PostCard.astro';
+import { getKegiatan, formatDate, compareNewest } from '../../../lib/content';
+import { t, localePath } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const posts = await getKegiatan('en');
+  return posts.map((post) => {
+    const tags = new Set(post.data.tags);
+    const related = posts
+      .filter((p) => p.id !== post.id)
+      .map((p) => {
+        let score = 0;
+        for (const tag of p.data.tags) if (tags.has(tag)) score += 2;
+        if (p.data.jenis === post.data.jenis) score += 2;
+        return { post: p, score };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score || compareNewest(a.post, b.post))
+      .slice(0, 3)
+      .map((x) => x.post);
+    return { params: { slug: post.id }, props: { post, related } };
+  });
+}
+
+const lang = 'en';
+const i = t(lang);
+const { post, related } = Astro.props;
+const { Content } = await render(post);
 ---
 <BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} publishedTime={(post.data.publishedAt ?? post.data.date).toISOString()}>
-  <article class="section"><div class="container prose">
-    <p class="eyebrow">{i.post.activity}</p><h1>{post.data.title}</h1>
-    <p class="meta-line">{formatDate(post.data.date, lang)} · {post.data.jenis}</p>
-    <Content />
-    <ShareBar url={new URL(Astro.url.pathname, Astro.site).toString()} title={post.data.title} lang={lang} />
-  </div></article>
+  <article class="section">
+    <div class="container prose">
+      <p class="eyebrow">{i.post.activity}</p>
+      <h1>{post.data.title}</h1>
+      <p class="meta-line">{formatDate(post.data.date, lang)} · {post.data.jenis}</p>
+      <Content />
+      <ShareBar url={new URL(Astro.url.pathname, Astro.site).toString()} title={post.data.title} lang={lang} />
+      {related.length > 0 && (
+        <section class="related-posts">
+          <h2>Related activities</h2>
+          <div class="grid">
+            {related.map((p) => (
+              <PostCard href={localePath(`/kegiatan/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="kegiatan" jenis={p.data.jenis} image={p.data.image} updatedAt={p.data.updatedAt} lang={lang} />
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </article>
 </BaseLayout>

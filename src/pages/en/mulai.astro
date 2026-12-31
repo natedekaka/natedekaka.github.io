@@ -79,6 +79,19 @@ const i = t(lang);
             </ul>
           </article>
 
+          <article class="about-card" data-roadmap>
+            <p class="eyebrow">Roadmap checklist</p>
+            <h2 class="about-card-title">Track your learning progress</h2>
+            <p class="about-card-text">Check off steps you've tried. Progress is saved on this device only (localStorage).</p>
+            <ul class="checklist">
+              <li><label><input type="checkbox" data-roadmap-item="dasar-x" /> <span><strong>Start Grade 10 basics</strong><span class="item-meta">Read one core material and try its exercise.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="ai-aman" /> <span><strong>Learn AI safely</strong><span class="item-meta">Understand ethics/prompts before using AI for assignments.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="praktik" /> <span><strong>Finish 1 practice tutorial</strong><span class="item-meta">Follow the steps until verification passes.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="proyek" /> <span><strong>Build a small project</strong><span class="item-meta">Apply what you learned to a class task/project.</span></span></label></li>
+            </ul>
+            <p class="progress-note"><span data-roadmap-count>0</span>/4 steps done · <button type="button" class="share-btn" data-roadmap-reset style="padding:0.35rem 0.7rem; min-height:32px;">Reset</button></p>
+          </article>
+
           <article class="about-card">
             <p class="eyebrow">For teachers</p>
             <h2 class="about-card-title">Teaching references</h2>
@@ -88,6 +101,33 @@ const i = t(lang);
               <li><a href={localePath('/tentang/', lang)}>About this site &amp; writing principles</a></li>
             </ul>
           </article>
+
+          <script is:inline>
+            (() => {
+              const root = document.querySelector('[data-roadmap]');
+              if (!root) return;
+              const key = 'nate-roadmap-v1';
+              const items = Array.from(root.querySelectorAll('[data-roadmap-item]'));
+              const count = root.querySelector('[data-roadmap-count]');
+              const reset = root.querySelector('[data-roadmap-reset]');
+              const load = () => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } };
+              const save = (state) => { try { localStorage.setItem(key, JSON.stringify(state)); } catch {} };
+              const render = () => {
+                const state = load();
+                let done = 0;
+                items.forEach((el) => { const checked = !!state[el.dataset.roadmapItem]; el.checked = checked; if (checked) done++; });
+                if (count) count.textContent = String(done);
+              };
+              items.forEach((el) => el.addEventListener('change', () => {
+                const state = load();
+                state[el.dataset.roadmapItem] = el.checked;
+                save(state);
+                render();
+              }));
+              reset?.addEventListener('click', () => { save({}); render(); });
+              render();
+            })();
+          </script>
         </aside>
       </div>
     </div>

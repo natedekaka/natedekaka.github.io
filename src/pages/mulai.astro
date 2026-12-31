@@ -79,6 +79,19 @@ const i = t(lang);
             </ul>
           </article>
 
+          <article class="about-card" data-roadmap>
+            <p class="eyebrow">Checklist roadmap</p>
+            <h2 class="about-card-title">Tandai progres belajarmu</h2>
+            <p class="about-card-text">Centang langkah yang sudah kamu coba. Progres tersimpan di perangkat ini saja (localStorage).</p>
+            <ul class="checklist">
+              <li><label><input type="checkbox" data-roadmap-item="dasar-x" /> <span><strong>Mulai dasar Kelas X</strong><span class="item-meta">Baca 1 materi dasar dan coba latihannya.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="ai-aman" /> <span><strong>Pahami AI dengan aman</strong><span class="item-meta">Pelajari etika/prompt sebelum pakai AI untuk tugas.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="praktik" /> <span><strong>Selesaikan 1 tutorial praktik</strong><span class="item-meta">Ikuti langkah sampai verifikasi berhasil.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="proyek" /> <span><strong>Buat proyek kecil</strong><span class="item-meta">Terapkan materi ke tugas/proyek kelas.</span></span></label></li>
+            </ul>
+            <p class="progress-note"><span data-roadmap-count>0</span>/4 langkah selesai · <button type="button" class="share-btn" data-roadmap-reset style="padding:0.35rem 0.7rem; min-height:32px;">Reset</button></p>
+          </article>
+
           <article class="about-card">
             <p class="eyebrow">Untuk guru</p>
             <h2 class="about-card-title">Referensi mengajar</h2>
@@ -88,6 +101,33 @@ const i = t(lang);
               <li><a href={localePath('/tentang/', lang)}>Tentang situs &amp; prinsip penulisan</a></li>
             </ul>
           </article>
+
+          <script is:inline>
+            (() => {
+              const root = document.querySelector('[data-roadmap]');
+              if (!root) return;
+              const key = 'nate-roadmap-v1';
+              const items = Array.from(root.querySelectorAll('[data-roadmap-item]'));
+              const count = root.querySelector('[data-roadmap-count]');
+              const reset = root.querySelector('[data-roadmap-reset]');
+              const load = () => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } };
+              const save = (state) => { try { localStorage.setItem(key, JSON.stringify(state)); } catch {} };
+              const render = () => {
+                const state = load();
+                let done = 0;
+                items.forEach((el) => { const checked = !!state[el.dataset.roadmapItem]; el.checked = checked; if (checked) done++; });
+                if (count) count.textContent = String(done);
+              };
+              items.forEach((el) => el.addEventListener('change', () => {
+                const state = load();
+                state[el.dataset.roadmapItem] = el.checked;
+                save(state);
+                render();
+              }));
+              reset?.addEventListener('click', () => { save({}); render(); });
+              render();
+            })();
+          </script>
         </aside>
       </div>
     </div>
