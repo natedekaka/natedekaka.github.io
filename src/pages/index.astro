@@ -87,6 +87,41 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
     </div>
   </section>
 
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Jalur Belajar</p>
+          <h2>Mulai dari yang paling cocok</h2>
+          <p>Pilih jalur sesuai kelas atau kebutuhan. Panduan lengkap ada di halaman Mulai di Sini.</p>
+        </div>
+        <a class="section-link" href={localePath('/mulai/', lang)}>Lihat panduan →</a>
+      </div>
+      <div class="path-grid">
+        <a class="path-card" href={localePath('/kelas/x/', lang)}>
+          <span class="path-label">Kelas X</span>
+          <strong>Dasar Informatika</strong>
+          <span>Komputer, berpikir komputasional, dan pengenalan internet.</span>
+        </a>
+        <a class="path-card" href={localePath('/kelas/xi/', lang)}>
+          <span class="path-label">Kelas XI</span>
+          <strong>Logika &amp; praktik</strong>
+          <span>Algoritma, jaringan, data, dan penggunaan AI yang aman.</span>
+        </a>
+        <a class="path-card" href={localePath('/kelas/xii/', lang)}>
+          <span class="path-label">Kelas XII</span>
+          <strong>Proyek &amp; penerapan</strong>
+          <span>Strategi algoritmik, proyek digital, dan persiapan lanjut.</span>
+        </a>
+        <a class="path-card" href={localePath('/topik/ai/', lang)}>
+          <span class="path-label">AI &amp; Guru</span>
+          <strong>AI untuk belajar</strong>
+          <span>Literasi AI, etika, prompt, dan pemanfaatan praktis di kelas.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section section-band">
     <div class="container">
       <div class="section-header">

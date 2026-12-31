@@ -93,6 +93,41 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
     </div>
   </section>
 
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Learning Paths</p>
+          <h2>Start where it fits you</h2>
+          <p>Pick a path by grade or need. The full curated guide is on the Start Here page.</p>
+        </div>
+        <a class="section-link" href={localePath('/mulai/', lang)}>View guide →</a>
+      </div>
+      <div class="path-grid">
+        <a class="path-card" href={localePath('/kelas/x/', lang)}>
+          <span class="path-label">Grade 10</span>
+          <strong>Informatics basics</strong>
+          <span>Computers, computational thinking, and internet fundamentals.</span>
+        </a>
+        <a class="path-card" href={localePath('/kelas/xi/', lang)}>
+          <span class="path-label">Grade 11</span>
+          <strong>Logic &amp; practice</strong>
+          <span>Algorithms, networks, data, and safe AI use.</span>
+        </a>
+        <a class="path-card" href={localePath('/kelas/xii/', lang)}>
+          <span class="path-label">Grade 12</span>
+          <strong>Projects &amp; application</strong>
+          <span>Algorithmic strategies, digital projects, and next steps.</span>
+        </a>
+        <a class="path-card" href={localePath('/topik/ai/', lang)}>
+          <span class="path-label">AI &amp; Teachers</span>
+          <strong>AI for learning</strong>
+          <span>AI literacy, ethics, prompts, and practical classroom use.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section section-band">
     <div class="container">
       <div class="section-header">
