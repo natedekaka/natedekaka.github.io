@@ -10,7 +10,7 @@ const allArtikel = await getArtikel(lang);
 const artikel = [
   ...allArtikel.map((post) => ({ post, fallback: false })),
   ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
-].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 6);
+].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 7);
 const kegiatan = [
   ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
   ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
@@ -96,11 +96,18 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       {artikel.length === 0 ? (
         <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
       ) : (
-        <div class="grid">
-          {artikel.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} />
-          ))}
-        </div>
+        <>
+          {(() => { const { post, fallback } = artikel[0]; return (
+            <PostCard featured={true} href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
+          ); })()}
+          {artikel.length > 1 && (
+            <div class="grid">
+              {artikel.slice(1).map(({ post, fallback }) => (
+                <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
+              ))}
+            </div>
+          )}
+        </>
       )}
     </div>
   </section>
@@ -141,7 +148,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       ) : (
         <div class="grid grid-wide-cards">
           {kegiatan.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} />
+            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
           ))}
         </div>
       )}

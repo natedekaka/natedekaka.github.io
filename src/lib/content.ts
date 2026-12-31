@@ -57,6 +57,22 @@ export function formatDate(date: Date, lang: Lang = 'id') {
   return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(date);
 }
 
+export function readingMinutes(text: string | undefined, lang: Lang = 'id') {
+  const words = (text || '')
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/`[^`]*`/g, ' ')
+    .replace(/[#>*_\-\[\]()!|]/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+  const wpm = lang === 'en' ? 220 : 200;
+  return Math.max(1, Math.round(words / wpm));
+}
+
+export function readingLabel(minutes: number, lang: Lang = 'id') {
+  return lang === 'en' ? `${minutes} min read` : `${minutes} menit baca`;
+}
+
 export function kelasLabel(kelas: string, lang: Lang = 'id') {
   if (kelas === 'Umum') return lang === 'en' ? 'General' : 'Umum';
   return lang === 'en' ? `Grade ${kelas === 'X' ? '10' : kelas === 'XI' ? '11' : '12'}` : `Kelas ${kelas}`;

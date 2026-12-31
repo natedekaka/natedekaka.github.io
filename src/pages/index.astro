@@ -7,7 +7,7 @@ import { t, localePath, withBase } from '../lib/i18n';
 const lang = 'id';
 const i = t(lang);
 const allArtikel = await getArtikel(lang);
-const artikel = allArtikel.slice(0, 6);
+const artikel = allArtikel.slice(0, 7);
 const kegiatan = (await getKegiatan(lang)).slice(0, 3);
 const topTopics = await getTopTopics(lang, 8);
 
@@ -90,11 +90,18 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       {artikel.length === 0 ? (
         <p class="empty">{i.home.noArticles} <code>content/artikel/</code>.</p>
       ) : (
-        <div class="grid">
-          {artikel.map((post) => (
-            <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} />
-          ))}
-        </div>
+        <>
+          {(() => { const post = artikel[0]; return (
+            <PostCard featured={true} href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
+          ); })()}
+          {artikel.length > 1 && (
+            <div class="grid">
+              {artikel.slice(1).map((post) => (
+                <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
+              ))}
+            </div>
+          )}
+        </>
       )}
     </div>
   </section>
@@ -135,7 +142,7 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       ) : (
         <div class="grid grid-wide-cards">
           {kegiatan.map((post) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} />
+            <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
           ))}
         </div>
       )}

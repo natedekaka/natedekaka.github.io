@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import ArticleAuthorCta from '../../components/ArticleAuthorCta.astro';
-import { getArtikel, formatDate, kelasLabel, topikLabel, compareNewest } from '../../lib/content';
+import { getArtikel, formatDate, kelasLabel, topikLabel, compareNewest, readingMinutes, readingLabel } from '../../lib/content';
 import { t, localePath } from '../../lib/i18n';
 
 export async function getStaticPaths() {
@@ -51,6 +51,7 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
         {showUpdated ? `Dipublikasikan: ${formatDate(post.data.date, lang)}` : formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
         {post.data.elemen && !(isAI && post.data.elemen === 'AI-Umum') ? ` · ${post.data.elemen}` : ''}
         {isAI ? ' · AI' : ''}
+        <span> · {readingLabel(readingMinutes(post.body, lang), lang)}</span>
         {showUpdated && <span> · Diperbarui: {formatDate(updated, lang)}</span>}
       </p>
       {post.data.topik.length > 0 && (
@@ -107,7 +108,7 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
           <h2>{i.post.related}</h2>
           <div class="grid">
             {related.map((p) => (
-              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} image={p.data.image} updatedAt={p.data.updatedAt} lang={lang} />
+              <PostCard href={localePath(`/artikel/${p.id}/`, lang)} title={p.data.title} description={p.data.description} date={p.data.date} kind="artikel" kelas={p.data.kelas} topik={p.data.topik[0]} isAI={p.data.topik.includes('ai') || p.data.tags.includes('ai')} isTutorial={p.data.tags.includes('tutorial') || p.data.topik.includes('tutorial')} image={p.data.image} updatedAt={p.data.updatedAt} lang={lang} body={p.body} />
             ))}
           </div>
         </section>
