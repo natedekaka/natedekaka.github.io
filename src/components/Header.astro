@@ -94,7 +94,14 @@ const enPath = switchLangPath(path, 'en');
           </svg>
           <span>{lang === 'id' ? 'EN' : 'ID'}</span>
         </a>
-        <ThemePicker lang={lang} />
+        <button class="present-toggle" type="button" data-present-toggle aria-pressed="false" aria-label={i.tools.presentLabel} title={i.tools.presentLabel}>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 5h16v10H4z" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M8 19h8M12 15v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="present-toggle-text sr-only">{i.tools.presentOn}</span>
+        </button>
+        <ThemePicker lang={lang} variant="icon" />
       </div>
     </div>
 
@@ -146,6 +153,10 @@ const enPath = switchLangPath(path, 'en');
     <div class="drawer-setting-row">
       <span class="drawer-setting-label">{i.drawer.theme}</span>
       <ThemePicker lang={lang} id="theme-select-drawer" />
+    </div>
+    <div class="drawer-setting-row">
+      <span class="drawer-setting-label">{i.tools.presentOn}</span>
+      <button class="present-toggle present-toggle-drawer" type="button" data-present-toggle aria-pressed="false">{i.tools.presentOn}</button>
     </div>
   </div>
 </div>

@@ -105,6 +105,14 @@ export const ui = {
     topic: { eyebrow: 'Topik', descPrefix: 'Artikel dengan topik', empty: 'Belum ada artikel untuk topik ini.' },
     topicsIndex: { eyebrow: 'Topik', title: 'Semua Topik', desc: 'Jelajahi semua topik dan tag artikel.', count: 'topik' },
     post: { article: 'Artikel', activity: 'Kegiatan', topic: 'Topik', references: 'Referensi', toc: 'Daftar isi', tags: 'Tag', newer: 'Lebih baru', older: 'Lebih lama', related: 'Artikel terkait', navLabel: 'Navigasi artikel', tutorial: 'Tutorial', allArticles: 'Semua', tutorialOnly: 'Tutorial' },
+    tools: {
+      copy: 'Salin',
+      copied: 'Tersalin!',
+      copyCode: 'Salin kode',
+      presentOn: 'Mode presentasi',
+      presentOff: 'Keluar mode presentasi',
+      presentLabel: 'Perbesar tampilan untuk proyektor',
+    },
     search: {
       nav: 'Cari',
       eyebrow: 'Pencarian',
@@ -221,6 +229,14 @@ export const ui = {
     topic: { eyebrow: 'Topic', descPrefix: 'Articles about', empty: 'No articles for this topic yet.' },
     topicsIndex: { eyebrow: 'Topics', title: 'All Topics', desc: 'Browse all article topics and tags.', count: 'topics' },
     post: { article: 'Article', activity: 'Activity', topic: 'Topic', references: 'References', toc: 'Contents', tags: 'Tags', newer: 'Newer', older: 'Older', related: 'Related articles', navLabel: 'Article navigation', tutorial: 'Tutorial', allArticles: 'All', tutorialOnly: 'Tutorials' },
+    tools: {
+      copy: 'Copy',
+      copied: 'Copied!',
+      copyCode: 'Copy code',
+      presentOn: 'Presentation mode',
+      presentOff: 'Exit presentation mode',
+      presentLabel: 'Enlarge display for projector',
+    },
     search: {
       nav: 'Search',
       eyebrow: 'Search',

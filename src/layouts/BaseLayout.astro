@@ -187,6 +187,9 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
         } catch {}
       })();
     </script>
+    <script is:inline>
+      try { document.documentElement.dataset.present = localStorage.getItem('site-present') === 'on' ? 'on' : 'off'; } catch {}
+    </script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">{lang === 'en' ? 'Skip to content' : 'Lewati ke konten'}</a>
@@ -195,8 +198,9 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
       <slot />
     </main>
     <Footer lang={lang} />
-    <script is:inline define:vars={{ tableHint: lang === 'en' ? 'Swipe to see more →' : 'Geser untuk lihat selengkapnya →' }}>
+    <script is:inline define:vars={{ tableHint: lang === 'en' ? 'Swipe to see more →' : 'Geser untuk lihat selengkapnya →', copyLabel: t(lang).tools.copyCode, copiedLabel: t(lang).tools.copied, presentOn: t(lang).tools.presentOn, presentOff: t(lang).tools.presentOff }}>
       (() => {
+        // Table scroll wrappers
         document.querySelectorAll('.prose table').forEach((table) => {
           if (table.parentElement?.classList.contains('table-scroll-inner')) return;
           const wrap = document.createElement('div');
@@ -213,6 +217,59 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
           wrap.appendChild(hint);
           wrap.appendChild(inner);
           inner.appendChild(table);
+        });
+
+        // Copy buttons for code blocks
+        document.querySelectorAll('.prose pre').forEach((pre) => {
+          if (pre.parentElement?.classList.contains('code-block')) return;
+          const wrap = document.createElement('div');
+          wrap.className = 'code-block';
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'copy-code-btn';
+          btn.textContent = copyLabel;
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code');
+            const text = (code ? code.innerText : pre.innerText).replace(/\n$/, '');
+            try {
+              await navigator.clipboard.writeText(text);
+              btn.textContent = copiedLabel;
+              btn.classList.add('is-copied');
+              setTimeout(() => { btn.textContent = copyLabel; btn.classList.remove('is-copied'); }, 1600);
+            } catch {
+              const ta = document.createElement('textarea');
+              ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+              document.body.appendChild(ta); ta.select();
+              try { document.execCommand('copy'); btn.textContent = copiedLabel; setTimeout(() => { btn.textContent = copyLabel; }, 1600); } catch {}
+              document.body.removeChild(ta);
+            }
+          });
+          pre.parentNode.insertBefore(wrap, pre);
+          wrap.appendChild(btn);
+          wrap.appendChild(pre);
+        });
+
+        // Presentation mode
+        const presentKey = 'site-present';
+        const applyPresent = (on) => {
+          document.documentElement.dataset.present = on ? 'on' : 'off';
+          document.querySelectorAll('[data-present-toggle]').forEach((btn) => {
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+            const text = btn.querySelector('.present-toggle-text');
+            const label = on ? presentOff : presentOn;
+            if (text) text.textContent = label;
+            else btn.textContent = label;
+          });
+        };
+        let presentOnState = false;
+        try { presentOnState = localStorage.getItem(presentKey) === 'on'; } catch {}
+        applyPresent(presentOnState);
+        document.querySelectorAll('[data-present-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            presentOnState = document.documentElement.dataset.present !== 'on';
+            try { localStorage.setItem(presentKey, presentOnState ? 'on' : 'off'); } catch {}
+            applyPresent(presentOnState);
+          });
         });
       })();
     </script>
