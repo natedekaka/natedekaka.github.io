@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Dari Naskah Teks ke Narasi Video Pembelajaran</title>
+  <desc id="desc">Ilustrasi naskah teks diubah menjadi suara lalu digabung ke slide video.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 44px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .sub { font: 400 24px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .label { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #334155; }
+      .small { font: 400 17px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .mono { font: 400 16px ui-monospace, 'SFMono-Regular', monospace; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="550" rx="28" fill="#fff" fill-opacity="0.72" stroke="#c7d2fe"/>
+  <text x="90" y="105" class="title">Dari Naskah Teks ke Narasi Video</text>
+  <text x="90" y="140" class="sub">Tulis naskah singkat, ubah jadi suara, lalu gabungkan ke slide pembelajaran.</text>
+
+  <!-- script -->
+  <rect x="90" y="190" width="260" height="280" rx="20" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="150" y="235" class="label">Naskah teks</text>
+  <rect x="115" y="255" width="210" height="170" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="130" y="285" class="mono">Halo!</text>
+  <text x="130" y="312" class="mono">Hari ini kita</text>
+  <text x="130" y="339" class="mono">belajar tentang</text>
+  <text x="130" y="366" class="mono">phishing...</text>
+  <text x="130" y="405" class="small">30–60 detik</text>
+
+  <!-- arrow -->
+  <path d="M375 330 L445 330" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M430 315 L450 330 L430 345" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="385" y="285" width="52" height="30" rx="10" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="395" y="306" class="small" fill="#4338ca">TTS</text>
+
+  <!-- audio -->
+  <rect x="475" y="190" width="250" height="280" rx="20" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="540" y="235" class="label">Narasi suara</text>
+  <rect x="500" y="270" width="200" height="130" rx="14" fill="#eef2ff" stroke="#a5b4fc"/>
+  <g stroke="#6366f1" stroke-width="5" stroke-linecap="round">
+    <line x1="530" y1="335" x2="530" y2="335"/>
+    <line x1="545" y1="315" x2="545" y2="355"/>
+    <line x1="560" y1="300" x2="560" y2="370"/>
+    <line x1="575" y1="320" x2="575" y2="350"/>
+    <line x1="590" y1="295" x2="590" y2="375"/>
+    <line x1="605" y1="310" x2="605" y2="360"/>
+    <line x1="620" y1="325" x2="620" y2="345"/>
+    <line x1="635" y1="305" x2="635" y2="365"/>
+    <line x1="650" y1="320" x2="650" y2="350"/>
+    <line x1="665" y1="330" x2="665" y2="340"/>
+  </g>
+  <polygon points="520,335 540,322 540,348" fill="#4f46e5"/>
+  <text x="545" y="430" class="small">MP3 / WAV</text>
+
+  <!-- arrow -->
+  <path d="M750 330 L820 330" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M805 315 L825 330 L805 345" stroke="#6366f1" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- video/slide -->
+  <rect x="850" y="190" width="260" height="280" rx="20" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="905" y="235" class="label">Slide / video</text>
+  <rect x="880" y="260" width="200" height="120" rx="10" fill="#ecfeff" stroke="#67e8f9"/>
+  <rect x="895" y="275" width="90" height="10" rx="4" fill="#93c5fd"/>
+  <rect x="895" y="295" width="70" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="895" y="310" width="75" height="8" rx="4" fill="#cbd5e1"/>
+  <circle cx="1040" cy="330" r="28" fill="#e0e7ff" stroke="#818cf8"/>
+  <polygon points="1033,320 1053,330 1033,340" fill="#6366f1"/>
+  <rect x="880" y="395" width="200" height="18" rx="9" fill="#e2e8f0"/>
+  <rect x="880" y="395" width="120" height="18" rx="9" fill="#818cf8"/>
+  <circle cx="1000" cy="404" r="8" fill="#4f46e5"/>
+  <text x="905" y="445" class="small">Narasi + slide sinkron</text>
+</svg>

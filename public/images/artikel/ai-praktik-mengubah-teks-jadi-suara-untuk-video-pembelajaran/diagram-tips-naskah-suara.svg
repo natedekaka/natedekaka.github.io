@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Tips menulis naskah yang enak didengar TTS</title>
+  <desc id="desc">Lima tips: kalimat pendek, tanda baca, singkatan dieja, angka jelas, beri jeda.</desc>
+  <style>
+    .h { font: 700 30px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .box { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+    .label { font: 700 19px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+    .txt { font: 400 15px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    .bad { font: 400 14px ui-monospace, 'SFMono-Regular', monospace; fill: #b91c1c; }
+    .good { font: 400 14px ui-monospace, 'SFMono-Regular', monospace; fill: #047857; }
+  </style>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <text x="60" y="58" class="h">Tulis naskah yang ramah untuk suara AI</text>
+  <text x="60" y="88" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#475569">Naskah yang enak dibaca mata belum tentu enak didengar. Rapikan dulu sebelum jadi audio.</text>
+
+  <rect x="60" y="120" width="340" height="150" rx="16" class="box"/>
+  <text x="85" y="152" class="label">1. Kalimat pendek</text>
+  <text x="85" y="182" class="bad">❌ Satu paragraf panjang tanpa jeda...</text>
+  <text x="85" y="212" class="good">✅ Satu ide per kalimat.</text>
+  <text x="85" y="242" class="txt">Mudah dipahami dan nadanya lebih alami.</text>
+
+  <rect x="430" y="120" width="340" height="150" rx="16" class="box"/>
+  <text x="455" y="152" class="label">2. Tanda baca jelas</text>
+  <text x="455" y="182" class="bad">❌ halo semuanya hari ini kita belajar</text>
+  <text x="455" y="212" class="good">✅ Halo, semuanya. Hari ini kita belajar.</text>
+  <text x="455" y="242" class="txt">Titik dan koma membantu jeda.</text>
+
+  <rect x="800" y="120" width="340" height="150" rx="16" class="box"/>
+  <text x="825" y="152" class="label">3. Singkatan dieja</text>
+  <text x="825" y="182" class="bad">❌ jangan kasih OTP &amp; PIN ke org lain</text>
+  <text x="825" y="212" class="good">✅ Jangan kasih kode OTP dan PIN...</text>
+  <text x="825" y="242" class="txt">Tulis bentuk yang ingin kamu dengar.</text>
+
+  <rect x="230" y="310" width="340" height="150" rx="16" class="box"/>
+  <text x="255" y="342" class="label">4. Angka dibuat jelas</text>
+  <text x="255" y="372" class="bad">❌ durasi 30-45 dtk</text>
+  <text x="255" y="402" class="good">✅ durasi tiga puluh sampai empat puluh lima detik</text>
+  <text x="255" y="432" class="txt">Berguna untuk angka penting/tanggal.</text>
+
+  <rect x="610" y="310" width="340" height="150" rx="16" class="box"/>
+  <text x="635" y="342" class="label">5. Beri jeda/struktur</text>
+  <text x="635" y="372" class="good">✅ Pembuka. Inti poin 1. Poin 2. Penutup.</text>
+  <text x="635" y="402" class="txt">Bagi naskah per slide/segmen.</text>
+  <text x="635" y="432" class="txt">Lebih mudah disinkronkan ke video.</text>
+</svg>
