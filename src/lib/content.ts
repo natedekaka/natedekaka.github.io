@@ -65,6 +65,7 @@ export function kelasLabel(kelas: string, lang: Lang = 'id') {
 export function topikLabel(topik: string) {
   const map: Record<string, string> = {
     ai: 'AI',
+    iot: 'IoT',
     'literasi-ai': 'Literasi AI',
     'literasi-digital': 'Literasi Digital',
   };
