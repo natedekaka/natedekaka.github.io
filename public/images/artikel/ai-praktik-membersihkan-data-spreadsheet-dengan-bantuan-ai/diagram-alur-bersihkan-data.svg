@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Contoh sebelum dan sesudah pembersihan data</title>
+  <desc id="desc">Tabel contoh data berantakan dan hasil setelah dibersihkan.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfe}
+      .title{font:700 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .th{font:700 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .td{font:400 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .mono{font:400 13px 'JetBrains Mono',ui-monospace,monospace;fill:#334155}
+      .small{font:400 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .line{stroke:#d7e0ea;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="500"/>
+  <text class="title" x="50" y="58">Contoh Sebelum dan Sesudah</text>
+  <text class="sub" x="50" y="88">Masalah umum: spasi ganda, kapitalisasi, format tanggal, duplikat.</text>
+
+  <rect x="50" y="120" width="530" height="290" rx="14" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+  <rect x="50" y="120" width="530" height="48" rx="14" fill="#fdecec"/>
+  <rect x="50" y="154" width="530" height="14" fill="#fdecec"/>
+  <line class="line" x1="50" y1="168" x2="580" y2="168"/>
+  <line class="line" x1="210" y1="120" x2="210" y2="410"/>
+  <line class="line" x1="400" y1="120" x2="400" y2="410"/>
+  <line class="line" x1="50" y1="230" x2="580" y2="230"/>
+  <line class="line" x1="50" y1="290" x2="580" y2="290"/>
+  <line class="line" x1="50" y1="350" x2="580" y2="350"/>
+  <text class="th" x="75" y="150">Nama</text><text class="th" x="235" y="150">Tanggal</text><text class="th" x="425" y="150">Kelas</text>
+  <text class="mono" x="75" y="205">  ani   SARI </text><text class="mono" x="235" y="205">31/12/2026</text><text class="mono" x="425" y="205">x-1</text>
+  <text class="mono" x="75" y="265">BUDI  pratama</text><text class="mono" x="235" y="265">2026-12-31</text><text class="mono" x="425" y="265">X-1</text>
+  <text class="mono" x="75" y="325">Ani Sari</text><text class="mono" x="235" y="325">31/12/2026</text><text class="mono" x="425" y="325">X-1</text>
+  <text class="mono" x="75" y="385">  budi pratama</text><text class="mono" x="235" y="385">31-12-2026</text><text class="mono" x="425" y="385">x- 1</text>
+  <text class="th" x="50" y="440">Sebelum (berantakan)</text>
+
+  <rect x="620" y="120" width="530" height="230" rx="14" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+  <rect x="620" y="120" width="530" height="48" rx="14" fill="#ecf9f1"/>
+  <rect x="620" y="154" width="530" height="14" fill="#ecf9f1"/>
+  <line class="line" x1="620" y1="168" x2="1150" y2="168"/>
+  <line class="line" x1="800" y1="120" x2="800" y2="350"/>
+  <line class="line" x1="980" y1="120" x2="980" y2="350"/>
+  <line class="line" x1="620" y1="230" x2="1150" y2="230"/>
+  <line class="line" x1="620" y1="290" x2="1150" y2="290"/>
+  <text class="th" x="645" y="150">Nama</text><text class="th" x="825" y="150">Tanggal</text><text class="th" x="1005" y="150">Kelas</text>
+  <text class="mono" x="645" y="205">Ani Sari</text><text class="mono" x="825" y="205">2026-12-31</text><text class="mono" x="1005" y="205">X-1</text>
+  <text class="mono" x="645" y="265">Budi Pratama</text><text class="mono" x="825" y="265">2026-12-31</text><text class="mono" x="1005" y="265">X-1</text>
+  <text class="th" x="620" y="380">Sesudah (rapi, duplikat dihapus)</text>
+  <text class="small" x="620" y="410">Selalu cek beberapa baris sebelum menimpa data asli.</text>
+</svg>
