@@ -55,6 +55,89 @@ const imageType = socialExt === 'png' ? 'image/png'
 const isFallbackOg = ['/og-default.png', '/og-kelas-x.png', '/og-kelas-xi.png', '/og-kelas-xii.png', '/og-kelas-umum.png', '/og-ai.png'].includes(socialImage);
 const ogImageWidth = imageWidth ?? (isFallbackOg ? 1200 : undefined);
 const ogImageHeight = imageHeight ?? (isFallbackOg ? 630 : undefined);
+
+const siteUrl = Astro.site?.toString() ?? 'https://natedekaka.github.io/';
+const siteUrlObj = new URL(siteUrl);
+const websiteId = new URL('#website', siteUrlObj).toString();
+const personId = new URL('#person', siteUrlObj).toString();
+const searchUrl = new URL(withBase(lang === 'en' ? '/en/cari/' : '/cari/'), siteUrlObj).toString();
+const pageUrl = canonical.toString();
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': websiteId,
+  url: siteUrl,
+  name: i.siteName,
+  description: i.byline,
+  inLanguage: lang === 'en' ? 'en-US' : 'id-ID',
+  publisher: {
+    '@type': 'Person',
+    '@id': personId,
+    name: 'Daniarsyah (Nate)',
+  },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${searchUrl}?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+const articleSchema = (type === 'article') ? {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  inLanguage: lang === 'en' ? 'en-US' : 'id-ID',
+  image: [imageUrl],
+  datePublished: publishedTime,
+  ...(modifiedTime ? { dateModified: modifiedTime } : {}),
+  author: { '@type': 'Person', '@id': personId, name: 'Daniarsyah (Nate)' },
+  publisher: { '@type': 'Person', '@id': personId, name: 'Daniarsyah (Nate)' },
+  isPartOf: { '@id': websiteId },
+} : null;
+
+const pathParts = Astro.url.pathname.replace(/\/+$/, '').split('/').filter(Boolean);
+const breadcrumbItems = pathParts.length > 0 ? (() => {
+  const items: { name: string; item: string }[] = [];
+  let acc = '';
+  const labelMap: Record<string, string> = {
+    en: 'English',
+    artikel: lang === 'en' ? 'Articles' : 'Artikel',
+    kegiatan: lang === 'en' ? 'Activities' : 'Kegiatan',
+    kelas: lang === 'en' ? 'Grades' : 'Kelas',
+    topik: lang === 'en' ? 'Topics' : 'Topik',
+    tentang: lang === 'en' ? 'About' : 'Tentang',
+    cari: lang === 'en' ? 'Search' : 'Cari',
+    mulai: lang === 'en' ? 'Start Here' : 'Mulai di Sini',
+    'daftar-isi': lang === 'en' ? 'Contents' : 'Daftar Isi',
+    x: lang === 'en' ? 'Grade 10' : 'Kelas X',
+    xi: lang === 'en' ? 'Grade 11' : 'Kelas XI',
+    xii: lang === 'en' ? 'Grade 12' : 'Kelas XII',
+    umum: lang === 'en' ? 'General' : 'Umum',
+  };
+  items.push({ name: i.nav.home, item: new URL(withBase(lang === 'en' ? '/en/' : '/'), siteUrlObj).toString() });
+  for (const part of pathParts) {
+    acc += `/${part}`;
+    const isLast = acc === `/${pathParts.join('/')}`;
+    const name = isLast ? title : (labelMap[part] ?? part.replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase()));
+    items.push({ name, item: new URL(withBase(`${acc}/`), siteUrlObj).toString() });
+  }
+  return items;
+})() : [];
+
+const breadcrumbSchema = breadcrumbItems.length > 1 ? {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbItems.map((item, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: item.name,
+    item: item.item,
+  })),
+} : null;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -85,6 +168,9 @@ const ogImageHeight = imageHeight ?? (isFallbackOg ? 630 : undefined);
     <meta name="twitter:image" content={imageUrl} />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
+    <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+    {articleSchema && <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />}
+    {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
     <script is:inline>
       (() => {
         try {

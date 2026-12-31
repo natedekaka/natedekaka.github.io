@@ -1,0 +1,52 @@
+---
+import { t, type Lang } from '../lib/i18n';
+
+interface Props {
+  url: string;
+  title: string;
+  lang?: Lang;
+}
+const { url, title, lang = 'id' } = Astro.props;
+const i = t(lang);
+const encodedUrl = encodeURIComponent(url);
+const encodedText = encodeURIComponent(title);
+const wa = `https://wa.me/?text=${encodedText}%20${encodedUrl}`;
+const tg = `https://t.me/share/url?url=${encodedUrl}&text=${encodedText}`;
+const x = `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedText}`;
+const label = lang === 'en' ? 'Share' : 'Bagikan';
+const copyLabel = lang === 'en' ? 'Copy link' : 'Salin tautan';
+const copiedLabel = lang === 'en' ? 'Copied!' : 'Tersalin!';
+---
+<div class="share-bar" aria-label={label}>
+  <span class="share-label">{label}</span>
+  <div class="share-actions">
+    <a class="share-btn" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="share-btn" href={tg} target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a class="share-btn" href={x} target="_blank" rel="noopener noreferrer">X</a>
+    <button class="share-btn share-copy" type="button" data-copy-url={url} data-copy-label={copyLabel} data-copied-label={copiedLabel}>{copyLabel}</button>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const btns = document.querySelectorAll('.share-copy[data-copy-url]');
+    btns.forEach((btn) => {
+      if (btn.dataset.bound === '1') return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', async () => {
+        const url = btn.getAttribute('data-copy-url') || window.location.href;
+        const copyLabel = btn.getAttribute('data-copy-label') || 'Copy link';
+        const copiedLabel = btn.getAttribute('data-copied-label') || 'Copied!';
+        try {
+          await navigator.clipboard.writeText(url);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = url; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+        }
+        btn.textContent = copiedLabel;
+        setTimeout(() => { btn.textContent = copyLabel; }, 1800);
+      });
+    });
+  })();
+</script>

@@ -906,3 +906,10 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
   .class-summary-stats { gap: 0.75rem 1rem; }
   .class-summary-chip-name { display: none; }
 }
+
+/* Share bar */
+.share-bar { display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem 1rem; margin:1.5rem 0 0; padding:1rem 0 0; border-top:1px solid var(--color-border); }
+.share-label { font-size:0.84rem; font-weight:700; color:var(--color-text-muted); text-transform:uppercase; letter-spacing:0.04em; }
+.share-actions { display:flex; flex-wrap:wrap; gap:0.6rem; }
+.share-btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0.55rem 0.9rem; border:1px solid var(--color-border); border-radius:999px; background:var(--color-surface); color:var(--color-text); font:inherit; font-size:0.84rem; font-weight:700; text-decoration:none; cursor:pointer; transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease; }
+.share-btn:hover, .share-btn:focus-visible { border-color:var(--color-accent); background:var(--color-accent-soft); color:var(--color-accent-strong); }
