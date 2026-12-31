@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Alur memperbaiki tabel perbandingan AI dengan verifikasi</title>
+  <desc id="desc">Diagram empat langkah: minta tabel ke AI, dapat tabel awal, cek tiap baris ke sumber, hasil tabel terverifikasi.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .card{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .card2{fill:#eef6ff;stroke:#8ab4e8;stroke-width:2}
+      .card3{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .card4{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .title{font:700 34px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#526071}
+      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#5b6778}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none;marker-end:url(#arrowhead)}
+      .badge{font:700 14px 'DejaVu Sans',Arial,sans-serif;fill:#35506b}
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6b7c90" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="630" rx="0"/>
+  <text class="title" x="60" y="72">Membuat Tabel Perbandingan dengan AI, Lalu Memeriksa Isinya</text>
+  <text class="sub" x="60" y="104">Tabel yang rapi belum tentu benar. Cek tiap baris sebelum dipakai.</text>
+
+  <!-- Step 1 -->
+  <rect class="card" x="60" y="170" width="230" height="300" rx="18"/>
+  <rect x="80" y="190" width="44" height="28" rx="14" fill="#dbeafe"/>
+  <text class="badge" x="96" y="209">1</text>
+  <text class="label" x="80" y="250">Minta tabel</text>
+  <text class="body" x="80" y="285">Tulis tujuan,</text>
+  <text class="body" x="80" y="310">2 hal yang</text>
+  <text class="body" x="80" y="335">dibandingkan,</text>
+  <text class="body" x="80" y="360">dan kolomnya.</text>
+  <text class="small" x="80" y="410">Contoh: 2 HP /</text>
+  <text class="small" x="80" y="432">2 jurusan kuliah</text>
+
+  <!-- Arrow 1 -->
+  <path class="arrow" d="M295 320 L345 320"/>
+
+  <!-- Step 2 -->
+  <rect class="card2" x="350" y="170" width="230" height="300" rx="18"/>
+  <rect x="370" y="190" width="44" height="28" rx="14" fill="#cfe7ff"/>
+  <text class="badge" x="386" y="209">2</text>
+  <text class="label" x="370" y="250">Tabel awal AI</text>
+  <text class="body" x="370" y="285">Terlihat rapi,</text>
+  <text class="body" x="370" y="310">tapi bisa ada:</text>
+  <text class="body" x="370" y="345">• data lama</text>
+  <text class="body" x="370" y="372">• asumsi</text>
+  <text class="body" x="370" y="399">• baris kosong</text>
+  <text class="small" x="370" y="438">Belum siap dipakai</text>
+
+  <!-- Arrow 2 -->
+  <path class="arrow" d="M585 320 L635 320"/>
+
+  <!-- Step 3 -->
+  <rect class="card3" x="640" y="170" width="230" height="300" rx="18"/>
+  <rect x="660" y="190" width="44" height="28" rx="14" fill="#fde9b0"/>
+  <text class="badge" x="676" y="209">3</text>
+  <text class="label" x="660" y="250">Cek tiap baris</text>
+  <text class="body" x="660" y="285">Bandingkan</text>
+  <text class="body" x="660" y="310">dengan sumber:</text>
+  <text class="body" x="660" y="345">• situs resmi</text>
+  <text class="body" x="660" y="372">• spesifikasi produk</text>
+  <text class="body" x="660" y="399">• halaman prodi</text>
+  <text class="small" x="660" y="438">Tandai: benar / cek</text>
+
+  <!-- Arrow 3 -->
+  <path class="arrow" d="M875 320 L925 320"/>
+
+  <!-- Step 4 -->
+  <rect class="card4" x="930" y="170" width="210" height="300" rx="18"/>
+  <rect x="950" y="190" width="44" height="28" rx="14" fill="#cfead9"/>
+  <text class="badge" x="966" y="209">4</text>
+  <text class="label" x="950" y="250">Tabel final</text>
+  <text class="body" x="950" y="285">Ringkas, rapi,</text>
+  <text class="body" x="950" y="310">dan jelas</text>
+  <text class="body" x="950" y="335">mana yang</text>
+  <text class="body" x="950" y="360">sudah dicek.</text>
+  <text class="small" x="950" y="410">Siap dipakai</text>
+  <text class="small" x="950" y="432">dengan aman</text>
+
+  <!-- footer note -->
+  <rect x="60" y="520" width="1080" height="56" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="90" y="555">Prinsip: AI membantu menyusun perbandingan. Keputusan tetap perlu bukti dari sumber tepercaya.</text>
+</svg>

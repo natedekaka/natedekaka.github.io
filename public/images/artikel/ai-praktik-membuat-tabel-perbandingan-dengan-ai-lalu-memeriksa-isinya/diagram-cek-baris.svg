@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Cara memeriksa tiap baris tabel AI</title>
+  <desc id="desc">Diagram memeriksa baris tabel: baca klaim, cari sumber resmi, bandingkan, lalu beri status benar, perlu verifikasi, atau salah.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfcfe}
+      .title{font:700 30px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#556274}
+      .h{font:700 20px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
+      .t{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#3f4d5e}
+      .s{font:400 15px 'DejaVu Sans',Arial,sans-serif;fill:#5b6778}
+      .box{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:2.5;fill:none;marker-end:url(#a)}
+      .ok{fill:#ecf9f1;stroke:#7fbea0;stroke-width:2}
+      .warn{fill:#fff8e8;stroke:#e3c46f;stroke-width:2}
+      .bad{fill:#fdecec;stroke:#e2a3a3;stroke-width:2}
+      .mono{font:400 15px 'DejaVu Sans Mono',monospace;fill:#334155}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="560"/>
+  <text class="title" x="50" y="58">Cek Tiap Baris, Bukan Percaya Tabelnya Sekaligus</text>
+  <text class="sub" x="50" y="88">Satu baris = satu klaim yang perlu bukti.</text>
+
+  <!-- Row example -->
+  <rect x="50" y="130" width="340" height="330" rx="16" class="box"/>
+  <text class="h" x="75" y="168">Contoh baris tabel</text>
+  <rect x="75" y="190" width="290" height="44" rx="8" fill="#f3f6fa" stroke="#d7e0ea"/>
+  <text class="mono" x="90" y="218">Kriteria: Harga</text>
+  <rect x="75" y="246" width="290" height="44" rx="8" fill="#f3f6fa" stroke="#d7e0ea"/>
+  <text class="mono" x="90" y="274">HP A: "Rp3 jutaan"</text>
+  <rect x="75" y="302" width="290" height="44" rx="8" fill="#f3f6fa" stroke="#d7e0ea"/>
+  <text class="mono" x="90" y="330">HP B: "Rp4 jutaan"</text>
+  <rect x="75" y="358" width="290" height="70" rx="8" fill="#fff8e8" stroke="#e6d28a"/>
+  <text class="t" x="90" y="385">Pertanyaan: harga ini</text>
+  <text class="t" x="90" y="408">dari mana dan kapan?</text>
+
+  <path class="arrow" d="M395 295 L445 295"/>
+
+  <!-- Check steps -->
+  <rect x="450" y="130" width="300" height="330" rx="16" class="box"/>
+  <text class="h" x="475" y="168">Langkah cek</text>
+  <circle cx="492" cy="210" r="14" fill="#dbeafe"/><text class="s" x="488" y="215">1</text>
+  <text class="t" x="515" y="215">Cari sumber resmi</text>
+  <text class="s" x="515" y="236">(situs produk/kampus)</text>
+  <circle cx="492" cy="275" r="14" fill="#dbeafe"/><text class="s" x="488" y="280">2</text>
+  <text class="t" x="515" y="280">Cocokkan tanggal/versi</text>
+  <text class="s" x="515" y="301">(harga/spesifikasi bisa berubah)</text>
+  <circle cx="492" cy="340" r="14" fill="#dbeafe"/><text class="s" x="488" y="345">3</text>
+  <text class="t" x="515" y="345">Catat bukti</text>
+  <text class="s" x="515" y="366">(tautan + tanggal akses)</text>
+  <circle cx="492" cy="405" r="14" fill="#dbeafe"/><text class="s" x="488" y="410">4</text>
+  <text class="t" x="515" y="410">Beri status baris</text>
+
+  <path class="arrow" d="M755 295 L805 295"/>
+
+  <!-- Status -->
+  <rect x="810" y="130" width="340" height="330" rx="16" class="box"/>
+  <text class="h" x="835" y="168">Status hasil cek</text>
+
+  <rect x="835" y="195" width="290" height="62" rx="10" class="ok"/>
+  <text class="h" x="855" y="223">✅ Sesuai</text>
+  <text class="s" x="855" y="245">Cocok dengan sumber resmi.</text>
+
+  <rect x="835" y="272" width="290" height="62" rx="10" class="warn"/>
+  <text class="h" x="855" y="300">⚠️ Perlu verifikasi</text>
+  <text class="s" x="855" y="322">Sumber belum jelas/berubah.</text>
+
+  <rect x="835" y="349" width="290" height="62" rx="10" class="bad"/>
+  <text class="h" x="855" y="377">❌ Tidak sesuai</text>
+  <text class="s" x="855" y="399">Data AI salah/usang.</text>
+
+  <text class="s" x="835" y="442">Jangan hapus baris penting; perbaiki.</text>
+</svg>
