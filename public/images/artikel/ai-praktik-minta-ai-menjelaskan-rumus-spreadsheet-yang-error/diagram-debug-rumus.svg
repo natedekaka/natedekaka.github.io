@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Alur debug rumus spreadsheet dengan AI</title>
+  <desc id="desc">Lima langkah: tempel rumus dan konteks, minta penjelasan error, minta perbaikan, uji kasus, lalu simpan versi final.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fbfcfe; }
+      .title { font: 700 36px Arial, Helvetica, sans-serif; fill: #1f2937; }
+      .label { font: 700 20px Arial, Helvetica, sans-serif; fill: #1f2937; }
+      .small { font: 400 17px Arial, Helvetica, sans-serif; fill: #374151; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 12; ry: 12; }
+      .b1 { fill: #fff7ed; stroke: #fb923c; stroke-width: 2; rx: 12; ry: 12; }
+      .b2 { fill: #eff6ff; stroke: #60a5fa; stroke-width: 2; rx: 12; ry: 12; }
+      .b3 { fill: #f5f3ff; stroke: #a78bfa; stroke-width: 2; rx: 12; ry: 12; }
+      .b4 { fill: #ecfdf5; stroke: #34d399; stroke-width: 2; rx: 12; ry: 12; }
+      .b5 { fill: #f8fafc; stroke: #64748b; stroke-width: 2; rx: 12; ry: 12; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; fill: none; marker-end: url(#ah); }
+      .note { font: 400 17px Arial, Helvetica, sans-serif; fill: #6b7280; }
+    </style>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="700"/>
+  <text class="title" x="60" y="64">Alur debug rumus dengan bantuan AI</text>
+
+  <rect class="b1" x="60" y="110" width="200" height="180"/>
+  <text class="label" x="85" y="150">1. Beri konteks</text>
+  <text class="small" x="85" y="185">Rumus rusak</text>
+  <text class="small" x="85" y="210">Tujuan rumus</text>
+  <text class="small" x="85" y="235">Contoh data</text>
+  <text class="small" x="85" y="260">Excel/Sheets</text>
+
+  <line class="arrow" x1="260" y1="200" x2="300" y2="200"/>
+
+  <rect class="b2" x="300" y="110" width="200" height="180"/>
+  <text class="label" x="325" y="150">2. Minta jelaskan</text>
+  <text class="small" x="325" y="185">Error apa?</text>
+  <text class="small" x="325" y="210">Argumen mana</text>
+  <text class="small" x="325" y="235">yang salah?</text>
+  <text class="small" x="325" y="260">Kenapa?</text>
+
+  <line class="arrow" x1="500" y1="200" x2="540" y2="200"/>
+
+  <rect class="b3" x="540" y="110" width="200" height="180"/>
+  <text class="label" x="565" y="150">3. Minta perbaikan</text>
+  <text class="small" x="565" y="185">Rumus baru</text>
+  <text class="small" x="565" y="210">Penjelasan</text>
+  <text class="small" x="565" y="235">perubahan</text>
+  <text class="small" x="565" y="260">Alternatif aman</text>
+
+  <line class="arrow" x1="740" y1="200" x2="780" y2="200"/>
+
+  <rect class="b4" x="780" y="110" width="180" height="180"/>
+  <text class="label" x="805" y="150">4. Uji</text>
+  <text class="small" x="805" y="185">Kasus normal</text>
+  <text class="small" x="805" y="210">Data kosong</text>
+  <text class="small" x="805" y="235">Salah tipe</text>
+  <text class="small" x="805" y="260">Nilai tak ada</text>
+
+  <line class="arrow" x1="960" y1="200" x2="1000" y2="200"/>
+
+  <rect class="b5" x="1000" y="110" width="140" height="180"/>
+  <text class="label" x="1020" y="150">5. Simpan</text>
+  <text class="small" x="1020" y="185">Versi final</text>
+  <text class="small" x="1020" y="210">Catat arti</text>
+  <text class="small" x="1020" y="235">rumus</text>
+  <text class="small" x="1020" y="260">Dokumentasi</text>
+
+  <rect class="box" x="60" y="350" width="1080" height="290"/>
+  <text class="label" x="90" y="395">Yang perlu disertakan saat minta bantuan AI</text>
+  <text class="small" x="90" y="440">• Aplikasi: Excel / Google Sheets (sebut versi bila relevan)</text>
+  <text class="small" x="90" y="475">• Pemisah argumen: koma (,) atau titik koma (; ) sesuai locale</text>
+  <text class="small" x="90" y="510">• Contoh data kecil (3-5 baris) dan hasil yang diharapkan</text>
+  <text class="small" x="90" y="545">• Pesan error persis: #N/A, #VALUE!, #REF!, #NAME?, #DIV/0!, #NUM!, #####</text>
+  <text class="small" x="90" y="580">• Batasan: "jangan sembunyikan error dengan IFERROR dulu, jelaskan penyebabnya"</text>
+  <text class="note" x="90" y="620">Contoh data sebaiknya data samaran, bukan data pribadi.</text>
+</svg>
