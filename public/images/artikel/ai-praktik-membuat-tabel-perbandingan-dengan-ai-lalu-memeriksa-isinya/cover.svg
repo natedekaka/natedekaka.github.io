@@ -8,13 +8,13 @@
       .card2{fill:#eef6ff;stroke:#8ab4e8;stroke-width:2}
       .card3{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
       .card4{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
-      .title{font:700 34px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
-      .sub{font:400 20px 'DejaVu Sans',Arial,sans-serif;fill:#526071}
-      .label{font:700 22px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
-      .body{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#3f4d5e}
-      .small{font:400 16px 'DejaVu Sans',Arial,sans-serif;fill:#5b6778}
-      .arrow{stroke:#6b7c90;stroke-width:3;fill:none;marker-end:url(#arrowhead)}
-      .badge{font:700 14px 'DejaVu Sans',Arial,sans-serif;fill:#35506b}
+      .title{font:700 34px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#526071}
+      .label{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
     </style>
     <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
       <path d="M0,0 L0,6 L9,3 z" fill="#6b7c90" />
@@ -37,7 +37,7 @@
   <text class="small" x="80" y="432">2 jurusan kuliah</text>
 
   <!-- Arrow 1 -->
-  <path class="arrow" d="M295 320 L345 320"/>
+  <path class="arrow" d="M295 320 L345 320" marker-end="url(#arrowhead)"/>
 
   <!-- Step 2 -->
   <rect class="card2" x="350" y="170" width="230" height="300" rx="18"/>
@@ -52,7 +52,7 @@
   <text class="small" x="370" y="438">Belum siap dipakai</text>
 
   <!-- Arrow 2 -->
-  <path class="arrow" d="M585 320 L635 320"/>
+  <path class="arrow" d="M585 320 L635 320" marker-end="url(#arrowhead)"/>
 
   <!-- Step 3 -->
   <rect class="card3" x="640" y="170" width="230" height="300" rx="18"/>
@@ -67,7 +67,7 @@
   <text class="small" x="660" y="438">Tandai: benar / cek</text>
 
   <!-- Arrow 3 -->
-  <path class="arrow" d="M875 320 L925 320"/>
+  <path class="arrow" d="M875 320 L925 320" marker-end="url(#arrowhead)"/>
 
   <!-- Step 4 -->
   <rect class="card4" x="930" y="170" width="210" height="300" rx="18"/>

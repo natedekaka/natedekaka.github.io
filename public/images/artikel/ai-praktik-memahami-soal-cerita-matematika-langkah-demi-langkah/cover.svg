@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Memahami soal cerita matematika langkah demi langkah dengan AI</title>
+  <desc id="desc">Diagram alur: soal cerita, diketahui dan ditanyakan, rencana langkah, cek, lalu siswa menemukan jawaban.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}
+      .title{font:700 34px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .label{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .body{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .small{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
+      .card{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
+      .c1{fill:#eef6ff;stroke:#8ab4e8;stroke-width:2}
+      .c2{fill:#fff8e8;stroke:#e6c97a;stroke-width:2}
+      .c3{fill:#f3f0ff;stroke:#b9a7e6;stroke-width:2}
+      .c4{fill:#ecf9f1;stroke:#8bc9a8;stroke-width:2}
+      .arrow{stroke:#6b7c90;stroke-width:3;fill:none}
+      .badge{font:700 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#35506b}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <text class="title" x="60" y="72">Memahami Soal Cerita Matematika dengan AI</text>
+  <text class="sub" x="60" y="104">AI memandu langkahnya — jawaban akhir tetap ditemukan oleh siswa.</text>
+
+  <rect class="card" x="60" y="170" width="220" height="300" rx="18"/>
+  <rect x="80" y="190" width="44" height="28" rx="14" fill="#e5e7eb"/><text class="badge" x="96" y="209">1</text>
+  <text class="label" x="80" y="250">Soal cerita</text>
+  <text class="body" x="80" y="288">Baca soal</text>
+  <text class="body" x="80" y="313">dengan tenang.</text>
+  <text class="small" x="80" y="360">Jangan langsung</text>
+  <text class="small" x="80" y="382">minta jawaban.</text>
+
+  <path class="arrow" d="M285 320 L335 320" marker-end="url(#a)"/>
+  <rect class="c1" x="340" y="170" width="220" height="300" rx="18"/>
+  <rect x="360" y="190" width="44" height="28" rx="14" fill="#cfe7ff"/><text class="badge" x="376" y="209">2</text>
+  <text class="label" x="360" y="250">Pahami</text>
+  <text class="body" x="360" y="288">Apa yang</text>
+  <text class="body" x="360" y="313">diketahui?</text>
+  <text class="body" x="360" y="345">Apa yang</text>
+  <text class="body" x="360" y="370">ditanyakan?</text>
+
+  <path class="arrow" d="M565 320 L615 320" marker-end="url(#a)"/>
+  <rect class="c2" x="620" y="170" width="220" height="300" rx="18"/>
+  <rect x="640" y="190" width="44" height="28" rx="14" fill="#fde9b0"/><text class="badge" x="656" y="209">3</text>
+  <text class="label" x="640" y="250">Rencanakan</text>
+  <text class="body" x="640" y="288">Pilih langkah/</text>
+  <text class="body" x="640" y="313">operasi hitung.</text>
+  <text class="small" x="640" y="360">AI boleh memberi</text>
+  <text class="small" x="640" y="382">petunjuk, bukan</text>
+  <text class="small" x="640" y="404">jawaban akhir.</text>
+
+  <path class="arrow" d="M845 320 L895 320" marker-end="url(#a)"/>
+  <rect class="c4" x="900" y="170" width="240" height="300" rx="18"/>
+  <rect x="920" y="190" width="44" height="28" rx="14" fill="#cfead9"/><text class="badge" x="936" y="209">4</text>
+  <text class="label" x="920" y="250">Hitung &amp; cek</text>
+  <text class="body" x="920" y="288">Siswa menghitung.</text>
+  <text class="body" x="920" y="320">AI mengecek</text>
+  <text class="body" x="920" y="345">langkahnya.</text>
+  <text class="small" x="920" y="392">Paham proses,</text>
+  <text class="small" x="920" y="414">bukan cuma hasil.</text>
+
+  <rect x="60" y="520" width="1080" height="56" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.5"/>
+  <text class="small" x="90" y="555">Tips prompt: "Jangan beri jawaban akhir. Bantu saya memahami langkah demi langkah."</text>
+</svg>

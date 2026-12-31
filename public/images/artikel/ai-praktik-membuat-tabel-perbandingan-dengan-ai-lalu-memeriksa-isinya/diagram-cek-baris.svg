@@ -4,17 +4,17 @@
   <defs>
     <style>
       .bg{fill:#fbfcfe}
-      .title{font:700 30px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
-      .sub{font:400 18px 'DejaVu Sans',Arial,sans-serif;fill:#556274}
-      .h{font:700 20px 'DejaVu Sans',Arial,sans-serif;fill:#1f2a37}
-      .t{font:400 17px 'DejaVu Sans',Arial,sans-serif;fill:#3f4d5e}
-      .s{font:400 15px 'DejaVu Sans',Arial,sans-serif;fill:#5b6778}
+      .title{font:700 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .sub{font:400 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#556274}
+      .h{font:700 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#1f2a37}
+      .t{font:400 17px 'Segoe UI',Inter,Arial,sans-serif;fill:#3f4d5e}
+      .s{font:400 15px 'Segoe UI',Inter,Arial,sans-serif;fill:#5b6778}
       .box{fill:#ffffff;stroke:#cfd8e3;stroke-width:2}
-      .arrow{stroke:#6b7c90;stroke-width:2.5;fill:none;marker-end:url(#a)}
+      .arrow{stroke:#6b7c90;stroke-width:2.5;fill:none}
       .ok{fill:#ecf9f1;stroke:#7fbea0;stroke-width:2}
       .warn{fill:#fff8e8;stroke:#e3c46f;stroke-width:2}
       .bad{fill:#fdecec;stroke:#e2a3a3;stroke-width:2}
-      .mono{font:400 15px 'DejaVu Sans Mono',monospace;fill:#334155}
+      .mono{font:400 15px 'JetBrains Mono',ui-monospace,monospace;fill:#334155}
     </style>
     <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
       <path d="M0,0 L0,6 L9,3 z" fill="#6b7c90"/>
@@ -37,7 +37,7 @@
   <text class="t" x="90" y="385">Pertanyaan: harga ini</text>
   <text class="t" x="90" y="408">dari mana dan kapan?</text>
 
-  <path class="arrow" d="M395 295 L445 295"/>
+  <path class="arrow" d="M395 295 L445 295" marker-end="url(#a)"/>
 
   <!-- Check steps -->
   <rect x="450" y="130" width="300" height="330" rx="16" class="box"/>
@@ -54,7 +54,7 @@
   <circle cx="492" cy="405" r="14" fill="#dbeafe"/><text class="s" x="488" y="410">4</text>
   <text class="t" x="515" y="410">Beri status baris</text>
 
-  <path class="arrow" d="M755 295 L805 295"/>
+  <path class="arrow" d="M755 295 L805 295" marker-end="url(#a)"/>
 
   <!-- Status -->
   <rect x="810" y="130" width="340" height="330" rx="16" class="box"/>
