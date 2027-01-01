@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Alur studi kasus rekap nilai kelas</title>
+  <desc id="desc">Lima langkah: rapikan data, hitung fungsi, beri status, sortir filter, buat ringkasan.</desc>
+  <style>
+    .box{fill:#f3faf6;stroke:#7ea991;stroke-width:2}
+    .num{font:700 18px Arial,sans-serif;fill:#2f6a4f}
+    .label{font:700 20px Arial,sans-serif;fill:#1f4d3a}
+    .sub{font:400 15px Arial,sans-serif;fill:#4f615a}
+    .arrow{stroke:#7ea991;stroke-width:2.5;fill:none;marker-end:url(#a)}
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#7ea991"/></marker></defs>
+  <rect width="1100" height="420" fill="#ffffff"/>
+  <text x="550" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#1f4d3a">Alur Studi Kasus Rekap Nilai</text>
+  <g transform="translate(60,90)">
+    <rect class="box" x="0" y="0" width="180" height="110" rx="12"/>
+    <text class="num" x="16" y="32">1</text><text class="label" x="16" y="60">Rapikan data</text><text class="sub" x="16" y="86">duplikat &amp; kosong</text>
+    <path class="arrow" d="M180,55 L220,55"/>
+    <rect class="box" x="220" y="0" width="180" height="110" rx="12"/>
+    <text class="num" x="236" y="32">2</text><text class="label" x="236" y="60">Hitung nilai</text><text class="sub" x="236" y="86">AVERAGE/MAX/MIN</text>
+    <path class="arrow" d="M400,55 L440,55"/>
+    <rect class="box" x="440" y="0" width="180" height="110" rx="12"/>
+    <text class="num" x="456" y="32">3</text><text class="label" x="456" y="60">Status</text><text class="sub" x="456" y="86">Tuntas/Remidi</text>
+    <path class="arrow" d="M620,55 L660,55"/>
+    <rect class="box" x="660" y="0" width="180" height="110" rx="12"/>
+    <text class="num" x="676" y="32">4</text><text class="label" x="676" y="60">Urut &amp; filter</text><text class="sub" x="676" y="86">lihat prioritas</text>
+  </g>
+  <g transform="translate(390,250)">
+    <path class="arrow" d="M110,-40 L110,0"/>
+    <rect class="box" x="0" y="0" width="220" height="110" rx="12" fill="#e9f5ee"/>
+    <text class="num" x="16" y="32">5</text><text class="label" x="16" y="60">Ringkasan</text><text class="sub" x="16" y="86">keputusan kelas</text>
+  </g>
+</svg>

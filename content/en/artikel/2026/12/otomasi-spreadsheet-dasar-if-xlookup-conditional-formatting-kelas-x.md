@@ -11,7 +11,7 @@ seri:
   id: spreadsheet-dasar-kelas-x
   judul: "Grade 10 Spreadsheet Basics"
   bagian: 4
-  total: 4
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Kurikulum Informatika SMA Kelas X"
     url: "https://kurikulum.kemdikdasmen.go.id/informatika-x"

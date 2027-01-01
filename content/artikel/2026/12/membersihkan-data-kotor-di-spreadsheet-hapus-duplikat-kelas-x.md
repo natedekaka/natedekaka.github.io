@@ -11,7 +11,7 @@ seri:
   id: spreadsheet-dasar-kelas-x
   judul: "Spreadsheet Dasar Kelas X"
   bagian: 3
-  total: 4
+  total: 5
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase E"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-e/"

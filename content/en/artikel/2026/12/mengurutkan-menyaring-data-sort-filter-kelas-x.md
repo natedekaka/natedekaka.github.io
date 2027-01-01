@@ -11,7 +11,7 @@ seri:
   id: spreadsheet-dasar-kelas-x
   judul: "Grade 10 Spreadsheet Basics"
   bagian: 2
-  total: 4
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase E (SMA Kelas X) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"
