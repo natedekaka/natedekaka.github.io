@@ -10,7 +10,7 @@ const i = t(lang);
     <div class="container">
       <p class="eyebrow">Panduan</p>
       <h1>Mulai di Sini</h1>
-      <p>Pilih jalur belajar sesuai kebutuhan Anda. Semua tautan di bawah mengarah ke materi yang sudah tersedia di situs ini.</p>
+      <p>Pilih jalur belajar sesuai kebutuhanmu. Ikuti urutannya dari langkah 1 agar lebih mudah dipahami.</p>
     </div>
   </section>
 
@@ -20,65 +20,125 @@ const i = t(lang);
         <div class="about-main">
           <article class="about-card">
             <p class="eyebrow">Kelas X</p>
-            <h2 class="about-card-title">Mulai dari dasar Informatika</h2>
-            <p class="about-card-text">Cocok untuk siswa yang baru masuk topik Informatika SMA.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/komputer-dan-komponen-kelas-x/', lang)}>Komputer dan Komponen</a></li>
-              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-langkah-urut-logis-kelas-x/', lang)}>Berpikir Komputasional: Langkah Urut &amp; Logis</a></li>
-              <li><a href={localePath('/artikel/2026/12/pengenalan-internet-jaringan-komputer-kelas-x/', lang)}>Pengenalan Internet &amp; Jaringan Komputer</a></li>
-              <li><a href={localePath('/kelas/x/', lang)}>Lihat semua materi Kelas X →</a></li>
-            </ul>
+            <h2 class="about-card-title">Spreadsheet dari Nol</h2>
+            <p class="about-card-text">Mulai dari rumus dasar sampai data rapi dan otomatis.</p>
+            <p class="track-meta">±90–120 menit · 4 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/', lang)}>Fungsi AVERAGE, MAX, MIN untuk Nilai Ulangan</a></li>
+              <li><a href={localePath('/artikel/2026/12/mengurutkan-menyaring-data-sort-filter-kelas-x/', lang)}>Mengurutkan &amp; Menyaring Data (Sort &amp; Filter)</a></li>
+              <li><a href={localePath('/artikel/2026/12/membersihkan-data-kotor-di-spreadsheet-hapus-duplikat-kelas-x/', lang)}>Membersihkan Data Kotor di Spreadsheet (Hapus Duplikat)</a></li>
+              <li><a href={localePath('/artikel/2026/12/otomasi-spreadsheet-dasar-if-xlookup-conditional-formatting-kelas-x/', lang)}>Otomasi Spreadsheet Dasar: IF, XLOOKUP, Conditional Formatting</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Lanjutan (opsional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/otomasi-spreadsheet-lanjutan-if-ifs-iferror-xlookup-kelas-xi/', lang)}>Otomasi Spreadsheet Lanjutan: IF/IFS/IFERROR + XLOOKUP (Kelas XI)</a></li>
+                <li><a href={localePath('/artikel/2026/12/dashboard-spreadsheet-sederhana-kelas-xi/', lang)}>Dashboard Spreadsheet Sederhana (Kelas XI)</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/', lang)}>Mulai langkah 1 →</a></p>
           </article>
 
           <article class="about-card">
             <p class="eyebrow">Kelas XI</p>
-            <h2 class="about-card-title">Perdalam logika, jaringan, dan praktik</h2>
-            <p class="about-card-text">Lanjutkan ke materi yang lebih teknis dan terstruktur.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/algoritma-flowchart-dari-ide-diagram-yang-benar/', lang)}>Algoritma &amp; Flowchart</a></li>
-              <li><a href={localePath('/artikel/2026/12/jaringan-komputer-lanjutan-ip-subnetting-troubleshooting/', lang)}>Jaringan Lanjutan: IP, Subnetting, Troubleshooting</a></li>
-              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Etika Penggunaan AI di Sekolah</a></li>
-              <li><a href={localePath('/kelas/xi/', lang)}>Lihat semua materi Kelas XI →</a></li>
-            </ul>
+            <h2 class="about-card-title">Python Dasar (Berurutan)</h2>
+            <p class="about-card-text">Belajar Python dari dasar sampai siap latihan soal logika.</p>
+            <p class="track-meta">±3–4 jam · 8 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/', lang)}>Dasar Pemrograman Python Pemula — Bagian 1</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-2/', lang)}>Dasar Pemrograman Python Pemula — Bagian 2</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-3/', lang)}>Dasar Pemrograman Python Pemula — Bagian 3</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-4/', lang)}>Dasar Pemrograman Python Pemula — Bagian 4</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-5/', lang)}>Dasar Pemrograman Python Pemula — Bagian 5</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-6/', lang)}>Dasar Pemrograman Python Pemula — Bagian 6</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-7/', lang)}>Dasar Pemrograman Python Pemula — Bagian 7</a></li>
+              <li><a href={localePath('/artikel/2027/01/latihan-logika-python-dari-soal-cerita-ke-kode/', lang)}>Latihan Logika Python: Dari Soal Cerita ke Kode</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Persiapan alat</summary>
+              <ul class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/cara-menggunakan-google-colab-pembelajaran-python-ai-kelas/', lang)}>Cara Menggunakan Google Colab untuk Pembelajaran Python</a></li>
+              </ul>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/', lang)}>Mulai langkah 1 →</a></p>
           </article>
 
           <article class="about-card">
             <p class="eyebrow">Kelas XII</p>
-            <h2 class="about-card-title">Proyek dan persiapan lanjut</h2>
-            <p class="about-card-text">Fokus pada strategi algoritmik, proyek, dan penerapan.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-dekomposisi-pola-abstraksi-kelas-xii/', lang)}>Berpikir Komputasional: Dekomposisi, Pola, Abstraksi</a></li>
-              <li><a href={localePath('/artikel/2026/12/deploy-website-github-pages-cloudflare-kelas-xii/', lang)}>Deploy Website (GitHub Pages &amp; Cloudflare)</a></li>
-              <li><a href={localePath('/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/', lang)}>Proyek Dashboard Spreadsheet Sekolah</a></li>
-              <li><a href={localePath('/kelas/xii/', lang)}>Lihat semua materi Kelas XII →</a></li>
-            </ul>
+            <h2 class="about-card-title">IoT Wokwi (Simulasi Aman)</h2>
+            <p class="about-card-text">Belajar Arduino/ESP32 lewat simulasi dulu, tanpa takut merusak alat.</p>
+            <p class="track-meta">±2–3 jam · 6 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/', lang)}>Mengenal Arduino dan ESP32: Otak Kecil di Balik Proyek IoT</a></li>
+              <li><a href={localePath('/artikel/2026/12/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik-kelas-xii/', lang)}>Simulasi IoT dengan Wokwi: Praktik Arduino dan ESP32 Tanpa Alat Fisik</a></li>
+              <li><a href={localePath('/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/', lang)}>Resistor dan LED: Kenapa LED Tidak Boleh Langsung ke Pin?</a></li>
+              <li><a href={localePath('/artikel/2026/12/push-button-led-input-digital-kelas-xii/', lang)}>Push Button + LED (Input Digital)</a></li>
+              <li><a href={localePath('/artikel/2027/01/membaca-sensor-dht22-esp32-wokwi-serial-monitor-kelas-xii/', lang)}>Tutorial Membaca Sensor Suhu &amp; Kelembapan DHT22 dengan ESP32 di Wokwi</a></li>
+              <li><a href={localePath('/artikel/2026/12/proyek-lintas-bidang-informatika-biologi-ekonomi-bahasa-kelas-xii/', lang)}>Proyek Lintas Bidang Informatika (Ide Lanjut)</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Lanjutan (opsional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/toggle-led-push-button-debounce-kelas-xii/', lang)}>Toggle LED + Push Button (Debounce)</a></li>
+                <li><a href={localePath('/artikel/2026/12/lampu-lalu-lintas-3-led-wokwi-merah-kuning-hijau-kelas-xii/', lang)}>Lampu Lalu Lintas 3 LED di Wokwi</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/', lang)}>Mulai langkah 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Semua Kelas</p>
+            <h2 class="about-card-title">AI untuk Belajar (Aman &amp; Bertanggung Jawab)</h2>
+            <p class="about-card-text">Pakai AI untuk membantu belajar, bukan menggantikan berpikir.</p>
+            <p class="track-meta">±60–90 menit · 5 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Memahami AI Generatif</a></li>
+              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Etika Penggunaan AI di Sekolah</a></li>
+              <li><a href={localePath('/artikel/2026/12/prompt-engineering-untuk-siswa/', lang)}>Prompt Engineering untuk Siswa</a></li>
+              <li><a href={localePath('/artikel/2026/12/prompt-jelas-4-bagian-peran-tugas-batasan-contoh/', lang)}>Prompt Jelas 4 Bagian: Peran, Tugas, Batasan, Contoh</a></li>
+              <li><a href={localePath('/artikel/2027/01/cara-memakai-ai-untuk-belajar-tanpa-mencontek/', lang)}>Cara Memakai AI untuk Belajar Tanpa Mencontek</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Lanjutan (opsional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/prompt-engineering-lanjutan/', lang)}>Prompt Engineering Lanjutan</a></li>
+                <li><a href={localePath('/artikel/2026/12/ai-untuk-mendeteksi-berita-palsu-dan-deepfake/', lang)}>AI untuk Mendeteksi Berita Palsu &amp; Deepfake</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Mulai langkah 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Kelas X–XI</p>
+            <h2 class="about-card-title">Keamanan Digital Siswa</h2>
+            <p class="about-card-text">Lindungi akun, kenali penipuan, dan jaga jejak digital.</p>
+            <p class="track-meta">±60 menit · 4 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/', lang)}>Keamanan Siber Siswa: Password, Phishing, 2FA</a></li>
+              <li><a href={localePath('/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/', lang)}>Mengenali Phishing: Memeriksa Tautan &amp; Email Palsu</a></li>
+              <li><a href={localePath('/artikel/2027/01/jejak-digital-dan-privasi-akun-untuk-siswa-sma/', lang)}>Jejak Digital &amp; Privasi Akun untuk Siswa SMA</a></li>
+              <li><a href={localePath('/artikel/2026/12/keamanan-siber-siswa-kelas-xi-jejak-digital-rekayasa-sosial/', lang)}>Keamanan Siber Siswa Kelas XI: Jejak Digital &amp; Rekayasa Sosial</a></li>
+            </ol>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/', lang)}>Mulai langkah 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Kelas XI–XII</p>
+            <h2 class="about-card-title">Web dari Nol (HTML → Publish)</h2>
+            <p class="about-card-text">Buat halaman web sederhana lalu publikasikan.</p>
+            <p class="track-meta">±2–3 jam · 5 langkah</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/html-pertama-halaman-profil-diri-kelas-xi/', lang)}>HTML Pertama: Halaman Profil Diri</a></li>
+              <li><a href={localePath('/artikel/2026/12/css-pertama-halaman-profil-kelas-xi/', lang)}>CSS Pertama: Halaman Profil</a></li>
+              <li><a href={localePath('/artikel/2026/12/website-satu-halaman-ekstrakurikuler-kelas-xi/', lang)}>Website Satu Halaman Ekstrakurikuler</a></li>
+              <li><a href={localePath('/artikel/2026/12/portofolio-digital-satu-halaman-web-kelas-xii/', lang)}>Portofolio Digital Satu Halaman Web</a></li>
+              <li><a href={localePath('/artikel/2026/12/deploy-website-statis-cloud-github-pages-kelas-xii/', lang)}>Deploy Website Statis (GitHub Pages) Kelas XII</a></li>
+            </ol>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/html-pertama-halaman-profil-diri-kelas-xi/', lang)}>Mulai langkah 1 →</a></p>
           </article>
         </div>
 
         <aside class="about-side">
-          <article class="about-card about-card-soft">
-            <p class="eyebrow">Jalur AI</p>
-            <h2 class="about-card-title">Belajar AI dengan aman</h2>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Memahami AI Generatif</a></li>
-              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Etika Penggunaan AI di Sekolah</a></li>
-              <li><a href={localePath('/artikel/2026/12/prompt-engineering-untuk-siswa/', lang)}>Prompt Engineering untuk Siswa</a></li>
-              <li><a href={localePath('/artikel/2026/12/ai-untuk-mendeteksi-berita-palsu-dan-deepfake/', lang)}>AI untuk Mendeteksi Berita Palsu &amp; Deepfake</a></li>
-              <li><a href={localePath('/topik/ai/', lang)}>Lihat semua topik AI →</a></li>
-            </ul>
-          </article>
-
-          <article class="about-card">
-            <p class="eyebrow">Praktik cepat</p>
-            <h2 class="about-card-title">Mau langsung praktik?</h2>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/?filter=tutorial', lang)}>Lihat artikel bertag Tutorial</a></li>
-              <li><a href={localePath('/topik/spreadsheet/', lang)}>Topik Spreadsheet</a></li>
-              <li><a href={localePath('/topik/jaringan-komputer/', lang)}>Topik Jaringan Komputer</a></li>
-              <li><a href={localePath('/topik/html/', lang)}>Topik HTML/Web</a></li>
-            </ul>
-          </article>
-
           <article class="about-card" data-roadmap>
             <p class="eyebrow">Checklist roadmap</p>
             <h2 class="about-card-title">Tandai progres belajarmu</h2>
@@ -90,6 +150,18 @@ const i = t(lang);
               <li><label><input type="checkbox" data-roadmap-item="proyek" /> <span><strong>Buat proyek kecil</strong><span class="item-meta">Terapkan materi ke tugas/proyek kelas.</span></span></label></li>
             </ul>
             <p class="progress-note"><span data-roadmap-count>0</span>/4 langkah selesai · <button type="button" class="share-btn" data-roadmap-reset style="padding:0.35rem 0.7rem; min-height:32px;">Reset</button></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Praktik cepat</p>
+            <h2 class="about-card-title">Mau langsung praktik?</h2>
+            <ul class="about-list">
+              <li><a href={localePath('/artikel/', lang)}>Lihat semua artikel</a></li>
+              <li><a href={localePath('/daftar-isi/', lang)}>Daftar isi lengkap</a></li>
+              <li><a href={localePath('/topik/spreadsheet/', lang)}>Topik Spreadsheet</a></li>
+              <li><a href={localePath('/topik/jaringan-komputer/', lang)}>Topik Jaringan Komputer</a></li>
+              <li><a href={localePath('/topik/html/', lang)}>Topik HTML/Web</a></li>
+            </ul>
           </article>
 
           <article class="about-card">

@@ -10,7 +10,7 @@ const i = t(lang);
     <div class="container">
       <p class="eyebrow">Guide</p>
       <h1>Start Here</h1>
-      <p>Choose a learning path based on your goal. All links below point to materials already available on this site.</p>
+      <p>Choose a learning path that fits your goal. Follow the steps in order to make it easier to understand.</p>
     </div>
   </section>
 
@@ -20,81 +20,153 @@ const i = t(lang);
         <div class="about-main">
           <article class="about-card">
             <p class="eyebrow">Grade 10</p>
-            <h2 class="about-card-title">Start with Informatics basics</h2>
-            <p class="about-card-text">A good starting point for students new to high school Informatics.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/komputer-dan-komponen-kelas-x/', lang)}>Computers and Components</a></li>
-              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-langkah-urut-logis-kelas-x/', lang)}>Computational Thinking: Ordered &amp; Logical Steps</a></li>
-              <li><a href={localePath('/artikel/2026/12/pengenalan-internet-jaringan-komputer-kelas-x/', lang)}>Introduction to the Internet &amp; Computer Networks</a></li>
-              <li><a href={localePath('/kelas/x/', lang)}>See all Grade 10 materials →</a></li>
-            </ul>
+            <h2 class="about-card-title">Spreadsheets from Scratch</h2>
+            <p class="about-card-text">Start from basic formulas to clean, automated data.</p>
+            <p class="track-meta">~90–120 min · 4 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/', lang)}>AVERAGE, MAX, MIN Functions for Test Scores</a></li>
+              <li><a href={localePath('/artikel/2026/12/mengurutkan-menyaring-data-sort-filter-kelas-x/', lang)}>Sorting &amp; Filtering Data (Sort &amp; Filter)</a></li>
+              <li><a href={localePath('/artikel/2026/12/membersihkan-data-kotor-di-spreadsheet-hapus-duplikat-kelas-x/', lang)}>Cleaning Messy Spreadsheet Data (Remove Duplicates)</a></li>
+              <li><a href={localePath('/artikel/2026/12/otomasi-spreadsheet-dasar-if-xlookup-conditional-formatting-kelas-x/', lang)}>Basic Spreadsheet Automation: IF, XLOOKUP, Conditional Formatting</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Next steps (optional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/otomasi-spreadsheet-lanjutan-if-ifs-iferror-xlookup-kelas-xi/', lang)}>Advanced Spreadsheet Automation: IF/IFS/IFERROR + XLOOKUP (Grade 11)</a></li>
+                <li><a href={localePath('/artikel/2026/12/dashboard-spreadsheet-sederhana-kelas-xi/', lang)}>Simple Spreadsheet Dashboard (Grade 11)</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/', lang)}>Start step 1 →</a></p>
           </article>
 
           <article class="about-card">
             <p class="eyebrow">Grade 11</p>
-            <h2 class="about-card-title">Go deeper into logic, networks, and practice</h2>
-            <p class="about-card-text">Continue with more technical and structured topics.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/algoritma-flowchart-dari-ide-diagram-yang-benar/', lang)}>Algorithms &amp; Flowcharts</a></li>
-              <li><a href={localePath('/artikel/2026/12/jaringan-komputer-lanjutan-ip-subnetting-troubleshooting/', lang)}>Advanced Networking: IP, Subnetting, Troubleshooting</a></li>
-              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Ethics of Using AI at School</a></li>
-              <li><a href={localePath('/kelas/xi/', lang)}>See all Grade 11 materials →</a></li>
-            </ul>
+            <h2 class="about-card-title">Python Basics (In Order)</h2>
+            <p class="about-card-text">Learn Python from the basics until you're ready for logic practice.</p>
+            <p class="track-meta">~3–4 hours · 8 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/', lang)}>Python Programming Basics for Beginners — Part 1</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-2/', lang)}>Python Programming Basics for Beginners — Part 2</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-3/', lang)}>Python Programming Basics for Beginners — Part 3</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-4/', lang)}>Python Programming Basics for Beginners — Part 4</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-5/', lang)}>Python Programming Basics for Beginners — Part 5</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-6/', lang)}>Python Programming Basics for Beginners — Part 6</a></li>
+              <li><a href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-7/', lang)}>Python Programming Basics for Beginners — Part 7</a></li>
+              <li><a href={localePath('/artikel/2027/01/latihan-logika-python-dari-soal-cerita-ke-kode/', lang)}>Python Logic Practice: From Word Problems to Code</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Tool setup</summary>
+              <ul class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/cara-menggunakan-google-colab-pembelajaran-python-ai-kelas/', lang)}>How to Use Google Colab for Python Learning</a></li>
+              </ul>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/', lang)}>Start step 1 →</a></p>
           </article>
 
           <article class="about-card">
             <p class="eyebrow">Grade 12</p>
-            <h2 class="about-card-title">Projects and next-step preparation</h2>
-            <p class="about-card-text">Focus on algorithmic strategy, projects, and real application.</p>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/berpikir-komputasional-dekomposisi-pola-abstraksi-kelas-xii/', lang)}>Computational Thinking: Decomposition, Patterns, Abstraction</a></li>
-              <li><a href={localePath('/artikel/2026/12/deploy-website-github-pages-cloudflare-kelas-xii/', lang)}>Deploy a Website (GitHub Pages &amp; Cloudflare)</a></li>
-              <li><a href={localePath('/artikel/2026/12/proyek-otomasi-spreadsheet-dashboard-sekolah-kelas-xii/', lang)}>School Spreadsheet Dashboard Project</a></li>
-              <li><a href={localePath('/kelas/xii/', lang)}>See all Grade 12 materials →</a></li>
-            </ul>
+            <h2 class="about-card-title">IoT with Wokwi (Safe Simulation)</h2>
+            <p class="about-card-text">Learn Arduino/ESP32 through simulation first, without risking hardware.</p>
+            <p class="track-meta">~2–3 hours · 6 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/', lang)}>Getting to Know Arduino and ESP32: The Tiny Brains Behind IoT Projects</a></li>
+              <li><a href={localePath('/artikel/2026/12/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik-kelas-xii/', lang)}>IoT Simulation with Wokwi: Arduino and ESP32 Practice Without Physical Hardware</a></li>
+              <li><a href={localePath('/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/', lang)}>Resistors and LEDs: Why an LED Should Not Be Connected Directly to a Pin?</a></li>
+              <li><a href={localePath('/artikel/2026/12/push-button-led-input-digital-kelas-xii/', lang)}>Push Button + LED (Digital Input)</a></li>
+              <li><a href={localePath('/artikel/2027/01/membaca-sensor-dht22-esp32-wokwi-serial-monitor-kelas-xii/', lang)}>Tutorial: Reading DHT22 Temperature &amp; Humidity with ESP32 in Wokwi</a></li>
+              <li><a href={localePath('/artikel/2026/12/proyek-lintas-bidang-informatika-biologi-ekonomi-bahasa-kelas-xii/', lang)}>Cross-Disciplinary Informatics Project (Next Ideas)</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Next steps (optional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/toggle-led-push-button-debounce-kelas-xii/', lang)}>Toggle LED + Push Button (Debounce)</a></li>
+                <li><a href={localePath('/artikel/2026/12/lampu-lalu-lintas-3-led-wokwi-merah-kuning-hijau-kelas-xii/', lang)}>3-LED Traffic Light in Wokwi</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/', lang)}>Start step 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">All Grades</p>
+            <h2 class="about-card-title">AI for Learning (Safe &amp; Responsible)</h2>
+            <p class="about-card-text">Use AI to support learning, not to replace thinking.</p>
+            <p class="track-meta">~60–90 min · 5 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Understanding Generative AI</a></li>
+              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Ethics of Using AI at School</a></li>
+              <li><a href={localePath('/artikel/2026/12/prompt-engineering-untuk-siswa/', lang)}>Prompt Engineering for Students</a></li>
+              <li><a href={localePath('/artikel/2026/12/prompt-jelas-4-bagian-peran-tugas-batasan-contoh/', lang)}>A Clear Prompt in 4 Parts: Role, Task, Limits, Example</a></li>
+              <li><a href={localePath('/artikel/2027/01/cara-memakai-ai-untuk-belajar-tanpa-mencontek/', lang)}>How to Use AI to Learn Without Cheating</a></li>
+            </ol>
+            <details class="track-more">
+              <summary>Next steps (optional)</summary>
+              <ol class="track-steps">
+                <li><a href={localePath('/artikel/2026/12/prompt-engineering-lanjutan/', lang)}>Advanced Prompt Engineering</a></li>
+                <li><a href={localePath('/artikel/2026/12/ai-untuk-mendeteksi-berita-palsu-dan-deepfake/', lang)}>Using AI to Detect Fake News &amp; Deepfakes</a></li>
+              </ol>
+            </details>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Start step 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Grades 10–11</p>
+            <h2 class="about-card-title">Student Digital Safety</h2>
+            <p class="about-card-text">Protect your accounts, spot scams, and manage your digital footprint.</p>
+            <p class="track-meta">~60 min · 4 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/', lang)}>Student Cybersecurity: Passwords, Phishing, 2FA</a></li>
+              <li><a href={localePath('/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/', lang)}>Spotting Phishing: Checking Suspicious Links &amp; Emails</a></li>
+              <li><a href={localePath('/artikel/2027/01/jejak-digital-dan-privasi-akun-untuk-siswa-sma/', lang)}>Digital Footprint &amp; Account Privacy for High School Students</a></li>
+              <li><a href={localePath('/artikel/2026/12/keamanan-siber-siswa-kelas-xi-jejak-digital-rekayasa-sosial/', lang)}>Student Cybersecurity (Grade 11): Digital Footprint &amp; Social Engineering</a></li>
+            </ol>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/', lang)}>Start step 1 →</a></p>
+          </article>
+
+          <article class="about-card">
+            <p class="eyebrow">Grades 11–12</p>
+            <h2 class="about-card-title">Web from Scratch (HTML → Publish)</h2>
+            <p class="about-card-text">Build a simple web page and publish it.</p>
+            <p class="track-meta">~2–3 hours · 5 steps</p>
+            <ol class="track-steps">
+              <li><a href={localePath('/artikel/2026/12/html-pertama-halaman-profil-diri-kelas-xi/', lang)}>First HTML: A Personal Profile Page</a></li>
+              <li><a href={localePath('/artikel/2026/12/css-pertama-halaman-profil-kelas-xi/', lang)}>First CSS: Styling a Profile Page</a></li>
+              <li><a href={localePath('/artikel/2026/12/website-satu-halaman-ekstrakurikuler-kelas-xi/', lang)}>One-Page Extracurricular Website</a></li>
+              <li><a href={localePath('/artikel/2026/12/portofolio-digital-satu-halaman-web-kelas-xii/', lang)}>One-Page Digital Portfolio Website</a></li>
+              <li><a href={localePath('/artikel/2026/12/deploy-website-statis-cloud-github-pages-kelas-xii/', lang)}>Deploy a Static Website (GitHub Pages) — Grade 12</a></li>
+            </ol>
+            <p class="track-cta"><a class="button" href={localePath('/artikel/2026/12/html-pertama-halaman-profil-diri-kelas-xi/', lang)}>Start step 1 →</a></p>
           </article>
         </div>
 
         <aside class="about-side">
-          <article class="about-card about-card-soft">
-            <p class="eyebrow">AI path</p>
-            <h2 class="about-card-title">Learn AI safely</h2>
-            <ul class="about-list">
-              <li><a href={localePath('/artikel/2026/12/memahami-ai-generatif/', lang)}>Understanding Generative AI</a></li>
-              <li><a href={localePath('/artikel/2026/12/etika-penggunaan-ai-di-sekolah/', lang)}>Ethics of Using AI at School</a></li>
-              <li><a href={localePath('/artikel/2026/12/prompt-engineering-untuk-siswa/', lang)}>Prompt Engineering for Students</a></li>
-              <li><a href={localePath('/artikel/2026/12/ai-untuk-mendeteksi-berita-palsu-dan-deepfake/', lang)}>Using AI to Detect Fake News &amp; Deepfakes</a></li>
-              <li><a href={localePath('/topik/ai/', lang)}>See all AI topics →</a></li>
+          <article class="about-card" data-roadmap>
+            <p class="eyebrow">Roadmap checklist</p>
+            <h2 class="about-card-title">Track your learning progress</h2>
+            <p class="about-card-text">Mark the steps you've tried. Progress is saved on this device only (localStorage).</p>
+            <ul class="checklist">
+              <li><label><input type="checkbox" data-roadmap-item="dasar-x" /> <span><strong>Start Grade 10 basics</strong><span class="item-meta">Read 1 basic material and try the exercise.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="ai-aman" /> <span><strong>Understand AI safely</strong><span class="item-meta">Learn ethics/prompts before using AI for assignments.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="praktik" /> <span><strong>Finish 1 practice tutorial</strong><span class="item-meta">Follow the steps until verification succeeds.</span></span></label></li>
+              <li><label><input type="checkbox" data-roadmap-item="proyek" /> <span><strong>Build a small project</strong><span class="item-meta">Apply the material to a class task/project.</span></span></label></li>
             </ul>
+            <p class="progress-note"><span data-roadmap-count>0</span>/4 steps done · <button type="button" class="share-btn" data-roadmap-reset style="padding:0.35rem 0.7rem; min-height:32px;">Reset</button></p>
           </article>
 
           <article class="about-card">
             <p class="eyebrow">Quick practice</p>
-            <h2 class="about-card-title">Want hands-on practice?</h2>
+            <h2 class="about-card-title">Want to practice right away?</h2>
             <ul class="about-list">
-              <li><a href={localePath('/artikel/?filter=tutorial', lang)}>See tutorial-tagged articles</a></li>
+              <li><a href={localePath('/artikel/', lang)}>See all articles</a></li>
+              <li><a href={localePath('/daftar-isi/', lang)}>Full contents</a></li>
               <li><a href={localePath('/topik/spreadsheet/', lang)}>Spreadsheet topic</a></li>
               <li><a href={localePath('/topik/jaringan-komputer/', lang)}>Computer Networks topic</a></li>
               <li><a href={localePath('/topik/html/', lang)}>HTML/Web topic</a></li>
             </ul>
           </article>
 
-          <article class="about-card" data-roadmap>
-            <p class="eyebrow">Roadmap checklist</p>
-            <h2 class="about-card-title">Track your learning progress</h2>
-            <p class="about-card-text">Check off steps you've tried. Progress is saved on this device only (localStorage).</p>
-            <ul class="checklist">
-              <li><label><input type="checkbox" data-roadmap-item="dasar-x" /> <span><strong>Start Grade 10 basics</strong><span class="item-meta">Read one core material and try its exercise.</span></span></label></li>
-              <li><label><input type="checkbox" data-roadmap-item="ai-aman" /> <span><strong>Learn AI safely</strong><span class="item-meta">Understand ethics/prompts before using AI for assignments.</span></span></label></li>
-              <li><label><input type="checkbox" data-roadmap-item="praktik" /> <span><strong>Finish 1 practice tutorial</strong><span class="item-meta">Follow the steps until verification passes.</span></span></label></li>
-              <li><label><input type="checkbox" data-roadmap-item="proyek" /> <span><strong>Build a small project</strong><span class="item-meta">Apply what you learned to a class task/project.</span></span></label></li>
-            </ul>
-            <p class="progress-note"><span data-roadmap-count>0</span>/4 steps done · <button type="button" class="share-btn" data-roadmap-reset style="padding:0.35rem 0.7rem; min-height:32px;">Reset</button></p>
-          </article>
-
           <article class="about-card">
             <p class="eyebrow">For teachers</p>
-            <h2 class="about-card-title">Teaching references</h2>
+            <h2 class="about-card-title">Teaching reference</h2>
             <ul class="about-list">
               <li><a href={localePath('/daftar-isi/', lang)}>Full article contents</a></li>
               <li><a href={localePath('/kegiatan/', lang)}>Activity &amp; reflection notes</a></li>
