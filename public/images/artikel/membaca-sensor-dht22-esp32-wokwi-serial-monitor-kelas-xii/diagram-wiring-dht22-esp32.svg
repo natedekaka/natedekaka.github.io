@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram wiring DHT22 ke ESP32</title>
+  <desc id="desc">Koneksi pin DHT22 ke ESP32: VCC ke 3V3, SDA ke GPIO 15, GND ke GND.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8fafc}
+      .label{font:700 22px 'Segoe UI',Arial,sans-serif;fill:#1e293b}
+      .small{font:400 18px 'Segoe UI',Arial,sans-serif;fill:#475569}
+      .pin{font:600 18px ui-monospace,Consolas,monospace;fill:#1e293b}
+      .note{font:400 17px 'Segoe UI',Arial,sans-serif;fill:#475569}
+      .vcc{stroke:#dc2626;stroke-width:4;fill:none}
+      .data{stroke:#0f766e;stroke-width:4;fill:none}
+      .gnd{stroke:#334155;stroke-width:4;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1100" height="620"/>
+  <text class="label" x="550" y="50" text-anchor="middle">Wiring DHT22 ke ESP32 (Wokwi)</text>
+  <text class="small" x="550" y="80" text-anchor="middle">Contoh pin: SDA ke GPIO 15 (bisa diganti, sesuaikan dengan kode)</text>
+
+  <!-- ESP32 -->
+  <rect x="90" y="150" width="320" height="340" rx="20" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <rect x="200" y="125" width="100" height="45" rx="6" fill="#334155"/>
+  <text class="label" x="250" y="270" text-anchor="middle">ESP32 DevKit</text>
+  <text class="small" x="250" y="300" text-anchor="middle">(simulasi Wokwi)</text>
+  <rect x="120" y="340" width="120" height="44" rx="8" fill="#fff" stroke="#dc2626"/>
+  <text class="pin" x="180" y="368" text-anchor="middle">3V3</text>
+  <rect x="120" y="395" width="120" height="44" rx="8" fill="#fff" stroke="#0f766e"/>
+  <text class="pin" x="180" y="423" text-anchor="middle">GPIO 15</text>
+  <rect x="120" y="450" width="120" height="44" rx="8" fill="#fff" stroke="#334155"/>
+  <text class="pin" x="180" y="478" text-anchor="middle">GND</text>
+
+  <!-- DHT22 -->
+  <rect x="700" y="170" width="280" height="300" rx="20" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="740" y="210" width="200" height="150" rx="10" fill="#ccfbf1" stroke="#5eead4"/>
+  <g stroke="#99f6e4" stroke-width="2">
+    <line x1="770" y1="225" x2="770" y2="345"/><line x1="800" y1="225" x2="800" y2="345"/>
+    <line x1="830" y1="225" x2="830" y2="345"/><line x1="860" y1="225" x2="860" y2="345"/>
+    <line x1="890" y1="225" x2="890" y2="345"/><line x1="910" y1="225" x2="910" y2="345"/>
+  </g>
+  <text class="label" x="840" y="400" text-anchor="middle">DHT22</text>
+  <text class="small" x="840" y="430" text-anchor="middle">(AM2302)</text>
+  <rect x="730" y="340" width="70" height="44" rx="8" fill="#fff" stroke="#dc2626"/>
+  <text class="pin" x="765" y="368" text-anchor="middle">VCC</text>
+  <rect x="805" y="340" width="70" height="44" rx="8" fill="#fff" stroke="#0f766e"/>
+  <text class="pin" x="840" y="368" text-anchor="middle">SDA</text>
+  <rect x="880" y="340" width="70" height="44" rx="8" fill="#fff" stroke="#334155"/>
+  <text class="pin" x="915" y="368" text-anchor="middle">GND</text>
+
+  <!-- wires -->
+  <path class="vcc" d="M240 362 C 450 362, 520 290, 730 362"/>
+  <path class="data" d="M240 417 C 460 417, 560 430, 805 362"/>
+  <path class="gnd" d="M240 472 C 470 472, 620 500, 880 362"/>
+
+  <!-- legend -->
+  <line x1="120" y1="555" x2="170" y2="555" class="vcc"/><text class="note" x="180" y="560">VCC (daya 3.3V)</text>
+  <line x1="380" y1="555" x2="430" y2="555" class="data"/><text class="note" x="440" y="560">SDA (data digital)</text>
+  <line x1="660" y1="555" x2="710" y2="555" class="gnd"/><text class="note" x="720" y="560">GND (ground)</text>
+</svg>
