@@ -11,7 +11,7 @@ seri:
   id: python-dasar-pemula
   judul: "Dasar Pemrograman Python untuk Pemula"
   bagian: 3
-  total: 7
+  total: 8
 sumber:
   - nama: "Python Documentation - The Python Tutorial"
     url: "https://docs.python.org/3/tutorial/index.html"

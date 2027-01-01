@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Python Mini Proyek: Kuis Skor Sederhana</title>
+  <desc id="desc">Ilustrasi terminal kuis Python dengan skor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6fbf8"/><stop offset="100%" stop-color="#e6f1ea"/>
+    </linearGradient>
+    <style>
+      .title{font:700 44px 'DejaVu Sans',Arial,sans-serif;fill:#1f4d3a}
+      .sub{font:400 24px 'DejaVu Sans',Arial,sans-serif;fill:#3f5f52}
+      .code{font:400 20px 'DejaVu Sans Mono',monospace;fill:#d9efe4}
+      .prompt{fill:#8fe0b5}
+      .out{fill:#f3f8f5}
+      .badge{font:700 18px Arial,sans-serif;fill:#1f4d3a}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="80" y="100" class="title">Python Mini Proyek: Kuis Skor</text>
+  <text x="80" y="140" class="sub">Bagian 8 — list, loop, fungsi, dan skor</text>
+  <rect x="80" y="190" width="760" height="340" rx="18" fill="#1f3a32"/>
+  <rect x="80" y="190" width="760" height="44" rx="18" fill="#2a4a40"/>
+  <circle cx="112" cy="212" r="7" fill="#ff8a7a"/><circle cx="136" cy="212" r="7" fill="#ffd36f"/><circle cx="160" cy="212" r="7" fill="#8fe0b5"/>
+  <text x="210" y="218" font-family="Arial,sans-serif" font-size="16" fill="#d7ece3">quiz.py</text>
+  <text x="120" y="290" class="code"><tspan class="prompt">?</tspan> Ibu kota Indonesia? <tspan class="out">Jakarta</tspan></text>
+  <text x="120" y="330" class="code" fill="#8fe0b5">Benar! +10</text>
+  <text x="120" y="380" class="code"><tspan class="prompt">?</tspan> 2 + 5 = ? <tspan class="out">7</tspan></text>
+  <text x="120" y="420" class="code" fill="#8fe0b5">Benar! +10</text>
+  <text x="120" y="480" class="code" fill="#ffd36f">Skor akhir: 20/20 (Hebat!)</text>
+  <g transform="translate(900,240)">
+    <rect x="0" y="0" width="220" height="70" rx="12" fill="#ffffff" stroke="#9bc3ad"/>
+    <text x="110" y="42" text-anchor="middle" class="badge">list of dict</text>
+    <rect x="0" y="95" width="220" height="70" rx="12" fill="#ffffff" stroke="#9bc3ad"/>
+    <text x="110" y="137" text-anchor="middle" class="badge">for + if/else</text>
+    <rect x="0" y="190" width="220" height="70" rx="12" fill="#dff1e7" stroke="#6da989"/>
+    <text x="110" y="232" text-anchor="middle" class="badge">fungsi skor()</text>
+  </g>
+</svg>
