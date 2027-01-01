@@ -94,6 +94,9 @@ When the button **is pressed**, it connects the pin to 5V, so the pin reads **HI
 ![Arduino Uno with a breadboard, wires, and resistors](/images/artikel/push-button-led-input-digital-kelas-xii/foto-arduino-breadboard.jpg)
 *Photo: Thctamm (Wikimedia Commons) · [Arduino Uno with breadboard.jpg](https://commons.wikimedia.org/wiki/File:Arduino_Uno_with_breadboard.jpg) · license: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · accessed 2026-12-28. (modified: resized to 1280px width).*
 
+![Photo of tactile switches (push buttons)](/images/artikel/push-button-led-input-digital-kelas-xii/foto-tactile-switches.jpg)
+*Photo: tactile switches (example push-button components). Scwerllguy (own work), via Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:Tactile_switches.jpg (accessed 2027-01-02; resized).*
+
 ## Practice: LED turns on only when button is pressed
 
 ### Step 1 — Build the LED circuit (output)

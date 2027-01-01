@@ -99,6 +99,10 @@ Arduino Uno pin provides logic voltage (e.g., 5V when HIGH). An LED has specific
 
 *Photo: array of resistors (real components). Source: Evan-Amos/Wikimedia Commons, [Electronic-Axial-Lead-Resistors-Array](https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg), Public domain, accessed 2026-12-27.*
 
+![Photo of an LED and a resistor](/images/artikel/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/foto-led-resistor-commons.jpg)
+
+*Photo: an LED and a resistor (example real components). Christopher.nunez (own work), via Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:Led_and_resistor.jpg (accessed 2027-01-02; resized).*
+
 ## Steps
 
 ### Step 1 — Open a Wokwi project

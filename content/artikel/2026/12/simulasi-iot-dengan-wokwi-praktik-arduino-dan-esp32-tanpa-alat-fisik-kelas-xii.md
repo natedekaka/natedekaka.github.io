@@ -67,6 +67,10 @@ Setelah mengikuti tutorial ini, kamu dapat:
 - Situs Wokwi: [https://wokwi.com/](https://wokwi.com/)
 - Tidak perlu board fisik, kabel, atau komponen asli.
 
+![Foto papan Arduino Uno](/images/artikel/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik/foto-arduino-uno-dllu.jpg)
+
+*Foto: papan Arduino Uno (contoh perangkat fisik nyata yang disimulasikan di Wokwi). Dllu (karya sendiri), via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), https://commons.wikimedia.org/wiki/File:Arduino_Uno_dllu.jpg (akses 2027-01-02; diubah ukurannya).*
+
 ## Estimasi waktu & tingkat kesulitan
 
 - Estimasi waktu: 30–45 menit.

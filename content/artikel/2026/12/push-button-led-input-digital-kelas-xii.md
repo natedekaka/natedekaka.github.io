@@ -93,6 +93,9 @@ Saat tombol **ditekan**, tombol menghubungkan pin ke 5V, sehingga pin terbaca **
 ![Arduino Uno terpasang dengan breadboard, kabel, dan resistor](/images/artikel/push-button-led-input-digital-kelas-xii/foto-arduino-breadboard.jpg)
 *Foto: Thctamm (Wikimedia Commons) · [Arduino Uno with breadboard.jpg](https://commons.wikimedia.org/wiki/File:Arduino_Uno_with_breadboard.jpg) · lisensi: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · akses 2026-12-28. (diubah: di-resize ke lebar 1280px).*
 
+![Foto beberapa tactile switch (tombol tekan)](/images/artikel/push-button-led-input-digital-kelas-xii/foto-tactile-switches.jpg)
+*Foto: tactile switch (contoh komponen push button/tombol tekan). Scwerllguy (karya sendiri), via Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:Tactile_switches.jpg (akses 2027-01-02; diubah ukurannya).*
+
 ## Praktik: LED menyala hanya saat tombol ditekan
 
 ### Langkah 1 — Rakit rangkaian LED (output)

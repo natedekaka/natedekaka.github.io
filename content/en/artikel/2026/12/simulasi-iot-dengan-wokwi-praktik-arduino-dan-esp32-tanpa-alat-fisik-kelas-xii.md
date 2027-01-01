@@ -68,6 +68,10 @@ After this tutorial, you can:
 - Wokwi site: [https://wokwi.com/](https://wokwi.com/)
 - No physical board, wires, or real components needed.
 
+![Photo of an Arduino Uno board](/images/artikel/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik/foto-arduino-uno-dllu.jpg)
+
+*Photo: an Arduino Uno board (example of real hardware simulated in Wokwi). Dllu (own work), via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), https://commons.wikimedia.org/wiki/File:Arduino_Uno_dllu.jpg (accessed 2027-01-02; resized).*
+
 ## Estimated time & difficulty
 
 - Estimated time: 30–45 minutes.

@@ -98,6 +98,10 @@ Pin Arduino Uno memberi tegangan logika (mis. 5V saat HIGH). LED punya kebutuhan
 
 *Foto: deretan resistor (komponen nyata). Sumber: Evan-Amos/Wikimedia Commons, [Electronic-Axial-Lead-Resistors-Array](https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg), Public domain, akses 2026-12-27.*
 
+![Foto LED dan resistor](/images/artikel/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/foto-led-resistor-commons.jpg)
+
+*Foto: LED dan resistor (contoh komponen nyata). Christopher.nunez (karya sendiri), via Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:Led_and_resistor.jpg (akses 2027-01-02; diubah ukurannya).*
+
 ## Langkah-langkah
 
 ### Langkah 1 — Buka proyek Wokwi
