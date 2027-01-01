@@ -7,6 +7,11 @@ kelas: "XI"
 elemen: "AP"
 topik: ["python", "pemrograman", "percabangan", "boolean"]
 tags: ["informatika-sma", "kelas-xi", "python", "pemrograman"]
+seri:
+  id: python-dasar-pemula
+  judul: "Python Programming Basics for Beginners"
+  bagian: 2
+  total: 7
 sumber:
   - nama: "Python Documentation - The Python Tutorial"
     url: "https://docs.python.org/3/tutorial/index.html"

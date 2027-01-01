@@ -27,6 +27,12 @@ const artikelSchema = z.object({
   elemen: z.string().default(''),
   topik: z.array(z.string()).default([]),
   tags: z.array(z.string()).default([]),
+  seri: z.object({
+    id: z.string(),
+    judul: z.string(),
+    bagian: z.number().int().positive(),
+    total: z.number().int().positive(),
+  }).optional(),
   sumber: z.array(z.object({
     nama: z.string(),
     url: z.string().url(),

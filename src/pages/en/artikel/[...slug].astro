@@ -25,16 +25,22 @@ export async function getStaticPaths() {
       .sort((a, b) => b.score - a.score || compareNewest(a.post, b.post))
       .slice(0, 3)
       .map((x) => x.post);
+    const seriesPosts = post.data.seri
+      ? posts.filter((p) => p.data.seri?.id === post.data.seri?.id).sort((a, b) => (a.data.seri?.bagian ?? 0) - (b.data.seri?.bagian ?? 0))
+      : [];
+    const seriesIndex = seriesPosts.findIndex((p) => p.id === post.id);
+    const seriesPrev = seriesIndex > 0 ? seriesPosts[seriesIndex - 1] : null;
+    const seriesNext = seriesIndex >= 0 && seriesIndex < seriesPosts.length - 1 ? seriesPosts[seriesIndex + 1] : null;
     return {
       params: { slug: post.id },
-      props: { post, newer: posts[i - 1] ?? null, older: posts[i + 1] ?? null, related },
+      props: { post, newer: posts[i - 1] ?? null, older: posts[i + 1] ?? null, related, seriesPosts, seriesPrev, seriesNext },
     };
   });
 }
 
 const lang = 'en';
 const i = t(lang);
-const { post, newer, older, related } = Astro.props;
+const { post, newer, older, related, seriesPosts = [], seriesPrev = null, seriesNext = null } = Astro.props;
 const { Content, headings } = await render(post);
 const isAI = post.data.topik.includes('ai') || post.data.tags.includes('ai');
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
@@ -68,6 +74,29 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
       )}
       {post.data.tags.length > 0 && (
         <p class="meta-line">{i.post.tags}: {post.data.tags.map((tag) => <span class="tag-chip">{tag}</span>)}</p>
+      )}
+      {post.data.seri && seriesPosts.length > 0 && (
+        <section class="series-box" aria-label="Series navigation">
+          <p class="series-kicker">Series</p>
+          <h2 class="series-title">{post.data.seri.judul} <span class="series-part">· Part {post.data.seri.bagian} of {post.data.seri.total}</span></h2>
+          <ol class="series-list">
+            {seriesPosts.map((p) => (
+              <li class={p.id === post.id ? 'is-current' : ''}>
+                {p.id === post.id ? (
+                  <span><span class="series-num">Part {p.data.seri?.bagian}.</span> {p.data.title.replace(/^Python Programming Basics for Beginners \(Part \d+:\s*/, '').replace(/\)$/, '')}</span>
+                ) : (
+                  <a href={localePath(`/artikel/${p.id}/`, lang)}><span class="series-num">Part {p.data.seri?.bagian}.</span> {p.data.title.replace(/^Python Programming Basics for Beginners \(Part \d+:\s*/, '').replace(/\)$/, '')}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+          {(seriesPrev || seriesNext) && (
+            <div class="series-nav">
+              {seriesPrev ? <a href={localePath(`/artikel/${seriesPrev.id}/`, lang)}>← Part {seriesPrev.data.seri?.bagian}</a> : <span />}
+              {seriesNext ? <a href={localePath(`/artikel/${seriesNext.id}/`, lang)}>Part {seriesNext.data.seri?.bagian} →</a> : <span />}
+            </div>
+          )}
+        </section>
       )}
       {toc.length >= 2 && (
         <details class="toc">

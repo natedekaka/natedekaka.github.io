@@ -7,6 +7,11 @@ kelas: "XI"
 elemen: "AP"
 topik: ["python", "pemrograman", "variabel", "input-output"]
 tags: ["informatika-sma", "kelas-xi", "python", "pemrograman"]
+seri:
+  id: python-dasar-pemula
+  judul: "Dasar Pemrograman Python untuk Pemula"
+  bagian: 1
+  total: 7
 sumber:
   - nama: "Python Documentation - The Python Tutorial"
     url: "https://docs.python.org/3/tutorial/index.html"
