@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Komponen spesifikasi laptop yang perlu dibaca</title>
+  <desc id="desc">Diagram bagian-bagian spesifikasi laptop: CPU, RAM, penyimpanan, layar, baterai, dan konektivitas.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fc}
+      .panel{fill:#ffffff;stroke:#dbe3ee;stroke-width:2}
+      .screen{fill:#eef2ff;stroke:#c7d2fe;stroke-width:2}
+      .title{font:800 34px 'Segoe UI',Inter,Arial,sans-serif;fill:#111827}
+      .sub{font:400 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#4b5568}
+      .label{font:700 20px 'Segoe UI',Inter,Arial,sans-serif;fill:#111827}
+      .text{font:400 16px 'Segoe UI',Inter,Arial,sans-serif;fill:#4b5568}
+      .small{font:400 14px 'Segoe UI',Inter,Arial,sans-serif;fill:#4b5568}
+      .dot{fill:#3730a3}
+      .line{stroke:#3730a3;stroke-width:2;fill:none}
+      .note{fill:#ecfdf5;stroke:#a7f3d0;stroke-width:2}
+      .note-text{font:700 18px 'Segoe UI',Inter,Arial,sans-serif;fill:#166534}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="630"/>
+  <text class="title" x="60" y="64">Membaca Spesifikasi Laptop untuk Sekolah</text>
+  <text class="sub" x="60" y="96">Fokus pada komponen yang paling memengaruhi kebutuhan belajar</text>
+
+  <!-- Laptop illustration -->
+  <rect class="panel" x="410" y="170" width="380" height="240" rx="14"/>
+  <rect class="screen" x="435" y="195" width="330" height="185" rx="8"/>
+  <text class="label" x="600" y="265" text-anchor="middle">Layar</text>
+  <text class="small" x="600" y="290" text-anchor="middle">Ukuran, resolusi,</text>
+  <text class="small" x="600" y="310" text-anchor="middle">kenyamanan mata</text>
+  <path class="panel" d="M360 430 L840 430 L870 470 L330 470 Z"/>
+  <rect class="panel" x="540" y="438" width="120" height="18" rx="4"/>
+
+  <!-- CPU -->
+  <circle class="dot" cx="250" cy="170" r="6"/><line class="line" x1="256" y1="170" x2="430" y2="220"/>
+  <text class="label" x="60" y="150">CPU (Prosesor)</text>
+  <text class="text" x="60" y="176">Kecepatan mengolah tugas.</text>
+  <text class="text" x="60" y="198">Perhatikan seri/generasi.</text>
+
+  <!-- RAM -->
+  <circle class="dot" cx="250" cy="280" r="6"/><line class="line" x1="256" y1="280" x2="430" y2="280"/>
+  <text class="label" x="60" y="260">RAM (Memori)</text>
+  <text class="text" x="60" y="286">Ruang kerja multitasking.</text>
+  <text class="text" x="60" y="308">8 GB minimal nyaman.</text>
+
+  <!-- Storage -->
+  <circle class="dot" cx="250" cy="400" r="6"/><line class="line" x1="256" y1="400" x2="430" y2="360"/>
+  <text class="label" x="60" y="380">Penyimpanan (SSD/HDD)</text>
+  <text class="text" x="60" y="406">SSD lebih cepat untuk</text>
+  <text class="text" x="60" y="428">booting dan buka aplikasi.</text>
+
+  <!-- Battery -->
+  <circle class="dot" cx="950" cy="180" r="6"/><line class="line" x1="944" y1="180" x2="790" y2="220"/>
+  <text class="label" x="970" y="160">Baterai</text>
+  <text class="text" x="970" y="186">Daya tahan untuk belajar</text>
+  <text class="text" x="970" y="208">tanpa sering isi daya.</text>
+
+  <!-- GPU/Display -->
+  <circle class="dot" cx="950" cy="300" r="6"/><line class="line" x1="944" y1="300" x2="790" y2="300"/>
+  <text class="label" x="970" y="280">Grafis (GPU)</text>
+  <text class="text" x="970" y="306">Terintegrasi cukup untuk</text>
+  <text class="text" x="970" y="328">tugas sekolah umum.</text>
+
+  <!-- Ports/weight -->
+  <circle class="dot" cx="950" cy="420" r="6"/><line class="line" x1="944" y1="420" x2="790" y2="390"/>
+  <text class="label" x="970" y="400">Port dan Bobot</text>
+  <text class="text" x="970" y="426">USB/HDMI, webcam,</text>
+  <text class="text" x="970" y="448">mudah dibawa.</text>
+
+  <rect class="note" x="60" y="535" width="1080" height="56" rx="12"/>
+  <text class="note-text" x="90" y="570">Untuk sekolah: utamakan RAM cukup + SSD + baterai nyaman, lalu sesuaikan CPU dengan kebutuhan jurusan.</text>
+</svg>
