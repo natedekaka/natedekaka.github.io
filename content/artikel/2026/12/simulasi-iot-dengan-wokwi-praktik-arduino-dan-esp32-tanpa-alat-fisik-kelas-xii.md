@@ -11,7 +11,7 @@ seri:
   id: iot-wokwi-dasar
   judul: "IoT Wokwi Dasar"
   bagian: 2
-  total: 5
+  total: 6
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase F (Sistem Komputer)"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-f/"

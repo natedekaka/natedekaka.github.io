@@ -11,7 +11,7 @@ seri:
   id: iot-wokwi-dasar
   judul: "IoT Wokwi Basics"
   bagian: 4
-  total: 5
+  total: 6
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase F (SMA Kelas XI–XII) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

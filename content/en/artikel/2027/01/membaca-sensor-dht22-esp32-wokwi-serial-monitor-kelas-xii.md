@@ -11,7 +11,7 @@ seri:
   id: iot-wokwi-dasar
   judul: "IoT Wokwi Basics"
   bagian: 5
-  total: 5
+  total: 6
 sumber:
   - nama: "Wokwi Docs - wokwi-dht22 Reference"
     url: "https://docs.wokwi.com/parts/wokwi-dht22"

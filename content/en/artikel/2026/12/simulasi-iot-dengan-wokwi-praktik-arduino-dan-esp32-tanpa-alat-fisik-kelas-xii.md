@@ -11,7 +11,7 @@ seri:
   id: iot-wokwi-dasar
   judul: "IoT Wokwi Basics"
   bagian: 2
-  total: 5
+  total: 6
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Informatics Learning Outcomes Phase F (Computer Systems)"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-f/"
