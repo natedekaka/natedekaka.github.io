@@ -1,37 +1,46 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getArtikel, getKegiatan, getArtikelFallback, getKegiatanFallback, compareNewest, getTopTopics, topikLabel } from '../../lib/content';
+import { getArtikel, getArtikelFallback, compareNewest } from '../../lib/content';
 import { t, localePath, withBase } from '../../lib/i18n';
 
 const lang = 'en';
 const i = t(lang);
-const allArtikel = await getArtikel(lang);
 const artikel = [
-  ...allArtikel.map((post) => ({ post, fallback: false })),
+  ...(await getArtikel(lang)).map((post) => ({ post, fallback: false })),
   ...(await getArtikelFallback()).map((post) => ({ post, fallback: true })),
-].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 7);
-const kegiatan = [
-  ...(await getKegiatan(lang)).map((post) => ({ post, fallback: false })),
-  ...(await getKegiatanFallback()).map((post) => ({ post, fallback: true })),
-].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 3);
-const topTopics = await getTopTopics(lang, 8);
+].sort((a, b) => compareNewest(a.post, b.post)).slice(0, 4);
 
-function classStats(kelas: 'X' | 'XI' | 'XII') {
-  const items = allArtikel.filter((a) => a.data.kelas === kelas);
-  const counts = new Map<string, number>();
-  for (const p of items) for (const top of p.data.topik) if (top !== 'ai') counts.set(top, (counts.get(top) || 0) + 1);
-  const topikUnggulan = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
-  return { count: items.length, topikUnggulan };
-}
-const x = classStats('X');
-const xi = classStats('XI');
-const xii = classStats('XII');
-const aiItems = allArtikel.filter((a) => a.data.topik.includes('ai') || a.data.tags.includes('ai'));
-const aiCount = aiItems.length;
-const aiCounts = new Map<string, number>();
-for (const p of aiItems) for (const top of p.data.topik) if (top !== 'ai') aiCounts.set(top, (aiCounts.get(top) || 0) + 1);
-const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
+const tracks = [
+  {
+    eyebrow: 'Grade 10',
+    title: 'Spreadsheets from Scratch',
+    desc: 'From basic formulas to clean, automated data.',
+    meta: '4 steps · ~90–120 min',
+    href: '/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/',
+  },
+  {
+    eyebrow: 'Grade 11',
+    title: 'Python Basics (In Order)',
+    desc: 'Learn Python from the basics until you are ready for logic practice.',
+    meta: '8 steps · ~3–4 hours',
+    href: '/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/',
+  },
+  {
+    eyebrow: 'Grade 12',
+    title: 'IoT with Wokwi (Safe Simulation)',
+    desc: 'Learn Arduino/ESP32 through simulation first, without risking hardware.',
+    meta: '6 steps · ~2–3 hours',
+    href: '/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/',
+  },
+  {
+    eyebrow: 'All Grades',
+    title: 'AI for Learning',
+    desc: 'Use AI to support learning, not to replace thinking.',
+    meta: '5 steps · ~60–90 min',
+    href: '/artikel/2026/12/memahami-ai-generatif/',
+  },
+];
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline} image="/og-home.jpg" imageWidth={1200} imageHeight={630}>
   <section class="hero">
@@ -46,41 +55,56 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       <h1>{i.siteName}</h1>
       <p class="hero-intro">{i.home.intro}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href={localePath('/mulai/', lang)}>{i.nav.start}</a>
+        <a class="button button-primary" href={localePath('/mulai/', lang)}>Start Learning</a>
         <a class="button button-secondary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
-        <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
+        <a class="button button-secondary" href={localePath('/cari/', lang)}>Search</a>
       </div>
-      <div class="quick-links" aria-label={i.home.shortcuts}>
-        <a class="quick-link" href={localePath('/kelas/x/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>High School Informatics</small>
-          <span class="quick-link-title">{i.nav.classX}</span>
-          <span class="quick-link-meta">{x.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{x.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/kelas/xi/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>High School Informatics</small>
-          <span class="quick-link-title">{i.nav.classXI}</span>
-          <span class="quick-link-meta">{xi.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{xi.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/kelas/xii/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>High School Informatics</small>
-          <span class="quick-link-title">{i.nav.classXII}</span>
-          <span class="quick-link-meta">{xii.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{xii.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/topik/ai/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
-          <small>{i.post.topic}</small>
-          <span class="quick-link-title">AI</span>
-          <span class="quick-link-meta">{aiCount} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
-        </a>
+    </div>
+  </section>
+
+  <section class="section section-band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Start with a Learning Path</h2>
+          <p>Pick a path, then follow the steps in order.</p>
+        </div>
+        <a class="section-link" href={localePath('/mulai/', lang)}>See all paths →</a>
       </div>
-      <p class="hero-summary">High school Informatics materials (Grades 10–12), AI notes, and learning activity documentation — for students, teachers, and curious readers.</p>
+      <div class="home-track-grid">
+        {tracks.map((track) => (
+          <article class="about-card home-track-card">
+            <p class="eyebrow">{track.eyebrow}</p>
+            <h2 class="about-card-title">{track.title}</h2>
+            <p class="about-card-text">{track.desc}</p>
+            <p class="track-meta">{track.meta}</p>
+            <p class="track-cta"><a class="button" href={localePath(track.href, lang)}>Start step 1 →</a></p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Quick Explore</h2>
+          <p>Shortcuts to commonly used classes and topics.</p>
+        </div>
+        <a class="section-link" href={localePath('/topik/', lang)}>{i.home.allTopics} →</a>
+      </div>
+      <div class="topic-chips">
+        <a class="topic-chip" href={localePath('/kelas/x/', lang)}><span>{i.nav.classX}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/xi/', lang)}><span>{i.nav.classXI}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/xii/', lang)}><span>{i.nav.classXII}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/umum/', lang)}><span>{i.nav.classUmum}</span></a>
+        <a class="topic-chip" href={localePath('/topik/ai/', lang)}><span>AI</span></a>
+        <a class="topic-chip" href={localePath('/topik/spreadsheet/', lang)}><span>Spreadsheet</span></a>
+        <a class="topic-chip" href={localePath('/topik/jaringan-komputer/', lang)}><span>Computer Networks</span></a>
+        <a class="topic-chip" href={localePath('/topik/html/', lang)}><span>HTML/Web</span></a>
+        <a class="topic-chip" href={localePath('/topik/', lang)}><span>All topics</span></a>
+      </div>
     </div>
   </section>
 
@@ -94,16 +118,22 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
         <a class="section-link" href={localePath('/artikel/', lang)}>{i.home.all} →</a>
       </div>
       {artikel.length === 0 ? (
-        <p class="empty">{i.home.noArticles} <code>content/en/artikel/</code>.</p>
+        <p class="empty">{i.home.noArticles} <code>content/artikel/</code>.</p>
       ) : (
         <>
           {(() => { const { post, fallback } = artikel[0]; return (
-            <PostCard featured={true} href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
+            <div>
+              <PostCard featured={true} href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
+              {fallback && <p class="meta" style="margin-top:0.5rem;"><em>English version coming soon.</em></p>}
+            </div>
           ); })()}
           {artikel.length > 1 && (
             <div class="grid">
               {artikel.slice(1).map(({ post, fallback }) => (
-                <PostCard href={localePath(`/artikel/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
+                <div>
+                  <PostCard href={localePath(`/artikel/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="artikel" kelas={post.data.kelas} topik={post.data.topik[0]} isAI={post.data.topik.includes('ai') || post.data.tags.includes('ai')} isTutorial={post.data.tags.includes('tutorial') || post.data.topik.includes('tutorial')} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
+                  {fallback && <p class="meta" style="margin-top:0.5rem;"><em>English version coming soon.</em></p>}
+                </div>
               ))}
             </div>
           )}
@@ -114,54 +144,12 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
 
   <section class="section">
     <div class="container">
-      <div class="section-header">
-        <div>
-          <h2>{i.home.exploreTopics}</h2>
-          <p>{i.home.exploreTopicsDesc}</p>
-        </div>
-        <a class="section-link" href={localePath('/topik/', lang)}>{i.home.allTopics} →</a>
-      </div>
-      {topTopics.length > 0 && (
-        <div class="topic-chips">
-          {topTopics.map(({ topic, count }) => (
-            <a class="topic-chip" href={localePath(`/topik/${topic}/`, lang)}>
-              <span>{topikLabel(topic)}</span>
-              <small>{count}</small>
-            </a>
-          ))}
-        </div>
-      )}
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <h2>{i.home.latestActivities}</h2>
-          <p>{i.home.latestActivitiesDesc}</p>
-        </div>
-        <a class="section-link" href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
-      </div>
-      {kegiatan.length === 0 ? (
-        <p class="empty">{i.home.noActivities} <code>content/en/kegiatan/</code>.</p>
-      ) : (
-        <div class="grid grid-wide-cards">
-          {kegiatan.map(({ post, fallback }) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, fallback ? 'id' : lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} fallback={fallback} body={post.body} />
-          ))}
-        </div>
-      )}
-    </div>
-  </section>
-
-  <section class="section section-band">
-    <div class="container">
       <div class="home-about">
         <div>
           <p class="eyebrow">About Nate</p>
           <h2>Notes you can bring back to class</h2>
-          <p class="home-about-desc">I am <strong>Daniarsyah (Nate)</strong>, a high school Informatics teacher. I write learning materials, tutorials, and teaching reflections so they are easy to understand and practical to reuse.</p>
+          <p class="home-about-desc">I am <strong>Daniarsyah (Nate)</strong>, a high school Informatics teacher. I write materials, tutorials, and teaching reflections so they are easy to understand and practical to reuse.</p>
+          <p style="margin:0.85rem 0 0;"><a class="section-link" href={localePath('/kegiatan/', lang)}>See activity notes →</a></p>
         </div>
         <div class="home-about-actions">
           <a class="button button-secondary" href={localePath('/tentang/', lang)}>More about Nate</a>

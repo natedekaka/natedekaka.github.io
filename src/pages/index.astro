@@ -1,31 +1,43 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { getArtikel, getKegiatan, getTopTopics, topikLabel, kelasLabel } from '../lib/content';
+import { getArtikel } from '../lib/content';
 import { t, localePath, withBase } from '../lib/i18n';
 
 const lang = 'id';
 const i = t(lang);
-const allArtikel = await getArtikel(lang);
-const artikel = allArtikel.slice(0, 7);
-const kegiatan = (await getKegiatan(lang)).slice(0, 3);
-const topTopics = await getTopTopics(lang, 8);
+const artikel = (await getArtikel(lang)).slice(0, 4);
 
-function classStats(kelas: 'X' | 'XI' | 'XII') {
-  const items = allArtikel.filter((a) => a.data.kelas === kelas);
-  const counts = new Map<string, number>();
-  for (const p of items) for (const top of p.data.topik) if (top !== 'ai') counts.set(top, (counts.get(top) || 0) + 1);
-  const topikUnggulan = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
-  return { count: items.length, topikUnggulan };
-}
-const x = classStats('X');
-const xi = classStats('XI');
-const xii = classStats('XII');
-const aiItems = allArtikel.filter((a) => a.data.topik.includes('ai') || a.data.tags.includes('ai'));
-const aiCount = aiItems.length;
-const aiCounts = new Map<string, number>();
-for (const p of aiItems) for (const top of p.data.topik) if (top !== 'ai') aiCounts.set(top, (aiCounts.get(top) || 0) + 1);
-const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([topic]) => topikLabel(topic));
+const tracks = [
+  {
+    eyebrow: 'Kelas X',
+    title: 'Spreadsheet dari Nol',
+    desc: 'Dari rumus dasar sampai data rapi dan otomatis.',
+    meta: '4 langkah · ±90–120 menit',
+    href: '/artikel/2026/12/fungsi-average-max-min-nilai-ulangan-kelas-x/',
+  },
+  {
+    eyebrow: 'Kelas XI',
+    title: 'Python Dasar (Berurutan)',
+    desc: 'Belajar Python dari dasar sampai siap latihan logika.',
+    meta: '8 langkah · ±3–4 jam',
+    href: '/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-1/',
+  },
+  {
+    eyebrow: 'Kelas XII',
+    title: 'IoT Wokwi (Simulasi Aman)',
+    desc: 'Belajar Arduino/ESP32 lewat simulasi dulu, tanpa risiko alat.',
+    meta: '6 langkah · ±2–3 jam',
+    href: '/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/',
+  },
+  {
+    eyebrow: 'Semua Kelas',
+    title: 'AI untuk Belajar',
+    desc: 'Pakai AI untuk membantu belajar, bukan menggantikan berpikir.',
+    meta: '5 langkah · ±60–90 menit',
+    href: '/artikel/2026/12/memahami-ai-generatif/',
+  },
+];
 ---
 <BaseLayout title={i.siteName} lang={lang} description={i.byline} image="/og-home.jpg" imageWidth={1200} imageHeight={630}>
   <section class="hero">
@@ -40,41 +52,56 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
       <h1>{i.siteName}</h1>
       <p class="hero-intro">{i.home.intro}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href={localePath('/mulai/', lang)}>{i.nav.start}</a>
+        <a class="button button-primary" href={localePath('/mulai/', lang)}>Mulai Belajar</a>
         <a class="button button-secondary" href={localePath('/artikel/', lang)}>{i.home.ctaArticles}</a>
-        <a class="button button-secondary" href={localePath('/kegiatan/', lang)}>{i.home.ctaActivities}</a>
+        <a class="button button-secondary" href={localePath('/cari/', lang)}>Cari Materi</a>
       </div>
-      <div class="quick-links" aria-label={i.home.shortcuts}>
-        <a class="quick-link" href={localePath('/kelas/x/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>Informatika SMA</small>
-          <span class="quick-link-title">{i.nav.classX}</span>
-          <span class="quick-link-meta">{x.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{x.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/kelas/xi/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>Informatika SMA</small>
-          <span class="quick-link-title">{i.nav.classXI}</span>
-          <span class="quick-link-meta">{xi.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{xi.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/kelas/xii/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14H6.5A2.5 2.5 0 0 1 4 15.5v-9Z"/><path d="M8 8h6"/></svg></span>
-          <small>Informatika SMA</small>
-          <span class="quick-link-title">{i.nav.classXII}</span>
-          <span class="quick-link-meta">{xii.count} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{xii.topikUnggulan.join(' · ')}</span>
-        </a>
-        <a class="quick-link" href={localePath('/topik/ai/', lang)}>
-          <span class="quick-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M18.5 14l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>
-          <small>{i.post.topic}</small>
-          <span class="quick-link-title">AI</span>
-          <span class="quick-link-meta">{aiCount} {i.home.articleCount}</span>
-          <span class="quick-link-topics">{aiTopik.join(' · ')}</span>
-        </a>
+    </div>
+  </section>
+
+  <section class="section section-band">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Mulai dari Jalur Belajar</h2>
+          <p>Pilih jalur, lalu ikuti langkahnya berurutan.</p>
+        </div>
+        <a class="section-link" href={localePath('/mulai/', lang)}>Lihat semua jalur →</a>
       </div>
-      <p class="hero-summary">Materi Informatika SMA (Kelas X–XII), catatan AI, dan dokumentasi kegiatan belajar — untuk siswa, guru, dan pembaca umum.</p>
+      <div class="home-track-grid">
+        {tracks.map((track) => (
+          <article class="about-card home-track-card">
+            <p class="eyebrow">{track.eyebrow}</p>
+            <h2 class="about-card-title">{track.title}</h2>
+            <p class="about-card-text">{track.desc}</p>
+            <p class="track-meta">{track.meta}</p>
+            <p class="track-cta"><a class="button" href={localePath(track.href, lang)}>Mulai langkah 1 →</a></p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Jelajah Cepat</h2>
+          <p>Pintasan ke kelas dan topik yang sering dicari.</p>
+        </div>
+        <a class="section-link" href={localePath('/topik/', lang)}>{i.home.allTopics} →</a>
+      </div>
+      <div class="topic-chips">
+        <a class="topic-chip" href={localePath('/kelas/x/', lang)}><span>{i.nav.classX}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/xi/', lang)}><span>{i.nav.classXI}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/xii/', lang)}><span>{i.nav.classXII}</span></a>
+        <a class="topic-chip" href={localePath('/kelas/umum/', lang)}><span>{i.nav.classUmum}</span></a>
+        <a class="topic-chip" href={localePath('/topik/ai/', lang)}><span>AI</span></a>
+        <a class="topic-chip" href={localePath('/topik/spreadsheet/', lang)}><span>Spreadsheet</span></a>
+        <a class="topic-chip" href={localePath('/topik/jaringan-komputer/', lang)}><span>Jaringan Komputer</span></a>
+        <a class="topic-chip" href={localePath('/topik/html/', lang)}><span>HTML/Web</span></a>
+        <a class="topic-chip" href={localePath('/topik/', lang)}><span>Semua topik</span></a>
+      </div>
     </div>
   </section>
 
@@ -108,54 +135,12 @@ const aiTopik = [...aiCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).
 
   <section class="section">
     <div class="container">
-      <div class="section-header">
-        <div>
-          <h2>{i.home.exploreTopics}</h2>
-          <p>{i.home.exploreTopicsDesc}</p>
-        </div>
-        <a class="section-link" href={localePath('/topik/', lang)}>{i.home.allTopics} →</a>
-      </div>
-      {topTopics.length > 0 && (
-        <div class="topic-chips">
-          {topTopics.map(({ topic, count }) => (
-            <a class="topic-chip" href={localePath(`/topik/${topic}/`, lang)}>
-              <span>{topikLabel(topic)}</span>
-              <small>{count}</small>
-            </a>
-          ))}
-        </div>
-      )}
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <h2>{i.home.latestActivities}</h2>
-          <p>{i.home.latestActivitiesDesc}</p>
-        </div>
-        <a class="section-link" href={localePath('/kegiatan/', lang)}>{i.home.all} →</a>
-      </div>
-      {kegiatan.length === 0 ? (
-        <p class="empty">{i.home.noActivities} <code>content/kegiatan/</code>.</p>
-      ) : (
-        <div class="grid grid-wide-cards">
-          {kegiatan.map((post) => (
-            <PostCard href={localePath(`/kegiatan/${post.id}/`, lang)} title={post.data.title} description={post.data.description} date={post.data.date} kind="kegiatan" jenis={post.data.jenis} image={post.data.image} updatedAt={post.data.updatedAt} lang={lang} body={post.body} />
-          ))}
-        </div>
-      )}
-    </div>
-  </section>
-
-  <section class="section section-band">
-    <div class="container">
       <div class="home-about">
         <div>
           <p class="eyebrow">Tentang Nate</p>
           <h2>Catatan yang bisa dipakai kembali di kelas</h2>
           <p class="home-about-desc">Saya <strong>Daniarsyah (Nate)</strong>, guru Informatika SMA. Saya menulis materi, tutorial, dan refleksi mengajar agar mudah dipahami dan bisa dipraktikkan kembali.</p>
+          <p style="margin:0.85rem 0 0;"><a class="section-link" href={localePath('/kegiatan/', lang)}>Lihat catatan kegiatan →</a></p>
         </div>
         <div class="home-about-actions">
           <a class="button button-secondary" href={localePath('/tentang/', lang)}>Selengkapnya tentang Nate</a>
