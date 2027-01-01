@@ -107,6 +107,16 @@ Quick roles:
 
 > Note: `<img>` has no closing tag. The `alt` attribute is important for accessibility (replacement text if the image fails to load).
 
+## Prerequisites
+
+- You can create, rename, and save files on your computer.
+- No prior HTML experience needed.
+
+## Tools & materials
+
+- A text editor (Notepad/VS Code/etc.).
+- A modern browser (Chrome/Firefox/Edge).
+
 ## Practice: create a personal profile page
 
 ### Step 1 — Prepare a folder and file

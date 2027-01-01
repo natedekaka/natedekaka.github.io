@@ -75,6 +75,11 @@ When the button **is pressed**, it connects the pin to 5V, so the pin reads **HI
 
 > There is also a **pull-up** configuration (the opposite). Arduino also has an internal `INPUT_PULLUP`, but this practice focuses on pull-down to make the basic concept clear.
 
+## Prerequisites
+
+- Understand basic digital output with LED (see [Resistors and LEDs](/en/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/)).
+- Familiar with basic Wokwi/Arduino IDE editing.
+
 ## Tools and materials
 
 - 1x Arduino UNO (or compatible)

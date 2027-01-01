@@ -137,6 +137,16 @@ Kegunaan: mencari nilai yang perlu diperbaiki, skor terendah, atau batas minimum
 | `MAX` | Nilai tertinggi | `=MAX(B2:B9)` | 95 |
 | `MIN` | Nilai terendah | `=MIN(B2:B9)` | 68 |
 
+## Prasyarat
+
+- Bisa membuka Google Sheets atau Microsoft Excel dan mengisi data ke tabel.
+- Mengenal penulisan rumus dasar (diawali `=`).
+
+## Alat & bahan
+
+- Google Sheets atau Microsoft Excel.
+- Data nilai contoh (bisa pakai tabel di bawah).
+
 ## Contoh data: nilai ulangan satu kelas
 
 Bayangkan nilai ulangan Informatika kelas X berikut:

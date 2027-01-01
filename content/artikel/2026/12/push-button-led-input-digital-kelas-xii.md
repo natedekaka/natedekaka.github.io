@@ -74,6 +74,11 @@ Saat tombol **ditekan**, tombol menghubungkan pin ke 5V, sehingga pin terbaca **
 
 > Ada juga konfigurasi **pull-up** (kebalikannya). Arduino juga punya `INPUT_PULLUP` internal, tapi praktik ini fokus ke pull-down agar konsep dasarnya jelas.
 
+## Prasyarat
+
+- Sudah memahami dasar output digital LED (lihat [Resistor dan LED](/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/)).
+- Familiar dengan editor Wokwi/Arduino IDE dasar.
+
 ## Alat dan bahan
 
 - 1x Arduino UNO (atau kompatibel)

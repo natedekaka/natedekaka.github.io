@@ -138,6 +138,16 @@ Use case: finding scores that need improvement, the lowest mark, or a minimum bo
 | `MAX` | Highest value | `=MAX(B2:B9)` | 95 |
 | `MIN` | Lowest value | `=MIN(B2:B9)` | 68 |
 
+## Prerequisites
+
+- You can open Google Sheets or Microsoft Excel and enter data into a table.
+- Familiar with basic formula writing (starting with `=`).
+
+## Tools & materials
+
+- Google Sheets or Microsoft Excel.
+- Sample score data (you can use the table below).
+
 ## Sample data: one class's test scores
 
 Imagine the following Grade 10 Informatics test scores:

@@ -106,6 +106,16 @@ Fungsi singkat:
 
 > Catatan: `<img>` tidak punya tag penutup. Atribut `alt` penting untuk aksesibilitas (teks pengganti jika gambar gagal tampil).
 
+## Prasyarat
+
+- Bisa membuat, mengganti nama, dan menyimpan file di komputer.
+- Belum pernah menulis HTML pun tidak masalah.
+
+## Alat & bahan
+
+- Teks editor (Notepad/VS Code/dll.).
+- Browser modern (Chrome/Firefox/Edge).
+
 ## Praktik: membuat halaman profil diri
 
 ### Langkah 1 — Siapkan folder dan file
