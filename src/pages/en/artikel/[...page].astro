@@ -22,7 +22,7 @@ const posts = page.data;
       <p class="eyebrow">{i.articles.eyebrow}</p>
       <h1>{i.articles.title}</h1>
       <p>{i.articles.desc}</p>
-      <p class="meta-line">{page.total} {i.contents.count} · Page {page.currentPage} of {page.lastPage}</p>
+      <p class="meta-line">{page.total} {i.contents.count} · Page {page.currentPage} of {page.lastPage} · <a href={localePath('/daftar-isi/', lang)}>View Contents →</a></p>
     </div>
   </section>
   <section class="section" style="padding-top:0;">

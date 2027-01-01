@@ -11,10 +11,7 @@ type NavItem = { href: string; label: string } | { label: string; children: { hr
 
 const links: NavItem[] = [
   { href: localePath('/', lang), label: i.nav.home },
-  { label: i.nav.articles, children: [
-    { href: localePath('/artikel/', lang), label: i.nav.allArticles },
-    { href: localePath('/daftar-isi/', lang), label: i.nav.contents },
-  ]},
+  { href: localePath('/artikel/', lang), label: i.nav.articles },
   { label: i.nav.classes, children: [
     { href: localePath('/kelas/x/', lang), label: i.nav.classX },
     { href: localePath('/kelas/xi/', lang), label: i.nav.classXI },
