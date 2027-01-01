@@ -37,7 +37,7 @@ draft: false
 
 Setelah ulangan selesai, guru biasanya butuh tiga angka cepat: **rata-rata kelas**, **nilai tertinggi**, dan **nilai terendah**. Kalau datanya hanya 5 siswa, kalkulator cukup. Tapi kalau ada 36 siswa, bahkan beberapa kali ulangan, menghitung manual jadi lambat dan mudah salah.
 
-Spreadsheet punya fungsi siap pakai untuk ini: **AVERAGE**, **MAX**, dan **MIN**. Tiga fungsi ini sederhana, tapi sangat sering dipakai untuk mengolah nilai, rekap data, sampai membuat laporan.
+Spreadsheet punya fungsi siap pakai untuk ini: **AVERAGE**, **MAX**, dan **MIN**. Tiga fungsi ini sederhana, tapi sangat sering dipakai untuk mengolah nilai, rekap data, sampai membuat laporan. Ini langkah 1 jalur [Spreadsheet Dasar di Mulai di Sini](/mulai/); lanjut ke [Mengurutkan & Menyaring Data (Sort & Filter)](/artikel/2026/12/mengurutkan-menyaring-data-sort-filter-kelas-x/).
 
 ![Diagram fungsi AVERAGE, MAX, dan MIN pada data nilai ulangan](/images/artikel/fungsi-average-max-min-nilai-ulangan-kelas-x/cover.svg)
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*

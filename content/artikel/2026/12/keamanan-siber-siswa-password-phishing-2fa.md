@@ -35,7 +35,7 @@ Atau email beasiswa: *"Selamat, kamu lolos! Isi NISN, password, dan kode OTP di 
 
 Itulah phishing: bukan pesan yang buruk tata bahasanya, tetapi pesan yang sengaja dibuat terlihat mendesak dan dipercaya. Kabar baiknya, sebagian besar serangan bisa dihindari dengan beberapa kebiasaan sederhana: password unik, 2FA, dan aturan "jangan gunakan tautan dari pesan yang mendesak".
 
-Artikel ini untuk siswa (dan guru) yang ingin menjaga akun dengan cara yang masuk akal, bukan paranoid. Ada checklist praktis, simulasi phishing yang aman, dan tips untuk akun media sosial.
+Artikel ini untuk siswa (dan guru) yang ingin menjaga akun dengan cara yang masuk akal, bukan paranoid. Ada checklist praktis, simulasi phishing yang aman, dan tips untuk akun media sosial. Ini langkah 1 jalur [Keamanan Digital di Mulai di Sini](/mulai/); lanjut ke [Mengenali Phishing: Memeriksa Tautan & Email Palsu](/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/).
 
 ![Ilustrasi: login dengan password dan 2FA, pesan phishing mendesak, dan daftar pemeriksaan keamanan akun](/images/artikel/keamanan-siber-siswa-password-phishing-2fa/cover.svg)
 

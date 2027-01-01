@@ -38,7 +38,7 @@ draft: false
 
 After a test is over, teachers usually need three quick numbers: the **class average**, the **highest score**, and the **lowest score**. If there are only 5 students, a calculator is enough. But with 36 students, or several tests, manual calculation is slow and error-prone.
 
-Spreadsheets have built-in functions for this: **AVERAGE**, **MAX**, and **MIN**. These three functions are simple, but very commonly used for processing scores, recapping data, and making reports.
+Spreadsheets have built-in functions for this: **AVERAGE**, **MAX**, and **MIN**. These three functions are simple, but very commonly used for processing scores, recapping data, and making reports. This is Step 1 of the [Spreadsheet Basics path in Start Here](/en/mulai/); continue to [Sorting & Filtering Data (Sort & Filter)](/en/artikel/2026/12/mengurutkan-menyaring-data-sort-filter-kelas-x/).
 
 ![Diagram of AVERAGE, MAX, and MIN functions on test score data](/images/artikel/fungsi-average-max-min-nilai-ulangan-kelas-x/cover.svg)
 *Image: original diagram by Catatan AI dan Informatika Nate.*

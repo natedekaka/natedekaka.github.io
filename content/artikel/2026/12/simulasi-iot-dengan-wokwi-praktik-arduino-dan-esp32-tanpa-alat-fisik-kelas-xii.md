@@ -55,9 +55,11 @@ Setelah mengikuti tutorial ini, kamu dapat:
 
 ## Prasyarat
 
-- Pengetahuan: dasar konsep input-output dan mikrokontroler (lihat materi Arduino & ESP32).
+- Pengetahuan: dasar konsep input-output dan mikrokontroler (lihat [Mengenal Arduino dan ESP32](/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/)).
 - Akun Wokwi **tidak wajib** untuk mencoba (tapi berguna jika ingin menyimpan proyek).
 - Koneksi internet dan browser modern (Chrome/Firefox/Edge).
+
+> Lanjutkan seri ini setelah latihan: [Tutorial Membaca Sensor DHT22 dengan ESP32 di Wokwi](/artikel/2027/01/membaca-sensor-dht22-esp32-wokwi-serial-monitor-kelas-xii/).
 
 ## Alat & bahan
 

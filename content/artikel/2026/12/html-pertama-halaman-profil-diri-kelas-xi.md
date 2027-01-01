@@ -31,7 +31,7 @@ draft: false
 
 Hampir semua halaman web yang kamu buka — dari portal sekolah sampai media sosial — dibangun dari bahan dasar yang sama: **HTML**. Kabar baiknya, kamu bisa membuat halaman web pertamamu hanya dengan teks editor dan browser.
 
-Di artikel ini, kita akan membuat **halaman profil diri** dalam satu file `.html`. Isinya sederhana tapi lengkap: judul, paragraf, gambar, tautan, dan daftar.
+Di artikel ini, kita akan membuat **halaman profil diri** dalam satu file `.html`. Isinya sederhana tapi lengkap: judul, paragraf, gambar, tautan, dan daftar. Ini langkah 1 jalur [Web dari Nol di Mulai di Sini](/mulai/); setelah ini lanjut ke [CSS Pertama: Halaman Profil](/artikel/2026/12/css-pertama-halaman-profil-kelas-xi/).
 
 ![Ilustrasi kode HTML halaman profil dan hasil tampilannya di browser](/images/artikel/html-pertama-halaman-profil-diri-kelas-xi/cover.svg)
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*

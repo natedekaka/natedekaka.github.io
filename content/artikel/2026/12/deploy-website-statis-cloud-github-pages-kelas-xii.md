@@ -31,7 +31,7 @@ draft: false
 
 Kamu sudah bisa membuat website di laptop sendiri: ada `index.html`, `style.css`, dan gambar. Tapi saat file itu kamu kirim ke teman, yang mereka terima cuma file mentah — belum tentu mudah dibuka, apalagi tampil rapi. Supaya website bisa dibuka siapa saja lewat HP atau laptop, kamu perlu **deploy** (menayangkan) website ke internet.
 
-Kabar baiknya: untuk website statis (HTML, CSS, gambar), kamu bisa melakukannya **gratis**. Di artikel ini, kita akan praktik langkah demi langkah memakai **GitHub Pages** sampai websitemu punya tautan publik yang bisa dibagikan.
+Kabar baiknya: untuk website statis (HTML, CSS, gambar), kamu bisa melakukannya **gratis**. Di artikel ini, kita akan praktik langkah demi langkah memakai **GitHub Pages** sampai websitemu punya tautan publik yang bisa dibagikan. Artikel ini adalah langkah terakhir jalur [Web dari Nol di Mulai di Sini](/mulai/); kalau belum punya halaman web, mulai dari [Portofolio Digital Satu Halaman Web](/artikel/2026/12/portofolio-digital-satu-halaman-web-kelas-xii/).
 
 ![Diagram alur deploy website statis dari file lokal ke GitHub lalu GitHub Pages sampai URL publik](/images/artikel/deploy-website-statis-cloud-github-pages-kelas-xii/cover.svg)
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*

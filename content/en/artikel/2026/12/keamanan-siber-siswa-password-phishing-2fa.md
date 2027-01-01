@@ -36,7 +36,7 @@ Or a scholarship email: *"Congratulations, you were selected! Enter your student
 
 That is phishing: not a message with bad grammar, but one deliberately made to look urgent and trustworthy. The good news: most attacks can be avoided with a few simple habits: unique passwords, 2FA, and the rule "never use a link from an urgent message".
 
-This article is for students (and teachers) who want to protect accounts sensibly, not paranoidly. It includes a practical checklist, a safe phishing simulation, and social media tips.
+This article is for students (and teachers) who want to protect accounts sensibly, not paranoidly. It includes a practical checklist, a safe phishing simulation, and social media tips. This is Step 1 of the [Student Digital Safety path in Start Here](/en/mulai/); continue to [Spotting Phishing: Checking Suspicious Links & Emails](/en/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/).
 
 ![Illustration: login with a password and 2FA, an urgent phishing message, and an account security checklist](/images/artikel/keamanan-siber-siswa-password-phishing-2fa/cover.svg)
 

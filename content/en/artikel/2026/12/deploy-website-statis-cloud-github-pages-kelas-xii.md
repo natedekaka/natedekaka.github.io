@@ -32,7 +32,7 @@ draft: false
 
 You can already build a website on your own laptop: there is `index.html`, `style.css`, and some images. But when you send those files to a friend, what they get is just raw files — not necessarily easy to open, let alone nicely displayed. For a website to be opened by anyone on a phone or laptop, you need to **deploy** (publish/serve) it to the internet.
 
-The good news: for a static website (HTML, CSS, images), you can do it **for free**. In this article, we will practice step by step using **GitHub Pages** until your website has a public link you can share.
+The good news: for a static website (HTML, CSS, images), you can do it **for free**. In this article, we will practice step by step using **GitHub Pages** until your website has a public link you can share. This is the final step of the [Web from Scratch path in Start Here](/en/mulai/); if you don't have a web page yet, start from [One-Page Digital Portfolio Website](/en/artikel/2026/12/portofolio-digital-satu-halaman-web-kelas-xii/).
 
 ![Diagram of static website deployment flow from local files to GitHub, GitHub Pages cloud, then a public URL](/images/artikel/deploy-website-statis-cloud-github-pages-kelas-xii/cover.svg)
 *Image: original diagram by Catatan AI dan Informatika Nate.*

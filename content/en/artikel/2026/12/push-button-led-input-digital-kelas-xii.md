@@ -32,7 +32,7 @@ draft: false
 
 A blinking LED is fun, but it's even more interesting when the LED responds to your action: **press the button, LED turns on; release the button, LED turns off**. This is where we enter an important Computer Systems concept: **digital input**.
 
-In this practice, a push button becomes the input, an LED becomes the output, and Arduino reads the button state through a digital pin.
+In this practice, a push button becomes the input, an LED becomes the output, and Arduino reads the button state through a digital pin. If you need to review the simulation basics, see [IoT Simulation with Wokwi](/en/artikel/2026/12/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik-kelas-xii/). This lesson also continues from [Resistors and LEDs](/en/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/).
 
 ![Simple diagram of a pull-down push button turning on an LED via Arduino](/images/artikel/push-button-led-input-digital-kelas-xii/cover.svg)
 *Image: original diagram by Catatan AI dan Informatika Nate (simple schematic).*

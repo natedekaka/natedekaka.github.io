@@ -32,7 +32,7 @@ draft: false
 
 Almost every web page you open — from school portals to social media — is built from the same basic material: **HTML**. The good news is, you can build your first web page with just a text editor and a browser.
 
-In this article, we'll create a **personal profile page** in a single `.html` file. The content is simple but complete: headings, paragraphs, an image, a link, and lists.
+In this article, we'll create a **personal profile page** in a single `.html` file. The content is simple but complete: headings, paragraphs, an image, a link, and lists. This is Step 1 of the [Web from Scratch path in Start Here](/en/mulai/); next, continue to [First CSS: Styling a Profile Page](/en/artikel/2026/12/css-pertama-halaman-profil-kelas-xi/).
 
 ![Illustration of HTML profile page code and its result in a browser](/images/artikel/html-pertama-halaman-profil-diri-kelas-xi/cover.svg)
 *Image: original diagram by Catatan AI dan Informatika Nate.*

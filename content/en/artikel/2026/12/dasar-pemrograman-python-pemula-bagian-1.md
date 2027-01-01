@@ -35,7 +35,7 @@ In Part 1 we cover three basics:
 2. **Data types**: recognizing whether a value is text, a number, or true/false.
 3. **Input and output**: receiving what the user types and showing a result.
 
-All through small exercises you can try immediately. No installation needed: we use **Google Colab**, a Python notebook that runs in the browser.
+All through small exercises you can try immediately. No installation needed: we use **Google Colab**, a Python notebook that runs in the browser. This is Part 1 of the [Python Basics path in Start Here](/en/mulai/); continue to [Part 2: Operators, Conditionals, and Boolean Logic](/en/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-2/).
 
 ![Illustration: a Python code editor with variables and an f-string, next to an output panel showing a greeting and data types](/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg)
 

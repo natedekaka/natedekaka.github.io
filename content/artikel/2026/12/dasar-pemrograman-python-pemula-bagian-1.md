@@ -34,7 +34,7 @@ Di bagian 1 ini kita akan mempelajari tiga hal dasar:
 2. **Tipe data**: mengenali apakah nilai itu teks, angka, atau benar/salah.
 3. **Input dan output**: menerima ketikan pengguna dan menampilkan hasil.
 
-Semuanya lewat latihan kecil yang bisa langsung dicoba. Tidak perlu instalasi: kita akan memakai **Google Colab**, notebook Python yang berjalan di browser.
+Semuanya lewat latihan kecil yang bisa langsung dicoba. Tidak perlu instalasi: kita akan memakai **Google Colab**, notebook Python yang berjalan di browser. Ini bagian 1 dari jalur [Python Dasar di Mulai di Sini](/mulai/); setelah ini lanjut ke [Bagian 2: Operator, Percabangan, dan Logika Boolean](/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-2/).
 
 ![Ilustrasi: editor kode Python berisi variabel dan f-string, di samping panel output yang menampilkan sapaan dan tipe data](/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg)
 

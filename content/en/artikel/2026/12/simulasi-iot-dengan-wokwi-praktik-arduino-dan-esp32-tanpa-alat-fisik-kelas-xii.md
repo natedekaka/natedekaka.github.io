@@ -56,9 +56,11 @@ After this tutorial, you can:
 
 ## Prerequisites
 
-- Knowledge: basic input-output and microcontroller concepts (see the Arduino & ESP32 material).
+- Knowledge: basic input-output and microcontroller concepts (see [Getting to Know Arduino and ESP32](/en/artikel/2026/12/mengenal-arduino-dan-esp32-otak-kecil-di-balik-proyek-iot-kelas-xii/)).
 - A Wokwi account is **not required** to try (but useful for saving projects).
 - Internet connection and a modern browser (Chrome/Firefox/Edge).
+
+> Continue this series after practice: [Tutorial: Reading DHT22 Temperature & Humidity with ESP32 in Wokwi](/en/artikel/2027/01/membaca-sensor-dht22-esp32-wokwi-serial-monitor-kelas-xii/).
 
 ## Tools & materials
 

@@ -31,7 +31,7 @@ draft: false
 
 LED yang berkedip otomatis memang seru, tapi lebih menarik lagi kalau LED merespons aksi kita: **tekan tombol, LED menyala; lepas tombol, LED mati**. Di sini kita mulai masuk ke konsep penting di Sistem Komputer: **input digital**.
 
-Pada praktik ini, tombol (push button) menjadi input, LED menjadi output, dan Arduino membaca kondisi tombol lewat pin digital.
+Pada praktik ini, tombol (push button) menjadi input, LED menjadi output, dan Arduino membaca kondisi tombol lewat pin digital. Jika perlu mengulang dasar simulasi, lihat [Simulasi IoT dengan Wokwi](/artikel/2026/12/simulasi-iot-dengan-wokwi-praktik-arduino-dan-esp32-tanpa-alat-fisik-kelas-xii/). Materi ini juga melanjutkan [Resistor dan LED](/artikel/2026/12/resistor-dan-led-kenapa-tidak-boleh-langsung-ke-pin-kelas-xii/).
 
 ![Skema sederhana push button pull-down menyalakan LED lewat Arduino](/images/artikel/push-button-led-input-digital-kelas-xii/cover.svg)
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate (skema sederhana).*
