@@ -11,7 +11,7 @@ seri:
   id: keamanan-digital-siswa
   judul: "Keamanan Digital Siswa"
   bagian: 1
-  total: 4
+  total: 5
 sumber:
   - nama: "CISA - Secure Our World"
     url: "https://www.cisa.gov/secure-our-world"

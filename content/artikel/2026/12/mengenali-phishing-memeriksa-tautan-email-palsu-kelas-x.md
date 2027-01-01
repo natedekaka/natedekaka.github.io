@@ -11,7 +11,7 @@ seri:
   id: keamanan-digital-siswa
   judul: "Keamanan Digital Siswa"
   bagian: 2
-  total: 4
+  total: 5
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase E"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-e/"

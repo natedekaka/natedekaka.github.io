@@ -12,7 +12,7 @@ seri:
   id: keamanan-digital-siswa
   judul: "Student Digital Safety"
   bagian: 3
-  total: 4
+  total: 5
 sumber:
   - nama: "Kemdikdasmen (Ruang Murid) - Digital Ethics"
     url: "https://murid.kemendikdasmen.go.id/sumber-belajar/materi/gim-edukasi/etika-digital-e860079b-d73f-431e-bb7a-7e7798d24b13"

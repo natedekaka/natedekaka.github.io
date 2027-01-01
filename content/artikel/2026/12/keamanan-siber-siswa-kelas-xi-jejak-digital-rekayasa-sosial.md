@@ -11,7 +11,7 @@ seri:
   id: keamanan-digital-siswa
   judul: "Keamanan Digital Siswa"
   bagian: 4
-  total: 4
+  total: 5
 sumber:
   - nama: "FTC - How To Recognize and Avoid Phishing Scams"
     url: "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
