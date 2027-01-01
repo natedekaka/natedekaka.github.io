@@ -7,6 +7,11 @@ kelas: "X"
 elemen: "TIK"
 topik: ["aplikasi-perkantoran", "google-sheets", "otomasi"]
 tags: ["informatika-sma", "kelas-x", "tik", "otomasi", "spreadsheet", "google-sheets", "microsoft-excel", "rumus-if", "xlookup", "conditional-formatting"]
+seri:
+  id: spreadsheet-dasar-kelas-x
+  judul: "Spreadsheet Dasar Kelas X"
+  bagian: 4
+  total: 4
 sumber:
   - nama: "Kemendikdasmen - Kurikulum Informatika SMA Kelas X"
     url: "https://kurikulum.kemdikdasmen.go.id/informatika-x"

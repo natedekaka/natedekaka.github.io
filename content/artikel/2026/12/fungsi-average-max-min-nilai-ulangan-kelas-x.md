@@ -7,6 +7,11 @@ kelas: "X"
 elemen: "AD"
 topik: ["analisis-data", "spreadsheet", "fungsi-spreadsheet"]
 tags: ["informatika-sma", "kelas-x", "ad", "spreadsheet", "average", "max", "min", "rumus", "nilai-ulangan"]
+seri:
+  id: spreadsheet-dasar-kelas-x
+  judul: "Spreadsheet Dasar Kelas X"
+  bagian: 1
+  total: 4
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase E (SMA Kelas X) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

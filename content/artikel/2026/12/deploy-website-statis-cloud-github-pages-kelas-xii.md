@@ -7,6 +7,11 @@ kelas: "XII"
 elemen: "TIK"
 topik: ["web", "hosting", "github-pages", "deploy"]
 tags: ["informatika-sma", "kelas-xii", "tik", "web", "hosting", "github-pages", "deploy"]
+seri:
+  id: web-dari-nol
+  judul: "Web dari Nol"
+  bagian: 5
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase F (SMA Kelas XI–XII) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

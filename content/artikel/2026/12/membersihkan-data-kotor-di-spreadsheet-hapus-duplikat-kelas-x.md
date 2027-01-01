@@ -7,6 +7,11 @@ kelas: "X"
 elemen: "AD"
 topik: ["analisis-data", "spreadsheet", "literasi-digital"]
 tags: ["informatika-sma", "kelas-x", "spreadsheet", "google-sheets", "excel", "data-cleaning", "analisis-data", "tutorial"]
+seri:
+  id: spreadsheet-dasar-kelas-x
+  judul: "Spreadsheet Dasar Kelas X"
+  bagian: 3
+  total: 4
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase E"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-e/"

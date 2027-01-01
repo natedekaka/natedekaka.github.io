@@ -7,6 +7,11 @@ kelas: "X"
 elemen: "DSI"
 topik: ["literasi-digital", "keamanan-digital", "privasi", "jejak-digital", "keamanan-akun"]
 tags: ["jejak-digital", "privasi", "keamanan-akun", "2fa", "password", "literasi-digital", "informatika-sma", "kelas-x"]
+seri:
+  id: keamanan-digital-siswa
+  judul: "Keamanan Digital Siswa"
+  bagian: 3
+  total: 4
 sumber:
   - nama: "Kemdikdasmen (Ruang Murid) - Etika Digital"
     url: "https://murid.kemendikdasmen.go.id/sumber-belajar/materi/gim-edukasi/etika-digital-e860079b-d73f-431e-bb7a-7e7798d24b13"

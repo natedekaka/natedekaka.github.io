@@ -7,6 +7,11 @@ kelas: "X"
 elemen: "DSI"
 topik: ["keamanan-digital", "literasi-digital", "phishing"]
 tags: ["informatika-sma", "kelas-x", "phishing", "keamanan-digital", "email", "literasi-digital", "tutorial"]
+seri:
+  id: keamanan-digital-siswa
+  judul: "Keamanan Digital Siswa"
+  bagian: 2
+  total: 4
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase E"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-e/"

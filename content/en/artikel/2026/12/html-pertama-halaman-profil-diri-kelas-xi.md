@@ -7,6 +7,11 @@ kelas: "XI"
 elemen: "TIK"
 topik: ["web", "html", "pemrograman-web"]
 tags: ["informatika-sma", "kelas-xi", "tik", "html", "web", "profil-diri"]
+seri:
+  id: web-dari-nol
+  judul: "Web from Scratch"
+  bagian: 1
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase F (SMA Kelas XI–XII) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

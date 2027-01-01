@@ -7,6 +7,11 @@ kelas: "Umum"
 elemen: "TIK"
 topik: ["keamanan-siber", "password", "phishing", "2fa"]
 tags: ["keamanan-siber", "literasi-digital", "informatika-sma", "keamanan-akun"]
+seri:
+  id: keamanan-digital-siswa
+  judul: "Student Digital Safety"
+  bagian: 1
+  total: 4
 sumber:
   - nama: "CISA - Secure Our World"
     url: "https://www.cisa.gov/secure-our-world"

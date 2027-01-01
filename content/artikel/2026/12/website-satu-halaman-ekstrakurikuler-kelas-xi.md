@@ -7,6 +7,11 @@ kelas: "XI"
 elemen: "TIK"
 topik: ["web", "html", "css"]
 tags: ["informatika-sma", "kelas-xi", "tik", "html", "css", "web", "ekstrakurikuler"]
+seri:
+  id: web-dari-nol
+  judul: "Web dari Nol"
+  bagian: 3
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase F (SMA Kelas XI–XII) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

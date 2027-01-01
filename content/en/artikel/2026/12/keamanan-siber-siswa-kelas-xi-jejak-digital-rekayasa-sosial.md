@@ -7,6 +7,11 @@ kelas: "XI"
 elemen: "TIK"
 topik: ["keamanan-siber", "privasi", "rekayasa-sosial", "phishing"]
 tags: ["keamanan-siber", "kelas-xi", "literasi-digital", "informatika-sma", "privasi"]
+seri:
+  id: keamanan-digital-siswa
+  judul: "Student Digital Safety"
+  bagian: 4
+  total: 4
 sumber:
   - nama: "FTC - How To Recognize and Avoid Phishing Scams"
     url: "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
