@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Lima langkah memakai AI untuk belajar tanpa mencontek</title>
+  <desc id="desc">Diagram lima langkah: pahami tugas, pakai AI untuk bantu paham, kerjakan sendiri, verifikasi, dan akui penggunaan AI.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f8fc; }
+      .card { fill: #ffffff; stroke: #dbe3ee; stroke-width: 2; }
+      .num { font: 700 22px 'Segoe UI', Inter, Arial, sans-serif; fill: #ffffff; }
+      .num-bg { fill: #3730a3; }
+      .head { font: 700 24px 'Segoe UI', Inter, Arial, sans-serif; fill: #111827; }
+      .body { font: 400 17px 'Segoe UI', Inter, Arial, sans-serif; fill: #4b5568; }
+      .title { font: 800 34px 'Segoe UI', Inter, Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 400 20px 'Segoe UI', Inter, Arial, sans-serif; fill: #4b5568; }
+      .pill { fill: #e0e7ff; stroke: #c7d2fe; stroke-width: 1.5; }
+      .pill-text { font: 700 16px 'Segoe UI', Inter, Arial, sans-serif; fill: #3730a3; }
+      .arrow { stroke: #3730a3; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .note { font: 400 16px 'Segoe UI', Inter, Arial, sans-serif; fill: #4b5568; }
+      .accent { fill: #ecfdf5; stroke: #a7f3d0; stroke-width: 2; }
+      .accent-text { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; fill: #166534; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3730a3" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="630" rx="0"/>
+  <text class="title" x="60" y="68">AI untuk Belajar, Bukan Mencontek</text>
+  <text class="subtitle" x="60" y="100">5 langkah memakai AI dengan jujur dan tetap paham materi</text>
+
+  <!-- Step 1 -->
+  <rect class="card" x="60" y="150" width="320" height="150" rx="16"/>
+  <circle class="num-bg" cx="96" cy="186" r="20"/>
+  <text class="num" x="96" y="193" text-anchor="middle">1</text>
+  <text class="head" x="128" y="194">Pahami tugas</text>
+  <text class="body" x="90" y="232">Baca tujuan, aturan guru,</text>
+  <text class="body" x="90" y="256">dan bagian yang belum</text>
+  <text class="body" x="90" y="280">kamu pahami.</text>
+
+  <path class="arrow" d="M 380 225 L 430 225" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 2 -->
+  <rect class="card" x="440" y="150" width="320" height="150" rx="16"/>
+  <circle class="num-bg" cx="476" cy="186" r="20"/>
+  <text class="num" x="476" y="193" text-anchor="middle">2</text>
+  <text class="head" x="508" y="194">Pakai AI untuk bantu</text>
+  <text class="body" x="470" y="232">Minta penjelasan, contoh,</text>
+  <text class="body" x="470" y="256">atau kuis latihan. Bukan</text>
+  <text class="body" x="470" y="280">jawaban akhir tugas.</text>
+
+  <path class="arrow" d="M 760 225 L 810 225" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 3 -->
+  <rect class="card" x="820" y="150" width="320" height="150" rx="16"/>
+  <circle class="num-bg" cx="856" cy="186" r="20"/>
+  <text class="num" x="856" y="193" text-anchor="middle">3</text>
+  <text class="head" x="888" y="194">Kerjakan sendiri</text>
+  <text class="body" x="850" y="232">Tulis dengan kata-katamu.</text>
+  <text class="body" x="850" y="256">Gunakan AI sebagai</text>
+  <text class="body" x="850" y="280">pendamping, bukan pengganti.</text>
+
+  <!-- Down arrow -->
+  <path class="arrow" d="M 980 300 L 980 350 L 760 350" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 4 -->
+  <rect class="card" x="440" y="350" width="320" height="150" rx="16"/>
+  <circle class="num-bg" cx="476" cy="386" r="20"/>
+  <text class="num" x="476" y="393" text-anchor="middle">4</text>
+  <text class="head" x="508" y="394">Verifikasi</text>
+  <text class="body" x="470" y="432">Cek fakta, sumber, dan</text>
+  <text class="body" x="470" y="456">logika jawaban AI. AI bisa</text>
+  <text class="body" x="470" y="480">salah atau mengarang.</text>
+
+  <path class="arrow" d="M 440 425 L 390 425" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 5 -->
+  <rect class="card" x="60" y="350" width="320" height="150" rx="16"/>
+  <circle class="num-bg" cx="96" cy="386" r="20"/>
+  <text class="num" x="96" y="393" text-anchor="middle">5</text>
+  <text class="head" x="128" y="394">Akui penggunaan AI</text>
+  <text class="body" x="90" y="432">Jika diminta guru/sekolah,</text>
+  <text class="body" x="90" y="456">jelaskan bagaimana AI</text>
+  <text class="body" x="90" y="480">membantumu belajar.</text>
+
+  <!-- Bottom note -->
+  <rect class="accent" x="60" y="540" width="1080" height="56" rx="12"/>
+  <text class="accent-text" x="90" y="575">Intinya: AI boleh membantu kamu memahami, berlatih, dan memperbaiki — tapi usaha berpikir tetap milikmu.</text>
+</svg>
