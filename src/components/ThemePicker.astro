@@ -14,6 +14,7 @@ const themes = [
   { id: 'ungu', name: lang === 'en' ? 'Purple' : 'Ungu' },
   { id: 'pink', name: 'Pink' },
   { id: 'gelap', name: lang === 'en' ? 'Dark' : 'Gelap' },
+  { id: 'bound', name: 'Bound' },
 ];
 const title = lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)';
 ---
@@ -53,10 +54,10 @@ const title = lang === 'en' ? 'Change theme (T)' : 'Ganti tema (T)';
     if (window.__siteThemeInit) return;
     window.__siteThemeInit = true;
     const key = 'site-theme';
-    const themes = ['sistem','terang','kertas','laut','hutan','ungu','pink','gelap'];
+    const themes = ['sistem','terang','kertas','laut','hutan','ungu','pink','gelap','bound'];
     const names = {
-      id: { sistem:'Sistem', terang:'Terang', kertas:'Kertas', laut:'Laut', hutan:'Hutan', ungu:'Ungu', pink:'Pink', gelap:'Gelap' },
-      en: { sistem:'System', terang:'Light', kertas:'Paper', laut:'Sea', hutan:'Forest', ungu:'Purple', pink:'Pink', gelap:'Dark' }
+      id: { sistem:'Sistem', terang:'Terang', kertas:'Kertas', laut:'Laut', hutan:'Hutan', ungu:'Ungu', pink:'Pink', gelap:'Gelap', bound:'Bound' },
+      en: { sistem:'System', terang:'Light', kertas:'Paper', laut:'Sea', hutan:'Forest', ungu:'Purple', pink:'Pink', gelap:'Dark', bound:'Bound' }
     };
     const docLang = (document.documentElement.lang || 'id').toLowerCase().startsWith('en') ? 'en' : 'id';
     const isValidPref = (v) => themes.includes(v);

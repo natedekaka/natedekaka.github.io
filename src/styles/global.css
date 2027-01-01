@@ -229,6 +229,12 @@ p, li, h1, h2, h3, h4 { overflow-wrap: break-word; }
 [data-theme="gelap"] .badge-kegiatan { background: #2a1f45; color: #c4b5fd; border-color: #5b21b6; }
 [data-theme="gelap"] .badge-tutorial { background: #0c2d48; color: #7dd3fc; border-color: #075985; }
 [data-theme="gelap"] .badge-fallback { background: #3a2a0a; color: #fcd34d; border-color: #92400e; }
+[data-theme="bound"] .badge-x { background: #14332a; color: #86efac; border-color: #166534; }
+[data-theme="bound"] .badge-xi { background: #172554; color: #93c5fd; border-color: #1e40af; }
+[data-theme="bound"] .badge-xii { background: #3a2a0a; color: #fcd34d; border-color: #92400e; }
+[data-theme="bound"] .badge-kegiatan { background: #2a1f45; color: #c4b5fd; border-color: #5b21b6; }
+[data-theme="bound"] .badge-tutorial { background: #0c2d48; color: #7dd3fc; border-color: #075985; }
+[data-theme="bound"] .badge-fallback { background: #3a2a0a; color: #fcd34d; border-color: #92400e; }
 .badges { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.25rem; }
 
 .quick-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.5rem; }

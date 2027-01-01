@@ -130,3 +130,23 @@
   --shadow: 0 1px 2px rgba(43, 22, 32, 0.04), 0 6px 16px rgba(43, 22, 32, 0.04);
 }
 
+[data-theme="bound"] {
+  /* Terinspirasi palet Omarchy Bound (dark teal-ink + warm cream + gold) */
+  --color-bg: #002731;
+  --color-surface: #06343d;
+  --color-surface-alt: #0a3a44;
+  --color-text: #fff6e4;
+  --color-text-muted: #b9cdc8;
+  --color-border: #1a4a52;
+  --color-accent: #ffce00;
+  --color-accent-strong: #ffe066;
+  --color-accent-soft: #173f2f;
+  --color-on-accent: #002731;
+  --color-focus: #00e8d4;
+  --color-code-bg: #001317;
+  --color-code-text: #fff6e4;
+  --color-inline-code-bg: #0a3a44;
+  --color-hero-glow: rgba(255, 206, 0, 0.12);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
