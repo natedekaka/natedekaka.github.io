@@ -45,7 +45,16 @@ const showUpdated = updated && updated.toISOString().slice(0,10) !== published.t
 <BaseLayout title={post.data.title} description={post.data.description} type="article" lang={lang} image={post.data.image} ogKelas={post.data.kelas} ogAI={isAI} publishedTime={published.toISOString()} modifiedTime={updated?.toISOString()}>
   <article class="section">
     <div class="container prose">
-      <p class="eyebrow">{i.post.article}</p>
+      <div class="post-topline">
+        <p class="eyebrow">{i.post.article}</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={localePath('/', lang)}>Beranda</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <a href={localePath('/artikel/', lang)}>Artikel</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <a href={localePath(`/kelas/${post.data.kelas.toLowerCase()}/`, lang)}>{kelasLabel(post.data.kelas, lang)}</a>
+        </nav>
+      </div>
       <h1>{post.data.title}</h1>
       <p class="meta-line">
         {showUpdated ? `Dipublikasikan: ${formatDate(post.data.date, lang)}` : formatDate(post.data.date, lang)} · {kelasLabel(post.data.kelas, lang)}
