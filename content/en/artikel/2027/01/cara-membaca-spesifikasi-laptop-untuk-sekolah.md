@@ -27,7 +27,7 @@ draft: false
 
 When buying or choosing a laptop for school, you often see spec lists like "Intel Core i5, 8 GB RAM, 512 GB SSD." These numbers matter, but they can be confusing. A laptop that looks "expensive" is not always right for your needs, and a cheap one is not always enough.
 
-This article helps you **read laptop specifications** in plain language so you can choose a laptop that fits schoolwork.
+This article helps you **read laptop specifications** in plain language so you can choose a laptop that fits schoolwork. If you already have the laptop and want to check its specs directly on the device, continue with [Check Your Own Computer Specs: CPU, RAM, and Installed Storage](/en/artikel/2026/12/cek-spesifikasi-komputer-cpu-ram-storage-kelas-x/).
 
 ![Diagram of laptop specification components to read: CPU, RAM, storage, screen, battery, graphics, ports and weight](/images/artikel/cara-membaca-spesifikasi-laptop-untuk-sekolah/diagram-spesifikasi-laptop.svg)
 

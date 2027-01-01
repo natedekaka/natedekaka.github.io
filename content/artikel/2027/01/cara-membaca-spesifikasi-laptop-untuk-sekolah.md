@@ -26,7 +26,7 @@ draft: false
 
 Saat membeli atau memilih laptop untuk sekolah, kita sering melihat daftar spesifikasi seperti "Intel Core i5, 8 GB RAM, 512 GB SSD". Angka-angka ini penting, tapi sering bikin bingung. Laptop yang terlihat "mahal" belum tentu pas untuk kebutuhanmu, dan yang murah belum tentu cukup.
 
-Artikel ini membantu kamu **membaca spesifikasi laptop** dengan bahasa sederhana, supaya bisa memilih laptop yang sesuai untuk tugas sekolah.
+Artikel ini membantu kamu **membaca spesifikasi laptop** dengan bahasa sederhana, supaya bisa memilih laptop yang sesuai untuk tugas sekolah. Jika laptopnya sudah ada di tangan dan kamu ingin melihat spesifikasinya langsung di perangkat, lanjutkan ke [Cek Spesifikasi Komputer Sendiri: CPU, RAM, dan Storage yang Terpasang](/artikel/2026/12/cek-spesifikasi-komputer-cpu-ram-storage-kelas-x/).
 
 ![Diagram komponen spesifikasi laptop yang perlu dibaca: CPU, RAM, penyimpanan, layar, baterai, grafis, port dan bobot](/images/artikel/cara-membaca-spesifikasi-laptop-untuk-sekolah/diagram-spesifikasi-laptop.svg)
 

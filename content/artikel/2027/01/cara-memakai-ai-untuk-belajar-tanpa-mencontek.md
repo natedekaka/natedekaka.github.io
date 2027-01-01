@@ -79,7 +79,7 @@ Kalau kamu langsung bertanya "jawabannya apa?", kamu melewati bagian belajar yan
 
 ### 2. Pakai AI untuk membantu memahami
 
-Gunakan AI untuk memperjelas konsep, bukan untuk mengambil alih tugas.
+Gunakan AI untuk memperjelas konsep, bukan untuk mengambil alih tugas. Kalau kamu ingin hasil yang lebih terarah, lihat juga panduan [Prompt Engineering untuk Siswa](/artikel/2026/12/prompt-engineering-untuk-siswa/).
 
 Contoh prompt yang membantu:
 
@@ -100,7 +100,7 @@ Uji cepat: *Kalau AI dimatikan, bisakah aku menjelaskan jawaban ini?* Jika belum
 
 ### 4. Verifikasi jawaban AI
 
-AI bisa terlihat yakin meski salah. Sebelum memakai informasi dari AI:
+AI bisa terlihat yakin meski salah (termasuk karena [halusinasi AI](/artikel/2026/12/ai-hallucination-mengapa-ai-bohong/)). Sebelum memakai informasi dari AI:
 
 - Cek ke buku pelajaran, catatan guru, atau sumber tepercaya.
 - Periksa angka, nama, tanggal, dan istilah.

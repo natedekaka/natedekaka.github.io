@@ -80,7 +80,7 @@ If you immediately ask "what's the answer?", you skip the most important part of
 
 ### 2. Use AI to support understanding
 
-Use AI to clarify concepts, not to take over the task.
+Use AI to clarify concepts, not to take over the task. If you want more focused results, see also [Prompt Engineering for Students](/en/artikel/2026/12/prompt-engineering-untuk-siswa/).
 
 A helpful prompt example:
 
@@ -101,7 +101,7 @@ Quick test: *If AI were turned off, could I explain this answer?* If not, you st
 
 ### 4. Verify the AI output
 
-AI can sound confident while being wrong. Before using information from AI:
+AI can sound confident while being wrong (including because of [AI hallucinations](/en/artikel/2026/12/ai-hallucination-mengapa-ai-bohong/)). Before using information from AI:
 
 - Check textbooks, teacher notes, or trusted sources.
 - Check numbers, names, dates, and terms.

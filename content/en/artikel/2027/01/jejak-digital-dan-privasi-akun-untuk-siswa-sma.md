@@ -61,6 +61,8 @@ A digital footprint can be useful (for example learning history or sign-ins), bu
 - **Digital reputation:** old posts/comments can be seen by others out of context.
 - **Excessive app permissions:** apps request access they don't need (contacts/location/camera).
 
+For a basic overview of account security (passwords, phishing, 2FA), also read [Cybersecurity for Students: Passwords, Phishing, and 2FA](/en/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/).
+
 ## 5 steps to secure your account
 
 ### 1. Use a strong and unique password
@@ -96,7 +98,7 @@ Also check app permissions:
 
 ### 4. Watch out for phishing and suspicious links
 
-Phishing often looks like "your account is blocked," "prize," or "verify now" messages. The goal is to trick you into clicking a fake link.
+Phishing often looks like "your account is blocked," "prize," or "verify now" messages. The goal is to trick you into clicking a fake link. Also learn how to check step by step in [Spotting Phishing: Checking Fake Links and Emails](/en/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/).
 
 Safe habits:
 - Don't click in a rush.

@@ -60,6 +60,8 @@ Jejak digital bisa membantu (misalnya riwayat belajar atau login), tapi juga bis
 - **Reputasi digital:** unggahan/komentar lama bisa dilihat orang lain di luar konteks.
 - **Akses aplikasi berlebihan:** aplikasi meminta izin yang tidak perlu (kontak/lokasi/kamera).
 
+Untuk gambaran dasar keamanan akun (password, phishing, 2FA), baca juga [Keamanan Siber untuk Siswa: Password, Phishing, dan 2FA](/artikel/2026/12/keamanan-siber-siswa-password-phishing-2fa/).
+
 ## 5 langkah amankan akun
 
 ### 1. Pakai sandi kuat dan unik
@@ -95,7 +97,7 @@ Cek juga izin aplikasi:
 
 ### 4. Waspada phishing dan tautan mencurigakan
 
-Phishing sering terlihat seperti pesan "akunmu diblokir", "hadiah", atau "verifikasi segera". Tujuannya memancing kamu klik tautan palsu.
+Phishing sering terlihat seperti pesan "akunmu diblokir", "hadiah", atau "verifikasi segera". Tujuannya memancing kamu klik tautan palsu. Pelajari juga cara mengeceknya langkah demi langkah di [Mengenali Phishing: Memeriksa Tautan dan Email Palsu](/artikel/2026/12/mengenali-phishing-memeriksa-tautan-email-palsu-kelas-x/).
 
 Kebiasaan aman:
 - Jangan klik tautan buru-buru.
