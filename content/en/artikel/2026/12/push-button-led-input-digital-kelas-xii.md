@@ -7,6 +7,11 @@ kelas: "XII"
 elemen: "SK"
 topik: ["sistem-komputer", "arduino", "elektronika-dasar"]
 tags: ["informatika-sma", "kelas-xii", "sk", "arduino", "push-button", "led", "input-digital", "pull-down"]
+seri:
+  id: iot-wokwi-dasar
+  judul: "IoT Wokwi Basics"
+  bagian: 4
+  total: 5
 sumber:
   - nama: "Kemendikdasmen - Capaian Pembelajaran Mata Pelajaran Informatika Fase F (SMA Kelas XI–XII) / Kurikulum Merdeka"
     url: "https://kurikulum.kemdikdasmen.go.id/"

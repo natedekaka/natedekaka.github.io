@@ -7,6 +7,11 @@ kelas: "XII"
 elemen: "SK"
 topik: ["iot", "arduino", "esp32", "simulasi", "wokwi"]
 tags: ["informatika-sma", "kelas-xii", "iot", "arduino", "esp32", "wokwi", "simulasi", "tutorial"]
+seri:
+  id: iot-wokwi-dasar
+  judul: "IoT Wokwi Basics"
+  bagian: 2
+  total: 5
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Informatics Learning Outcomes Phase F (Computer Systems)"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-f/"

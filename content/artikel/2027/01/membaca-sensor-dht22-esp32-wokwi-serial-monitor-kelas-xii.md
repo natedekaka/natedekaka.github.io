@@ -7,6 +7,11 @@ kelas: "XII"
 elemen: "DSI"
 topik: ["iot", "esp32", "sensor", "wokwi", "dht22", "simulasi"]
 tags: ["informatika-sma", "kelas-xii", "iot", "esp32", "dht22", "wokwi", "simulasi", "tutorial"]
+seri:
+  id: iot-wokwi-dasar
+  judul: "IoT Wokwi Dasar"
+  bagian: 5
+  total: 5
 sumber:
   - nama: "Wokwi Docs - wokwi-dht22 Reference"
     url: "https://docs.wokwi.com/parts/wokwi-dht22"

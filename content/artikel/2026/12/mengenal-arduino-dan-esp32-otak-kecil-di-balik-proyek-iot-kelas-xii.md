@@ -7,6 +7,11 @@ kelas: "XII"
 elemen: "SK"
 topik: ["iot", "sistem-komputer", "mikrokontroler"]
 tags: ["informatika-sma", "kelas-xii", "iot", "arduino", "esp32", "mikrokontroler", "sistem-komputer"]
+seri:
+  id: iot-wokwi-dasar
+  judul: "IoT Wokwi Dasar"
+  bagian: 1
+  total: 5
 sumber:
   - nama: "Guru Kemdikbud/Kemendikdasmen - Capaian Pembelajaran Informatika Fase F (Sistem Komputer)"
     url: "https://guru.kemdikbud.go.id/kurikulum/referensi-penerapan/capaian-pembelajaran/sd-sma/informatika/fase-f/"
