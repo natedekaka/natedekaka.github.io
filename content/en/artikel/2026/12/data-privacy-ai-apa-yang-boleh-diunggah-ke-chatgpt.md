@@ -195,6 +195,12 @@ Rules made together are easier to follow than one-sided bans. Here is a proposal
 4. **Role-play:** one student is the "data owner", one the "AI user", one the "school admin". Simulate asking permission before analyzing a friend's data.
 5. **Agree on rules:** download the Class AI Agreement template, discuss items 1–6, and sign together.
 
+## Check your result
+
+- [ ] I know what data must not be entered into AI (personal/confidential data).
+- [ ] I can mask data before asking AI for help.
+- [ ] I check the privacy policy/rules of the tool I use.
+
 ## Summary
 
 Once data is sent to AI, you cannot guarantee every copy is gone. So **prevent it upstream**: send only what's needed, anonymize before uploading, and never enter student personal data, credentials, or unreleased exam content. Account settings like *Data controls* and *Temporary chat* reduce risk, but do not replace safe habits—and a class agreement agreed together makes those habits consistent.

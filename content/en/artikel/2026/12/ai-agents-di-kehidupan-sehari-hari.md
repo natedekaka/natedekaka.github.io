@@ -331,6 +331,12 @@ Discuss:
 | "Agents will replace all jobs" | Many jobs still need human judgment and accountability |
 | "A high confidence score means it is correct" | A score is a model estimate, not a guarantee |
 
+## Check your result
+
+- [ ] I can explain the difference between regular AI and an AI agent with an example.
+- [ ] I understand benefits and risks (including the need for oversight).
+- [ ] I know when a human decision must remain in the loop.
+
 ## Summary
 
 - An agent is an AI system that uses tools in a loop to reach a goal, not just an answerer.

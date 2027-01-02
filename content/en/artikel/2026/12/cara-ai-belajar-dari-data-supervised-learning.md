@@ -219,6 +219,12 @@ Siswa baru [4 jam belajar, 60% kehadiran] -> [0]
 
 *Access note: An introductory supervised learning video in Indonesian (basic concepts that match this article). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] I can tell data, label, model, and prediction apart.
+- [ ] I understand a real-life supervised learning example.
+- [ ] I know data quality affects model results.
+
 ## Summary
 
 - AI *learns* by finding patterns in data, not from rules written by humans.

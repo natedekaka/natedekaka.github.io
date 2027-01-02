@@ -195,6 +195,12 @@ Bias cannot always be removed entirely, but it can be reduced:
 
 *Access note: A short Indonesian video explaining why AI can have bias (relevant to this AI literacy lesson). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] I can explain an AI bias example simply.
+- [ ] I know why bias can happen (data/process/design).
+- [ ] I know basic steps to respond to AI results critically.
+
 ## Summary
 
 - AI bias is systematically unfair output for particular groups, not evil intent.

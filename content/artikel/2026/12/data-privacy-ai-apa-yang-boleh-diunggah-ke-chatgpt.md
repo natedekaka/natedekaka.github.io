@@ -194,6 +194,12 @@ Aturan yang dibuat bersama lebih mudah diikuti daripada larangan sepihak. Beriku
 4. **Mainkan peran:** satu siswa menjadi "pemilik data", satu "pengguna AI", satu "admin sekolah". Simulasikan permintaan izin saat ada data teman yang ingin dianalisis.
 5. **Sepakati aturan:** cetak/unduh template Kesepakatan Kelas, diskusikan pasal 1–6, lalu tandatangani bersama.
 
+## Cek hasil
+
+- [ ] Aku tahu data mana yang tidak boleh dimasukkan ke AI (data pribadi/rahasia).
+- [ ] Aku bisa menyamarkan data sebelum meminta bantuan AI.
+- [ ] Aku mengecek kebijakan/aturan privasi alat yang dipakai.
+
 ## Ringkasan
 
 Setelah data dikirim ke AI, kamu tidak bisa memastikan semua salinannya hilang. Karena itu **cegah di hulu**: kirim hanya yang perlu, anonimisasi sebelum mengunggah, dan jangan pernah memasukkan data pribadi siswa, kredensial, atau soal ujian belum dirilis. Setelan akun seperti *Data controls* dan *Temporary chat* membantu mengurangi risiko, tetapi bukan pengganti kebiasaan aman—dan aturan kelas yang disepakati bersama membuat kebiasaan itu konsisten.

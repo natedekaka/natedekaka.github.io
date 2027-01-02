@@ -300,6 +300,12 @@ Take one rule in your class that is too vague, such as "No cheating with AI". Re
 
 *Access note: An introductory video on responsible AI use in education. The video is in Indonesian but the concept matches this lesson. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] I know when AI use is okay and when I must do the work myself.
+- [ ] I am honest/disclose AI help according to school rules.
+- [ ] I still verify facts and write from my own understanding.
+
 ## Summary
 
 - Bans alone are not enough. A jointly built agreement is clearer and fairer.

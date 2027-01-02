@@ -330,6 +330,12 @@ Diskusikan:
 | "Agent akan menggantikan semua pekerjaan" | Banyak pekerjaan tetap butuh penilaian dan tanggung jawab manusia |
 | "Skor keyakinan tinggi berarti benar" | Skor adalah perkiraan model, bukan jaminan |
 
+## Cek hasil
+
+- [ ] Aku bisa menjelaskan bedanya AI biasa dan AI agent dengan contoh.
+- [ ] Aku paham manfaat dan risikonya (termasuk perlu pengawasan).
+- [ ] Aku tahu kapan harus tetap ada keputusan manusia.
+
 ## Ringkasan
 
 - Agent adalah sistem AI yang memakai alat dalam loop untuk mencapai tujuan, bukan hanya menjawab.

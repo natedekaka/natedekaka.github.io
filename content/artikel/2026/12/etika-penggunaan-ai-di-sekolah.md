@@ -299,6 +299,12 @@ Ambil satu aturan di kelasmu yang terlalu umum, misalnya "Jangan menyontek denga
 
 *Catatan akses: Video pengantar tentang penggunaan AI secara bertanggung jawab di konteks pendidikan. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Aku tahu kapan boleh pakai AI dan kapan harus usaha sendiri.
+- [ ] Aku mencantumkan/jujur saat memakai bantuan AI sesuai aturan sekolah.
+- [ ] Aku tetap mengecek kebenaran dan menulis dengan pemahamanku.
+
 ## Ringkasan
 
 - Larangan saja tidak cukup. Kesepakatan yang dibangun bersama lebih jelas dan lebih adil.

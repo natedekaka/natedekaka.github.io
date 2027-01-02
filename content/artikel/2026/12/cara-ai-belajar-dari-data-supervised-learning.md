@@ -218,6 +218,12 @@ Siswa baru [4 jam belajar, 60% kehadiran] -> [0]
 
 *Catatan akses: Video pengantar supervised learning dalam Bahasa Indonesia (konsep dasar yang sesuai dengan topik artikel). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Aku bisa membedakan data, label, model, dan prediksi.
+- [ ] Aku paham contoh supervised learning dalam kehidupan sehari-hari.
+- [ ] Aku tahu bahwa kualitas data memengaruhi hasil model.
+
 ## Ringkasan
 
 - AI *belajar* dengan menemukan pola dari data, bukan dari aturan yang ditulis manusia.

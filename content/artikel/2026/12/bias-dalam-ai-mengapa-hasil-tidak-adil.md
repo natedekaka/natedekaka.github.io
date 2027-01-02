@@ -194,6 +194,12 @@ Bias tidak bisa selalu dihapus sepenuhnya, tetapi bisa dikurangi:
 
 *Catatan akses: Video penjelasan singkat tentang mengapa AI bisa memiliki bias (relevan dengan materi literasi AI di artikel ini). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Aku bisa menjelaskan contoh bias AI dengan sederhana.
+- [ ] Aku tahu kenapa bias bisa muncul (data/proses/desain).
+- [ ] Aku tahu langkah dasar untuk menyikapi hasil AI secara kritis.
+
 ## Ringkasan
 
 - Bias AI adalah hasil sistematis yang tidak adil bagi kelompok tertentu, bukan niat jahat.
