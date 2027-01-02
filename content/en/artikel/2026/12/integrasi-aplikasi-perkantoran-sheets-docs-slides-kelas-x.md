@@ -270,6 +270,12 @@ Suppose Grade X is reporting on **Digital Literacy Week**. All the data below is
 
 *Access note: An example video showing how to link Google Sheets data/charts to Google Slides (relevant to the cross-app integration concept). The video is in English. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] I can move data/charts between apps correctly.
+- [ ] Formatting did not break after moving.
+- [ ] I know when to use Docs/Sheets/Slides for different tasks.
+
 ## Summary
 
 Office application integration is not a complicated feature. The key is **one data source in Google Sheets**, then **linked objects** in Google Docs and Google Slides. Clean up the table, name your ranges, create charts at the source, link with **Link to spreadsheet**, and get into the habit of clicking **Update** or **Update all** before sending. Remember the 400-cell limit for linked tables as well as access and data privacy rules. With this workflow, reports and presentations always use the same numbers—without repeated copy-paste.

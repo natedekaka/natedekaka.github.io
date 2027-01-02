@@ -337,6 +337,12 @@ Suppose Grade X is sending parent meeting invitations. Dummy data in Sheets/Exce
 
 *Access note: This video focuses on creating an automatic table of contents in Word (one feature covered in this lesson). For citations and mail merge, follow the steps in the article and official app guidance. The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] TOC/citations/mail merge were created correctly.
+- [ ] The result is neat and updatable (not manual one-by-one).
+- [ ] I double-checked the final result before submitting.
+
 ## Summary
 
 Three advanced word processing features make documents tidier and batch work faster. The keys: an **automatic table of contents** comes from consistent heading styles—just Refresh or Update; **citations and bibliography** are generated automatically once source data is entered correctly and verified; and **mail merge** is built into Microsoft Word (desktop), while in Google Docs you choose the official route that fits—Gmail mail merge for email, variable chips for a single document, or add-ons/Apps Script/Docs API for many documents. Before sending anything, test first and protect recipients' personal data.

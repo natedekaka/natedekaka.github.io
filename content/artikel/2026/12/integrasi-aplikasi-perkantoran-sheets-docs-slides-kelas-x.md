@@ -269,6 +269,12 @@ Misalkan kelas X melaporkan hasil **Pekan Literasi Digital**. Semua data di bawa
 
 *Catatan akses: Video contoh menghubungkan data/grafik Google Sheets ke Google Slides (relevan dengan konsep integrasi antar aplikasi). Video berbahasa Inggris. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Aku bisa memindahkan data/grafik antar aplikasi dengan benar.
+- [ ] Format tidak berantakan setelah dipindah.
+- [ ] Aku paham kapan pakai Docs/Sheets/Slides untuk tugas yang berbeda.
+
 ## Ringkasan
 
 Integrasi aplikasi perkantoran bukan fitur rumit. Kuncinya adalah **satu sumber data di Google Sheets**, lalu **objek tertaut** di Google Docs dan Google Slides. Rapikan tabel, beri nama rentang, buat grafik di sumber, tautkan dengan **Link to spreadsheet**, dan biasakan klik **Update** atau **Update all** sebelum mengirim. Ingat batas 400 sel untuk tabel tertaut serta aturan akses dan privasi data. Dengan alur ini, laporan dan presentasi selalu memakai angka yang sama—tanpa copy-paste berulang.

@@ -194,6 +194,12 @@ Tips: untuk daftar nama siswa, cek kolom `Nama Siswa` (dan `Kelas` bila perlu).
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-28. Judul/penyedia/ketersediaan dapat berubah. Video berbahasa Inggris sebagai pelengkap praktik.
 
+## Cek hasil
+
+- [ ] Data duplikat/kosong/format sudah diperbaiki.
+- [ ] Aku bekerja di salinan (data asli aman).
+- [ ] Tabel jadi rapi dan siap dipakai untuk hitung/grafik.
+
 ## Ringkasan
 
 - Data kotor (duplikat, salah ketik, spasi, format tidak konsisten) bisa merusak hasil analisis.

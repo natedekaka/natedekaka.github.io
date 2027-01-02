@@ -185,6 +185,12 @@ Sebelum dipakai presentasi, periksa:
 3. Buat **satu grafik batang** dan **satu grafik lingkaran** dari data yang sama.
 4. Jawab: grafik mana yang lebih mudah menjelaskan "mana yang paling populer"? Grafik mana yang lebih mudah menjelaskan "berapa persen memilih aplikasi X"?
 
+## Cek hasil
+
+- [ ] Aku memilih jenis grafik yang sesuai dengan data/pertanyaan.
+- [ ] Judul, label, dan legenda grafik terbaca jelas.
+- [ ] Aku bisa menjelaskan makna grafik dengan kalimat sederhana.
+
 ## Ringkasan
 
 - **Grafik batang** cocok untuk membandingkan jumlah antar kategori.

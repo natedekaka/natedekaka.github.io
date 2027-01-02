@@ -129,7 +129,7 @@ Dari contoh di atas, nilai terendah adalah **68**.
 
 Kegunaan: mencari nilai yang perlu diperbaiki, skor terendah, atau batas minimum.
 
-### Ringkasan fungsi
+## Ringkasan fungsi
 
 | Fungsi | Kegunaan | Contoh rumus | Hasil (data contoh) |
 |---|---|---|---:|
@@ -278,6 +278,12 @@ Fungsi-fungsi ini melengkapi AVERAGE/MAX/MIN untuk analisis nilai yang lebih len
 3. Siapa saja yang nilainya di bawah rata-rata? (Sebutkan nama dan nilainya.)
 4. Jika KKM 75, berapa siswa yang remedial? Gunakan `COUNTIF`.
 5. Tantangan: buat rumus yang menampilkan selisih nilai tertinggi dan terendah (`=MAX(...)-MIN(...)`).
+
+## Cek hasil
+
+- [ ] Aku bisa memakai AVERAGE, MAX, dan MIN dengan rentang yang benar.
+- [ ] Hasil rumus masuk akal saat dicek manual.
+- [ ] Aku paham kapan pakai masing-masing fungsi.
 
 ## Ringkasan
 

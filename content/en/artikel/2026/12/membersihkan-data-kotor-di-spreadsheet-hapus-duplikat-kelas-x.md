@@ -195,6 +195,12 @@ Tip: for student names, check `Nama Siswa` column (and `Kelas` if needed).
 
 > Access note: videos are embedded from YouTube (privacy-enhanced `youtube-nocookie` domain), checked 2026-12-28. Titles/providers/availability may change. Videos are in English as practice supplements.
 
+## Check your result
+
+- [ ] Duplicates/blanks/formats were fixed.
+- [ ] I worked on a copy (original data is safe).
+- [ ] The table is clean and ready for calculations/charts.
+
 ## Summary
 
 - Dirty data (duplicates, typos, spaces, inconsistent formats) can break analysis results.

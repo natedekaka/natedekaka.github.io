@@ -336,6 +336,12 @@ Misalkan kelas X akan mengirim undangan rapat orang tua. Data dummy di Sheets/Ex
 
 *Catatan akses: Video ini berfokus pada pembuatan daftar isi otomatis di Word (salah satu fitur yang dibahas). Untuk sitasi dan mail merge, ikuti langkah pada artikel dan panduan aplikasi resmi. Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Daftar isi/sitasi/mail merge berhasil dibuat sesuai langkah.
+- [ ] Hasilnya rapi dan bisa diperbarui (bukan manual satu-satu).
+- [ ] Aku mengecek ulang hasil akhir sebelum dikumpulkan.
+
 ## Ringkasan
 
 Tiga fitur lanjut pengolah kata membuat dokumen lebih rapi dan pekerjaan massal lebih cepat. Kuncinya: **daftar isi otomatis** lahir dari style Heading yang konsisten—tinggal Refresh atau Update; **sitasi dan daftar pustaka** dibuat otomatis setelah data sumber diisi dengan benar dan diverifikasi; dan **mail merge** tersedia bawaan di Microsoft Word (desktop), sedangkan di Google Docs pilih jalur resmi yang sesuai—Gmail mail merge untuk email, variable chips untuk satu dokumen, atau add-on/Apps Script/Docs API untuk banyak dokumen. Sebelum mengirim apa pun, uji coba dulu dan lindungi data pribadi penerima.
