@@ -318,6 +318,12 @@ Pick one of these problems:
 
 *Access note: A flowchart explanation video that supports this algorithm topic. The video is in Indonesian but the concepts match. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] My algorithm has clear, ordered steps and an end.
+- [ ] I used flowchart symbols correctly.
+- [ ] I tested the flowchart with at least 2 cases (normal and a different case).
+
 ## Summary
 
 Algorithms and flowcharts are **two sides of the same coin** in computational thinking: algorithms are **written steps**, while flowcharts are **visual representations**. The ability to create correct flowcharts is a fundamental skill that must be mastered before learning programming. Through standard symbols, structural rules, and everyday problem practice, class XI students can develop logical thinking skills that will help not only in Informatics lessons but also in general problem-solving.

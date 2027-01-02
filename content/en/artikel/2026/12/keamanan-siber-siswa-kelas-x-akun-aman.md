@@ -158,6 +158,12 @@ Don't panic and don't delete evidence. Follow this order:
 4. Draft the message you would send to a school admin to verify the simulation above.
 5. List three people or official channels you can contact if your school account has a problem.
 
+## Check your result
+
+- [ ] I can create a strong password/passphrase.
+- [ ] I know why I shouldn't reuse the same password everywhere.
+- [ ] I know how to secure important accounts (e.g., enable 2FA).
+
 ## Summary
 
 A long unique password + 2FA + checking domains closes most basic attack doors. Remember: attackers usually don't break the system—they break our habits, using panic, haste, or trust in a display name.

@@ -168,6 +168,12 @@ Key point: refusing is not distrust of your friend. **Refusing an OTP request pr
 4. Write a polite refusal to a friend asking to borrow your OTP, plus how you would verify through another channel.
 5. Build a four-pillar analysis for a fake teacher account asking for class fund transfers.
 
+## Check your result
+
+- [ ] I understand digital footprints can have long-term impact.
+- [ ] I can recognize social engineering examples.
+- [ ] I know how to respond safely to suspicious messages/links.
+
 ## Summary
 
 In Grade XI, security is about **personal data and independent verification**, not just credentials. A tidy footprint reduces the material available to scammers; one consistent verification protocol closes the emotional gaps (fear, haste, trust).

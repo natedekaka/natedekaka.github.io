@@ -157,6 +157,12 @@ Jangan panik dan jangan menghapus bukti. Lakukan urutan ini:
 4. Simulasikan jawaban untuk pesan di atas: kalimat apa yang kamu kirim ke admin sekolah untuk menanyakan kebenarannya?
 5. Tulis tiga orang/kanal resmi yang bisa kamu hubungi jika akun sekolah bermasalah.
 
+## Cek hasil
+
+- [ ] Aku bisa membuat password/passphrase yang kuat.
+- [ ] Aku tahu kenapa tidak boleh pakai password yang sama untuk semua akun.
+- [ ] Aku sudah tahu langkah mengamankan akun penting (mis. aktifkan 2FA).
+
 ## Ringkasan
 
 Password panjang dan unik + 2FA + kebiasaan cek domain adalah tiga langkah yang menutup sebagian besar pintu serangan dasar. Ingat: penipu biasanya tidak membobol sistem, ia membobol kebiasaan kita—lewat rasa panik, rasa ingin cepat, atau kepercayaan pada nama tampilan.

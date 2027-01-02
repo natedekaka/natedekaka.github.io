@@ -167,6 +167,12 @@ Poin penting: menolak bukan berarti tidak percaya pada teman. **Menolak perminta
 4. Tulis jawaban sopan untuk menolak teman yang meminjam OTP, lalu sebutkan cara memverifikasi lewat kanal lain.
 5. Buat peta 4 pilar untuk kasus akun tiruan guru yang meminta transfer dana kelas.
 
+## Cek hasil
+
+- [ ] Aku paham jejak digital bisa berdampak jangka panjang.
+- [ ] Aku bisa mengenali contoh rekayasa sosial (social engineering).
+- [ ] Aku tahu cara merespons pesan/tautan mencurigakan dengan aman.
+
 ## Ringkasan
 
 Di kelas XI, kunci keamanan bukan lagi hanya kredensial, melainkan **data pribadi dan verifikasi mandiri**. Jejak digital yang rapi mengurangi bahan yang bisa dipakai penipu; satu protokol verifikasi yang konsisten menutup celah emosi (takut, cepat, percaya).

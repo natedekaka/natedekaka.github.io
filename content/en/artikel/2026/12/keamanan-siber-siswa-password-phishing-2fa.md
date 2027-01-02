@@ -268,6 +268,12 @@ Lesson: what makes phishing succeed is usually not technology but emotion (fear,
 5. Write a family plan: who do you contact if a parent's account or yours is taken over?
 6. Open `contoh-sekolah.invalid` in a browser (safe, no site exists). What happens?
 
+## Check your result
+
+- [ ] I can spot phishing signs (suspicious link/sender/message).
+- [ ] My passwords are strong and not reused carelessly.
+- [ ] I understand 2FA benefits and know how to enable it.
+
 ## Summary
 
 - 2FA uses two different factors: know, have, or are.

@@ -322,6 +322,12 @@ Bayangkan siswa di kelas X ingin membuka website **`https://google.com`** di kom
 
 ---
 
+## Cek hasil
+
+- [ ] Aku bisa menjelaskan apa itu internet dan jaringan komputer dengan sederhana.
+- [ ] Aku tahu contoh manfaat jaringan di sekolah/rumah.
+- [ ] Aku paham istilah dasar yang dipakai (LAN/Wi-Fi/internet).
+
 ## Ringkasan
 
 - **Internet** = infrastruktur jaringan global yang menghubungkan jutaan perangkat melalui protokol TCP/IP.

@@ -267,6 +267,12 @@ Pelajaran: yang membuat phishing berhasil biasanya bukan teknologi, tetapi emosi
 5. Tulis rencana keluarga: siapa yang dihubungi jika akun orang tua atau akunmu dibobol?
 6. Buka tautan `contoh-sekolah.invalid` di browser (aman, tidak ada situs). Apa yang terjadi?
 
+## Cek hasil
+
+- [ ] Aku bisa mengenali tanda phishing (link/pengirim/pesan mencurigakan).
+- [ ] Password-ku kuat dan tidak dipakai ulang sembarangan.
+- [ ] Aku paham manfaat 2FA dan tahu cara mengaktifkannya.
+
 ## Ringkasan
 
 - 2FA memakai dua faktor berbeda: tahu, punya, atau adalah.

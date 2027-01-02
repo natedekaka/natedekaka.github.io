@@ -319,6 +319,12 @@ Imagine a Grade 10 student opening **`https://google.com`** on a computer in the
 
 ---
 
+## Check your result
+
+- [ ] I can explain what the internet and computer networks are in simple terms.
+- [ ] I know examples of network benefits at school/home.
+- [ ] I understand basic terms (LAN/Wi-Fi/internet).
+
 ## Summary
 
 - **Internet** = the global network infrastructure connecting millions of devices through TCP/IP.
