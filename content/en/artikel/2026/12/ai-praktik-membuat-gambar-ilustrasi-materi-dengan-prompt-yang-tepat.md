@@ -236,6 +236,12 @@ Avoid: [things that must not appear].
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "H2: Webinar Cara Mudah Menyusun Prompt AI untuk Media Pembelajaran Kelas Interaktif dan Inovatif" - Event Guru ID (verified via oEmbed). The video is relevant as a supplement for practicing AI prompts for learning media (not an official Kemendikdasmen channel). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] The image communicates one clear visual message.
+- [ ] Any text/labels in the image were checked for correctness.
+- [ ] Style, composition, and usage rights fit the learning material.
+
 ## Summary
 
 - Start with one visual message, not with the desire for a "cool image".

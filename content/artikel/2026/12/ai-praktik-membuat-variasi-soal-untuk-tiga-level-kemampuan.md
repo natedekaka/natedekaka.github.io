@@ -199,6 +199,12 @@ Format: tabel.
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Differentiating Instruction: It's Not as Hard as You Think" - Education Week (terverifikasi lewat oEmbed). Video relevan untuk memahami diferensiasi pembelajaran (menyesuaikan dukungan/level untuk kebutuhan siswa). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Ada 3 level soal (mudah/sedang/tantangan) dengan topik yang sama.
+- [ ] Kunci jawaban dan alasan level sudah dicek.
+- [ ] Soal sudah disesuaikan dengan materi/kelas sebenarnya.
+
 ## Ringkasan
 
 - Satu soal dasar bisa dikembangkan jadi 3 level: mudah, sedang, tantangan.

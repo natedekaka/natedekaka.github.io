@@ -235,6 +235,12 @@ Hindari: [hal yang tidak boleh muncul].
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "H2: Webinar Cara Mudah Menyusun Prompt AI untuk Media Pembelajaran Kelas Interaktif dan Inovatif" - Event Guru ID (terverifikasi lewat oEmbed). Video relevan sebagai pelengkap praktik menyusun prompt AI untuk media pembelajaran (bukan kanal resmi Kemendikdasmen). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Gambar menyampaikan 1 pesan visual yang jelas.
+- [ ] Teks/label pada gambar (jika ada) sudah dicek benar.
+- [ ] Gaya, komposisi, dan izin penggunaan sudah sesuai kebutuhan materi.
+
 ## Ringkasan
 
 - Mulai dari satu pesan visual, bukan dari keinginan "gambar keren".

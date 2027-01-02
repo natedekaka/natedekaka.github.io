@@ -197,6 +197,12 @@ Aturan:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Creating Effective Rubrics" - CTL at UofA (Centre for Teaching and Learning, University of Alberta), terverifikasi lewat oEmbed. Video relevan untuk memahami konsep rubrik efektif dan pertimbangan pembuatannya. Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Kriteria rubrik sesuai tujuan tugas.
+- [ ] Deskriptor tiap level jelas dan bisa dibedakan.
+- [ ] Rubrik sudah dibaca ulang dan disesuaikan sebelum dipakai menilai siswa.
+
 ## Ringkasan
 
 - Rubrik membuat penilaian proyek lebih jelas, adil, dan mudah dipahami.

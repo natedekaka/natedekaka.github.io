@@ -223,6 +223,12 @@ Checklist akhir:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Cara Menambahkan Auto Subtitle/Caption di Capcut PC - Tutorial Dasar CapCut PC" - Tutorial Bisnis Digital (terverifikasi lewat oEmbed). Video relevan sebagai contoh praktik auto caption di CapCut (bukan kanal resmi Kemendikdasmen/CapCut resmi). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Subtitle Indonesia sudah dikoreksi (nama, istilah, tanda baca).
+- [ ] Terjemahan Inggris menjaga makna (bukan harfiah kaku).
+- [ ] Timing terbaca nyaman dan sudah dicek di tampilan akhir.
+
 ## Ringkasan
 
 - AI bisa mempercepat pembuatan subtitle, tapi hasilnya tetap perlu dikoreksi.

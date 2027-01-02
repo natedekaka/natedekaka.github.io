@@ -253,6 +253,12 @@ Rules:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Text to Speech Bahasa Indonesia Gratis! -  Elevenlabs" - CLSTR ID (verified via oEmbed). The video is relevant as an Indonesian TTS practice example (not an official Kemendikdasmen channel). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] The script is short, clear, and sounds natural when read aloud.
+- [ ] Audio pronunciation/pace was checked (especially terms/numbers).
+- [ ] Script/voice rights are safe before publishing.
+
 ## Summary
 
 - TTS makes it easy to turn a short script into narration for a learning video.

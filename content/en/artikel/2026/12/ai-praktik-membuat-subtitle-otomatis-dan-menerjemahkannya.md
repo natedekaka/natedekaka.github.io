@@ -224,6 +224,12 @@ Final checklist:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Cara Menambahkan Auto Subtitle/Caption di Capcut PC - Tutorial Dasar CapCut PC" - Tutorial Bisnis Digital (verified via oEmbed). The video is relevant as a CapCut auto-caption practice example (not an official Kemendikdasmen/official CapCut channel). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] Indonesian subtitles were corrected (names, terms, punctuation).
+- [ ] English translation keeps meaning (not stiff literal wording).
+- [ ] Timing is readable and checked in the final display.
+
 ## Summary
 
 - AI can speed up subtitle creation, but results still need review.

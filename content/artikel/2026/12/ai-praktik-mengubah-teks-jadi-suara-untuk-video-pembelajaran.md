@@ -252,6 +252,12 @@ Aturan:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Text to Speech Bahasa Indonesia Gratis! -  Elevenlabs" - CLSTR ID (terverifikasi lewat oEmbed). Video relevan sebagai contoh praktik TTS Bahasa Indonesia (bukan kanal resmi Kemendikdasmen). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Naskah singkat, jelas, dan enak didengar saat dibaca.
+- [ ] Pelafalan/tempo audio sudah dicek (terutama istilah/angka).
+- [ ] Hak cipta naskah/suara sudah aman sebelum dipublikasikan.
+
 ## Ringkasan
 
 - TTS memudahkan naskah pendek berubah jadi narasi untuk video pembelajaran.

@@ -200,6 +200,12 @@ Format: table.
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Differentiating Instruction: It's Not as Hard as You Think" - Education Week (verified via oEmbed). Relevant for understanding differentiated instruction (adjusting support/level for student needs). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] There are 3 levels (easy/medium/challenge) on the same topic.
+- [ ] Answer keys and level reasons were checked.
+- [ ] Questions were adjusted to the actual class/material.
+
 ## Summary
 
 - One basic question can be developed into 3 levels: easy, medium, challenge.

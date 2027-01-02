@@ -198,6 +198,12 @@ Rules:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Creating Effective Rubrics" - CTL at UofA (Centre for Teaching and Learning, University of Alberta), verified via oEmbed. Relevant for understanding effective rubric concepts and design considerations. Title/provider/availability may change.
 
+## Check your result
+
+- [ ] Rubric criteria match the assignment goal.
+- [ ] Descriptors for each level are clear and distinguishable.
+- [ ] The rubric was reviewed and adjusted before grading students.
+
 ## Summary
 
 - A rubric makes project assessment clearer, fairer, and easier to understand.
