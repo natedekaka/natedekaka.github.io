@@ -36,6 +36,10 @@ Di bagian ini kita belajar dua hal yang saling terkait:
 1. **Error handling**: menangkap kesalahan agar program tidak berhenti.
 2. **File**: menyimpan data agar tidak hilang saat program ditutup.
 
+## Kenapa ini penting?
+
+Program yang baik bukan cuma “jalan saat input benar”, tapi juga tetap aman saat input salah atau file tidak ada. Menyimpan ke file juga membuat datamu tidak hilang saat program ditutup.
+
 ![Ilustrasi kode try except dan with open untuk menyimpan nilai, di samping ikon file nilai.txt yang tersimpan](/images/artikel/dasar-pemrograman-python-pemula-bagian-6/cover.svg)
 
 ## Tujuan belajar
@@ -239,6 +243,21 @@ print(sum(nilai_baru) / len(nilai_baru))
 
 ## Praktik di Google Colab
 
+1. Buka `https://colab.research.google.com/` → **New notebook**.
+2. Coba contoh `try/except` untuk input angka.
+3. Coba contoh `with open()` untuk menulis lalu membaca file.
+
+**Coba dulu (hasil yang diharapkan):**
+
+```python
+try:
+    angka = int("abc")
+except ValueError:
+    print("Input harus angka")
+```
+
+Output yang diharapkan: `Input harus angka` (program tidak crash).
+
 ```python
 with open("contoh.txt", "w", encoding="utf-8") as f:
     f.write("halo\n dunia\n")
@@ -355,6 +374,13 @@ except ZeroDivisionError:
 [File Objects - Reading and Writing to Files](https://www.youtube.com/watch?v=Uh2ebFW8OYM)
 
 *Video: Corey Schafer via YouTube, 24:33. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Aku bisa menjelaskan beda syntax error dan exception.
+- [ ] Aku bisa memakai `try/except` untuk input yang salah.
+- [ ] Aku bisa membaca/menulis file dengan `with open()`.
+- [ ] Aku tahu risiko mode `"w"` (menimpa file).
 
 ## Ringkasan
 

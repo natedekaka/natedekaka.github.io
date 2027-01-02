@@ -43,6 +43,10 @@ That is a **dictionary**: key-value pairs.
 
 In this article we also go deeper into **strings** (text): taking slices, changing case, splitting words, and joining them back. The two are often used together, for example when counting words in text.
 
+## Why does this matter?
+
+A lot of real data is text (names, answers, sentences) or labeled data (name→score, item→price). Strings and dictionaries help you process that kind of data cleanly.
+
 ![Illustration of the string HALO DUNIA with indexes and the slice DUNIA, next to a student score dictionary of key-value pairs](/images/artikel/dasar-pemrograman-python-pemula-bagian-5/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian. The logic is the same; translate them if you prefer.
@@ -233,9 +237,21 @@ This is a very useful dictionary pattern: **count occurrences with `get(key, 0) 
 
 ## Practice in Google Colab
 
-1. Open `https://colab.research.google.com/`.
-2. Click **New notebook**.
-3. Run examples one cell at a time, then change the values.
+1. Open `https://colab.research.google.com/` → **New notebook**.
+2. Run examples one by one, then change the values.
+
+**Try this first (expected result):**
+
+```python
+siswa = {"Alya": 80, "Budi": 90}
+siswa["Cici"] = 85
+print(siswa["Alya"])
+print(siswa.get("Doni", 0))
+```
+
+Expected output: `80` then `0`.
+
+**If you get `KeyError`:** the key does not exist. Use `get()` or check with `in` first.
 
 ## Interactive exercises
 
@@ -370,6 +386,13 @@ AI may be used to explain methods or give examples. AI must not be used to copy 
 [Python Tutorial for Beginners 5: Dictionaries](https://www.youtube.com/watch?v=daefaLgNkw0)
 
 *Video: Corey Schafer via YouTube, 9:59. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] I can take a string slice.
+- [ ] I can explain why strings are immutable.
+- [ ] I can create a dictionary and access values safely (`get()`).
+- [ ] I can choose when to use a list vs a dictionary.
 
 ## Summary
 

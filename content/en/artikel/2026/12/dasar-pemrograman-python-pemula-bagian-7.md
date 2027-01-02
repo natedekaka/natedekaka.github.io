@@ -36,6 +36,10 @@ This project: a **simple class grade app** in the terminal. It can add students,
 
 Small, but it covers the entire series.
 
+## Why this project matters
+
+This is the "put it together" exercise. The goal is not only that it runs, but that you understand the data structure, the functions, and how to handle input/errors.
+
 ![Illustration of the grade app in a terminal with a menu, student data for Alya and Budi, and an average and highest-score summary](/images/artikel/dasar-pemrograman-python-pemula-bagian-7/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian. The logic is the same; translate them if you prefer.
@@ -52,6 +56,16 @@ After this practice, you should be able to:
 - Build a repeating menu with `while`.
 - Test the app with several cases.
 - Explain the design and its limits.
+
+## How to work (recommended)
+
+1. Start with the simplest version (add + show).
+2. Add input validation (score 0–100).
+3. Add average/highest calculation.
+4. Add save/load file.
+5. Test with wrong input (letters, out of range, empty/corrupted file).
+
+**Expected result at each stage:** the program does not crash and the menu still works.
 
 ## Project specification
 
@@ -392,6 +406,13 @@ Tertinggi: Budi (90)
 [Build an Expense Tracking App](https://www.youtube.com/watch?v=HTD86h69PtE)
 
 *Video: pixegami via YouTube, 59:59. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] The app can add, show, calculate, save, and load data.
+- [ ] Wrong input does not crash the program.
+- [ ] I can explain which function does what.
+- [ ] I tested at least 3 cases (normal, wrong input, missing/corrupted file).
 
 ## Summary
 

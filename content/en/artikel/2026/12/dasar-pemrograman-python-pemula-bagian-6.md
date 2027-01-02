@@ -37,6 +37,10 @@ In this part we learn two related things:
 1. **Error handling**: catch errors so the program does not crash.
 2. **Files**: save data so it is not lost when the program closes.
 
+## Why does this matter?
+
+A good program does not only work when input is perfect; it also stays safe when input is wrong or a file is missing. Saving to files also keeps your data after the program closes.
+
 ![Illustration of try/except code and with open to save scores, next to a saved nilai.txt file icon](/images/artikel/dasar-pemrograman-python-pemula-bagian-6/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian. The logic is the same; translate them if you prefer.
@@ -242,6 +246,21 @@ print(sum(nilai_baru) / len(nilai_baru))
 
 ## Practice in Google Colab
 
+1. Open `https://colab.research.google.com/` → **New notebook**.
+2. Try the `try/except` example for number input.
+3. Try the `with open()` example to write then read a file.
+
+**Try this first (expected result):**
+
+```python
+try:
+    angka = int("abc")
+except ValueError:
+    print("Input harus angka")
+```
+
+Expected output: `Input harus angka` (the program does not crash).
+
 ```python
 with open("contoh.txt", "w", encoding="utf-8") as f:
     f.write("halo\n dunia\n")
@@ -358,6 +377,13 @@ except ZeroDivisionError:
 [File Objects - Reading and Writing to Files](https://www.youtube.com/watch?v=Uh2ebFW8OYM)
 
 *Video: Corey Schafer via YouTube, 24:33. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] I can explain the difference between a syntax error and an exception.
+- [ ] I can use `try/except` for wrong input.
+- [ ] I can read/write files with `with open()`.
+- [ ] I know the risk of mode `"w"` (overwriting files).
 
 ## Summary
 

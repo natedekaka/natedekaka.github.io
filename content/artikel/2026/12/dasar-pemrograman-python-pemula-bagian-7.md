@@ -35,6 +35,10 @@ Proyek ini: **aplikasi nilai kelas sederhana** di terminal. Bisa menambah siswa,
 
 Kecil, tetapi mencakup seluruh materi seri ini.
 
+## Kenapa proyek ini penting?
+
+Ini latihan “menggabungkan” semua materi jadi satu program nyata. Tujuannya bukan cuma jalan, tapi kamu paham struktur datanya, fungsi-fungsinya, dan cara menangani input/error.
+
 ![Ilustrasi aplikasi nilai di terminal dengan menu, data siswa Alya dan Budi, serta ringkasan rata-rata dan nilai tertinggi](/images/artikel/dasar-pemrograman-python-pemula-bagian-7/cover.svg)
 
 ## Tujuan belajar
@@ -64,6 +68,16 @@ Aplikasi harus:
 8. Menangani input salah tanpa crash.
 
 [Unduh starter proyek (Python)](/files/python-dasar/proyek-nilai-starter-id.py)
+
+## Cara mengerjakan (disarankan)
+
+1. Jalankan dulu versi paling sederhana (tambah + tampilkan).
+2. Tambahkan validasi input (nilai 0–100).
+3. Tambahkan hitung rata-rata/tertinggi.
+4. Tambahkan simpan/muat file.
+5. Uji dengan input salah (huruf, angka di luar rentang, file kosong/rusak).
+
+**Hasil yang diharapkan tiap tahap:** program tidak crash dan menu tetap bisa dipakai.
 
 ## Rancangan
 
@@ -389,6 +403,13 @@ Tertinggi: Budi (90)
 [Build an Expense Tracking App](https://www.youtube.com/watch?v=HTD86h69PtE)
 
 *Video: pixegami via YouTube, 59:59. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Program bisa menambah, menampilkan, menghitung, menyimpan, dan memuat data.
+- [ ] Input salah tidak membuat program berhenti.
+- [ ] Aku bisa menjelaskan fungsi mana yang melakukan apa.
+- [ ] Aku sudah menguji minimal 3 kasus (normal, salah input, file tidak ada/rusak).
 
 ## Ringkasan
 

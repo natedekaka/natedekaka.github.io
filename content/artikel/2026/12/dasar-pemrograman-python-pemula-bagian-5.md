@@ -42,6 +42,10 @@ Itu **dictionary**: pasangan kunci-nilai.
 
 Di artikel ini kita juga memperdalam **string** (teks): mengambil potongan, mengubah huruf, memecah kata, dan menggabungkan kembali. Keduanya sering dipakai bersama, misalnya saat menghitung kata dalam teks.
 
+## Kenapa ini penting?
+
+Banyak data nyata berbentuk teks (nama, jawaban, kalimat) atau data berlabel (nama→nilai, barang→harga). String dan dictionary membantu kamu mengolah data seperti itu dengan rapi.
+
 ![Ilustrasi string HALO DUNIA dengan indeks dan potongan DUNIA, di samping dictionary nilai siswa berisi pasangan kunci-nilai](/images/artikel/dasar-pemrograman-python-pemula-bagian-5/cover.svg)
 
 ## Tujuan belajar
@@ -230,9 +234,21 @@ Ini pola dictionary yang sangat berguna: **hitung kemunculan dengan `get(kunci, 
 
 ## Praktik di Google Colab
 
-1. Buka `https://colab.research.google.com/`.
-2. Klik **New notebook**.
-3. Jalankan contoh satu sel demi satu, lalu ubah nilainya.
+1. Buka `https://colab.research.google.com/` → **New notebook**.
+2. Jalankan contoh satu per satu, lalu ubah nilainya.
+
+**Coba dulu (hasil yang diharapkan):**
+
+```python
+siswa = {"Alya": 80, "Budi": 90}
+siswa["Cici"] = 85
+print(siswa["Alya"])
+print(siswa.get("Doni", 0))
+```
+
+Output yang diharapkan: `80` lalu `0`.
+
+**Kalau error `KeyError`:** kunci belum ada. Gunakan `get()` atau cek dulu dengan `in`.
 
 ## Latihan interaktif
 
@@ -367,6 +383,13 @@ AI boleh dipakai untuk menjelaskan metode atau memberi contoh. AI tidak boleh di
 [Python Tutorial for Beginners 5: Dictionaries](https://www.youtube.com/watch?v=daefaLgNkw0)
 
 *Video: Corey Schafer via YouTube, 9:59. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Aku bisa mengambil potongan string dengan slice.
+- [ ] Aku bisa menjelaskan kenapa string immutable.
+- [ ] Aku bisa membuat dictionary dan mengambil nilai dengan aman (`get()`).
+- [ ] Aku bisa memilih kapan pakai list dan kapan pakai dictionary.
 
 ## Ringkasan
 
