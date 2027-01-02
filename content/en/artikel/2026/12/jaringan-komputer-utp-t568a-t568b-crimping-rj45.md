@@ -32,6 +32,19 @@ A tidy cable with the right color order is the foundation of a stable network. M
 
 *Photo: Cable stripper, LAN tester, LSA tool, and crimping tool for RJ45/RJ11 connectors. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_%28RJ45,_RJ11%29,_LSA-Tool_and_crimping_tool.jpg), by [heimnetzwerke.net](https://heimnetzwerke.net/heimnetzwerk-mediathek/), license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Accessed 2026-12-29. Resized from the original (1280px).*
 
+## Quick summary
+
+- **UTP Cat 5e/6** is enough for school labs.
+- **Straight-through** (end A = end B) is used for PC ↔ switch.
+- Crimping key: correct color order, wires touching the connector contacts, then test with a LAN tester.
+
+## Before practice
+
+- **Prerequisite:** basic understanding of LAN parts (PC, switch, cable).
+- **Tools & materials:** UTP cable, RJ-45 connectors, crimping tool, LAN tester, (optional) stripper.
+- **Estimated time:** 20–40 minutes (beginner).
+- **Safety:** be careful when stripping/cutting the cable; do not press the crimping tool toward your fingers.
+
 ## Learning objectives
 
 After studying this article, students should be able to:
@@ -123,17 +136,25 @@ Why the difference? Different devices are designed with opposite transmit and re
 
 **Tools and materials:** UTP cable, RJ-45 connectors, crimping tool, LAN tester, (optional) cable stripper.
 
-**Steps:**
+**Steps (follow in order):**
 
-1. **Measure and cut** the cable to length, leaving a little slack.
-2. **Strip the outer jacket** about 2-3 cm. Be careful not to nick the copper wires inside.
-3. **Arrange the wires** according to the chosen standard (T568A or T568B), then straighten and flatten them.
-4. **Trim the ends flat** about 1-1.5 cm so every wire end is even.
-5. **Insert into the RJ-45 connector** with the plastic clip facing down and pin 1 on the far left. Make sure each wire enters its own channel, touches the copper contacts, and that the outer jacket goes in slightly.
-6. **Double-check the color order** before locking. Wrong order is the most common mistake.
-7. **Lock with the crimping tool** using full pressure until you hear a "click".
-8. **Repeat** for the other end (straight-through: same order; crossover: A on one end, B on the other).
-9. **Test with a LAN tester**: power it on, plug in both ends, and watch the LED sequence.
+1. **Measure and cut** the cable to length, leaving a little slack.  
+   *Expected result:* the cable end is clean and even.
+2. **Strip the outer jacket** about 2-3 cm. Be careful not to nick the copper wires.  
+   *Expected result:* all 8 wires are visible and undamaged.
+3. **Arrange the wires** according to the chosen standard (T568A or T568B), then straighten and flatten them.  
+   *Check:* the color order exactly matches the pinout table.
+4. **Trim the ends flat** about 1-1.5 cm so every wire end is even.  
+   *Expected result:* all wire tips line up in one row.
+5. **Insert into the RJ-45 connector** with the plastic clip facing down and pin 1 on the far left. Make sure each wire enters its own channel, touches the copper contacts, and the outer jacket goes in slightly.  
+   *Check:* through the transparent connector tip, copper is visible at the front.
+6. **Double-check the color order** before locking. This is the most common mistake.  
+   *Quick check:* compare pins 1 to 8 once more.
+7. **Lock with the crimping tool** using full pressure until you hear a "click".  
+   *Expected result:* the connector cannot be pulled off easily.
+8. **Repeat for the other end.** Straight-through: same order. Crossover: A on one end, B on the other.
+9. **Test with a LAN tester.** Power it on, plug in both ends, and watch the LED sequence.  
+   *Expected result (straight-through):* LEDs light in order 1-2-3-4-5-6-7-8 on both sides.
 
 ### 7. Supporting videos
 
@@ -187,6 +208,15 @@ Two LEDs lighting at once on a single pin means a **short** (two wires touching)
 4. When the tester shows pins 1, 2, 3, and 6 normal but 4, 5, 7, 8 dark, what link speed is still possible? Explain.
 5. **Lab practice:** make one straight-through cable by crimping, test it with a LAN tester, then document the result in your worksheet.
 
+## Verify your result
+
+- [ ] The color order on both ends matches the chosen standard (A-A or B-B for straight-through).
+- [ ] The LAN tester shows the correct LED order (1 to 8).
+- [ ] The connector is firmly locked (does not come off when gently pulled).
+- [ ] The cable works for a PC ↔ switch connection (network link/LED turns on).
+
+If it fails, check the **Examples/Scenarios** and **Common mistakes** sections above, then re-crimp.
+
 ## Summary
 
 - Twisted pair uses paired twists to suppress interference; UTP is enough for schools, STP is for high-noise areas.
@@ -194,3 +224,5 @@ Two LEDs lighting at once on a single pin means a **short** (two wires touching)
 - T568A and T568B are both valid; they differ only in swapping the orange and green pairs. Consistency at both ends is the key.
 - Straight-through for different devices, crossover for similar devices.
 - Correct crimping: arrange the order, make sure wires touch the connector contacts, lock fully, then test with a tester.
+
+**You got it if:** you can make 1 straight-through cable that passes the LAN tester.

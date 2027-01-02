@@ -31,6 +31,12 @@ Punya data mentah itu baru setengah jalan. Angka di tabel belum otomatis jadi pa
 
 Di praktik ini, kamu akan memakai AI sebagai asisten untuk tiga hal: **memilih grafik yang cocok**, **membuat grafik di spreadsheet**, lalu **menulis kesimpulan yang wajar**. AI membantu berpikir lebih cepat, tapi kamu tetap memeriksa angka dan maknanya.
 
+## Kapan kamu butuh ini?
+
+- Kamu punya data tugas/OSIS/perpustakaan dan perlu menyajikannya dengan jelas.
+- Kamu bingung memilih grafik batang, garis, atau lingkaran.
+- Kamu sudah punya grafik, tapi belum yakin cara menulis kesimpulan yang jujur (tidak berlebihan).
+
 ![Diagram alur dari data mentah menjadi grafik dan kesimpulan yang wajar dengan bantuan AI](/images/artikel/ai-praktik-membuat-grafik-dari-data-dengan-bantuan-ai/cover.svg)
 *Gambar: diagram orisinal Catatan AI dan Informatika Nate.*
 
@@ -217,6 +223,10 @@ Sebelum dipakai di laporan/presentasi, cek:
 - [ ] Skala tidak menyesatkan (untuk batang, cek mulai dari nol bila relevan).
 - [ ] Kesimpulan tidak mengaku-aku sebab-akibat.
 - [ ] Ada batasan data (periode kecil, data belum lengkap, dll.).
+
+**Kamu berhasil kalau:**
+- Grafik bisa dibaca orang lain tanpa kamu jelaskan panjang lebar.
+- Kesimpulanmu hanya menyebut apa yang terlihat di data, plus 1 batasan data.
 
 Jika ada yang salah, kirim balik ke AI:
 

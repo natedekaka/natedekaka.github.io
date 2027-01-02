@@ -32,6 +32,12 @@ Having raw data is only half the job. Numbers in a table do not automatically be
 
 In this practice, you will use AI as an assistant for three things: **choosing a suitable chart**, **making the chart in a spreadsheet**, and **writing a fair conclusion**. AI helps you think faster, but you still check the numbers and the meaning.
 
+## When do you need this?
+
+- You have assignment/OSIS/library data and need to present it clearly.
+- You are unsure whether to use a bar, line, or pie chart.
+- You already have a chart but are not sure how to write an honest conclusion (without overclaiming).
+
 ![Diagram showing the flow from raw data to a chart and a fair conclusion with AI help](/images/artikel/ai-praktik-membuat-grafik-dari-data-dengan-bantuan-ai/cover.svg)
 *Image: original diagram by Catatan AI dan Informatika Nate.*
 
@@ -218,6 +224,10 @@ Before using it in a report/presentation, check:
 - [ ] The scale is not misleading (for bar charts, check starting at zero when relevant).
 - [ ] The conclusion does not claim cause-and-effect.
 - [ ] There is a data limitation (short period, incomplete data, etc.).
+
+**You did it well if:**
+- Someone else can read the chart without a long explanation from you.
+- Your conclusion only states what the data shows, plus 1 data limitation.
 
 If something is wrong, send it back to AI:
 

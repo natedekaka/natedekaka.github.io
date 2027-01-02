@@ -37,6 +37,10 @@ In Part 1 we cover three basics:
 
 All through small exercises you can try immediately. No installation needed: we use **Google Colab**, a Python notebook that runs in the browser. This is Part 1 of the [Python Basics path in Start Here](/en/mulai/); continue to [Part 2: Operators, Conditionals, and Boolean Logic](/en/artikel/2026/12/dasar-pemrograman-python-pemula-bagian-2/).
 
+## Why start here?
+
+Once you understand variables, data types, and input/output, the next Python topics (conditionals, loops, functions) become much easier. Most beginner mistakes happen here, so we build a clean foundation first.
+
 ![Illustration: a Python code editor with variables and an f-string, next to an output panel showing a greeting and data types](/images/artikel/dasar-pemrograman-python-pemula-bagian-1/cover.svg)
 
 > Note: the code examples keep Indonesian prompts and comments (for example `input("Nama: ")`). The logic is the same; translate them into English if you prefer.
@@ -233,13 +237,15 @@ print(f"Luas: {luas}")
 
 ## Practice in Google Colab
 
+### Step 1 — Open a new notebook
 1. Open `https://colab.research.google.com/`.
 2. Click **New notebook**.
-3. Click a code cell, type code, then press **Shift + Enter** to run.
-4. For input, Colab shows a typing box inside the cell.
-5. It saves to Google Drive automatically (or download the `.ipynb` file).
+3. Click a code cell.
 
-First cell example:
+**Expected result:** you see one empty code cell.
+
+### Step 2 — Run your first code
+Type this code, then press **Shift + Enter**:
 
 ```python
 nama = "Alya"
@@ -251,12 +257,28 @@ print(type(nama), type(umur), type(tinggi), type(aktif))
 print(f"Halo, {nama}! Umur {umur} tahun, tinggi {tinggi} cm.")
 ```
 
-Expected output:
+**Expected output:**
 
 ```text
 <class 'str'> <class 'int'> <class 'float'> <class 'bool'>
 Halo, Alya! Umur 16 tahun, tinggi 160.5 cm.
 ```
+
+**If it doesn't match:** check quotes, parentheses, and make sure variable names have no typos.
+
+### Step 3 — Try input
+Create a new cell, then run:
+
+```python
+nama = input("Nama: ")
+print(f"Halo, {nama}!")
+```
+
+When prompted, type your name and press Enter.
+
+**Expected result:** the program greets the name you typed.
+
+> Tip: Colab saves automatically to Google Drive. You can also download the `.ipynb` file.
 
 ## Small example programs
 
@@ -449,6 +471,16 @@ The practical rule: **if you cannot explain the code, it is not yours yet**.
 
 *Video: Visually Explained via YouTube, 7:45. Accessed 2026-12-24.*
 
+## Check your understanding
+
+You understand this Part 1 if you can:
+
+- [ ] Create variables with clear names (snake_case).
+- [ ] Explain the difference between `str`, `int`, `float`, and `bool`.
+- [ ] Use `input()` and convert it to `int()`/`float()` when you need to calculate.
+- [ ] Explain why `"5" + "3"` gives `"53"`.
+- [ ] Fix simple errors like `TypeError` or `NameError`.
+
 ## Summary
 
 - A variable is a name for a value; use `snake_case` and clear names.
@@ -457,4 +489,4 @@ The practical rule: **if you cannot explain the code, it is not yours yet**.
 - `input()` always returns text; convert with `int()` or `float()`.
 - Operations depend on type: `"5" + "3"` differs from `5 + 3`.
 - Common errors: `SyntaxError`, `NameError`, `TypeError`, `ValueError`.
-- Practice in Colab, one small step at a time.
+- A safe learning habit: change one small thing, run it, then read the result/error.

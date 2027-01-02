@@ -31,6 +31,19 @@ Kabel yang rapi dan benar urutannya adalah fondasi jaringan yang stabil. Banyak 
 
 *Foto: Alat pengupas kabel, LAN tester, LSA-tool, dan crimping tool untuk konektor RJ45/RJ11. Sumber: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_%28RJ45,_RJ11%29,_LSA-Tool_and_crimping_tool.jpg), oleh [heimnetzwerke.net](https://heimnetzwerke.net/heimnetzwerk-mediathek/), lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Diakses 2026-12-29. Diperkecil dari ukuran asli (1280px).*
 
+## Ringkas cepat
+
+- **UTP Cat 5e/6** sudah cukup untuk lab sekolah.
+- **Straight-through** (ujung A = ujung B) dipakai untuk PC ↔ switch.
+- Kunci crimping: urutan warna benar, kawat menyentuh ujung konektor, lalu tes dengan LAN tester.
+
+## Sebelum praktik
+
+- **Prasyarat:** tahu fungsi dasar LAN (PC, switch, kabel).
+- **Alat & bahan:** kabel UTP, konektor RJ-45, tang crimping, LAN tester, (opsional) stripper.
+- **Estimasi waktu:** 20–40 menit (pemula).
+- **Keamanan:** hati-hati saat mengupas/memotong kabel; jangan menekan tang crimping ke arah jari.
+
 ## Tujuan belajar
 
 Setelah mempelajari artikel ini, siswa diharapkan dapat:
@@ -122,17 +135,25 @@ Mengapa berbeda? Perangkat yang berbeda sudah dirancang dengan pin kirim dan ter
 
 **Alat dan bahan:** kabel UTP, konektor RJ-45, tang crimping, LAN tester, (opsional) alat pengupas kabel.
 
-**Langkah kerja:**
+**Langkah kerja (ikuti urut):**
 
-1. **Ukur dan potong** kabel sesuai kebutuhan, tambahkan sedikit panjang cadangan.
-2. **Kupas jaket luar** sekitar 2–3 cm. Hati-hati jangan sampai melukai kawat tembaga di dalamnya.
-3. **Susun kawat** sesuai standar pilihan (T568A atau T568B), lalu rapatkan dan pilin lurus.
-4. **Potong rata** ujung kawat sekitar 1–1,5 cm agar semua ujung sejajar.
-5. **Masukkan ke konektor RJ-45** dengan posisi kunci plastik menghadap ke bawah dan pin 1 paling kiri. Pastikan setiap kawat masuk ke jalur masing-masing, menyentuh ujung tembaga konektor, dan jaket luar ikut masuk sedikit.
-6. **Cek ulang urutan warna** sebelum dikunci. Urutan yang salah adalah kesalahan paling umum.
-7. **Kunci dengan tang crimping** dengan tekanan penuh sampai terdengar "klik".
-8. **Ulangi** untuk ujung kedua (straight-through: urutan sama; crossover: urutan A di satu ujung, B di ujung lain).
-9. **Tes dengan LAN tester**: nyalakan, pasang kedua ujung, dan perhatikan urutan lampu.
+1. **Ukur dan potong** kabel sesuai kebutuhan, tambahkan sedikit panjang cadangan.  
+   *Hasil yang diharapkan:* ujung kabel rata.
+2. **Kupas jaket luar** sekitar 2–3 cm. Hati-hati jangan sampai melukai kawat tembaga.  
+   *Hasil yang diharapkan:* 8 kawat terlihat utuh (tidak ada tembaga tergores).
+3. **Susun kawat** sesuai standar pilihan (T568A atau T568B), lalu luruskan dan rapatkan.  
+   *Cek:* urutan warna sudah sama persis dengan tabel pinout.
+4. **Potong rata** ujung kawat sekitar 1–1,5 cm agar semua ujung sejajar.  
+   *Hasil yang diharapkan:* semua ujung kawat satu garis.
+5. **Masukkan ke konektor RJ-45** dengan kunci plastik menghadap ke bawah dan pin 1 paling kiri. Pastikan tiap kawat masuk jalurnya, menyentuh ujung tembaga, dan jaket luar ikut masuk sedikit.  
+   *Cek:* lihat dari ujung transparan konektor, tembaga terlihat menyentuh depan.
+6. **Cek ulang urutan warna** sebelum dikunci. Ini kesalahan paling umum.  
+   *Cek cepat:* bandingkan lagi pin 1 sampai 8.
+7. **Kunci dengan tang crimping** dengan tekanan penuh sampai terdengar "klik".  
+   *Hasil yang diharapkan:* konektor tidak bisa ditarik lepas.
+8. **Ulangi untuk ujung kedua.** Straight-through: urutan sama. Crossover: A di satu ujung, B di ujung lain.
+9. **Tes dengan LAN tester.** Nyalakan, pasang kedua ujung, perhatikan urutan lampu.  
+   *Hasil yang diharapkan (straight-through):* lampu menyala berurutan 1-2-3-4-5-6-7-8 di kedua sisi.
 
 ### 7. Video pendukung
 
@@ -186,6 +207,15 @@ Dua lampu menyala bersamaan pada satu pin berarti ada **short** (dua kawat salin
 4. Saat tester menunjukkan pin 1, 2, 3, dan 6 normal tetapi 4, 5, 7, 8 mati, koneksi kecepatan berapa yang masih mungkin berjalan? Jelaskan.
 5. **Praktik lab:** buat satu kabel straight-through dengan crimping, tes dengan LAN tester, lalu dokumentasikan hasilnya di LKPD.
 
+## Verifikasi hasil
+
+- [ ] Urutan warna kedua ujung sesuai standar yang dipilih (A-A atau B-B untuk straight-through).
+- [ ] LAN tester menunjukkan urutan lampu benar (1 sampai 8).
+- [ ] Konektor terkunci rapat (tidak mudah lepas saat ditarik pelan).
+- [ ] Kabel bisa dipakai untuk koneksi PC ↔ switch (link/LED jaringan menyala).
+
+Jika gagal, lihat bagian **Contoh/Skenario** dan **Kesalahan umum** di atas, lalu crimping ulang.
+
 ## Ringkasan
 
 - Twisted pair memakai putaran pasangan untuk menekan interferensi; UTP cukup untuk sekolah, STP untuk area berderau tinggi.
@@ -193,3 +223,5 @@ Dua lampu menyala bersamaan pada satu pin berarti ada **short** (dua kawat salin
 - T568A dan T568B sama-sama sah; bedanya hanya pada pertukaran pasangan oranye dan hijau. Konsistensi di kedua ujung adalah kunci.
 - Straight-through untuk perangkat berbeda, crossover untuk perangkat sejenis.
 - Crimping yang benar: susun urutan, pastikan kawat menyentuh ujung konektor, kunci penuh, lalu uji dengan tester.
+
+**Kamu sudah bisa kalau:** kamu bisa membuat 1 kabel straight-through yang lulus tes LAN tester.

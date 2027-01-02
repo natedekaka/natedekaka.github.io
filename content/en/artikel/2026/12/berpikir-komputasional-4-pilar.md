@@ -24,14 +24,20 @@ lang: en
 
 Computers calculate very fast, but they do not automatically know how to solve a hard problem. Before writing a program, we need to understand the problem, break it down, and arrange the steps.
 
-That skill is called **computational thinking**: a way to take a complex problem, understand it, and develop solutions that a computer, a human, or both can understand.
+That skill is called **computational thinking**: a way to understand a complex problem and develop solutions that a computer, a human, or both can understand.
+
+## Why does this matter to you?
+
+- It is the foundation of most Informatics topics: programming, data, networks, and AI.
+- You can use it **without a computer** (planning a schedule, organizing tasks, solving everyday problems).
+- When you understand these 4 pillars, learning to code becomes easier because you already know how to structure a problem.
 
 BBC Bitesize names four key techniques, often called the **4 pillars**:
 
-1. **Decomposition**
-2. **Pattern recognition**
-3. **Abstraction**
-4. **Algorithms**
+1. **Decomposition** — break a big problem into parts.
+2. **Pattern recognition** — look for similarities.
+3. **Abstraction** — focus on what matters.
+4. **Algorithms** — arrange clear steps.
 
 They are like the four legs of a table: if one is missing, the table wobbles.
 
@@ -41,12 +47,17 @@ They are like the four legs of a table: if one is missing, the table wobbles.
 
 After reading and practicing, you should be able to:
 
-- Explain what computational thinking means.
+- Explain computational thinking in your own words.
 - Tell the four pillars apart with examples.
-- Apply them to everyday problems.
-- Write a simple algorithm that is orderly and clear.
+- Apply the pillars to everyday problems.
+- Write a simple algorithm that is ordered, clear, and finite.
 - Explain why computational thinking is not just coding.
-- Complete a small project using all four pillars.
+
+## How to use this article
+
+1. Read each pillar (meaning + example).
+2. Do the small **Try it yourself** task in each pillar.
+3. Try the exercises and mini project at the end.
 
 ## Core concepts
 
@@ -54,55 +65,54 @@ After reading and practicing, you should be able to:
 
 It does not mean "thinking like a computer". A better description: **using computer science concepts to understand and solve problems** — breaking things down, finding patterns, choosing important information, then arranging steps.
 
-The process, according to Bitesize:
+The simple flow:
 
 ```text
 complex problem
   → understand the problem
-  → break it into small parts
-  → find patterns from similar problems
-  → focus on important details
-  → design steps/rules
+  → break it into small parts        (decomposition)
+  → find patterns from similar cases  (pattern)
+  → focus on important details        (abstraction)
+  → design steps/rules                (algorithm)
   → a solution humans or computers can understand
 ```
 
 ![Four pillars with definitions and examples, including a note that abstraction is not abstract art](/images/artikel/berpikir-komputasional-4-pilar/empat-pilar.svg)
 
-### 2. Pillar 1: decomposition
+### 2. Pillar 1: Decomposition
 
-**Breaking a big problem into smaller, more manageable parts.**
+**Meaning:** break a big problem into smaller, more manageable parts.
 
-Example: "build a portfolio website".
-
-Split into:
-
+**Example:** "Build a portfolio website" can be split into:
 - page structure,
 - visual design,
 - writing content,
 - adding images,
 - testing on a phone.
 
-Each part can be done one at a time.
+**Why it helps:** each part can be done one at a time, so the problem feels less overwhelming.
 
-Practice: split "organizing a class meeting" into 5 parts.
+**Try it yourself (30 seconds):** split "organizing a class meeting" into 5 small parts.
 
-### 3. Pillar 2: pattern recognition
+### 3. Pillar 2: Pattern recognition
 
-**Looking for similarities within and across problems.**
+**Meaning:** look for similarities within a problem or across problems.
 
-Example: when building a portfolio page, the first, second, and third project cards share a shape: title, description, link. You can design one card pattern and repeat it.
+**Example:** project cards on a portfolio page share the same shape (title, description, link). You can make one card pattern and reuse it. Another example: type-A math problems often use the same formula.
 
-Another example: noticing that type-A math problems always use the same formula.
+**Why it helps:** you can reuse a solution that already works, which saves time.
 
-Patterns save time, but they must be tested: is the similarity actually relevant?
+**Be careful:** patterns must be tested. Ask: *is this similarity actually relevant?*
 
-### 4. Pillar 3: abstraction
+**Try it yourself:** look at these scores `[70, 75, 80, 85, 90]`. What pattern do you see?
 
-**Focusing on important information and ignoring unnecessary detail.**
+### 4. Pillar 3: Abstraction
 
-Example: a subway map does not draw every building; it shows only stations and lines. That is abstraction.
+**Meaning:** focus on important information and ignore unnecessary detail.
 
-In programming:
+**Example:** a subway map does not draw every building; it shows only stations and lines. That is abstraction.
+
+**Programming example:**
 
 ```python
 def rata_rata(daftar):
@@ -111,21 +121,22 @@ def rata_rata(daftar):
 
 We do not need to know how `sum()` works inside; we only need to know *what* it does.
 
-Abstraction also means hiding irrelevant detail and giving things clear names.
+**Why it helps:** the problem becomes simpler and easier to understand.
 
-### 5. Pillar 4: algorithms
+**Try it yourself:** for an "exam reminder" app, which details matter most: *exam name, exam date, exam room, shoe color*?
 
-**A step-by-step solution to a problem, or the rules to follow.**
+### 5. Pillar 4: Algorithms
 
-Qualities of a good algorithm:
+**Meaning:** step-by-step instructions to solve a problem (clear rules).
 
+**A good algorithm is:**
 - **Ordered**: the sequence is clear.
 - **Unambiguous**: no confusion.
 - **Finite**: it stops.
-- **Defined input/output**.
+- **Clear input/output**: what goes in, what comes out.
 - **Repeatable**: the same input gives consistent results.
 
-Example: an algorithm for finding a book in a library:
+**Example (ordinary steps): finding a book in a library**
 
 ```text
 1. Decide the book title or author.
@@ -138,7 +149,7 @@ Example: an algorithm for finding a book in a library:
 8. Done.
 ```
 
-As pseudocode:
+**Example (pseudocode):**
 
 ```text
 START
@@ -153,14 +164,20 @@ END
 
 ![Four algorithm requirements (ordered, clear, finite, input/output) and a book-search algorithm example with three test cases](/images/artikel/berpikir-komputasional-4-pilar/algoritma-syarat.svg)
 
-### 6. Case study: building a study schedule
+**Try it yourself:** write 5 algorithm steps to "decide whether a number is even or odd".
 
-**Problem**: "Make a weekly study schedule so work does not pile up before exams."
+## Case study: building a study schedule
 
-- **Decomposition**: subject list, deadlines, free time, session length.
-- **Pattern**: practice-heavy subjects need more time than reading-only ones; a week with two exams needs more.
-- **Abstraction**: ignore wake-up time and meal times; focus on free study blocks and deadlines.
-- **Algorithm**:
+**Problem:** "Make a weekly study schedule so work does not pile up before exams."
+
+| Pillar | How to use it |
+|---|---|
+| **Decomposition** | List subjects, deadlines, free time, and session length. |
+| **Pattern** | Practice-heavy subjects usually need more time; a week with two exams needs more. |
+| **Abstraction** | Ignore unimportant details (like pen color); focus on free study blocks and deadlines. |
+| **Algorithm** | Arrange steps from "list deadlines" to "check and adjust the schedule". |
+
+**Schedule algorithm:**
 
 ```text
 1. List all deadlines this week.
@@ -174,55 +191,52 @@ END
 
 ![Four pillar columns for a study schedule: data decomposition, priority patterns, abstraction of important detail, and a scheduling algorithm](/images/artikel/berpikir-komputasional-4-pilar/contoh-terpadu.svg)
 
-Notice: the four pillars work together, not separately.
+**Key point:** the four pillars work together, not separately.
 
-### 7. Why this is the foundation of Informatics
+## Quick understanding check
 
-Later you will study:
+Answer briefly:
 
-- programming (algorithms turned into code),
-- data (patterns and abstraction),
-- networks (decomposing systems),
-- AI (patterns from data, model abstraction),
-- security (breaking down risk, telling important details apart).
+1. You break a big task into smaller parts. Which pillar is that?
+2. You ignore unimportant details on a map. Which pillar is that?
+3. You write ordered steps that have an end. Which pillar is that?
+4. You notice similar problems use the same method. Which pillar is that?
 
-Computational thinking is the basic language for all of them.
+<details>
+<summary>Answers</summary>
 
-### 8. Common misconceptions
+1. Decomposition. 2. Abstraction. 3. Algorithm. 4. Pattern recognition.
+
+</details>
+
+## Common misconceptions
 
 | Misconception | Reality |
 |---|---|
-| "Computational thinking = coding" | Coding is one application; the pillars work without a computer |
-| "Abstraction means abstract art" | Abstraction means simplifying by hiding unimportant detail |
-| "An algorithm must be written in a programming language" | An algorithm can be ordinary steps or pseudocode |
-| "Patterns are always right" | Patterns must be tested; they can mislead |
-| "Decomposition means splitting anything" | Parts must be connected and solvable |
-| "It is only for computer class" | It is used in science, language, history, math, and life |
+| "Computational thinking = coding" | Coding is one application; the pillars work without a computer. |
+| "Abstraction means abstract art" | Abstraction means simplifying by hiding unimportant detail. |
+| "An algorithm must be a programming language" | An algorithm can be ordinary steps or pseudocode. |
+| "Patterns are always right" | Patterns must be tested; they can mislead. |
+| "Decomposition means splitting anything" | Parts must be connected and solvable. |
+| "It is only for computer class" | It is used in science, language, history, math, and daily life. |
 
 ## Exercises
 
-### Exercise 1: waste sorting
+### Exercise 1: Waste sorting
+Make a 4-pillar table for the problem "create a program that sorts waste".
 
-Break down "make a program that sorts waste" using the 4 pillars in a table.
+### Exercise 2: Find a pattern
+Scores: `[70, 75, 80, 85, 90]`. What pattern do you see? What is the next predicted score? Is it safe to conclude? (give a short reason)
 
-### Exercise 2: find a pattern
-
-Scores: `[70, 75, 80, 85, 90]`. What pattern do you see? What could you predict next? Is it safe to conclude?
-
-### Exercise 3: abstraction
-
-Decide 3 important pieces of information and 3 unimportant details for an "exam reminder" app:
-
+### Exercise 3: Abstraction
+Pick 3 important and 3 unimportant details for an "exam reminder" app:
 - exam name, sleep time, exam date, shoe color, exam room, number of book pages.
 
-### Exercise 4: algorithm
+### Exercise 4: Algorithm
+Write a step-by-step algorithm to decide whether a number is even or odd.
+**Requirements:** has input, has a decision, has output, has a "Done" step.
 
-Write a step-by-step algorithm to:
-
-- decide whether a number is even/odd, or
-- sort three numbers from smallest.
-
-### Exercise 5: find the algorithm bug
+### Exercise 5: Find the algorithm bug
 
 ```text
 1. Start
@@ -274,9 +288,10 @@ Simple rubric:
 
 ## Summary
 
-- Computational thinking = understanding complex problems and designing solutions humans/computers can understand.
-- The four pillars: decomposition, pattern recognition, abstraction, algorithms.
-- They work together, like four table legs.
-- Abstraction = focusing on what matters, not abstract art.
-- Algorithm = ordered, clear, finite steps.
-- It is not only for coding: it helps in every subject and in daily life.
+- Computational thinking = a way to understand a complex problem and design a solution in an organized way.
+- The 4 pillars: **decomposition** (break down), **pattern** (find similarities), **abstraction** (focus on what matters), **algorithm** (clear steps).
+- They work together, not separately.
+- You understand the basics when you can break a problem down, spot patterns, pick important information, and write steps that are ordered and finite.
+
+<!-- References are rendered automatically from frontmatter `sumber` (References heading).
+     Do not write a manual ## References section in the body. -->

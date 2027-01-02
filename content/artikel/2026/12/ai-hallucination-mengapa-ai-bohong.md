@@ -30,6 +30,12 @@ Apakah AI "berbohong"? Kata itu memakai tanda kutip karena ada bedanya dengan bo
 
 Fenomena ini disebut **halusinasi AI**: jawaban yang terdengar lancar dan yakin, tetapi salah atau tidak berdasar. Artikel ini menjelaskan penyebabnya dengan bahasa sederhana, cara mendeteksinya, dan kebiasaan kritis yang bisa dipakai siswa maupun guru saat memakai ChatGPT, Claude, Gemini, atau alat serupa di kelas.
 
+## Ringkas 1 menit
+
+- AI bisa salah dengan **sangat yakin** (bukan karena niat menipu).
+- Yang paling sering salah: **kutipan, tautan, angka presisi, nama, tanggal, dan fakta langka**.
+- Aturan aman: **anggap jawaban AI sebagai draf**, lalu cek klaim penting ke sumber asli.
+
 ![Ilustrasi: jawaban AI yang meyakinkan dengan kutipan buku, lalu panel verifikasi yang menemukan sumber tidak ada](/images/artikel/ai-hallucination-mengapa-ai-bohong/cover.svg)
 
 ## Tujuan belajar
@@ -205,6 +211,16 @@ Prompt ini membantu, tetapi tidak menghilangkan halusinasi. Verifikasi tetap di 
 - Akui penggunaan AI bila diminta sekolah.
 - Manusia yang menandatangani karya tetap bertanggung jawab.
 
+## Cara pakai aman di tugas sekolah (langkah cepat)
+
+1. **Minta jawaban sebagai draf**, bukan sumber final.
+2. **Minta daftar klaim penting** (angka, nama, tanggal, kutipan).
+3. **Cek 1–2 klaim paling berisiko** ke sumber asli (buku/dokumen resmi/situs tepercaya).
+4. **Perbaiki atau hapus** klaim yang tidak terbukti.
+5. **Tulis dengan kata-katamu sendiri** dan cantumkan sumber yang benar-benar kamu cek.
+
+**Contoh kasus sekolah:** AI memberi ringkasan sejarah dengan tahun dan nama buku. Kamu cek tahun di buku paket/dokumen resmi, lalu cek judul buku di katalog. Jika tidak ditemukan, jangan dipakai.
+
 ## Latihan singkat
 
 ### Latihan 1: Klaim mana yang dicek dulu?
@@ -263,10 +279,10 @@ Tambahkan: pemisahan klaim, format tabel, larangan mengarang tautan, dan permint
 
 ## Ringkasan
 
-- Halusinasi = jawaban plausibel tetapi salah/tidak berdasar, bukan kebohongan yang disengaja.
-- Penyebabnya: prediksi teks, data tidak sempurna, fakta langka, kurang grounding, dan evaluasi yang mendorong menebak.
-- Paling sering pada kutipan, angka, nama, tautan, dan detail langka.
-- Kelancaran dan skor keyakinan bukan bukti kebenaran.
-- Deteksi = tandai klaim, buka sumber asli, bandingkan, beri label.
-- Prompt yang meminta ketidakpastian dan sumber membantu, tetapi verifikasi manusia tetap wajib.
-- Di kelas: AI adalah draf, bukan sumber akhir.
+- Halusinasi = jawaban masuk akal tapi salah/tidak berdasar; bukan kebohongan yang disengaja.
+- Penyebab utamanya: AI memprediksi teks, bukan mengecek kebenaran ke sumber.
+- Paling rawan salah: kutipan, tautan, angka, nama, tanggal, fakta langka.
+- Kelancaran **bukan** bukti benar.
+- Kebiasaan aman: anggap draf → cek klaim penting → pakai sumber asli → tulis ulang dengan bahasamu.
+
+**Kamu sudah paham kalau:** kamu bisa menunjukkan 1 klaim dari jawaban AI lalu membuktikan benar/salahnya lewat sumber asli.

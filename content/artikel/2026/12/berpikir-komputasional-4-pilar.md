@@ -25,12 +25,18 @@ Komputer sangat cepat menghitung, tetapi tidak otomatis tahu cara menyelesaikan 
 
 Keterampilan itulah yang disebut **berpikir komputasional** (computational thinking): cara memahami masalah kompleks dan mengembangkan solusi yang bisa dipahami komputer, manusia, atau keduanya.
 
+## Kenapa ini penting untuk kamu?
+
+- Ini fondasi hampir semua materi Informatika: pemrograman, data, jaringan, sampai AI.
+- Kamu bisa memakainya **tanpa komputer** (menyusun jadwal, merapikan tugas, memecahkan masalah sehari-hari).
+- Kalau kamu paham 4 pilar ini, belajar coding jadi lebih mudah karena kamu sudah tahu cara menyusun masalahnya.
+
 BBC Bitesize menyebut empat teknik utama yang sering disebut **4 pilar**:
 
-1. **Dekomposisi** (decomposition)
-2. **Pengenalan pola** (pattern recognition)
-3. **Abstraksi** (abstraction)
-4. **Algoritma** (algorithms)
+1. **Dekomposisi** (decomposition) — pecah masalah besar.
+2. **Pengenalan pola** (pattern recognition) — cari kemiripan.
+3. **Abstraksi** (abstraction) — fokus hal penting.
+4. **Algoritma** (algorithms) — susun langkah jelas.
 
 Keempatnya seperti empat kaki meja: kalau satu hilang, meja akan goyah.
 
@@ -40,12 +46,17 @@ Keempatnya seperti empat kaki meja: kalau satu hilang, meja akan goyah.
 
 Setelah membaca dan berlatih, kamu diharapkan dapat:
 
-- Menjelaskan arti berpikir komputasional.
+- Menjelaskan arti berpikir komputasional dengan kata-katamu sendiri.
 - Membedakan empat pilar dengan contoh.
 - Menerapkan pilar pada masalah sehari-hari.
-- Menulis algoritma sederhana yang runtut dan jelas.
+- Menulis algoritma sederhana yang runtut, jelas, dan punya akhir.
 - Menjelaskan mengapa berpikir komputasional bukan hanya coding.
-- Menyelesaikan proyek kecil dengan keempat pilar.
+
+## Cara memakai artikel ini
+
+1. Baca tiap pilar (artinya + contoh).
+2. Kerjakan bagian **Coba sendiri** kecil di setiap pilar.
+3. Coba latihan dan mini proyek di akhir.
 
 ## Konsep inti
 
@@ -53,78 +64,78 @@ Setelah membaca dan berlatih, kamu diharapkan dapat:
 
 Bukan berarti "berpikir seperti komputer". Lebih tepat: **menggunakan konsep ilmu komputer untuk memahami dan menyelesaikan masalah** — memecah, mencari pola, memilih informasi penting, lalu menyusun langkah.
 
-Prosesnya menurut Bitesize:
+Alur sederhananya:
 
 ```text
 masalah kompleks
   → pahami masalahnya
-  → pecah menjadi bagian kecil
-  → cari pola dari masalah serupa
-  → fokus pada detail penting
-  → susun langkah/aturan
-  → solusi bisa dipahami manusia atau komputer
+  → pecah menjadi bagian kecil        (dekomposisi)
+  → cari pola dari masalah serupa     (pola)
+  → fokus pada detail penting         (abstraksi)
+  → susun langkah/aturan              (algoritma)
+  → solusi bisa dipahami manusia/komputer
 ```
 
 ![Empat pilar dengan definisi dan contoh, termasuk catatan bahwa abstraksi bukan karya seni abstrak](/images/artikel/berpikir-komputasional-4-pilar/empat-pilar.svg)
 
-### 2. Pilar 1: dekomposisi
+### 2. Pilar 1: Dekomposisi
 
-**Memecah masalah besar menjadi bagian kecil yang lebih mudah dikelola.**
+**Artinya:** memecah masalah besar menjadi bagian kecil yang lebih mudah dikerjakan.
 
-Contoh: "membuat website portofolio".
-
-Dipecah menjadi:
-
+**Contoh:** "Membuat website portofolio" dipecah menjadi:
 - struktur halaman,
 - desain tampilan,
 - menulis isi,
 - menaruh gambar,
 - menguji di HP.
 
-Setiap bagian bisa dikerjakan satu per satu.
+**Kenapa membantu:** tiap bagian bisa dikerjakan satu per satu, jadi tidak terasa berat.
 
-Latihan: pecah "menyelenggarakan class meeting" menjadi 5 bagian.
+**Coba sendiri (30 detik):** pecah "menyelenggarakan class meeting" menjadi 5 bagian kecil.
 
-### 3. Pilar 2: pengenalan pola
+### 3. Pilar 2: Pengenalan pola
 
-**Mencari kesamaan di dalam masalah atau antar masalah.**
+**Artinya:** mencari kesamaan di dalam masalah atau antar masalah.
 
-Contoh: saat membuat halaman portofolio, kartu proyek pertama, kedua, dan ketiga punya bentuk yang sama: judul, deskripsi, tautan. Kamu bisa membuat satu pola kartu lalu mengulangnya.
+**Contoh:** kartu proyek di website portofolio punya bentuk sama (judul, deskripsi, tautan). Kamu bisa buat satu pola kartu lalu mengulanginya. Contoh lain: soal matematika tipe A sering memakai rumus yang sama.
 
-Contoh lain: melihat bahwa soal matematika tipe A selalu memakai rumus yang sama.
+**Kenapa membantu:** kamu bisa memakai solusi yang sudah terbukti, jadi lebih hemat waktu.
 
-Pola membantu menghemat waktu, tetapi harus diuji: apakah kemiripannya benar-benar relevan?
+**Hati-hati:** pola harus diuji. Tanyakan: *apakah kemiripannya benar-benar relevan?*
 
-### 4. Pilar 3: abstraksi
+**Coba sendiri:** lihat data nilai `[70, 75, 80, 85, 90]`. Pola apa yang terlihat?
 
-**Fokus pada informasi penting, abaikan detail yang tidak perlu.**
+### 4. Pilar 3: Abstraksi
 
-Contoh: peta kereta bawah tanah tidak menggambar setiap bangunan; ia hanya menunjukkan stasiun dan jalur. Itu abstraksi.
+**Artinya:** fokus pada informasi penting, abaikan detail yang tidak perlu.
 
-Dalam pemrograman:
+**Contoh:** peta kereta bawah tanah tidak menggambar setiap bangunan; ia hanya menunjukkan stasiun dan jalur. Itu abstraksi.
+
+**Contoh di pemrograman:**
 
 ```python
 def rata_rata(daftar):
     return sum(daftar) / len(daftar)
 ```
 
-Kita tidak perlu tahu bagaimana `sum()` bekerja di dalam; kita cukup tahu *apa* fungsinya.
+Kita tidak perlu tahu cara kerja `sum()` di dalam; kita cukup tahu *apa* fungsinya.
 
-Abstraksi juga berarti menyembunyikan detail yang tidak relevan dan memberi nama yang jelas.
+**Kenapa membantu:** masalah jadi lebih sederhana dan mudah dipahami.
 
-### 5. Pilar 4: algoritma
+**Coba sendiri:** untuk aplikasi "pengingat ujian", mana yang penting: *nama ujian, tanggal ujian, ruang ujian, warna sepatu*?
 
-**Langkah demi langkah untuk menyelesaikan masalah, atau aturan yang harus diikuti.**
+### 5. Pilar 4: Algoritma
 
-Ciri algoritma yang baik:
+**Artinya:** langkah demi langkah untuk menyelesaikan masalah (aturan yang jelas).
 
+**Ciri algoritma yang baik:**
 - **Runtut**: urutan jelas.
 - **Jelas**: tidak ambigu.
 - **Berhenti**: ada akhirnya.
-- **Memiliki input/output** yang terdefinisi.
-- **Bisa diulang** dan memberi hasil yang konsisten untuk input sama.
+- **Input/output jelas**: apa yang masuk, apa hasilnya.
+- **Bisa diulang**: input sama memberi hasil yang konsisten.
 
-Contoh algoritma mencari buku di perpustakaan:
+**Contoh (langkah biasa): mencari buku di perpustakaan**
 
 ```text
 1. Tentukan judul atau penulis buku.
@@ -137,7 +148,7 @@ Contoh algoritma mencari buku di perpustakaan:
 8. Selesai.
 ```
 
-Contoh dalam pseudocode:
+**Contoh (pseudocode):**
 
 ```text
 MULAI
@@ -152,14 +163,20 @@ SELESAI
 
 ![Empat syarat algoritma (runtut, jelas, berhenti, input/output) dan contoh algoritma mencari buku dengan tiga kasus uji](/images/artikel/berpikir-komputasional-4-pilar/algoritma-syarat.svg)
 
-### 6. Studi kasus: menyusun jadwal belajar
+**Coba sendiri:** tulis 5 langkah algoritma untuk "menentukan apakah angka genap atau ganjil".
 
-**Masalah**: "Buat jadwal belajar mingguan supaya tidak menumpuk di hari ujian."
+## Studi kasus: menyusun jadwal belajar
 
-- **Dekomposisi**: daftar mata pelajaran, tenggat, waktu kosong, durasi tiap sesi.
-- **Pola**: pelajaran yang butuh latihan soal lebih banyak daripada yang hanya membaca; minggu dengan dua ujian butuh porsi lebih.
-- **Abstraksi**: abaikan jam bangun dan jadwal makan; fokus pada blok waktu belajar kosong dan tenggat.
-- **Algoritma**:
+**Masalah:** "Buat jadwal belajar mingguan supaya tidak menumpuk di hari ujian."
+
+| Pilar | Cara memakainya |
+|---|---|
+| **Dekomposisi** | Daftar mata pelajaran, tenggat, waktu kosong, durasi tiap sesi. |
+| **Pola** | Pelajaran yang butuh latihan soal biasanya perlu waktu lebih banyak; minggu dengan dua ujian butuh porsi lebih. |
+| **Abstraksi** | Abaikan detail tidak penting (mis. warna pulpen); fokus pada blok waktu belajar dan tenggat. |
+| **Algoritma** | Susun langkah dari "tulis tenggat" sampai "cek & ubah jadwal". |
+
+**Algoritma jadwal:**
 
 ```text
 1. Tulis semua tenggat minggu ini.
@@ -173,55 +190,52 @@ SELESAI
 
 ![Empat kolom pilar pada kasus jadwal belajar: dekomposisi data, pola prioritas, abstraksi detail penting, dan algoritma penyusunan](/images/artikel/berpikir-komputasional-4-pilar/contoh-terpadu.svg)
 
-Perhatikan: keempat pilar bekerja bersama, bukan terpisah.
+**Yang perlu diperhatikan:** keempat pilar bekerja bersama, bukan terpisah.
 
-### 7. Mengapa ini fondasi Informatika?
+## Cek pemahaman cepat
 
-Kelak kamu akan belajar:
+Jawab singkat:
 
-- pemrograman (algoritma diterjemahkan ke kode),
-- data (pola dan abstraksi),
-- jaringan (dekomposisi sistem),
-- AI (pola dari data, abstraksi model),
-- keamanan (memecah risiko, membedakan detail penting).
+1. Kamu memecah tugas besar jadi daftar kecil. Itu pilar apa?
+2. Kamu mengabaikan detail tidak penting di peta. Itu pilar apa?
+3. Kamu menulis langkah berurutan yang punya akhir. Itu pilar apa?
+4. Kamu melihat soal tipe sama selalu pakai cara sama. Itu pilar apa?
 
-Berpikir komputasional adalah bahasa dasar untuk semuanya.
+<details>
+<summary>Jawaban</summary>
 
-### 8. Miskonsepsi umum
+1. Dekomposisi. 2. Abstraksi. 3. Algoritma. 4. Pengenalan pola.
+
+</details>
+
+## Miskonsepsi umum
 
 | Miskonsepsi | Kenyataannya |
 |---|---|
-| "Berpikir komputasional = coding" | Coding adalah salah satu penerapannya; pilar bisa dipakai tanpa komputer |
-| "Abstraksi berarti karya abstrak / seni" | Abstraksi berarti menyederhanakan dengan menyembunyikan detail tidak penting |
-| "Algoritma harus ditulis dalam bahasa pemrograman" | Algoritma bisa berupa langkah biasa atau pseudocode |
-| "Pola selalu benar" | Pola harus diuji; bisa menyesatkan |
-| "Dekomposisi berarti membagi apa saja" | Bagian harus saling terkait dan bisa diselesaikan |
-| "Hanya untuk pelajaran komputer" | Dipakai di sains, bahasa, sejarah, matematika, dan kehidupan |
+| "Berpikir komputasional = coding" | Coding adalah salah satu penerapannya; pilar bisa dipakai tanpa komputer. |
+| "Abstraksi berarti karya abstrak / seni" | Abstraksi berarti menyederhanakan dengan menyembunyikan detail tidak penting. |
+| "Algoritma harus bahasa pemrograman" | Algoritma bisa berupa langkah biasa atau pseudocode. |
+| "Pola selalu benar" | Pola harus diuji; bisa menyesatkan. |
+| "Dekomposisi berarti membagi apa saja" | Bagian harus saling terkait dan bisa diselesaikan. |
+| "Hanya untuk pelajaran komputer" | Dipakai di sains, bahasa, sejarah, matematika, dan kehidupan. |
 
 ## Latihan
 
-### Latihan 1: sortir sampah
+### Latihan 1: Sortir sampah
+Buat tabel 4 pilar untuk masalah "membuat program memilah sampah".
 
-Pecah masalah "membuat program memilah sampah" dengan 4 pilar dalam tabel.
+### Latihan 2: Cari pola
+Data nilai: `[70, 75, 80, 85, 90]`. Pola apa yang terlihat? Apa prediksi nilai berikutnya? Apakah aman disimpulkan? (tulis alasan singkat)
 
-### Latihan 2: cari pola
-
-Data nilai: `[70, 75, 80, 85, 90]`. Pola apa yang terlihat? Apa yang bisa diprediksi untuk nilai berikutnya? Apakah aman disimpulkan?
-
-### Latihan 3: abstraksi
-
-Tentukan 3 informasi penting dan 3 detail tidak penting untuk aplikasi "pengingat ujian":
-
+### Latihan 3: Abstraksi
+Pilih 3 informasi penting dan 3 tidak penting untuk aplikasi "pengingat ujian":
 - nama ujian, jam tidur, tanggal ujian, warna sepatu, ruang ujian, jumlah halaman buku.
 
-### Latihan 4: algoritma
+### Latihan 4: Algoritma
+Tulis algoritma langkah-demi-langkah untuk menentukan apakah sebuah angka genap/ganjil.
+**Syarat:** ada input, ada keputusan, ada output, ada langkah "Selesai".
 
-Tulis algoritma langkah-demi-langkah untuk:
-
-- menentukan apakah sebuah angka genap/ganjil, atau
-- mengurutkan tiga angka dari terkecil.
-
-### Latihan 5: cari kesalahan algoritma
+### Latihan 5: Cari kesalahan algoritma
 
 ```text
 1. Mulai
@@ -273,9 +287,10 @@ Rubrik sederhana:
 
 ## Ringkasan
 
-- Berpikir komputasional = memahami masalah kompleks dan menyusun solusi yang bisa dipahami manusia/komputer.
-- Empat pilar: dekomposisi, pengenalan pola, abstraksi, algoritma.
-- Keempatnya bekerja bersama, seperti empat kaki meja.
-- Abstraksi = fokus pada hal penting, bukan seni abstrak.
-- Algoritma = langkah runtut, jelas, dan berhenti.
-- Bukan hanya untuk coding: berguna di semua pelajaran dan kehidupan.
+- Berpikir komputasional = cara memahami masalah rumit lalu menyusun solusinya secara teratur.
+- 4 pilar: **dekomposisi** (pecah), **pola** (cari kemiripan), **abstraksi** (fokus hal penting), **algoritma** (langkah jelas).
+- Keempatnya dipakai bersama, bukan terpisah.
+- Kamu sudah paham dasarnya kalau bisa memecah masalah, menemukan pola, memilih informasi penting, dan menulis langkah yang runtut serta berhenti.
+
+<!-- Referensi dirender otomatis dari frontmatter sumber (heading Referensi/References).
+     Jangan menulis ## Referensi atau daftar referensi manual di body. -->

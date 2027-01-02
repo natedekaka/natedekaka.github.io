@@ -31,6 +31,12 @@ Is AI "lying"? The word is in quotes because there is a difference from human ly
 
 This phenomenon is called **AI hallucination**: an answer that sounds fluent and confident but is wrong or ungrounded. This article explains the causes in plain language, how to detect them, and the critical habits students and teachers can use with ChatGPT, Claude, Gemini, or similar tools in class.
 
+## 1-minute summary
+
+- AI can be wrong with **high confidence** (not because it intends to deceive).
+- The most common failure points: **citations, links, precise numbers, names, dates, and rare facts**.
+- Safe rule: **treat AI answers as a draft**, then check important claims against original sources.
+
 ![Illustration: a confident AI answer with a book citation, then a verification panel that finds the source does not exist](/images/artikel/ai-hallucination-mengapa-ai-bohong/cover.svg)
 
 ## Learning goals
@@ -206,6 +212,16 @@ These prompts help, but they do not eliminate hallucination. Verification stays 
 - Acknowledge AI use when your school asks for it.
 - The human who signs the work is still responsible.
 
+## Safe use for schoolwork (quick steps)
+
+1. **Ask for a draft**, not a final source.
+2. **Ask for a list of key claims** (numbers, names, dates, citations).
+3. **Check 1–2 highest-risk claims** against original sources (textbook/official document/trusted site).
+4. **Fix or remove** claims that are not supported.
+5. **Write in your own words** and cite sources you actually checked.
+
+**School example:** AI gives a history summary with a year and a book title. You check the year in a textbook/official document, then check the book title in a catalog. If it cannot be found, do not use it.
+
 ## Short practice
 
 ### Exercise 1: Which claim should be checked first?
@@ -264,10 +280,10 @@ Add: claim separation, table format, a ban on inventing links, and a request to 
 
 ## Summary
 
-- Hallucination = a plausible but wrong/ungrounded answer, not deliberate lying.
-- Causes: text prediction, imperfect data, rare facts, weak grounding, and evaluations that encourage guessing.
-- It happens most with citations, numbers, names, links, and rare details.
-- Fluency and confidence scores are not proof of truth.
-- Detection = mark claims, open original sources, compare, label.
-- Prompts asking for uncertainty and sources help, but human verification is still required.
-- In class: AI is a draft, not a final source.
+- Hallucination = a plausible but wrong/ungrounded answer; not deliberate lying.
+- Main cause: AI predicts text, it does not verify truth against sources.
+- Highest-risk errors: citations, links, numbers, names, dates, rare facts.
+- Fluency is **not** proof of truth.
+- Safe habit: treat as draft → check key claims → use original sources → rewrite in your own words.
+
+**You got it if:** you can point to 1 claim in an AI answer and prove it true/false using an original source.
