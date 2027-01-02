@@ -268,6 +268,12 @@ Write one personal rule for yourself, for example: *"I will not forward anything
 
 *Access note: A digital literacy video on recognizing manipulated images/videos (relevant to deepfake and misinformation). The video is in Indonesian but the concept matches. Video checked 2026-12-29, playable via the YouTube player (`youtube-nocookie` privacy domain). Title/channel may change.*
 
+## Check your result
+
+- [ ] I checked the original source before believing/sharing.
+- [ ] I know common hoax/deepfake signs.
+- [ ] I did not spread unverified content.
+
 ## Summary
 
 - Fake news and deepfakes cannot always be recognized by appearance. Start with source and context.

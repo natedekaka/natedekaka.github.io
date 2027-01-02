@@ -207,6 +207,12 @@ Kalau jawabannya “belum”, jangan copy dulu.
 4. Setelah dapat jawaban/pemahaman, tutup AI dan jelaskan ulang dengan kata sendiri.
 5. Cek 1 fakta/istilah ke buku atau sumber terpercaya.
 
+## Cek hasil
+
+- [ ] Aku mencoba memahami dulu sebelum minta jawaban langsung.
+- [ ] Pertanyaanku ke AI spesifik (bukan “jawabkan semuanya”).
+- [ ] Aku bisa menjelaskan ulang hasilnya dengan kata-kataku sendiri.
+
 ## Ringkasan
 
 Bertanya ke AI tidak otomatis membuat malas berpikir. Yang berbahaya adalah memakai AI sebagai jalan pintas jawaban. Pakai AI sebagai pelatih: coba dulu, kirim usahamu, minta petunjuk bertahap, minta diuji, lalu jelaskan ulang dan cek faktanya. Dengan cara ini, AI membantu otak bekerja lebih baik—bukan menggantikannya.

@@ -208,6 +208,12 @@ If the answer is "not yet", don't copy it yet.
 4. After you get understanding, close AI and explain it back in your own words.
 5. Check 1 fact/term against a book or trusted source.
 
+## Check your result
+
+- [ ] I tried to understand first before asking for a direct answer.
+- [ ] My AI question was specific (not “answer everything”).
+- [ ] I can explain the result again in my own words.
+
 ## Summary
 
 Asking AI does not automatically make you lazy to think. What is dangerous is using AI as a shortcut for answers. Use AI as a coach: try first, send your attempt, ask for step-by-step hints, ask to be quizzed, then explain back and check facts. This way, AI helps your brain work better—not replace it.

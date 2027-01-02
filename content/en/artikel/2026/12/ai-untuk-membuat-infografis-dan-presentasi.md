@@ -344,6 +344,12 @@ After the critique, fix it yourself. Compare with the first version.
 | "Valid data means the visual is honest" | Scale, color, and truncated axes can mislead |
 | "Alt text can just say 'image'" | Alt text must convey the image's content and function |
 
+## Check your result
+
+- [ ] The infographic/slide has one clear main message.
+- [ ] Facts, numbers, and terms were checked (not just trusted from AI output).
+- [ ] The design is readable (not too much text, enough contrast).
+
 ## Summary
 
 - Start with the message, then data, then visual. Do not start with "make slides".

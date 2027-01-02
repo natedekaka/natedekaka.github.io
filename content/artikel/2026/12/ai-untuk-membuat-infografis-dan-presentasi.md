@@ -343,6 +343,12 @@ Setelah mendapat kritik, perbaiki sendiri. Bandingkan hasilnya dengan versi awal
 | "Data valid, jadi visual pasti jujur" | Skala, warna, dan potongan sumbu bisa menyesatkan |
 | "Alt text cukup ditulis 'gambar'" | Alt text harus menyampaikan isi dan fungsi gambar |
 
+## Cek hasil
+
+- [ ] Infografis/slide punya 1 pesan utama yang jelas.
+- [ ] Fakta, angka, dan istilah sudah dicek (bukan hanya percaya output AI).
+- [ ] Desain mudah dibaca (teks tidak terlalu padat, kontras cukup).
+
 ## Ringkasan
 
 - Mulai dari pesan, lalu data, baru visual. Jangan mulai dari "buatkan slide".

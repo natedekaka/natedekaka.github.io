@@ -186,6 +186,12 @@ Take 1 non-confidential PDF (for example a public lesson module), then:
 
 *Access note: video checked 2026-12-29 (English language; the steps are directly relevant to the practice of uploading a PDF, asking about document content, and requesting summary/extraction). Gemini's interface may change over time. The video is played via the `youtube-nocookie` privacy domain by the site; content may change or become unavailable over time.*
 
+## Check your result
+
+- [ ] My question points to a clear section/topic in the PDF.
+- [ ] The AI answer was checked against the original page/source in the PDF.
+- [ ] I noted key points, not just copied the AI answer.
+
 ## Summary
 
 - AI can help navigate a long PDF quickly, especially for specific questions.

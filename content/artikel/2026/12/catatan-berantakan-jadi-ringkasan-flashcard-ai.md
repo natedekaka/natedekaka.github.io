@@ -41,7 +41,13 @@ Setelah mengikuti praktik ini, kamu dapat:
 
 ## Konsep inti
 
-### Ringkasan vs flashcard
+### Cek hasil
+
+- [ ] Ringkasan menangkap poin utama catatan (tidak ada yang penting hilang).
+- [ ] Flashcard jelas (pertanyaan-jawaban singkat).
+- [ ] Aku menguji diri sendiri dengan flashcard, bukan hanya membacanya.
+
+## Ringkasan vs flashcard
 
 Keduanya berguna, tapi fungsinya beda:
 

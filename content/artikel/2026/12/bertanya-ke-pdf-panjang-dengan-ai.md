@@ -154,7 +154,13 @@ Buat tabel: topik, poin utama Bab 2, poin utama Bab 3, perbedaan.
 Sertakan nomor halaman untuk tiap poin.
 ```
 
-### Ringkasan bab untuk belajar
+### Cek hasil
+
+- [ ] Pertanyaanku merujuk bagian/topik yang jelas di PDF.
+- [ ] Jawaban AI sudah dicek ke halaman/sumber asli di PDF.
+- [ ] Aku mencatat poin penting, bukan hanya menyalin jawaban AI.
+
+## Ringkasan bab untuk belajar
 
 ```text
 Buat ringkasan Bab 4 untuk siswa SMA.

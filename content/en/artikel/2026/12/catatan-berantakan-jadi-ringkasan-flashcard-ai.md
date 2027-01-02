@@ -42,7 +42,13 @@ After completing this practice, you will be able to:
 
 ## Core concept
 
-### Summary vs flashcards
+### Check your result
+
+- [ ] The summary captures the main points (nothing important missing).
+- [ ] Flashcards are clear (short question-answer).
+- [ ] I tested myself with the flashcards, not just read them.
+
+## Summary vs flashcards
 
 Both are useful, but they serve different purposes:
 

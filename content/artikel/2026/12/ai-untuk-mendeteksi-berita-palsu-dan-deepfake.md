@@ -267,6 +267,12 @@ Tulis satu aturan pribadi untuk dirimu, misalnya: *"Saya tidak meneruskan apa pu
 
 *Catatan akses: Video edukasi literasi digital tentang mengenali manipulasi gambar/video (relevan untuk topik deepfake dan misinformasi). Video diperiksa 2026-12-29, dapat diputar lewat pemutar YouTube (domain privasi `youtube-nocookie`). Judul/kanal bisa berubah.*
 
+## Cek hasil
+
+- [ ] Aku mengecek sumber asli sebelum percaya/membagikan konten.
+- [ ] Aku tahu tanda-tanda hoaks/deepfake yang umum.
+- [ ] Aku tidak ikut menyebarkan konten yang belum terverifikasi.
+
 ## Ringkasan
 
 - Berita palsu dan deepfake tidak selalu bisa dikenali dari tampilannya. Mulailah dari sumber dan konteks.
