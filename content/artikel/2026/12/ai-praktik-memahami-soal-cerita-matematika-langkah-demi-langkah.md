@@ -222,6 +222,12 @@ Gunakan aturan:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Introducing ChatGPT Study Mode" - OpenAI (terverifikasi lewat oEmbed). Video relevan dengan pendekatan belajar langkah demi langkah (memandu proses, bukan hanya memberi jawaban). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Aku paham apa yang diketahui dan yang ditanya.
+- [ ] Aku bisa menjelaskan langkah penyelesaian, bukan cuma jawaban akhir.
+- [ ] Hasil akhir sudah dicek masuk akal (satuan/angka).
+
 ## Ringkasan
 
 - Soal cerita lebih mudah dipahami jika dipecah jadi: diketahui, ditanyakan, rencana, cek.

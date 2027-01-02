@@ -220,6 +220,12 @@ Start with "Tell me about yourself."
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Talking about restaurants 🍽️👨‍🍳🥗 Real Easy English" - BBC Learning English (verified via oEmbed). Relevant for conversation examples and phrases when talking about/ordering at a restaurant. Title/provider/availability may change.
 
+## Check your result
+
+- [ ] I practiced conversation at my level/goal.
+- [ ] I understood the AI's corrections (not just copied them).
+- [ ] I noted new vocabulary and tried using it again.
+
 ## Summary
 
 - AI can be a safe English conversation practice partner you can repeat with.

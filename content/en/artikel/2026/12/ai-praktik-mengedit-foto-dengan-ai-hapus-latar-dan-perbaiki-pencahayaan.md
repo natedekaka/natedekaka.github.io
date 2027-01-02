@@ -185,6 +185,12 @@ This is where AI feels fast.
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Seri AITalks: AI How: Canva AI" - SABDA Alkitab (verified via oEmbed). The video is relevant as an introduction to Canva AI features including photo editing (not an official Kemendikdasmen/official Canva channel). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] The edit looks natural (no weird artifacts around edges).
+- [ ] Background/lighting fits the need without changing the photo's facts.
+- [ ] The original photo is kept and you have permission to use it.
+
 ## Summary
 
 - AI can help clean up school activity photos: clearer lighting, cleaner background.

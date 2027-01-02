@@ -214,6 +214,12 @@ Aturan:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Excel Crash Course - Data Cleaning in Excel - Microsoft Excel Tutorial" - Simon Sez IT (terverifikasi lewat oEmbed). Video relevan sebagai contoh pembersihan data di Excel (bukan kanal resmi Microsoft). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Data duplikat/kosong/format sudah diperbaiki sesuai aturan.
+- [ ] Perubahan dicek di file salinan (data asli aman).
+- [ ] Rumus/langkah pembersihan bisa dipakai ulang.
+
 ## Ringkasan
 
 - AI sangat membantu menulis rumus pembersihan data, terutama jika kamu jelaskan konteksnya dengan jelas.

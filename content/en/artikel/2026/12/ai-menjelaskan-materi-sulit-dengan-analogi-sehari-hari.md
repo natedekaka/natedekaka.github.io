@@ -179,6 +179,12 @@ If AI gives doubtful facts (numbers, years, rules, quotes), label it `Needs veri
 4. Rewrite the real concept explanation in 3 sentences.
 5. Compare with your book/teacher notes.
 
+## Check your result
+
+- [ ] The analogy helped me grasp the core concept.
+- [ ] I know the analogy's limits (where it differs from the real concept).
+- [ ] I can explain the concept again in my own words.
+
 ## Summary
 
 AI can help explain difficult topics with everyday analogies so they are easier to picture. The key is a clear prompt: state the concept, level, ask for an analogy, and always ask for analogy limits and a re-explanation of the real concept. Use AI as a bridge to understanding, then confirm correctness with lesson sources.

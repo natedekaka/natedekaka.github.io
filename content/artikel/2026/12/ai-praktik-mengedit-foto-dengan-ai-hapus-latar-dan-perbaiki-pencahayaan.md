@@ -184,6 +184,12 @@ Ini bagian AI yang paling terasa cepat.
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Seri AITalks: AI How: Canva AI" - SABDA Alkitab (terverifikasi lewat oEmbed). Video relevan sebagai pengenalan fitur AI Canva termasuk edit foto (bukan kanal resmi Kemendikdasmen/Canva resmi). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Hasil edit terlihat natural (tidak ada artefak aneh di tepi objek).
+- [ ] Latar/pencahayaan sudah sesuai kebutuhan, bukan mengubah fakta foto.
+- [ ] Foto asli disimpan dan kamu punya izin pakai foto tersebut.
+
 ## Ringkasan
 
 - AI bisa membantu merapikan foto kegiatan sekolah: pencahayaan lebih jelas, latar lebih bersih.

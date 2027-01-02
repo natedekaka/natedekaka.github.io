@@ -223,6 +223,12 @@ Use these rules:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Introducing ChatGPT Study Mode" - OpenAI (verified via oEmbed). The video is relevant to step-by-step learning (guiding the process, not just giving an answer). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] I understand what's given and what's asked.
+- [ ] I can explain the steps, not just the final answer.
+- [ ] The final result makes sense (units/numbers).
+
 ## Summary
 
 - Word problems are easier when broken into: known, asked, plan, check.

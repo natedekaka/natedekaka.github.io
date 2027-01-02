@@ -219,6 +219,12 @@ Start with "Tell me about yourself."
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Talking about restaurants 🍽️👨‍🍳🥗 Real Easy English" - BBC Learning English (terverifikasi lewat oEmbed). Video relevan untuk contoh percakapan dan frasa saat membicarakan/memesan di restoran. Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Aku berlatih percakapan sesuai level/tujuan.
+- [ ] Koreksi AI aku pahami (bukan sekadar disalin).
+- [ ] Ada kosakata baru yang aku catat dan coba pakai ulang.
+
 ## Ringkasan
 
 - AI bisa jadi partner latihan percakapan bahasa Inggris yang aman untuk dicoba berulang.

@@ -215,6 +215,12 @@ Rules:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Excel Crash Course - Data Cleaning in Excel - Microsoft Excel Tutorial" - Simon Sez IT (verified via oEmbed). Relevant as an Excel data-cleaning example (not an official Microsoft channel). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] Duplicates/blanks/formats were fixed by the agreed rules.
+- [ ] Changes were checked on a copy (original data is safe).
+- [ ] The cleanup formula/steps can be reused.
+
 ## Summary
 
 - AI is very helpful for writing data-cleaning formulas when you explain the context clearly.

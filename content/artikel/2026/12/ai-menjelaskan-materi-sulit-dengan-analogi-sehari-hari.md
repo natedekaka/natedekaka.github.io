@@ -178,6 +178,12 @@ Kalau AI memberi fakta yang ragu (angka, tahun, aturan, kutipan), beri label `Pe
 4. Tulis ulang penjelasan konsep aslinya dalam 3 kalimat.
 5. Cocokkan dengan buku/catatan guru.
 
+## Cek hasil
+
+- [ ] Analogi membantu paham konsep intinya.
+- [ ] Aku tahu batas analogi (bagian yang tidak sama dengan konsep asli).
+- [ ] Aku bisa menjelaskan ulang konsep dengan kata-kataku sendiri.
+
 ## Ringkasan
 
 AI bisa membantu menjelaskan materi sulit dengan analogi sehari-hari agar lebih mudah dibayangkan. Kuncinya ada pada prompt yang jelas: sebutkan konsep, level, minta analogi, lalu wajib minta batas analogi dan penjelasan ulang konsep aslinya. Gunakan AI sebagai jembatan pemahaman, lalu pastikan kebenarannya dengan sumber pelajaran.
