@@ -44,6 +44,10 @@ print(luas_persegi(5))   # 25
 
 Kamu menulis rumusnya sekali, lalu memakainya untuk angka berapa pun.
 
+## Kenapa ini penting?
+
+Fungsi membuat kode lebih rapi, mudah dibaca, mudah diuji, dan mudah diperbaiki. Ini bekal penting sebelum masuk ke proyek Python yang lebih besar.
+
 ![Ilustrasi fungsi sebagai mesin: argumen 5 masuk, kode luas persegi diproses, lalu hasil 25 keluar](/images/artikel/dasar-pemrograman-python-pemula-bagian-4/cover.svg)
 
 ## Tujuan belajar
@@ -270,10 +274,23 @@ Jangan memecah hanya supaya "terlihat canggih". Satu fungsi, satu tugas.
 
 ## Praktik di Google Colab
 
-1. Buka `https://colab.research.google.com/`.
-2. Klik **New notebook**.
-3. Tulis definisi fungsi di satu sel, panggil di sel berikutnya.
-4. Tekan **Shift + Enter** setiap sel.
+1. Buka `https://colab.research.google.com/` → **New notebook**.
+2. Tulis definisi fungsi di satu sel, panggil di sel berikutnya.
+3. Tekan **Shift + Enter**.
+
+**Coba dulu (hasil yang diharapkan):**
+
+```python
+def luas_persegi(sisi):
+    return sisi * sisi
+
+print(luas_persegi(4))
+print(luas_persegi(7))
+```
+
+Output yang diharapkan: `16` lalu `49`.
+
+**Kalau hasilnya `None`:** cek apakah fungsi memakai `return` (bukan hanya `print`).
 
 ## Contoh program: rapor dengan fungsi
 
@@ -440,6 +457,13 @@ AI boleh dipakai untuk menjelaskan error atau meminta contoh fungsi. AI tidak bo
 [Python return statement](https://www.youtube.com/watch?v=ZnBQfF5JFDM)
 
 *Video: Bro Code via YouTube, 3:30. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Aku bisa membuat fungsi dengan `def` dan memanggilnya.
+- [ ] Aku bisa menjelaskan beda `print()` dan `return`.
+- [ ] Aku bisa membuat fungsi yang menerima list dan mengembalikan hasil.
+- [ ] Aku tahu kenapa variabel di dalam fungsi bersifat lokal.
 
 ## Ringkasan
 

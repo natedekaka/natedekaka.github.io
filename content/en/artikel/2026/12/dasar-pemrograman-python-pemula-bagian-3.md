@@ -42,6 +42,10 @@ Two main tools:
 
 Both are simple but appear everywhere in real work: adding scores, computing averages, finding the highest value, or checking every item.
 
+## Why does this matter?
+
+Without loops and lists, a program can only handle 1-2 pieces of data. With these two tools, your program can process many values at once (a class of scores, a shopping list, or survey results).
+
 ![Illustration: for and while code in an editor, a circular loop diagram, and a list of three numbers with its final total](/images/artikel/dasar-pemrograman-python-pemula-bagian-3/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian (for example `print(f"Siswa {i}")`). The logic is the same; translate them if you prefer.
@@ -266,11 +270,23 @@ Fill the table as the loop runs. It is the best way to find bugs.
 
 ## Practice in Google Colab
 
-1. Open `https://colab.research.google.com/`.
-2. Click **New notebook**.
-3. Paste an example and press **Shift + Enter**.
-4. Change it slightly (values, count), run again, and observe.
-5. For a `while` that never stops, press **Stop**.
+1. Open `https://colab.research.google.com/` → **New notebook**.
+2. Paste an example and press **Shift + Enter**.
+3. Change it slightly (values, count), run again, and observe.
+
+**Try this first (expected result):**
+
+```python
+nilai = [80, 90, 70]
+total = 0
+for n in nilai:
+    total += n
+print(total)
+```
+
+Expected output: `240`.
+
+**If a `while` never stops:** press **Stop** in Colab, then check the loop condition.
 
 ## Small example programs
 
@@ -451,6 +467,13 @@ AI may be used to explain errors or ask for hints. AI must not be used to copy a
 [Python Tutorial for Beginners 4: Lists, Tuples, and Sets](https://www.youtube.com/watch?v=W8KRzm-HUcc)
 
 *Video: Corey Schafer via YouTube, 29:04. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] I can explain the difference between `for` and `while`.
+- [ ] I understand `range(a, b)` stops at `b-1`.
+- [ ] I can sum a list using the accumulator pattern.
+- [ ] I can stop a `while` correctly (no infinite loop).
 
 ## Summary
 

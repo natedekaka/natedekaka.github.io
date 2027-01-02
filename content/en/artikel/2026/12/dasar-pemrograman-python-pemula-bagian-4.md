@@ -45,6 +45,10 @@ print(luas_persegi(5))   # 25
 
 You write the formula once, then use it for any number.
 
+## Why does this matter?
+
+Functions make code cleaner, easier to read, easier to test, and easier to fix. This is an important foundation before larger Python projects.
+
 ![Illustration of a function as a machine: argument 5 goes in, the square-area code runs, and result 25 comes out](/images/artikel/dasar-pemrograman-python-pemula-bagian-4/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian. The logic is the same; translate them if you prefer.
@@ -273,10 +277,23 @@ Do not split just to look clever. One function, one job.
 
 ## Practice in Google Colab
 
-1. Open `https://colab.research.google.com/`.
-2. Click **New notebook**.
-3. Write a function definition in one cell, call it in the next.
-4. Press **Shift + Enter** for each cell.
+1. Open `https://colab.research.google.com/` → **New notebook**.
+2. Write a function definition in one cell, call it in the next.
+3. Press **Shift + Enter**.
+
+**Try this first (expected result):**
+
+```python
+def luas_persegi(sisi):
+    return sisi * sisi
+
+print(luas_persegi(4))
+print(luas_persegi(7))
+```
+
+Expected output: `16` then `49`.
+
+**If you get `None`:** check whether the function uses `return` (not just `print`).
 
 ## Example program: report card with functions
 
@@ -443,6 +460,13 @@ AI may be used to explain errors or ask for function examples. AI must not be us
 [Python return statement](https://www.youtube.com/watch?v=ZnBQfF5JFDM)
 
 *Video: Bro Code via YouTube, 3:30. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] I can create a function with `def` and call it.
+- [ ] I can explain the difference between `print()` and `return`.
+- [ ] I can make a function that takes a list and returns a result.
+- [ ] I know why variables inside a function are local.
 
 ## Summary
 

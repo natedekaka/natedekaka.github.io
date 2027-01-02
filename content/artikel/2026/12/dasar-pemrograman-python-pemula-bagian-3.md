@@ -41,6 +41,10 @@ Dua alat utamanya:
 
 Keduanya sederhana, tetapi sangat sering muncul di dunia nyata: menjumlahkan nilai, menghitung rata-rata, mencari data tertinggi, atau memeriksa setiap item.
 
+## Kenapa ini penting?
+
+Tanpa perulangan dan list, program hanya bisa menangani 1-2 data. Dengan dua alat ini, programmu bisa memproses banyak data sekaligus (nilai satu kelas, daftar belanja, atau hasil survei).
+
 ![Ilustrasi: kode for dan while di editor, diagram loop melingkar, dan list berisi tiga angka dengan total akhirnya](/images/artikel/dasar-pemrograman-python-pemula-bagian-3/cover.svg)
 
 ## Tujuan belajar
@@ -263,11 +267,23 @@ Isi tabel saat loop berjalan. Ini cara terbaik menemukan bug.
 
 ## Praktik di Google Colab
 
-1. Buka `https://colab.research.google.com/`.
-2. Klik **New notebook**.
-3. Salin contoh, tekan **Shift + Enter**.
-4. Ubah sedikit (nilai, jumlah), jalankan lagi, dan amati.
-5. Untuk `while` yang tak berhenti, tekan tombol **Stop**.
+1. Buka `https://colab.research.google.com/` → **New notebook**.
+2. Salin contoh, tekan **Shift + Enter**.
+3. Ubah sedikit (nilai, jumlah), jalankan lagi, dan amati.
+
+**Coba dulu (hasil yang diharapkan):**
+
+```python
+nilai = [80, 90, 70]
+total = 0
+for n in nilai:
+    total += n
+print(total)
+```
+
+Output yang diharapkan: `240`.
+
+**Kalau `while` tidak berhenti:** tekan tombol **Stop** di Colab, lalu cek kondisi loop-nya.
 
 ## Contoh program kecil
 
@@ -448,6 +464,13 @@ AI boleh dipakai untuk menjelaskan error atau meminta petunjuk. AI tidak boleh d
 [Python Tutorial for Beginners 4: Lists, Tuples, and Sets](https://www.youtube.com/watch?v=W8KRzm-HUcc)
 
 *Video: Corey Schafer via YouTube, 29:04. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Aku bisa menjelaskan beda `for` dan `while`.
+- [ ] Aku paham `range(a, b)` berhenti di `b-1`.
+- [ ] Aku bisa menjumlahkan isi list dengan pola akumulator.
+- [ ] Aku bisa menghentikan `while` dengan benar (tidak infinite loop).
 
 ## Ringkasan
 

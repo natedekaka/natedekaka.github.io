@@ -40,6 +40,10 @@ That needs three things:
 
 All exercises run in **Google Colab**, just like Part 1. There are no loops (`for`/`while`) in this part; those come in Part 3.
 
+## Why does this matter?
+
+Almost every program needs decisions: pass/fail, discount/normal price, valid/invalid input. With `if/elif/else` and Boolean logic, your program starts to "think" based on conditions.
+
 ![Illustration: if/elif/else code in an editor and the decision path beside it, ending at grade B](/images/artikel/dasar-pemrograman-python-pemula-bagian-2/cover.svg)
 
 > Note: code comments and sample strings stay in Indonesian (for example `print("genap")`). The logic is the same; translate them if you prefer.
@@ -260,11 +264,24 @@ Notice: text comparison is **case-sensitive**. `"Siswa"` is not equal to `"siswa
 
 ## Practice in Google Colab
 
-1. Open `https://colab.research.google.com/`.
-2. Click **New notebook**.
-3. Paste an example into a cell and press **Shift + Enter**.
-4. For `input()`, type when the box appears, then press Enter.
-5. Change values, rerun, and observe.
+### Quick steps
+1. Open `https://colab.research.google.com/` → **New notebook**.
+2. Paste an example into a cell and press **Shift + Enter**.
+3. For `input()`, type a value then press Enter.
+
+**Try this first (check the result):**
+
+```python
+nilai = int(input("Nilai: "))
+if nilai >= 75:
+    print("Lulus")
+else:
+    print("Belum lulus")
+```
+
+**Expected result:** entering `80` shows `Lulus`; entering `60` shows `Belum lulus`.
+
+**If you get an error:** check that the input was converted with `int()` and indentation after `if/else` is correct.
 
 ## Interactive exercises
 
@@ -414,6 +431,13 @@ AI may be used to explain errors, request examples, or generate questions. AI mu
 [Python Booleans](https://www.youtube.com/watch?v=9OK32jb_TdI)
 
 *Video: Socratica via YouTube, 4:39. Accessed 2026-12-24.*
+
+## Check your understanding
+
+- [ ] I can explain the difference between `/`, `//`, and `%`.
+- [ ] I can write `if/elif/else` with correct indentation.
+- [ ] I can combine conditions with `and`/`or`/`not`.
+- [ ] I test the program with at least 3 different inputs (including edge cases).
 
 ## Summary
 

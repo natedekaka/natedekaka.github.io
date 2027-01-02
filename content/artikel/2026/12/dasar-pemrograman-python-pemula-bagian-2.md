@@ -39,6 +39,10 @@ Untuk itu kita butuh tiga hal:
 
 Semua latihan bisa dijalankan di **Google Colab**, sama seperti Bagian 1. Tidak ada perulangan (`for`/`while`) di bagian ini; itu kita bahas di Bagian 3.
 
+## Kenapa ini penting?
+
+Hampir semua program butuh keputusan: lulus/tidak, diskon/normal, input valid/tidak. Dengan `if/elif/else` dan logika Boolean, programmu mulai "berpikir" berdasarkan kondisi.
+
 ![Ilustrasi: kode if/elif/else di editor dan jalur keputusan di sampingnya, berakhir pada predikat B](/images/artikel/dasar-pemrograman-python-pemula-bagian-2/cover.svg)
 
 ## Tujuan belajar
@@ -257,11 +261,24 @@ Perhatikan: perbandingan teks **peka huruf besar-kecil**. `"Siswa"` tidak sama d
 
 ## Praktik di Google Colab
 
-1. Buka `https://colab.research.google.com/`.
-2. Klik **New notebook**.
-3. Salin contoh ke satu sel, tekan **Shift + Enter**.
-4. Untuk `input()`, ketik saat kotak muncul, lalu Enter.
-5. Coba ubah nilai, jalankan ulang, dan amati.
+### Langkah cepat
+1. Buka `https://colab.research.google.com/` → **New notebook**.
+2. Salin contoh ke sel, tekan **Shift + Enter**.
+3. Untuk `input()`, ketik nilai lalu Enter.
+
+**Coba dulu contoh ini (cek hasilnya):**
+
+```python
+nilai = int(input("Nilai: "))
+if nilai >= 75:
+    print("Lulus")
+else:
+    print("Belum lulus")
+```
+
+**Hasil yang diharapkan:** jika kamu isi `80` muncul `Lulus`; jika isi `60` muncul `Belum lulus`.
+
+**Kalau error:** cek apakah input sudah diubah ke `int()` dan indentasi setelah `if/else` sudah benar.
 
 ## Latihan interaktif
 
@@ -411,6 +428,13 @@ AI boleh dipakai untuk menjelaskan error, meminta contoh, atau memberi soal. AI 
 [Python Booleans](https://www.youtube.com/watch?v=9OK32jb_TdI)
 
 *Video: Socratica via YouTube, 4:39. Diakses 2026-12-24.*
+
+## Cek hasil belajarmu
+
+- [ ] Aku bisa menjelaskan beda `/`, `//`, dan `%`.
+- [ ] Aku bisa menulis `if/elif/else` dengan indentasi benar.
+- [ ] Aku bisa menggabungkan kondisi dengan `and`/`or`/`not`.
+- [ ] Aku menguji program dengan minimal 3 input berbeda (termasuk kasus batas).
 
 ## Ringkasan
 
