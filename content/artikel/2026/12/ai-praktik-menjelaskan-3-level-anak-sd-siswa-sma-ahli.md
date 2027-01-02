@@ -205,10 +205,17 @@ Jika semua cek terpenuhi, praktik berhasil. Kalau belum, ulangi dari level yang 
 3. Bandingkan hasil dari dua AI berbeda untuk topik yang sama. Catat perbedaan dan bagian yang perlu diverifikasi.
 4. Buat “catatan 3 level” versimu sendiri: 3 kalimat (SD), 1 paragraf (SMA), 5 istilah kunci (Ahli).
 
+## Cek hasil
+
+- [ ] Aku paham penjelasan level SD dan bisa lanjut ke level SMA/Ahli.
+- [ ] Aku bisa menjelaskan ulang topik dengan kata-kataku sendiri.
+- [ ] Aku sudah menandai bagian yang perlu dicek ke sumber tepercaya.
+
 ## Ringkasan
 
 - Minta AI menjelaskan satu topik sulit dengan **3 level** (Anak SD, Siswa SMA, Ahli) agar pemahaman naik bertahap.
 - Kunci hasil yang bagus ada di prompt: sebutkan level, tujuan, format, dan minta batas penyederhanaan.
 - Jangan berhenti di “terasa paham”; uji dengan menjelaskan ulang dan cek ke sumber tepercaya.
+- Kamu berhasil kalau kamu bisa naik level tanpa kehilangan makna inti topiknya.
 
 *Catatan penulis: contoh topik di artikel ini (pengenalan gambar AI) disederhanakan untuk tujuan belajar. Perlu verifikasi: foto real belum ditambahkan (alasan: topik ini adalah praktik prompting digital/abstrak, bukan objek/perangkat nyata; bukti visual memakai diagram SVG orisinal). Keputusan penggunaan foto real dikonfirmasi ke pengguna sebelum publish.*

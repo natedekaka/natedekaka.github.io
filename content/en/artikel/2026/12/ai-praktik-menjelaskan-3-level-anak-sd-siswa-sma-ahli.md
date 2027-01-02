@@ -206,10 +206,17 @@ If all checks are met, the practice is successful. If not, repeat from the level
 3. Compare results from two different AIs for the same topic. Note the differences and the parts that need verification.
 4. Make your own "3-level notes": 3 sentences (Elementary Kid), 1 paragraph (High School Student), 5 key terms (Expert).
 
+## Check your result
+
+- [ ] I understand the Elementary level and can move to High School/Expert.
+- [ ] I can explain the topic again in my own words.
+- [ ] I marked parts that need checking against trusted sources.
+
 ## Summary
 
 - Ask AI to explain one difficult topic at **3 levels** (Elementary Kid, High School Student, Expert) so understanding builds up gradually.
 - The key to a good result is in the prompt: state the level, goal, format, and ask for the limits of simplification.
 - Don't stop at "feeling like you understand"; test by explaining it again and checking trusted sources.
+- You did it well if you can move up levels without losing the topic's core meaning.
 
 *Author's note: the example topic in this article (AI image recognition) is simplified for learning purposes. Needs verification: real photo not yet added (reason: this topic is a digital/abstract prompting practice, not a real object/device; visual evidence uses original SVG diagrams). The decision on using a real photo was confirmed with the user before publishing.*

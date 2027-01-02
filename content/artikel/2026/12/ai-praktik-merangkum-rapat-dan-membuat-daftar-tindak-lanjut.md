@@ -188,9 +188,17 @@ Catatan rapat:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "How to Write Meeting Minutes With Clear Decisions and Action Items" - The EA Workflow Desk (terverifikasi lewat oEmbed). Video relevan untuk struktur notulen, keputusan, dan action items (PIC/tenggat). Judul/penyedia/ketersediaan dapat berubah.
 
+## Cek hasil
+
+- [ ] Setiap tindakan punya PIC dan tenggat (atau ditandai "belum ditentukan").
+- [ ] Tidak ada keputusan/tindakan yang dikarang di luar catatan.
+- [ ] Data sensitif sudah disamarkan.
+- [ ] Notulen sudah dicek sebelum dibagikan.
+
 ## Ringkasan
 
 - AI bisa mengubah catatan rapat berantakan menjadi ringkasan yang bisa ditindaklanjuti.
 - Keluaran paling berguna: keputusan + tabel tindakan, PIC, tenggat, status.
 - Jangan kirim data sensitif dan jangan biarkan AI mengarang PIC/tenggat.
 - Selalu verifikasi notulen sebelum dibagikan ke tim.
+- Kamu berhasil kalau orang lain bisa langsung tahu: apa keputusannya dan siapa melakukan apa berikutnya.

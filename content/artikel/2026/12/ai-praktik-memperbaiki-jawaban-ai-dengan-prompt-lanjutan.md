@@ -194,9 +194,16 @@ Jika ada informasi yang tidak pasti, tulis "Perlu verifikasi".
 - **AI mengubah isi yang sudah benar:** tulis “pertahankan poin A, B, C; hanya rapikan format”.
 - **AI terlihat yakin tapi meragukan:** minta sumber/label “Perlu verifikasi” dan cek ke sumber tepercaya.
 
+## Cek hasil
+
+- [ ] Aku tahu apa yang salah dari jawaban pertama (terlalu panjang/salah format/bahasa tidak cocok/dll.).
+- [ ] Prompt lanjutanku menyebutkan masalah + batasan + format output.
+- [ ] Aku sudah cek bagian penting (fakta/angka/istilah) sebelum memakai jawaban.
+
 ## Ringkasan
 
 - Jawaban AI pertama sering perlu diperbaiki, dan itu normal.
 - Prompt lanjutan yang baik menyebutkan masalah, batasan, dan format output.
 - Iterasi kecil (2–3 kali) biasanya lebih efektif daripada prompt panjang sekali jalan.
 - Selalu verifikasi bagian penting sebelum dipakai untuk belajar/tugas.
+- Kamu berhasil kalau hasil revisi lebih pas sasaran tanpa mengubah fakta yang sudah benar.

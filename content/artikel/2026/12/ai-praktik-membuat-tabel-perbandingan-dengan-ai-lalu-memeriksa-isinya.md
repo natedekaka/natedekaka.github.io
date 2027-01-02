@@ -206,9 +206,16 @@ Aturan:
 
 > Catatan akses: video disematkan dari YouTube (domain privasi `youtube-nocookie`), diperiksa 2026-12-31. Judul/kanal: "Discover the Art of Prompting | Google AI Essentials" - Grow with Google (terverifikasi lewat oEmbed). Video relevan untuk belajar memperjelas prompt dan memperbaiki output AI secara iteratif (termasuk meminta format yang lebih berguna). Judul/penyedia/ketersediaan dapat berubah. Video bukan pengganti verifikasi fakta pada tabel.
 
+## Cek hasil
+
+- [ ] Tabel menjawab tujuan pertanyaanku (bukan sekadar rapi).
+- [ ] Kolom status/sumber ada, dan klaim penting sudah dicek per baris.
+- [ ] Ada baris yang ditandai "Perlu verifikasi" bila bukti belum cukup.
+
 ## Ringkasan
 
 - AI bagus untuk membuat tabel perbandingan yang rapi, tapi isi tabel tetap perlu dicek.
 - Mulai dari tujuan dan kriteria yang jelas, lalu minta format tabel yang eksplisit.
 - Verifikasi dilakukan **per baris**, bukan per tabel.
 - Gunakan status seperti "Sesuai", "Perlu verifikasi", dan "Tidak sesuai" agar keputusan lebih aman.
+- Kamu berhasil kalau tabel membantumu mengambil keputusan tanpa mempercayai sel yang belum dicek.

@@ -207,9 +207,16 @@ Rules:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "Discover the Art of Prompting | Google AI Essentials" - Grow with Google (verified via oEmbed). The video is relevant for learning how to clarify prompts and improve AI output iteratively (including requesting more useful formats). Title/provider/availability may change. The video does not replace fact-checking table rows.
 
+## Check your result
+
+- [ ] The table answers my question (not just neat).
+- [ ] Status/source columns exist, and important claims were checked row by row.
+- [ ] Rows are marked "Needs verification" when evidence is not enough.
+
 ## Summary
 
 - AI is good at making neat comparison tables, but the contents still need checking.
 - Start with a clear goal and criteria, then ask for an explicit table format.
 - Verify **row by row**, not the whole table at once.
 - Use statuses like "Verified", "Needs verification", and "Incorrect" to make decisions safer.
+- You did it well if the table helps you decide without trusting unchecked cells.

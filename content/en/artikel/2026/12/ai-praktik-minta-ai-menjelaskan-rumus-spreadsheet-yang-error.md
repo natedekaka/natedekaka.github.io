@@ -263,9 +263,16 @@ The video below explains some common Excel errors and how to fix them. Note that
 3. Ask AI to explain the cause first, then ask for the fix.
 4. Test the fixed formula with 3 cases: normal, empty, and not found.
 
+## Check your result
+
+- [ ] I understand the cause of the error (not just the new formula).
+- [ ] The fixed formula was tested with normal, empty, and not-found cases.
+- [ ] I know when this formula could fail again.
+
 ## Summary
 
 - AI can help explain a broken spreadsheet formula when you give enough context.
 - Ask AI to explain the **cause** first, not just give a replacement formula.
 - Recognize common errors (`#DIV/0!`, `#VALUE!`, `#REF!`, `#NAME?`, `#N/A`, `#####`) so your prompt is more precise.
 - Always test the fixed formula with a few cases before applying it to real data.
+- You did it well if you can explain why the original formula failed and why the new one is safer.

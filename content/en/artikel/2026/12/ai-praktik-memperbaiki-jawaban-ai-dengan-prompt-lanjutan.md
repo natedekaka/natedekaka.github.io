@@ -195,9 +195,16 @@ If any information is uncertain, write "Needs verification".
 - **AI changes content that was already correct:** say “keep points A, B, C; only fix the format”.
 - **AI sounds confident but doubtful:** ask for sources/“Needs verification” labels and check trusted sources.
 
+## Check your result
+
+- [ ] I can name what's wrong with the first answer (too long/wrong format/wrong tone/etc.).
+- [ ] My follow-up prompt states the problem + constraints + output format.
+- [ ] I checked important parts (facts/numbers/terms) before using the answer.
+
 ## Summary
 
 - The first AI answer often needs improvement, and that's normal.
 - A good follow-up prompt states the problem, constraints, and output format.
 - Small iterations (2–3 rounds) are usually more effective than one huge prompt.
 - Always verify important parts before using them for learning or assignments.
+- You did it well if the revised answer fits the goal without changing facts that were already correct.

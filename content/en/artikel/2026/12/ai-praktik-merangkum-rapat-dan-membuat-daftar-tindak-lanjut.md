@@ -189,9 +189,17 @@ Meeting notes:
 
 > Access note: video embedded from YouTube (`youtube-nocookie` privacy domain), checked 2026-12-31. Title/channel: "How to Write Meeting Minutes With Clear Decisions and Action Items" - The EA Workflow Desk (verified via oEmbed). Relevant for meeting minutes structure, decisions, and action items (owner/deadline). Title/provider/availability may change.
 
+## Check your result
+
+- [ ] Every action has an owner and deadline (or is marked "TBD").
+- [ ] No decisions/actions were invented outside the notes.
+- [ ] Sensitive data was masked.
+- [ ] The minutes were checked before sharing.
+
 ## Summary
 
 - AI can turn messy meeting notes into actionable summaries.
 - The most useful output: decisions + action table (task, owner, deadline, status).
 - Don't send sensitive data and don't let AI invent owners/deadlines.
 - Always verify minutes before sharing with the team.
+- You did it well if someone else can immediately see: what was decided and who does what next.

@@ -262,9 +262,16 @@ Video berikut menjelaskan beberapa error Excel yang umum dan cara memperbaikinya
 3. Minta AI menjelaskan penyebabnya dulu, baru minta perbaikan.
 4. Uji rumus perbaikan dengan 3 kasus: normal, kosong, dan data tidak ditemukan.
 
+## Cek hasil
+
+- [ ] Aku paham penyebab error-nya (bukan cuma dapat rumus baru).
+- [ ] Rumus perbaikan sudah diuji di kasus normal, kosong, dan data tidak ditemukan.
+- [ ] Aku tahu kapan rumus ini bisa gagal lagi.
+
 ## Ringkasan
 
 - AI bisa membantu menjelaskan rumus spreadsheet yang error, asal kamu memberi konteks lengkap.
 - Minta AI menjelaskan **penyebab** dulu, bukan hanya memberi rumus pengganti.
 - Kenali error umum (`#DIV/0!`, `#VALUE!`, `#REF!`, `#NAME?`, `#N/A`, `#####`) agar promptmu lebih tepat.
 - Selalu uji rumus perbaikan dengan beberapa kasus sebelum dipakai ke data asli.
+- Kamu berhasil kalau kamu bisa menjelaskan kenapa rumus awal salah dan kenapa rumus baru lebih aman.
